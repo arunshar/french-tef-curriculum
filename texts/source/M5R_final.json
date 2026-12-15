@@ -1,0 +1,574 @@
+{
+ "chunk": "M5R",
+ "qpt": 5,
+ "texts": [
+  {
+   "num": 1,
+   "title": "Un rendez-vous pour le passeport à Fredericton",
+   "level": "B1",
+   "kind": "Email",
+   "topic": "Government services",
+   "note": "",
+   "body": "Objet : confirmation de votre rendez-vous pour le passeport\n\nBonjour madame Thibodeau,\n\nNous confirmons votre rendez-vous du mercredi 17 février, à 10 h 20, au Centre Service Canada de Fredericton, pour le renouvellement de votre passeport. Présentez-vous au comptoir 4, au deuxième étage, au moins dix minutes avant l'heure prévue. Si vous arrivez avec plus de quinze minutes de retard, nous devrons fixer une autre date, car les créneaux suivants sont déjà réservés.\n\nApportez votre ancien passeport, qui ne doit pas avoir expiré depuis plus d'un an. Vous n'avez pas besoin de photo : nous la prenons sur place pour dix dollars, ce qui évite les refus causés par une image mal cadrée. Vous devez toutefois avoir rempli le formulaire à l'avance. Votre répondant, une personne qui vous connaît depuis au moins deux ans, doit aussi signer la page 3 avant le rendez-vous.\n\nLe paiement de 120 dollars se fait par carte seulement, car le comptoir n'accepte pas l'argent comptant.\n\nDans votre courriel du 3 février, vous nous avez écrit que votre voyage à Lyon commence le 1er mars. Or le traitement normal prend dix jours ouvrables, et le document vous est alors livré par la poste. Si vous en avez besoin plus tôt, dites-le à l'agent : le service urgent coûte 60 dollars de plus, et le passeport est prêt au centre en trois jours ouvrables.\n\nCordialement,\nMarc Léger, agent du service à la clientèle",
+   "questions": [
+    {
+     "stem": "Que devrait faire Mme Thibodeau pour avoir son passeport avant de partir à Lyon ?",
+     "hint": "",
+     "key": "Choisir la formule accélérée, car la livraison ordinaire serait trop lente",
+     "distractors": [
+      "Payer en espèces au comptoir 4 pour accélérer le traitement du dossier",
+      "Prendre un nouveau rendez-vous le lendemain pour déposer une photo récente",
+      "Demander à son répondant de signer la page 3 une deuxième fois"
+     ],
+     "reason": "Seventeen February plus ten working days is about 3 March, after her 1 March trip. \"le service urgent\" gives the passport in three working days. The learner must combine both dates.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que se passe-t-il si Mme Thibodeau arrive vingt minutes après l'heure de son rendez-vous ?",
+     "hint": "",
+     "key": "Le centre lui proposera une autre date, faute de place juste après",
+     "distractors": [
+      "Elle passera après les autres clients, mais devra payer un supplément",
+      "L'agent prendra sa photo sans lui demander de remplir le formulaire",
+      "Son passeport sera envoyé par la poste au lieu d'être remis au centre"
+     ],
+     "reason": "The visit is twenty minutes late, which is more than the fifteen minutes allowed: \"Si vous arrivez avec plus de quinze minutes de retard, nous devrons fixer une autre date.\" The learner must compare the two numbers.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que reprend « la » dans « nous la prenons sur place » ?",
+     "hint": "",
+     "key": "La photo d'identité demandée pour le dossier",
+     "distractors": [
+      "La signature du répondant sur le formulaire",
+      "La demande de renouvellement du passeport",
+      "La page 3 du formulaire de demande"
+     ],
+     "reason": "\"la\" refers back to \"photo\" in the previous sentence.",
+     "qtype": "reference"
+    },
+    {
+     "stem": "Pourquoi le centre prend-il lui-même la photo ?",
+     "hint": "",
+     "key": "Pour empêcher le rejet de demandes à cause d'images mal cadrées",
+     "distractors": [
+      "Pour permettre au répondant de signer devant l'agent",
+      "Pour réduire l'attente au comptoir pour les autres clients",
+      "Pour vérifier que l'ancien passeport a expiré depuis moins d'un an"
+     ],
+     "reason": "The text says the on-site photo \"évite les refus causés par une image mal cadrée\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quel moyen de paiement le centre accepte-t-il pour le renouvellement ?",
+     "hint": "",
+     "key": "Une carte bancaire, mais aucun paiement en espèces",
+     "distractors": [
+      "Un chèque personnel remis à l'agent, mais pas la carte",
+      "Des espèces jusqu'à cent vingt dollars",
+      "Un virement fait avant le rendez-vous"
+     ],
+     "reason": "\"Le paiement de 120 dollars se fait par carte seulement.\"",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 2,
+   "title": "Retours et ajustements de prix à la quincaillerie de Moncton",
+   "level": "B1",
+   "kind": "FAQ",
+   "topic": "Shopping and money",
+   "note": "",
+   "body": "Quincaillerie Dumas, Moncton : questions fréquentes\n\nPuis-je rapporter un article que je n'ai pas utilisé ?\n\nOui, pendant trente jours, pourvu que vous ayez votre reçu et l'emballage d'origine. Sans reçu, nous pouvons vous remettre une carte-cadeau, mais jamais un remboursement.\n\nEt la peinture ?\n\nUn pot fermé se rapporte comme tout autre article. Mais les peintures teintes à votre demande ne sont ni reprises ni remboursées, car nous ne pouvons pas les revendre. Il existe une seule exception : si la couleur du pot ne correspond pas à l'échantillon que vous avez approuvé avec nous, nous la refaisons gratuitement.\n\nLe prix a baissé après mon achat. Que faire ?\n\nApportez votre reçu dans les quatorze jours. Nous vous rendons la différence, à condition que l'article soit encore au rabais dans notre circulaire. Les soldes de liquidation sont exclus.\n\nCombien de temps faut-il pour être remboursé ?\n\nSur une carte de débit, le montant apparaît le jour même ou le lendemain. Sur une carte de crédit, comptez jusqu'à cinq jours ouvrables, parce que votre banque doit traiter l'opération. Si vous avez payé comptant, nous vous remettons les billets au comptoir des services.\n\nQu'arrive-t-il aux points de ma carte de fidélité ?\n\nLes points gagnés grâce à un achat rapporté sont retirés de votre compte. Si vous les avez déjà dépensés, nous les retranchons des points que vous gagnerez à votre prochain achat.",
+   "questions": [
+    {
+     "stem": "Un client a payé 40 dollars pour une peinture teinte selon l'échantillon choisi, mais la couleur ne lui plaît plus. Que peut-il obtenir ?",
+     "hint": "",
+     "key": "Aucun remboursement, puisque ce produit ne peut pas être remis en vente",
+     "distractors": [
+      "Un remboursement complet s'il rapporte le pot avant trente jours",
+      "Une carte-cadeau à condition de présenter son reçu au comptoir",
+      "Une nouvelle teinte gratuite, au choix, pendant deux semaines"
+     ],
+     "reason": "Tinted paint is \"finale\" because it cannot be resold. The exception covers only a color that differs from the signed sample.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "En quoi un remboursement sur carte de crédit diffère-t-il d'un remboursement sur carte de débit ?",
+     "hint": "",
+     "key": "Il demande jusqu'à cinq jours, car la banque doit le traiter",
+     "distractors": [
+      "Il se fait au comptoir des services plutôt qu'à la caisse",
+      "Il exige que le client rapporte l'emballage d'origine",
+      "Il est versé sur la carte de fidélité plutôt que sur la carte bancaire"
+     ],
+     "reason": "Debit appears the same or next day. Credit takes \"jusqu'à cinq jours ouvrables\" because of the bank.",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Que reçoit un client qui rapporte un article sans reçu ?",
+     "hint": "",
+     "key": "Une carte-cadeau, mais aucune somme rendue",
+     "distractors": [
+      "Un remboursement partiel sur sa carte de débit",
+      "Un échange contre un article au rabais de la circulaire",
+      "Un crédit de points sur sa carte de fidélité"
+     ],
+     "reason": "\"Sans reçu, nous pouvons vous remettre une carte-cadeau, mais jamais un remboursement.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Qu'arrive-t-il à un client qui rapporte un achat dont les points sont déjà dépensés ?",
+     "hint": "",
+     "key": "Ils seront retranchés des points que son prochain achat lui rapportera",
+     "distractors": [
+      "Il perd sa carte de fidélité et doit en demander une autre",
+      "Le magasin refuse le retour jusqu'à ce que les points soient remboursés",
+      "Les points sont conservés puisque le client a gardé son reçu"
+     ],
+     "reason": "Points from a returned purchase are removed. If they are already spent: \"nous les retranchons des points que vous gagnerez à votre prochain achat.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Une cliente a acheté une perceuse il y a vingt jours. Elle la voit maintenant au rabais dans la circulaire. Que peut-elle obtenir ?",
+     "hint": "",
+     "key": "Rien, car le délai pour réclamer la différence est dépassé",
+     "distractors": [
+      "La différence, puisqu'elle apporte son reçu avant trente jours",
+      "Une carte-cadeau, parce que l'article est encore en solde",
+      "Un remboursement complet, car le prix a baissé depuis son achat"
+     ],
+     "reason": "A price difference is refunded only if the receipt comes back \"dans les quatorze jours\". Twenty days is too late, and the thirty-day return period does not apply to price drops.",
+     "qtype": "inference"
+    }
+   ]
+  },
+  {
+   "num": 3,
+   "title": "Critique d'une pièce sur une station de radio à Caraquet",
+   "level": "B1",
+   "kind": "Review",
+   "topic": "Culture and arts",
+   "note": "",
+   "body": "Critique : « Les dernières ondes », au Théâtre du Quai, à Caraquet\n\nSur la scène du Théâtre du Quai, une petite station de radio acadienne s'apprête à fermer ses portes. Pendant quatre-vingt-dix minutes, trois animateurs préparent leur dernière émission, se disputent à propos des disques à jouer et se rappellent trente ans de météo, de messes et de dédicaces.\n\nLe décor est le premier plaisir de la soirée. On croirait entrer dans un vrai studio : des micros usés, des tasses ébréchées et même une horloge qui retarde de sept minutes, un détail qui fera sourire quiconque a déjà travaillé dans un petit média. La comédienne Rose Bourque, dans le rôle de la directrice, tient le spectacle à bout de bras. Quand elle lit en ondes, d'une voix presque cassée, la liste des décès de la semaine, toute la salle retient son souffle.\n\nLe texte, en revanche, est inégal. Les vingt premières minutes avancent lentement, avec trop de blagues sur les anciens téléphones. Il faut attendre l'arrivée d'un jeune technicien pour que le rythme s'accélère, car ses questions naïves forcent les vétérans à dire ce qu'ils n'ont jamais osé avouer.\n\nLe dénouement, lui, déçoit. Un don anonyme sauve la station, comme dans un conte pour enfants. Pourtant, toute la pièce préparait un adieu. On sort ému, mais un peu floué. Je recommande tout de même ce spectacle, surtout à ceux qui se souviennent de la radio d'avant.\n\nLa pièce se joue jusqu'au 20 février, du jeudi au samedi à 20 h, et le dimanche à 14 h. Les billets coûtent 28 dollars, ou 18 dollars pour les étudiants.",
+   "questions": [
+    {
+     "stem": "Quelle est l'opinion générale du critique sur ce spectacle ?",
+     "hint": "",
+     "key": "Il l'apprécie, même s'il juge la fin trop facile",
+     "distractors": [
+      "Il le trouve réussi du début à la fin, y compris le dénouement",
+      "Il le déconseille à cause du rythme lent et des blagues répétées",
+      "Il le réserve aux jeunes qui s'intéressent au métier de technicien"
+     ],
+     "reason": "He praises the set and the lead actress, criticizes the slow text and the ending, but \"Je recommande tout de même\".",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Pourquoi le critique juge-t-il l'arrivée du technicien utile à la pièce ?",
+     "hint": "",
+     "key": "Sa naïveté amène les vétérans à confier des vérités qu'ils taisaient",
+     "distractors": [
+      "Il apporte de nouveaux téléphones qui font rire toute la salle",
+      "Il remplace la directrice et change la manière de présenter l'émission",
+      "Il annonce que la station ne fermera finalement pas ses portes"
+     ],
+     "reason": "The pace picks up when the technician arrives because \"ses questions naïves forcent les vétérans à dire ce qu'ils n'ont jamais osé avouer.\" The learner must link his naivety to the veterans' frankness and to the better rhythm.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pourquoi le critique parle-t-il de l'horloge qui retarde de sept minutes ?",
+     "hint": "",
+     "key": "Pour montrer un décor dont les détails parleront aux gens de radio",
+     "distractors": [
+      "Pour reprocher à la mise en scène un manque de précision dans les horaires",
+      "Pour expliquer pourquoi les vingt premières minutes semblent si longues",
+      "Pour souligner que la directrice arrive toujours en retard sur scène"
+     ],
+     "reason": "The clock is an example of the realistic set: the detail \"fera sourire quiconque a déjà travaillé dans un petit média\".",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Comment l'histoire se termine-t-elle ?",
+     "hint": "",
+     "key": "Une personne inconnue permet à la station de continuer à émettre",
+     "distractors": [
+      "Les animateurs diffusent leur dernière émission avant la fermeture",
+      "La directrice quitte la station après une dispute avec le technicien",
+      "Les auditeurs rassemblent assez d'argent lors d'une campagne publique"
+     ],
+     "reason": "\"Un don anonyme sauve la station.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Combien un étudiant économise-t-il sur le prix d'un billet ?",
+     "hint": "",
+     "key": "Dix dollars de moins que le tarif ordinaire",
+     "distractors": [
+      "Huit dollars de moins que le tarif ordinaire",
+      "Dix-huit dollars, soit près du prix entier",
+      "Quatorze dollars, soit la moitié du tarif ordinaire"
+     ],
+     "reason": "28 dollars minus 18 dollars equals 10 dollars. The learner must subtract.",
+     "qtype": "inference"
+    }
+   ]
+  },
+  {
+   "num": 4,
+   "title": "Du ski de fond après le travail à Whitehorse",
+   "level": "B1",
+   "kind": "Short article",
+   "topic": "Sports and fitness",
+   "note": "",
+   "body": "Whitehorse : le ski de fond après le travail\n\nDepuis trois hivers, le Club de ski de fond de Whitehorse allume les lampes de son sentier de cinq kilomètres chaque mardi et jeudi soir, de 18 h à 21 h. Cette année, il ajoute une nouveauté : un cours d'initiation gratuit pour les adultes qui n'ont jamais chaussé de skis.\n\nLe cours commence le mardi à 18 h 30 et dure une heure. Des entraîneurs bénévoles montrent d'abord comment glisser sur un terrain plat, puis comment monter une petite pente sans reculer. Le club limite les inscriptions à trente-cinq personnes, afin que chaque débutant reçoive de l'attention. Pour ceux qui n'ont pas d'équipement, la location des skis, des bottes et des bâtons coûte douze dollars par soirée.\n\nLe président du club, Yves Lacasse, explique que le but n'est pas la performance. « Nous voulons que les gens sortent de chez eux en hiver, au lieu de se plaindre du froid pendant cinq mois », dit-il.\n\nUne participante, Amina, 41 ans, infirmière, a essayé le cours la semaine dernière. Elle avoue qu'elle est tombée quatre fois pendant la première demi-heure, mais qu'elle a beaucoup ri. Elle compte revenir jeudi. Le cours d'initiation n'a pas lieu ce soir-là, mais le sentier reste ouvert, et un entraîneur circule pour aider les débutants.\n\nUne seule règle limite l'activité : quand le thermomètre descend sous -25 degrés, la soirée est annulée et le club prévient les inscrits par courriel avant 16 h. Il reste huit places pour le cours de cette saison, et les inscriptions se font sur le site du club.",
+   "questions": [
+    {
+     "stem": "Combien de personnes sont déjà inscrites au cours d'initiation ?",
+     "hint": "",
+     "key": "Vingt-sept personnes",
+     "distractors": [
+      "Huit personnes",
+      "Trente-cinq personnes",
+      "Quarante-trois personnes"
+     ],
+     "reason": "The cap is thirty-five and eight places remain, so 35 minus 8 equals 27 people are registered.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pourquoi le club limite-t-il le nombre d'inscriptions ?",
+     "hint": "",
+     "key": "Pour que les entraîneurs puissent suivre chaque débutant de près",
+     "distractors": [
+      "Parce que le sentier éclairé ne peut pas accueillir plus de skieurs",
+      "Parce que le club manque de skis à louer pour tout le monde",
+      "Pour garder des places aux membres qui ont déjà de l'expérience"
+     ],
+     "reason": "\"afin que chaque débutant reçoive de l'attention\".",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Quel objectif le président du club poursuit-il, selon l'article ?",
+     "hint": "",
+     "key": "Encourager les gens à profiter de l'extérieur durant la saison froide",
+     "distractors": [
+      "Former des athlètes capables de participer à des compétitions régionales",
+      "Remplir le sentier le jeudi pour rentabiliser l'éclairage",
+      "Convaincre davantage de skieurs de louer l'équipement du club"
+     ],
+     "reason": "He says the goal is not performance. He wants people to go outside in winter instead of complaining about the cold.",
+     "qtype": "main idea"
+    },
+    {
+     "stem": "Comment les inscrits apprennent-ils qu'une soirée est annulée à cause du froid ?",
+     "hint": "",
+     "key": "Le club leur écrit un courriel avant le début de la soirée",
+     "distractors": [
+      "Le club affiche un avis sur le sentier vers 18 h, au départ du cours",
+      "Un entraîneur téléphone à chaque participant le matin même",
+      "Le site du club annonce l'annulation la veille au soir, avant minuit"
+     ],
+     "reason": "\"le club prévient les inscrits par courriel avant 16 h\", so the message comes before the 18 h start.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que montre l'exemple d'Amina ?",
+     "hint": "",
+     "key": "Qu'on peut aimer cette activité même en débutant maladroitement",
+     "distractors": [
+      "Que le cours convient surtout aux personnes qui travaillent dans la santé",
+      "Que les chutes sont rares quand on suit les conseils des entraîneurs",
+      "Que le jeudi est plus facile que le mardi pour les débutants"
+     ],
+     "reason": "She fell four times yet laughed a lot and plans to come back. The learner must combine both details.",
+     "qtype": "inference"
+    }
+   ]
+  },
+  {
+   "num": 5,
+   "title": "Une offre d'emploi à Chicoutimi",
+   "level": "B1",
+   "kind": "Letter",
+   "topic": "Work",
+   "note": "",
+   "body": "Chicoutimi, le 12 février 2027\n\nMadame Chloé Gagnon\nObjet : offre d'emploi, technicienne de laboratoire\n\nMadame Gagnon,\n\nNous sommes heureux de vous offrir le poste de technicienne de laboratoire chez Laboratoires Bélanger, à Chicoutimi. Cette lettre résume les conditions dont nous avons parlé lors de votre deuxième entrevue, mardi dernier.\n\nVous commencerez le lundi 8 mars, à raison de trente-sept heures et demie par semaine, du lundi au vendredi. Votre salaire sera de 26,40 dollars de l'heure. Nous le réviserons à la fin de votre période d'essai de trois mois, et il augmentera si votre évaluation est bonne. Nos assurances collectives, qui couvrent aussi vos médicaments, commencent après cette période d'essai. Pendant votre première semaine, l'entreprise paie une formation de deux jours sur la sécurité en laboratoire.\n\nCette offre dépend de deux conditions : la vérification de vos diplômes et l'appel à vos deux références professionnelles. Nous les terminerons d'ici le 1er mars. Si vous préférez commencer plus tard, par exemple le 22 mars, dites-le-nous, car l'équipe peut s'adapter.\n\nVeuillez nous renvoyer une copie signée de cette lettre avant le vendredi 26 février. Passé ce délai, nous devrons proposer le poste à la candidate suivante, puisque le laboratoire manque de personnel depuis janvier.\n\nNous espérons que vous accepterez, et nous serions ravis de vous accueillir dans l'équipe.\n\nCordialement,\n\nHélène Bélanger\nDirectrice des ressources humaines",
+   "questions": [
+    {
+     "stem": "Si Mme Gagnon commence le 8 mars, quand ses assurances collectives commenceront-elles ?",
+     "hint": "",
+     "key": "Au début de juin, quand son essai sera terminé",
+     "distractors": [
+      "Dès le 8 mars, le jour de son arrivée au laboratoire",
+      "À la fin de sa première année complète de travail",
+      "Après les deux jours de formation sur la sécurité"
+     ],
+     "reason": "Insurance starts after the three-month trial period. Three months after 8 March is early June.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pourquoi la lettre fixe-t-elle une date limite de réponse ?",
+     "hint": "",
+     "key": "Le laboratoire doit trouver rapidement quelqu'un d'autre si elle tarde",
+     "distractors": [
+      "Les vérifications des diplômes doivent être finies avant la signature",
+      "La formation sur la sécurité commence dès le lendemain de la réponse",
+      "L'entreprise veut éviter de modifier la date de début du contrat"
+     ],
+     "reason": "After the deadline the lab will offer the job to the next candidate, because it has lacked staff since January.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Quelles vérifications reste-t-il à faire avant l'embauche ?",
+     "hint": "",
+     "key": "Les diplômes et les références professionnelles de Mme Gagnon",
+     "distractors": [
+      "Le casier judiciaire et l'état de santé de Mme Gagnon",
+      "L'évaluation de Mme Gagnon par ses futurs collègues",
+      "Son permis de conduire et sa carte d'assurance maladie"
+     ],
+     "reason": "\"la vérification de vos diplômes et l'appel à vos deux références professionnelles\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "À quoi renvoie « ce délai » dans la phrase « Passé ce délai, nous devrons proposer le poste » ?",
+     "hint": "",
+     "key": "À la date limite pour retourner la lettre signée",
+     "distractors": [
+      "À la durée de la période d'essai de trois mois",
+      "À la semaine de formation prévue en début d'emploi",
+      "Au temps nécessaire pour vérifier les références"
+     ],
+     "reason": "\"ce délai\" points back to the sentence asking for a signed copy before Friday 26 February.",
+     "qtype": "reference"
+    },
+    {
+     "stem": "En quoi la période d'essai change-t-elle la situation de Mme Gagnon ?",
+     "hint": "",
+     "key": "Son salaire sera revu et pourra augmenter après un bon bilan",
+     "distractors": [
+      "Elle pourra demander une date de début plus éloignée",
+      "Elle suivra deux journées de cours sur la sécurité au laboratoire",
+      "Elle devra fournir les deux références professionnelles demandées"
+     ],
+     "reason": "The pay is reviewed at the end of the three-month trial: \"Nous le réviserons à la fin de votre période d'essai de trois mois, et il augmentera si votre évaluation est bonne.\" The other options are details that belong to other moments (before the start, the first week).",
+     "qtype": "contrast"
+    }
+   ]
+  },
+  {
+   "num": 6,
+   "title": "Dormir le jour quand on travaille de nuit",
+   "level": "B1",
+   "kind": "Advice column",
+   "topic": "Health",
+   "note": "",
+   "body": "Courrier santé : dormir le jour sans s'épuiser\n\nLa question de Lucas, de Regina : « Je conduis un camion de livraison de nuit, trois nuits par semaine. Quand je rentre à huit heures le matin, je me couche, mais je me réveille vers midi, fatigué et de mauvaise humeur. Mon médecin n'a rien trouvé de grave. Que puis-je faire ? »\n\nCher Lucas, votre corps croit qu'il doit être éveillé le jour, et il vous le fait savoir. Heureusement, quelques gestes simples aident beaucoup.\n\nD'abord, il faudrait protéger votre chambre de la lumière. Des rideaux opaques coûtent une quarantaine de dollars, et un masque pour les yeux fait presque le même travail pour moins de dix. Ensuite, essayez de vous coucher à la même heure après chaque nuit de travail, même la fin de semaine, car un horaire stable aide davantage qu'une longue nuit de temps en temps.\n\nÉvitez aussi la caféine dans les six heures qui précèdent la fin de votre quart. Un café à trois heures du matin peut vous garder éveillé jusqu'à midi. Une courte sieste de vingt minutes avant de partir au travail, elle, vous aidera à rester alerte. Plus longue, elle risque de vous laisser plus endormi qu'avant.\n\nEnfin, si vous vous réveillez toujours après quatre heures de sommeil, parlez à votre pharmacien avant de prendre quoi que ce soit. Les somnifères en vente libre donnent parfois l'impression de bien dormir, mais ils laissent souvent fatigué le lendemain. Je ne vous les conseille donc pas.\n\nEssayez ces changements pendant deux semaines, notez vos heures de sommeil dans un cahier, et montrez ces notes à votre médecin si le problème continue.",
+   "questions": [
+    {
+     "stem": "Pourquoi Lucas se réveille-t-il vers midi malgré sa fatigue ?",
+     "hint": "",
+     "key": "Son horloge interne le pousse à rester éveillé pendant la journée",
+     "distractors": [
+      "Son horaire de sommeil change trop souvent pendant la fin de semaine",
+      "Il boit trop de café avant la fin de son quart de nuit",
+      "Une maladie grave qu'on n'a pas encore détectée le réveille"
+     ],
+     "reason": "\"votre corps croit qu'il doit être éveillé le jour\". The doctor found nothing serious, so illness is ruled out.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "À quelle condition une sieste est-elle utile, selon la réponse ?",
+     "hint": "",
+     "key": "Si elle reste brève et a lieu avant le départ pour le travail",
+     "distractors": [
+      "Si elle dure deux heures après le retour à la maison",
+      "Si elle remplace le café pris pendant la nuit",
+      "Si elle est faite seulement pendant la fin de semaine"
+     ],
+     "reason": "\"Une courte sieste de vingt minutes avant de partir au travail\" helps. A longer one may leave him sleepier.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi la réponse mentionne-t-elle un café pris à trois heures du matin ?",
+     "hint": "",
+     "key": "Pour illustrer que la caféine agit encore plusieurs heures plus tard",
+     "distractors": [
+      "Pour reprocher à Lucas de boire du café pendant son travail",
+      "Pour expliquer pourquoi il se couche à huit heures le matin",
+      "Pour proposer une boisson qui le garderait éveillé durant son quart"
+     ],
+     "reason": "The example shows that caffeine taken at 3 a.m. can keep him awake until noon, the point of the six-hour rule.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Que pense l'auteur de la réponse au sujet des somnifères en vente libre ?",
+     "hint": "",
+     "key": "La réponse s'en méfie, car ils ne garantissent pas un vrai repos",
+     "distractors": [
+      "La réponse les juge utiles à condition de les prendre après une sieste",
+      "La réponse recommande de les essayer pendant deux semaines",
+      "La réponse les trouve inoffensifs quand le pharmacien est d'accord"
+     ],
+     "reason": "They give the impression of good sleep but \"ils laissent souvent fatigué le lendemain\", and the writer says \"Je ne vous les conseille donc pas.\"",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Que doit faire Lucas pendant deux semaines ?",
+     "hint": "",
+     "key": "Appliquer les conseils et consigner ses heures de sommeil",
+     "distractors": [
+      "Éviter la caféine et consulter son pharmacien chaque semaine",
+      "Faire une sieste d'une heure et noter son humeur du matin",
+      "Changer d'horaire de travail et acheter des rideaux opaques"
+     ],
+     "reason": "\"Essayez ces changements pendant deux semaines, notez vos heures de sommeil dans un cahier.\"",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 7,
+   "title": "L'horaire d'hiver du traversier de l'île Longue",
+   "level": "B1",
+   "kind": "Notice",
+   "topic": "Transport",
+   "note": "",
+   "body": "Avis aux passagers : horaire d'hiver du traversier de l'île Longue\n\nDu 1er novembre au 31 mars, le traversier relie Port-Maillet, sur le continent, et le quai de l'île Longue. La traversée dure trente-cinq minutes.\n\nDu lundi au vendredi, le bateau quitte Port-Maillet à 6 h 30, à 9 h, à 12 h 30 et à 16 h. Il quitte l'île une heure plus tard chaque fois, donc à 7 h 30, à 10 h, à 13 h 30 et à 17 h. Nouveauté cet hiver : le vendredi seulement, un aller-retour de plus quitte Port-Maillet à 19 h et repart de l'île à 20 h. La compagnie l'a ajouté à la demande des résidents qui travaillent sur le continent.\n\nLe samedi, le service est réduit. Le bateau part de Port-Maillet à 9 h et à 16 h, et de l'île à 10 h et à 17 h. Le dimanche, le traversier ne circule pas, sauf pour une urgence médicale.\n\nLe passage coûte 6 dollars par adulte et 22 dollars par véhicule. Les résidents de l'île, sur présentation de leur carte, paient moitié prix.\n\nLes camions de plus de 2,1 mètres de hauteur doivent réserver au 902 555 0147, au moins vingt-quatre heures à l'avance, car le pont inférieur du bateau ne peut en recevoir que deux à la fois.\n\nQuand le vent dépasse 70 kilomètres à l'heure, la compagnie annule les départs. Elle publie la liste des traversées maintenues sur son site Web chaque matin à 5 h 30. Les passagers qui ont déjà payé leur billet peuvent l'échanger pour un autre jour de la même semaine.",
+   "questions": [
+    {
+     "stem": "Un résident de l'île doit être à Port-Maillet lundi matin à 8 h. Que doit-il faire ?",
+     "hint": "",
+     "key": "Traverser avant le dimanche et passer la nuit sur le continent",
+     "distractors": [
+      "Prendre le départ de 6 h 30, qui arrive à Port-Maillet avant 8 h",
+      "Réserver au moins vingt-quatre heures d'avance pour le premier bateau du lundi",
+      "Utiliser le traversier du dimanche soir, offert à tous les résidents"
+     ],
+     "reason": "The first Monday departure from the island is 7 h 30 and the trip lasts 35 minutes, so he arrives after 8 h. There is no Sunday service. The 6 h 30 departure leaves from Port-Maillet, not the island.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pourquoi la compagnie a-t-elle ajouté une traversée le vendredi soir ?",
+     "hint": "",
+     "key": "Pour répondre à une demande des habitants qui ont un emploi hors de l'île",
+     "distractors": [
+      "Pour remplacer la traversée supprimée le dimanche pendant l'hiver",
+      "Pour permettre aux camions de grande hauteur de passer plus facilement",
+      "Pour compenser les départs annulés par le vent pendant la semaine"
+     ],
+     "reason": "The extra crossing was added \"à la demande des résidents qui travaillent sur le continent\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "En quoi le service du samedi diffère-t-il de celui de la semaine ?",
+     "hint": "",
+     "key": "Il compte moins de traversées et commence plus tard le matin",
+     "distractors": [
+      "Il coûte moitié prix pour tous les adultes qui voyagent",
+      "Il offre un départ supplémentaire en soirée",
+      "Il interdit aux véhicules de plus de deux mètres de traverser"
+     ],
+     "reason": "Weekdays have four departures, the first at 6 h 30. Saturday has two Port-Maillet departures, the first at 9 h and the second at 16 h.",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Pourquoi la compagnie demande-t-elle une réservation pour les grands camions ?",
+     "hint": "",
+     "key": "Parce que le pont du bateau peut en accueillir peu à la fois",
+     "distractors": [
+      "Parce que ces camions paient un tarif différent de celui des autos",
+      "Parce que la traversée dure plus longtemps quand ils sont à bord",
+      "Parce que le vent oblige à annuler les départs avec de gros véhicules"
+     ],
+     "reason": "The lower deck \"ne peut en recevoir que deux à la fois\", so the company needs to plan ahead.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Que peut faire un passager dont le départ a été annulé à cause du vent ?",
+     "hint": "",
+     "key": "Changer son billet contre une autre date durant la même semaine",
+     "distractors": [
+      "Se faire rembourser la moitié du prix du passage dès le lendemain",
+      "Prendre sans frais le départ de 19 h du vendredi soir",
+      "Réserver un bateau spécial par téléphone au numéro de l'avis"
+     ],
+     "reason": "\"Les passagers qui ont déjà payé leur billet peuvent l'échanger pour un autre jour de la même semaine.\"",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 8,
+   "title": "Ce que mon téléphone m'a appris dans un banc de neige",
+   "level": "B1",
+   "kind": "Blog post",
+   "topic": "Technology",
+   "note": "",
+   "body": "Ce que mon téléphone m'a appris dans un banc de neige\n\nSamedi dernier, à Yellowknife, j'ai laissé tomber mon téléphone dans la neige en descendant de la motoneige. Il faisait moins trente. Quand je l'ai retrouvé, l'écran était noir et la batterie ne répondait plus. Sur le coup, j'ai surtout pensé à mes photos : deux ans de souvenirs, dont celles de ma mère avant son déménagement.\n\nJe dois avouer que mon plan de sauvegarde était un vague projet que je remettais depuis des mois. Heureusement, mon fils m'a pressée, quelque temps avant, d'activer la sauvegarde automatique de mes contacts et de mes messages. Les photos, par contre, dormaient seulement dans l'appareil. Le technicien du magasin ne m'a rien promis : il fallait d'abord laisser sécher le téléphone pendant trois jours.\n\nPendant ces trois jours, j'ai découvert une autre difficulté. Pour ouvrir mon courriel sur l'ordinateur, le site exigeait un code envoyé par texto, donc à mon téléphone mort. J'étais coincée hors de mon propre courriel. Par chance, j'ai imprimé il y a un an une feuille de codes de secours et je l'ai rangée dans le tiroir de la cuisine. Je l'ai presque jetée en faisant le ménage !\n\nLe technicien a finalement réussi à récupérer mes photos, et je lui ai offert une grosse boîte de chocolats. Mais j'ai tiré mes leçons. Premièrement, il faut activer la sauvegarde automatique pour tout, pas seulement pour les contacts. Deuxièmement, une feuille imprimée de codes de secours se garde dans un endroit qu'on sait retrouver. Troisièmement, il ne faut pas attendre un accident pour y penser. J'ai déjà réglé les deux premiers points. Le troisième, avouons-le, est celui que j'ai appris à mes dépens.",
+   "questions": [
+    {
+     "stem": "Pourquoi l'auteure risquait-elle de perdre définitivement ses photos ?",
+     "hint": "",
+     "key": "Elles se trouvaient seulement dans l'appareil, sans copie ailleurs",
+     "distractors": [
+      "Le technicien a refusé de les chercher avant la fin de la semaine",
+      "Son fils les avait supprimées en activant la sauvegarde automatique",
+      "L'eau de la neige a détruit la carte mémoire de façon définitive"
+     ],
+     "reason": "Contacts and messages were backed up automatically, but the photos \"dormaient seulement dans l'appareil\".",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Qui a poussé l'auteure à activer la sauvegarde automatique avant l'accident ?",
+     "hint": "",
+     "key": "Son fils, bien avant que le téléphone tombe",
+     "distractors": [
+      "Le technicien du magasin, lorsqu'il a examiné l'appareil",
+      "Sa mère, juste avant son déménagement dans une autre ville",
+      "Une collègue qui avait perdu des données importantes"
+     ],
+     "reason": "\"mon fils m'a pressée, quelque temps avant, d'activer la sauvegarde automatique\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi la feuille de codes de secours a-t-elle été précieuse pour elle ?",
+     "hint": "",
+     "key": "Elle remplaçait le code qu'on ne pouvait plus recevoir par texto",
+     "distractors": [
+      "Elle y retrouvait les numéros de téléphone de ses contacts",
+      "Elle y notait les trois leçons que le technicien lui avait données",
+      "Elle servait à prouver au magasin que le téléphone lui appartenait"
+     ],
+     "reason": "The site wanted a code sent by text to the dead phone. The printed backup codes replaced it.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Comment l'auteure juge-t-elle son comportement d'avant l'accident ?",
+     "hint": "",
+     "key": "Elle reconnaît avoir manqué de prévoyance, avec une pointe d'humour",
+     "distractors": [
+      "Elle se reproche sévèrement d'avoir mal choisi son téléphone",
+      "Elle estime avoir agi de façon prudente dans l'ensemble",
+      "Elle accuse le magasin de ne pas l'avoir bien informée"
+     ],
+     "reason": "She calls her backup plan \"un vague projet\" put off for months, and ends that the third lesson was learned \"à mes dépens\", in a light tone.",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Quelle différence y avait-il entre les contacts et les photos de l'auteure ?",
+     "hint": "",
+     "key": "Les premiers étaient copiés automatiquement, les secondes ne l'étaient pas",
+     "distractors": [
+      "Les premiers étaient perdus définitivement, les secondes ont été récupérées",
+      "Les premiers étaient imprimés sur une feuille, les secondes dans un tiroir",
+      "Les premiers dépendaient d'un code texto, les secondes d'un courriel"
+     ],
+     "reason": "Contacts and messages had automatic backup. Photos stayed only on the device.",
+     "qtype": "contrast"
+    }
+   ]
+  }
+ ]
+}

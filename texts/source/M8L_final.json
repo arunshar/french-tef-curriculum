@@ -1,0 +1,574 @@
+{
+ "chunk": "M8L",
+ "qpt": 5,
+ "texts": [
+  {
+   "num": 1,
+   "title": "Un double prélèvement à Summerside",
+   "level": "B2",
+   "kind": "voicemail",
+   "topic": "banking and insurance",
+   "note": "One speaker, a credit union adviser leaving a message. Warm, brisk pace, with two self-corrections and a few hesitations. Read it once at natural speed.",
+   "body": "Bonjour, monsieur Poirier, c'est Denise Arsenault, de la caisse populaire de Summerside. Euh, je vous appelle pour deux affaires. Non, deux choses, pardon. La première, c'est votre assurance habitation. Ce matin, en regardant votre compte, j'ai vu que la prime avait été prélevée deux fois en novembre, le premier et le quinze. C'est une erreur de l'assureur, pas de chez nous, mais ça arrive. Ben, vous avez rien à faire. J'ai déjà ouvert une demande de remboursement, et l'argent devrait revenir d'ici une dizaine de jours ouvrables. Si ça traîne, rappelez-moi, c'est tout.\n\nLa deuxième chose est plus importante. Votre hypothèque arrive à échéance en mars, et la banque... euh, la caisse, excusez-moi, vous offre de renouveler à quatre virgule huit pour cent sur cinq ans. Moi, à votre place, je signerais pas tout de suite. Les taux sont en train de baisser, et on m'a dit que la caisse pourrait proposer mieux en janvier. Ça veut pas dire que vous allez gagner, hein. Si les taux remontent, vous serez content d'avoir signé. Mais vous avez le temps : l'offre reste valide jusqu'à la fin de février. Si vous voulez une mensualité plus basse, vous pouvez aussi allonger la période de remboursement, mais vous verserez plus d'intérêts au total.\n\nPour en discuter, passez à mon bureau jeudi ou vendredi, entre dix heures et midi. Euh, non, pas vendredi, vendredi je suis en formation toute la journée. Donc jeudi. Mon numéro direct, c'est le 902 555 0178. Merci, monsieur Poirier, et bonne journée.",
+   "questions": [
+    {
+     "stem": "Que doit faire M. Poirier au sujet de la prime prélevée deux fois ?",
+     "hint": "",
+     "key": "Il peut attendre, car la caisse s'occupe déjà du dossier",
+     "distractors": [
+      "Il doit contacter l'assureur pour faire corriger l'erreur",
+      "Il doit ouvrir lui-même une demande de remboursement",
+      "Il doit se présenter à la caisse avant la fin de novembre"
+     ],
+     "reason": "Denise says \"vous avez rien à faire. J'ai déjà ouvert une demande de remboursement.\" The learner combines the error on the premium with the fact that the credit union has already acted.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Quelle est l'opinion de la conseillère sur l'offre de renouvellement ?",
+     "hint": "",
+     "key": "Elle suggère d'attendre, mais sans garantir un meilleur taux",
+     "distractors": [
+      "Elle recommande de signer tout de suite pour éviter une hausse",
+      "Elle promet un taux plus bas si le client attend janvier",
+      "Elle exige une réponse avant la fin du mois de janvier"
+     ],
+     "reason": "\"Je signerais pas tout de suite... la caisse pourrait proposer mieux en janvier. Ça veut pas dire que vous allez gagner.\" She advises waiting but warns that rates may rise, and the offer stays valid until the end of February.",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Pourquoi la conseillère parle-t-elle d'allonger la période de remboursement ?",
+     "hint": "",
+     "key": "Pour présenter un moyen de baisser la mensualité, qui a un coût",
+     "distractors": [
+      "Pour expliquer pourquoi la prime a été prélevée deux fois",
+      "Pour obliger le client à renouveler son contrat avant le mois de mars",
+      "Pour proposer un taux fixe plutôt qu'un taux variable"
+     ],
+     "reason": "\"Si vous voulez une mensualité plus basse, vous pouvez aussi allonger la période... mais vous verserez plus d'intérêts.\" The learner sees an option with a price attached.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Pourquoi la conseillère propose-t-elle de se voir jeudi ?",
+     "hint": "",
+     "key": "Elle suivra une formation durant la journée de vendredi",
+     "distractors": [
+      "Elle sera en congé le vendredi pour une visite chez un client",
+      "La caisse ferme ses bureaux tout le vendredi matin",
+      "Le client a déjà dit qu'il préférait venir le jeudi"
+     ],
+     "reason": "\"Jeudi ou vendredi... Euh, non, pas vendredi, vendredi je suis en formation toute la journée. Donc jeudi.\" The self-correction removes Friday.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Quelle différence y a-t-il entre les deux sujets de l'appel ?",
+     "hint": "",
+     "key": "Le premier est déjà en voie de règlement, tandis que le second demande un choix",
+     "distractors": [
+      "Le premier concerne la caisse, tandis que le second concerne l'assureur",
+      "Le premier peut attendre la fin de février, tandis que le second doit être réglé tout de suite",
+      "Le premier coûtera de l'argent au client, tandis que le second sera gratuit"
+     ],
+     "reason": "The double charge is already being handled (\"j'ai déjà ouvert une demande\"), whereas the mortgage needs a choice before the end of February. The learner contrasts the two parts of the message.",
+     "qtype": "contrast"
+    }
+   ]
+  },
+  {
+   "num": 2,
+   "title": "Une fête pour la mère, à Rouyn-Noranda",
+   "level": "B2",
+   "kind": "dialogue",
+   "topic": "family and community",
+   "note": "Two adult siblings talking on the phone, Mathieu (A) and Josiane (B). Natural, quick, relaxed Quebec speech with interruptions and a few trailing sentences.",
+   "body": "A: Allô, Josie ! T'as eu le temps de regarder pour la fête de maman ?\n\nB: Ben oui, j'ai appelé la salle communautaire tantôt. Elle est libre le samedi 14, mais y a un hic. Le même soir, le comité de la banque alimentaire fait son souper-bénéfice dans la grande salle. Et moi, je suis bénévole là, tu le sais. Gisèle, la présidente du comité, m'a demandé de l'aider, pis j'ai pas été capable de dire non.\n\nA: Ah, bon. Mais attends, c'est la fête de maman, pas celle de la banque alimentaire. On peut pas tout mélanger.\n\nB: Je sais, je sais ! Mais écoute-moi deux minutes. Gisèle propose qu'on fasse la fête dans la petite salle, juste à côté. Maman verrait tout le monde du souper, elle connaît la moitié de la ville, pis elle adore parler au monde. Elle a travaillé à la banque alimentaire pendant dix ans, elle serait comme chez elle.\n\nA: Justement, c'est ça qui m'inquiète. À Noël, elle était contente pendant une heure, pis après, elle est montée se coucher. Elle aime les gens, mais pas quand ils sont cinquante. Moi, j'avais pensé à un dîner chez nous, huit ou dix personnes, ses sœurs, les petits-enfants. Je suis même allé magasiner un gâteau à la pâtisserie du coin.\n\nB: Dix personnes, c'est pas assez, Mat ! Y a ses amies de la chorale, y a les gars du curling, les voisins... Ils vont tous être déçus, euh, ou vexés.\n\nA: Bon. Et si on faisait les deux ? Le dîner chez nous samedi midi, en famille. Pis le soir, on l'emmène au souper pour le dessert, une heure, pas plus, juste pour que ses amis la voient. Pas de discours, pas de micro.\n\nB: Hum. Ça, je pense que Gisèle va dire oui. Mais la surprise, on la garde ?\n\nA: Non, non, on lui dit tout. L'an passé, elle a trouvé mon cadeau dans le garage trois jours avant son anniversaire, pis elle a fait semblant de rien. Avec maman, y a pas de surprise possible. Je l'appelle ce soir, je lui explique le plan, pis elle choisit.\n\nB: Parfait. Moi, je préviens Gisèle demain matin pour la petite salle. Pis je vais lui dire : pas de discours.",
+   "questions": [
+    {
+     "stem": "Pourquoi Josiane propose-t-elle de fêter leur mère près du souper-bénéfice ?",
+     "hint": "",
+     "key": "Elle aide déjà le comité et croit que leur mère s'y plairait",
+     "distractors": [
+      "Elle n'a trouvé aucune autre salle libre dans toute la ville",
+      "Elle veut que Gisèle choisisse la date de la fête",
+      "Elle pense que leur mère aime parler en public au micro"
+     ],
+     "reason": "Josiane is a volunteer who could not refuse Gisèle, and she says their mother knows half the town, adores talking and \"serait comme chez elle\". The learner combines her ties to the committee and her view of her mother.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que montre l'exemple de Noël selon Mathieu ?",
+     "hint": "",
+     "key": "Leur mère apprécie les gens, mais se fatigue vite en grand groupe",
+     "distractors": [
+      "Leur mère préfère rester seule quand des voisins la visitent",
+      "Leur mère n'aime pas les fêtes qui durent jusqu'à minuit",
+      "Leur mère se sent mal à l'aise avec ses petits-enfants"
+     ],
+     "reason": "\"À Noël, elle était contente pendant une heure, pis après, elle est montée se coucher. Elle aime les gens, mais pas quand ils sont cinquante.\"",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pourquoi Josiane cite-t-elle la chorale et le curling ?",
+     "hint": "",
+     "key": "Pour montrer qu'un petit dîner laisserait trop d'invités de côté",
+     "distractors": [
+      "Pour prouver que leur mère a déjà trop d'activités pour une grande fête",
+      "Pour suggérer d'inviter seulement les amis de la chorale",
+      "Pour expliquer que la grande salle est déjà réservée"
+     ],
+     "reason": "Mathieu proposes eight or ten people; Josiane answers \"dix personnes, c'est pas assez\" and lists friends who would be disappointed or offended.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Qu'est-ce qu'ils décident finalement ?",
+     "hint": "",
+     "key": "Un repas en famille le midi, puis une courte visite au souper",
+     "distractors": [
+      "Un grand souper en famille dans la petite salle, avec des discours",
+      "Un dîner chez Mathieu, sans autre invité que les sœurs",
+      "Une fête seulement à la grande salle, le samedi soir"
+     ],
+     "reason": "Mathieu: \"Le dîner chez nous samedi midi, en famille. Pis le soir, on l'emmène au souper pour le dessert, une heure, pas plus.\" Josiane agrees.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi Mathieu refuse-t-il de faire une surprise à leur mère ?",
+     "hint": "",
+     "key": "D'après lui, elle découvre toujours ce qu'on prépare pour elle",
+     "distractors": [
+      "Il pense que les amis de la chorale gâcheraient la surprise",
+      "Il veut lui demander quel gâteau elle préfère",
+      "Il pense qu'elle n'aime pas les cadeaux d'anniversaire"
+     ],
+     "reason": "\"L'an passé, elle a trouvé mon cadeau dans le garage... Avec maman, y a pas de surprise possible.\"",
+     "qtype": "inference"
+    }
+   ]
+  },
+  {
+   "num": 3,
+   "title": "Un chauffage en panne à Chicoutimi",
+   "level": "B2",
+   "kind": "phone conversation",
+   "topic": "housing",
+   "note": "A phone call between a tenant, Nadia Côté (A), and a property manager, M. Villeneuve (B). The tenant is tense but polite, the manager is hesitant and slightly defensive. Normal pace, informal Quebec speech.",
+   "body": "A: Allô, bonjour, c'est Nadia Côté, au 214 de la rue Racine, appartement 3. Je voudrais parler à monsieur Villeneuve, s'il vous plaît.\n\nB: C'est moi, bonjour, madame Côté. Euh, qu'est-ce que je peux faire pour vous ?\n\nA: Ben, c'est le chauffage. Depuis dimanche soir, y a plus de chaleur dans le salon ni dans la chambre. La cuisine, ça va, mais ici il fait quinze degrés, j'ai mesuré. Ma fille a quatre ans, pis dehors, on est à moins douze.\n\nB: Ah, ça, c'est embêtant. Vous avez regardé le thermostat ? Des fois, ce sont juste les piles...\n\nA: Les piles, je les ai changées lundi. J'ai pas attendu trois jours avant de signaler, monsieur, j'ai écrit un courriel mardi. Vous avez jamais répondu.\n\nB: Ah bon ? Je l'ai peut-être pas vu, excusez-moi. Bon. Je peux envoyer le technicien demain matin, entre huit heures et midi. Ça va ?\n\nA: Euh, demain matin, c'est impossible, je travaille à l'hôpital jusqu'à quatorze heures. Y a pas quelqu'un qui peut entrer avec la clé ?\n\nB: Non, non. Pour le chauffage, je veux que vous soyez là, il faut regarder la valve avec vous. Puis demain après-midi, le technicien est à Alma, il est pris. Donc, euh, vendredi après-midi, après treize heures. C'est le plus tôt.\n\nA: Vendredi ? C'est dans deux jours, monsieur. Avec une enfant de quatre ans, je peux pas attendre ça sans rien.\n\nB: Bon, bon, je comprends. Je vais vous prêter un chauffage d'appoint. J'en ai un au bureau, un vieux, mais il marche. Je le dépose ce soir devant votre porte.\n\nA: Merci, c'est correct. Autre chose : j'ai lu votre lettre pour le bail. De six cent soixante-quinze à sept cent dix, c'est ça ?\n\nB: Oui. Les taxes ont monté, vous savez.\n\nA: Je comprends, pis je suis prête à l'accepter. Mais la fenêtre de la chambre ferme mal depuis l'automne, c'est peut-être pour ça qu'on a froid. Si vous la faites réparer en même temps, je signe cette semaine.\n\nB: Hum... la fenêtre... Bon, d'accord, le technicien va regarder ça vendredi aussi. Mais je vous préviens, si on doit changer la fenêtre au complet, ça va prendre plus de temps.\n\nA: Ça va. À vendredi, monsieur Villeneuve.",
+   "questions": [
+    {
+     "stem": "Qu'est-ce qui montre le mécontentement de Mme Côté au début de l'appel ?",
+     "hint": "",
+     "key": "Elle rappelle qu'un courriel est resté sans réponse depuis mardi",
+     "distractors": [
+      "Elle reproche au gestionnaire d'avoir changé les piles sans la prévenir",
+      "Elle exige qu'il remplace tout le système de chauffage de l'immeuble",
+      "Elle menace de ne pas renouveler son bail cet hiver"
+     ],
+     "reason": "\"J'ai écrit un courriel mardi. Vous avez jamais répondu.\" Her complaint shows that she already tried to reach him and was ignored.",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Pourquoi la réparation est-elle prévue pour vendredi après-midi ?",
+     "hint": "",
+     "key": "La locataire travaille jeudi matin et le technicien est pris jeudi après-midi",
+     "distractors": [
+      "Le technicien attend une pièce qui arrive seulement vendredi",
+      "Le gestionnaire veut d'abord changer les piles du thermostat",
+      "La locataire préfère que la réparation ait lieu en fin de semaine"
+     ],
+     "reason": "Thursday morning is impossible for her (\"je travaille à l'hôpital jusqu'à quatorze heures\"), and Thursday afternoon the technician is in Alma. The learner must combine both constraints.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Qu'est-ce qui convainc le gestionnaire de prêter un chauffage d'appoint ?",
+     "hint": "",
+     "key": "Il comprend qu'une fillette de quatre ans passerait encore deux jours dans le froid",
+     "distractors": [
+      "Il craint que la locataire refuse de signer le nouveau bail",
+      "Il s'aperçoit qu'il avait oublié de lire son courriel de mardi",
+      "Il remarque que la fenêtre de la chambre ferme mal depuis l'automne"
+     ],
+     "reason": "After her remark about a four-year-old child, minus twelve outside and two more days of waiting, he says \"Bon, bon, je comprends\" and offers the heater.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pourquoi Mme Côté parle-t-elle de la fenêtre de la chambre ?",
+     "hint": "",
+     "key": "Elle veut une réparation en échange de la signature de son bail",
+     "distractors": [
+      "Elle veut un loyer moins élevé tant que la fenêtre n'est pas réparée",
+      "Elle veut lui reprocher d'avoir négligé la réparation de la fenêtre depuis l'automne",
+      "Elle craint que le technicien ne puisse pas entrer chez elle"
+     ],
+     "reason": "\"Si vous la faites réparer en même temps, je signe cette semaine.\" She accepts the rent increase on condition that the window is fixed.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Quel sera le nouveau loyer mensuel de Mme Côté ?",
+     "hint": "",
+     "key": "Sept cent dix dollars",
+     "distractors": [
+      "Six cent soixante-quinze dollars",
+      "Sept cent quarante-cinq dollars",
+      "Six cent quarante dollars"
+     ],
+     "reason": "Nadia reads the letter: \"De six cent soixante-quinze à sept cent dix\", and Villeneuve confirms.",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 4,
+   "title": "Des pochettes à cellulaire à Yellowknife",
+   "level": "B2",
+   "kind": "interview",
+   "topic": "school",
+   "note": "A radio host, Étienne (A), interviews a school principal, Mireille Landry (B). Calm morning-show tone. The principal speaks naturally, with small hesitations and a few Canadian expressions.",
+   "body": "A: Bonjour. Ce matin, on parle d'école. À l'école secondaire des Aurores, à Yellowknife, les cellulaires restent dans des pochettes verrouillées depuis un an. Avec nous, la directrice, Mireille Landry. Bonjour, Mireille.\n\nB: Bonjour, Étienne.\n\nA: Bon, un an après, ça marche ?\n\nB: Ben, ça dépend de ce qu'on appelle marcher. Si vous me demandez si les notes ont monté, je vous dis honnêtement : on le sait pas encore. Un an, c'est trop court, et puis y a eu un changement de programme en mathématiques, donc c'est difficile de comparer. Ce que je peux vous dire, c'est ce que je vois. À la cafétéria, c'est plus bruyant. Pis ça, pour moi, c'est une bonne nouvelle, parce que les jeunes se parlent.\n\nA: Mais ça n'a pas été facile au début, non ?\n\nB: Non. Les premières semaines, y a eu beaucoup de résistance, surtout en secondaire quatre et cinq. Et puis des parents, euh, pas fâchés, mais inquiets. Leur question, c'est : s'il y a une urgence, comment je joins mon enfant ? Moi, j'ai répondu que le secrétariat a une ligne directe et qu'on passe le message en deux minutes. Ça a réglé la plupart des cas, mais pas tous. Y a un père qui m'appelle encore chaque mois.\n\nA: Et les enseignants ?\n\nB: Les profs sont surtout favorables, faut le dire. Cinq sur six disent que les cours sont plus calmes, mais en sciences, une collègue regrette de pas pouvoir faire des sondages avec les téléphones. Ça, c'est un vrai inconvénient. Donc l'an prochain, on va essayer quelque chose : les pochettes restent, mais les profs pourront en ouvrir quelques-unes pour une activité précise.\n\nA: Donc vous recommanderiez la mesure à d'autres écoles ?\n\nB: Je dirais oui, mais pas comme une solution magique. Si une école le fait juste pour punir, ça va échouer. Chez nous, on a d'abord discuté avec les élèves pendant tout l'automne. Je pense que c'est ça, le vrai ingrédient, plus que la pochette.\n\nA: Merci, Mireille.\n\nB: Merci à vous.",
+   "questions": [
+    {
+     "stem": "Que dit la directrice au sujet des résultats scolaires ?",
+     "hint": "",
+     "key": "Elle ne conclut pas : la période est brève et le programme a changé",
+     "distractors": [
+      "Elle affirme que les notes ont monté, surtout en mathématiques et en sciences",
+      "Elle reconnaît que les notes ont baissé dans les cours de sciences",
+      "Elle attend le rapport d'une enquête auprès des parents"
+     ],
+     "reason": "\"Si vous me demandez si les notes ont monté... on le sait pas encore. Un an, c'est trop court, et puis y a eu un changement de programme.\" She is cautious.",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Comment la directrice interprète-t-elle le bruit à la cafétéria ?",
+     "hint": "",
+     "key": "Comme un signe positif, puisque les élèves discutent entre eux",
+     "distractors": [
+      "Comme un problème, puisque les élèves y crient depuis le début de l'année",
+      "Comme une preuve que les élèves ont trouvé des téléphones",
+      "Comme une conséquence normale du changement de programme en mathématiques"
+     ],
+     "reason": "\"À la cafétéria, c'est plus bruyant. Pis ça, pour moi, c'est une bonne nouvelle, parce que les jeunes se parlent.\" The learner sees that she hears the noise as a good sign because students talk to each other.",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Quelle réponse l'école a-t-elle donnée aux parents inquiets ?",
+     "hint": "",
+     "key": "Un parent peut joindre le secrétariat, qui prévient vite l'élève",
+     "distractors": [
+      "Un parent peut appeler directement la directrice à toute heure du jour",
+      "Un élève peut ouvrir sa pochette en cas d'urgence",
+      "Un parent peut venir chercher son enfant sans prévenir"
+     ],
+     "reason": "\"Le secrétariat a une ligne directe et on passe le message en deux minutes.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi l'école modifiera-t-elle la règle l'an prochain ?",
+     "hint": "",
+     "key": "Pour répondre à la plainte d'une enseignante qui ne peut plus faire de sondages",
+     "distractors": [
+      "Pour calmer les parents qui s'inquiètent des urgences",
+      "Pour améliorer les notes de mathématiques après le changement de programme",
+      "Pour répondre à la résistance des élèves de secondaire quatre et cinq"
+     ],
+     "reason": "A science teacher regrets not being able to run surveys with phones, and the principal answers with a plan to let teachers open some pouches. The learner links the complaint to the change.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Quelle conclusion la directrice tire-t-elle de l'expérience ?",
+     "hint": "",
+     "key": "La mesure réussit surtout quand les élèves ont participé à la décision",
+     "distractors": [
+      "La mesure fonctionne mieux dans les écoles de petite taille",
+      "La mesure est efficace surtout si elle est présentée comme une sanction",
+      "La mesure est inutile si les parents ne sont pas consultés"
+     ],
+     "reason": "She says punishment will fail and that discussion with the students all fall was \"le vrai ingrédient, plus que la pochette\".",
+     "qtype": "main idea"
+    }
+   ]
+  },
+  {
+   "num": 5,
+   "title": "Une digue qui recule à Bouctouche",
+   "level": "B2",
+   "kind": "short news",
+   "topic": "environment",
+   "note": "A newsreader at a regional radio station reads a short item with two short quotes. Clear, steady, professional pace. The quotes are read in a more natural, slightly emotional voice.",
+   "body": "Au Nouveau-Brunswick, la municipalité de Bouctouche a choisi, mardi soir, une solution inhabituelle pour protéger sa côte : reculer la digue au lieu de la renforcer. Depuis dix ans, la mer mange un peu plus de terrain chaque hiver, et la route du quai, qui longe la baie, a été fermée deux fois pendant les tempêtes de l'an dernier.\n\nLe conseil municipal avait deux options. La première consiste à monter la digue actuelle d'un mètre, pour un coût de quatre millions de dollars, payés en entier par la municipalité et la province. La seconde consiste à bâtir une nouvelle digue plus loin de l'eau. Elle coûte six millions de dollars, mais elle laisse revenir un marais devant la côte. D'après l'ingénieure du projet, Hélène Savoie, un marais ralentit les vagues, et il demande moins d'entretien avec les années. Le gouvernement fédéral paiera la moitié de la facture, mais seulement pour la deuxième option.\n\nTout le monde n'est pas d'accord. Quatre maisons et un petit commerce se trouvent entre l'ancienne et la nouvelle digue. Leurs propriétaires devront vendre et seront indemnisés. « J'ai grandi dans cette maison, a dit Gérald Cormier, un des propriétaires touchés. On me demande de partir pour que l'eau puisse entrer. » Le maire, Raymond Arseneau, reconnaît que la décision fait mal, mais selon lui, renforcer la digue ne ferait que repousser le problème de quelques années.\n\nLes travaux commenceront à l'automne prochain et dureront deux ans. En attendant, la route du quai restera ouverte, sauf en cas d'alerte de tempête. La municipalité tiendra une rencontre publique le mois prochain pour répondre aux questions des citoyens.",
+   "questions": [
+    {
+     "stem": "Pourquoi l'option la plus chère laisse-t-elle une facture plus basse à la municipalité et à la province ?",
+     "hint": "",
+     "key": "Une aide fédérale couvre la moitié du coût de cette option seule",
+     "distractors": [
+      "La nouvelle digue demandera beaucoup moins de main-d'œuvre",
+      "La province paiera le coût de l'option renforcée au complet",
+      "Les propriétaires touchés financeront une partie des travaux"
+     ],
+     "reason": "Option 1 costs 4 million, paid by the town and the province. Option 2 costs 6 million, but \"le gouvernement fédéral paiera la moitié... seulement pour la deuxième option\", so the town and the province pay 3 million. The learner computes and compares.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pourquoi l'ingénieure parle-t-elle du marais ?",
+     "hint": "",
+     "key": "Il protège mieux la côte et coûtera moins cher à entretenir",
+     "distractors": [
+      "Il remplace la route du quai fermée pendant les tempêtes d'hiver",
+      "Il rend la nouvelle digue plus facile à construire",
+      "Il permet de garder les maisons près de l'eau"
+     ],
+     "reason": "\"Un marais ralentit les vagues, et il demande moins d'entretien avec les années.\" She uses the marsh as an argument for the second option.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Que ressent Gérald Cormier face à la décision ?",
+     "hint": "",
+     "key": "Il trouve injuste de quitter sa maison pour laisser l'eau avancer",
+     "distractors": [
+      "Il approuve la digue, mais regrette le prix de l'indemnité",
+      "Il craint que la digue ne protège pas assez son commerce",
+      "Il se réjouit de pouvoir enfin vendre sa maison"
+     ],
+     "reason": "\"J'ai grandi dans cette maison... On me demande de partir pour que l'eau puisse entrer.\" He feels sacrificed, not relieved.",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "En quoi la position du maire contraste-t-elle avec celle de Gérald Cormier ?",
+     "hint": "",
+     "key": "Le maire juge la décision pénible mais utile, alors que M. Cormier y voit surtout une perte personnelle",
+     "distractors": [
+      "Le maire voudrait garder la digue actuelle, alors que M. Cormier veut déménager",
+      "Le maire refuse d'indemniser les propriétaires, alors que M. Cormier réclame plus d'argent",
+      "Le maire doute que la nouvelle digue tienne, alors que M. Cormier la croit solide"
+     ],
+     "reason": "The mayor admits the decision hurts but says that reinforcing the dike would only delay the problem. Cormier says \"On me demande de partir pour que l'eau puisse entrer.\" The learner contrasts the two attitudes.",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Combien de propriétés se trouvent entre l'ancienne et la nouvelle digue ?",
+     "hint": "",
+     "key": "Cinq, dont l'une est une entreprise",
+     "distractors": [
+      "Quatre, et toutes sont des maisons",
+      "Cinq, et toutes sont des maisons",
+      "Quatre, dont l'une est une entreprise"
+     ],
+     "reason": "\"Quatre maisons et un petit commerce\" makes five properties, one of them a business.",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 6,
+   "title": "Quelle une pour jeudi, à Timmins",
+   "level": "B2",
+   "kind": "meeting excerpt",
+   "topic": "media",
+   "note": "A weekly newsroom meeting. Claire (A) is the editor, Samuel (B) and Aïcha (C) are reporters. Fast, overlapping and informal speech, with interruptions and self-corrections.",
+   "body": "A: Bon, la première page de jeudi. Samuel, on commence avec toi.\n\nB: Ben moi, c'est le toit de l'aréna, sans hésiter. J'ai les factures : le budget était d'un million deux cent mille dollars, pis on est rendus à un million huit cent mille. Y a au moins deux conseillers qui sont fâchés, j'en ai parlé à un au téléphone, mais sous le couvert de l'anonymat.\n\nA: Un conseiller anonyme, c'est pas assez, Samuel. Pis la Ville, elle a répondu ?\n\nB: J'ai envoyé mes questions lundi. Ils ont jusqu'à mercredi, seize heures. S'ils répondent pas, je publie quand même, avec une mention qu'ils n'ont pas répondu.\n\nA: Non, non. Euh, attends. Si on publie sans leur version, on nous accuse de pas être équilibrés, pis c'est pas un risque que j'ai envie de prendre pour une histoire de cette taille. Mais je suis d'accord, ça doit sortir. Donc si la Ville répond avant mercredi, tu mets ses chiffres, pis ça passe en première page. Si elle répond pas, on repousse d'une semaine, pas plus.\n\nC: Moi, j'ai une autre idée. Le tournoi de hockey mineur : quatre cents jeunes, vingt-deux équipes venues de partout dans le Nord. Les photos sont superbes. Ça pourrait faire la première page, pis le toit à la page trois.\n\nA: Pour la photo, oui, mais ce serait un choix de facilité. Le tournoi, on lui donne la page cinq, avec une grande photo. Et y a autre chose, Aïcha. La correction.\n\nC: Ah oui. Le nom du donateur, la semaine passée.\n\nA: On avait écrit Gagnon au lieu de Gagné, pis c'était un don de dix mille dollars à la bibliothèque. Il m'a appelée hier, poli, mais pas content. La correction va en page deux, en haut, pas dans le petit coin en bas. Tu rédiges ça aujourd'hui ?\n\nC: Oui, je m'en occupe. Je l'appelle aussi pour m'excuser ?\n\nA: Oui, appelle-le avant que ça sorte, pour qu'il l'apprenne pas par le journal.\n\nB: Donc moi, j'attends la Ville...\n\nA: Tu attends, mais tu continues. Cherche un deuxième conseiller qui accepte de parler en son nom. Là, ce serait solide.",
+   "questions": [
+    {
+     "stem": "Pourquoi la rédactrice refuse-t-elle la proposition de Samuel de publier sans réponse ?",
+     "hint": "",
+     "key": "Elle craint qu'on reproche au journal de manquer d'équilibre",
+     "distractors": [
+      "Elle pense que les factures du toit ne prouvent rien du tout",
+      "Elle juge que l'article ne vaut pas une place en première page",
+      "Elle veut protéger le conseiller qui a parlé à Samuel"
+     ],
+     "reason": "\"Si on publie sans leur version, on nous accuse de pas être équilibrés.\" She agrees the story must come out, so the objection is about balance.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "En quoi la décision de la rédactrice diffère-t-elle du plan de Samuel ?",
+     "hint": "",
+     "key": "Elle laisse à la Ville le temps de répondre, au besoin une semaine de plus",
+     "distractors": [
+      "Elle veut publier l'article le jeudi, que la Ville réponde ou non",
+      "Elle demande à Aïcha de préparer le texte à sa place",
+      "Elle refuse d'utiliser les chiffres que Samuel a obtenus"
+     ],
+     "reason": "Samuel would publish anyway after Wednesday 4 p.m. Claire: \"Si elle répond pas, on repousse d'une semaine, pas plus.\" The learner contrasts both plans.",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Pourquoi la proposition d'Aïcha est-elle écartée pour la première page ?",
+     "hint": "",
+     "key": "La rédactrice préfère un sujet important à une belle photo",
+     "distractors": [
+      "La rédactrice trouve que les équipes de jeunes sont trop nombreuses",
+      "La rédactrice veut garder la photo pour la page trois",
+      "La rédactrice pense que le tournoi a déjà été couvert"
+     ],
+     "reason": "\"Pour la photo, oui, mais ce serait un choix de facilité.\" She gives the tournament page five and keeps the story of public interest for the front page.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Où sera placée la correction du nom du donateur ?",
+     "hint": "",
+     "key": "Dans la partie haute de la deuxième page",
+     "distractors": [
+      "Dans la partie basse de la deuxième page",
+      "Dans la partie haute de la première page",
+      "Dans la partie haute de la cinquième page"
+     ],
+     "reason": "\"La correction va en page deux, en haut, pas dans le petit coin en bas.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi la rédactrice demande-t-elle à Aïcha d'appeler le donateur avant la parution ?",
+     "hint": "",
+     "key": "Pour qu'il connaisse à l'avance la teneur des excuses du journal",
+     "distractors": [
+      "Pour lui demander de retirer sa plainte déposée auprès de la Ville",
+      "Pour obtenir de lui un nouveau don à la bibliothèque",
+      "Pour vérifier l'orthographe de son nom une dernière fois"
+     ],
+     "reason": "\"Appelle-le avant que ça sorte, pour qu'il l'apprenne pas par le journal.\" The donor already called, so the aim is courtesy before the apology appears.",
+     "qtype": "purpose"
+    }
+   ]
+  },
+  {
+   "num": 7,
+   "title": "Le déneigement tranquille, à Gatineau",
+   "level": "B2",
+   "kind": "radio ad",
+   "topic": "daily life in Canada",
+   "note": "A radio advertisement with an announcer, a customer's testimonial (Mélanie) and a second, faster voice for the conditions. Warm and lively at first, very quick for the last section.",
+   "body": "Quand la neige tombe toute la nuit, qui se lève à cinq heures pour pelleter ? Pas vous ! Ici Déneigement Lacroix, à Gatineau, depuis vingt ans.\n\nÉcoutez Mélanie, d'Aylmer : « Avant, ben, je me levais, je pelletais, j'arrivais au bureau avec le dos en compote. Maintenant, je prends mon café en entendant le camion passer. Euh, c'est vrai, je regarde même pas dehors, je laisse faire. » Ça, c'est le service Tranquille.\n\nVoici comment ça marche. Pour trois cent quatre-vingt-neuf dollars, au lieu de quatre cent quarante-neuf, vous avez le déneigement de votre entrée de cour pour tout l'hiver, de novembre à avril. Ce prix-là, c'est pour les gens qui s'inscrivent avant le quinze novembre. Après, ça monte à quatre cent quarante-neuf. Et si vous avez une grande cour ou deux voitures, on vient évaluer gratuitement, sans engagement.\n\nDès qu'il tombe plus de cinq centimètres, on passe. Si la neige s'arrête avant quatre heures du matin, c'est déblayé pour sept heures. Si elle continue plus tard, on passe quand elle est finie, mais toujours avant midi.\n\nEt voici les petits caractères, un peu vite. Le contrat couvre l'entrée privée seulement, jusqu'à dix mètres de longueur. Le trottoir public et le toit ne sont pas inclus. Aucun remboursement après le premier décembre. Frais de huit pour cent sur les paiements par carte. Paiement en deux versements, sans frais, par chèque.\n\nAlors, qu'est-ce que vous attendez ? Appelez le 819 555 0136 ou visitez lacroixdeneigement point ca. Déneigement Lacroix : vous dormez, on déneige.",
+   "questions": [
+    {
+     "stem": "Dans quel cas un client paiera-t-il quatre cent quarante-neuf dollars ?",
+     "hint": "",
+     "key": "S'il s'inscrit après la date limite de la mi-novembre",
+     "distractors": [
+      "S'il habite à Aylmer plutôt qu'au centre de Gatineau",
+      "S'il choisit de payer en deux versements par chèque",
+      "S'il demande un remboursement après le premier décembre"
+     ],
+     "reason": "\"Ce prix-là, c'est pour les gens qui s'inscrivent avant le quinze novembre. Après, ça monte à quatre cent quarante-neuf.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Une tempête s'arrête à cinq heures du matin. Quand l'entrée sera-t-elle déneigée ?",
+     "hint": "",
+     "key": "Après la fin de la chute, mais au plus tard à midi",
+     "distractors": [
+      "À sept heures, comme pour toutes les tempêtes de l'hiver",
+      "Seulement le lendemain, car la chute dépasse cinq centimètres",
+      "Pas avant midi, parce que la neige s'est arrêtée trop tard"
+     ],
+     "reason": "The seven o'clock rule applies only if snow stops before 4 a.m. Otherwise \"on passe quand elle est finie, mais toujours avant midi.\" The learner must combine the time of the storm with the rule.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Quel client risque d'être déçu par le contrat de base ?",
+     "hint": "",
+     "key": "Celui dont l'allée mesure environ quinze mètres de long",
+     "distractors": [
+      "Celui qui s'est inscrit le dix novembre, juste avant la date limite",
+      "Celui qui habite dans le quartier d'Aylmer",
+      "Celui qui préfère payer en deux versements"
+     ],
+     "reason": "The contract covers the private driveway \"jusqu'à dix mètres de longueur\"; a fifteen-metre driveway exceeds the limit. The learner infers the disappointment.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pourquoi l'annonce cite-t-elle le témoignage de Mélanie ?",
+     "hint": "",
+     "key": "Pour montrer que le service épargne un travail fatigant aux clients",
+     "distractors": [
+      "Pour prouver que le camion passe avant l'heure du café",
+      "Pour expliquer pourquoi le prix est moins élevé en novembre",
+      "Pour rassurer les clients sur la sécurité des trottoirs"
+     ],
+     "reason": "Mélanie says she used to shovel and arrive with a sore back; now she drinks coffee. The testimonial sells comfort and rest.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Quel avantage un client a-t-il à payer par chèque ?",
+     "hint": "",
+     "key": "Il évite des frais et peut régler en deux fois",
+     "distractors": [
+      "Il obtient le rabais offert avant la mi-novembre",
+      "Il peut demander un remboursement jusqu'en décembre",
+      "Il reçoit une évaluation de sa cour sans engagement"
+     ],
+     "reason": "\"Frais de huit pour cent sur les paiements par carte. Paiement en deux versements, sans frais, par chèque.\" The learner combines both sentences.",
+     "qtype": "inference"
+    }
+   ]
+  },
+  {
+   "num": 8,
+   "title": "Un bateau annulé à Chéticamp",
+   "level": "B2",
+   "kind": "announcement",
+   "topic": "tourism and leisure",
+   "note": "One speaker, a park guide at a visitor centre, addressing a small crowd with a microphone. Friendly, a little apologetic, with a self-correction and a few asides. Normal speed.",
+   "body": "Bonjour tout le monde, et bienvenue au centre d'accueil de Chéticamp. Euh, un petit instant, je me rapproche du micro. Voilà. Bon, j'ai deux nouvelles, une moins bonne et une bonne.\n\nLa moins bonne d'abord : la sortie en bateau pour voir les baleines, prévue à quatorze heures, est annulée. Le vent est trop fort dans la baie, le capitaine ne veut pas partir, et franchement, je le comprends. La sortie est reportée à demain, même heure, mais je sais que plusieurs d'entre vous repartent ce soir. Pour ceux-là, on offre un bon d'échange, pas un remboursement. Il est valide jusqu'à la fin d'octobre. Je sais, c'est pas idéal, mais c'est la règle du parc, je peux pas la changer.\n\nMaintenant, la bonne nouvelle : on a deux activités de remplacement. D'abord, une promenade guidée sur le sentier Skyline, départ à quatorze heures trente, avec une navette depuis le stationnement ici. C'est trois heures aller-retour, avec des vues superbes sur le golfe. Attention, par contre : le sentier est étroit, y a pas de place pour les poussettes, et on croise parfois des orignaux, surtout vers la fin de l'après-midi. Ne vous en approchez pas, restez à vingt mètres au moins.\n\nEnsuite, si vous préférez quelque chose de plus tranquille, la visite du musée acadien commence à quinze heures. Elle dure environ une heure, et c'est gratuit pour ceux qui ont un billet du bateau. Y a des démonstrations de tapis crochetés, la spécialité de Chéticamp, pis une dame qui chante des chansons de la région.\n\nDernière chose. Si vous allez au Skyline, habillez-vous en couches. Au sommet, il fait facilement dix degrés de moins qu'ici, même en juillet. Les inscriptions se font ici, au comptoir, jusqu'à quatorze heures trente. Euh, non, pardon, jusqu'à quatorze heures, pour que la navette parte à l'heure. Merci de votre patience !",
+   "questions": [
+    {
+     "stem": "Quel visiteur ne pourrait pas faire la promenade du Skyline ?",
+     "hint": "",
+     "key": "Un parent qui voyage avec un bébé dans une poussette",
+     "distractors": [
+      "Un touriste qui part ce soir et reçoit un bon d'échange",
+      "Un visiteur qui a peur de rencontrer des orignaux",
+      "Un voyageur qui n'a pas de billet pour le bateau"
+     ],
+     "reason": "\"Le sentier est étroit, y a pas de place pour les poussettes.\" The learner applies the rule to a person who is not named in the text.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Quelle différence y a-t-il entre ce que reçoivent les visiteurs qui repartent ce soir et ceux qui restent ?",
+     "hint": "",
+     "key": "Les premiers recevront seulement un bon, les autres pourront faire la sortie le lendemain",
+     "distractors": [
+      "Les premiers seront remboursés, les autres recevront un bon pour le musée",
+      "Les premiers feront la sortie demain, les autres recevront un bon valable jusqu'en octobre",
+      "Les premiers iront au Skyline gratuitement, les autres paieront la navette"
+     ],
+     "reason": "The boat trip moves to tomorrow, so visitors who stay can still go. Those who leave tonight get a voucher valid until the end of October, not a refund. The learner contrasts the two groups.",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Que pense le guide de la règle sur le remboursement ?",
+     "hint": "",
+     "key": "Il la trouve décevante, mais ne peut pas la modifier",
+     "distractors": [
+      "Il la juge juste, car le capitaine a pris la bonne décision",
+      "Il la critique et promet d'en parler à la direction",
+      "Il la défend en disant que les visiteurs avaient été prévenus"
+     ],
+     "reason": "\"Je sais, c'est pas idéal, mais c'est la règle du parc, je peux pas la changer.\" He is sorry but powerless.",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Quelle activité convient à quelqu'un qui doit quitter le parc à seize heures trente ?",
+     "hint": "",
+     "key": "Le musée acadien, dont la visite finit vers seize heures",
+     "distractors": [
+      "Le sentier Skyline, dont la promenade finit vers dix-sept heures",
+      "La sortie en bateau, reportée à seize heures le lendemain",
+      "Le sentier Skyline, car la navette ramène les gens vite"
+     ],
+     "reason": "The Skyline starts at 14:30 and lasts three hours, so it ends around 17:30. The museum starts at 15:00 and lasts about an hour, so it ends around 16:00. The learner combines the times.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Jusqu'à quelle heure peut-on s'inscrire au comptoir ?",
+     "hint": "",
+     "key": "Jusqu'à deux heures de l'après-midi",
+     "distractors": [
+      "Jusqu'à deux heures et demie de l'après-midi",
+      "Jusqu'à trois heures de l'après-midi",
+      "Jusqu'à midi, avant le départ du bateau"
+     ],
+     "reason": "The guide corrects himself: \"jusqu'à quatorze heures trente. Euh, non, pardon, jusqu'à quatorze heures, pour que la navette parte à l'heure.\"",
+     "qtype": "fact"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,388 @@
+{
+ "chunk": "SA_s1",
+ "task": "SA",
+ "samples": [
+  {
+   "num": 1,
+   "level": "B1",
+   "text": "Candidat : Bonjour madame, je m'appelle Daniel Moore. Je vous téléphone au sujet de l'atelier pour le curriculum vitæ.\nEmployée : Bonjour monsieur. Oui, je vous écoute.\nCandidat : Quand a lieu la prochaine séance, s'il vous plaît ?\nEmployée : Elle a lieu le samedi 18 janvier, à neuf heures.\nCandidat : Combien de temps dure l'atelier ?\nEmployée : Il dure environ trois heures, en petit groupe.\nCandidat : Pardon, qu'est-ce que cela veut dire, « en petit groupe » ?\nEmployée : Il y a dix personnes au maximum.\nCandidat : Est-ce que l'atelier est gratuit ?\nEmployée : Oui, il est gratuit pour les résidents de Winnipeg.\nCandidat : Où se trouve le Centre Horizon ?\nEmployée : Il est au centre-ville, près de la gare.\nCandidat : Dois-je apporter mon curriculum vitæ ?\nEmployée : Oui, apportez une copie, même si elle n'est pas terminée.\nCandidat : Est-ce qu'il reste encore des places ?\nEmployée : Oui, il en reste huit.\nCandidat : Jusqu'à quand puis-je m'inscrire ?\nEmployée : Jusqu'à jeudi soir.\nCandidat : Je voudrais m'inscrire. Qu'est-ce que je dois faire ?\nEmployée : Je prends votre nom et votre numéro de téléphone.\nCandidat : Voici mon numéro. Merci beaucoup, madame. Au revoir.\nEmployée : Au revoir, monsieur.",
+   "moves": [
+    {
+     "move": "Opens politely and states the reason for the call",
+     "quote": "Je vous téléphone au sujet de l'atelier pour le curriculum vitæ."
+    },
+    {
+     "move": "Asks about the date",
+     "quote": "Quand a lieu la prochaine séance, s'il vous plaît ?"
+    },
+    {
+     "move": "Asks what a phrase means",
+     "quote": "Pardon, qu'est-ce que cela veut dire, « en petit groupe » ?"
+    },
+    {
+     "move": "Asks about cost",
+     "quote": "Est-ce que l'atelier est gratuit ?"
+    },
+    {
+     "move": "Asks about the place",
+     "quote": "Où se trouve le Centre Horizon ?"
+    },
+    {
+     "move": "Checks availability",
+     "quote": "Est-ce qu'il reste encore des places ?"
+    },
+    {
+     "move": "Asks about the registration deadline",
+     "quote": "Jusqu'à quand puis-je m'inscrire ?"
+    },
+    {
+     "move": "Moves to registration",
+     "quote": "Je voudrais m'inscrire."
+    },
+    {
+     "move": "Closes politely",
+     "quote": "Merci beaucoup, madame. Au revoir."
+    }
+   ]
+  },
+  {
+   "num": 1,
+   "level": "B2",
+   "text": "Candidat : Bonjour madame, excusez-moi de vous déranger. Je m'appelle Daniel Moore et j'ai vu votre annonce dans le journal du quartier. Auriez-vous quelques minutes pour répondre à mes questions ?\nEmployée : Bien sûr, monsieur. Allez-y.\nCandidat : Je suis arrivé à Winnipeg il y a deux mois et je cherche un poste d'analyste. J'aimerais savoir si l'atelier s'adresse aussi aux personnes qui ont étudié à l'étranger.\nEmployée : Oui, beaucoup de participants viennent d'autres pays.\nCandidat : Très bien. Pourriez-vous préciser ce que le conseiller fait pendant la séance ? Vous dites qu'il aide à mieux présenter l'expérience, mais corrige-t-il aussi les documents un par un ?\nEmployée : Oui, il lit chaque curriculum vitæ et il donne des conseils personnalisés.\nCandidat : Excellent. Comme je travaille de jour dans un entrepôt pour l'instant, est-il envisageable de choisir une séance en soirée ?\nEmployée : La prochaine séance a lieu en soirée, de dix-huit heures à vingt et une heures.\nCandidat : Parfait. Est-ce que des employeurs viennent rencontrer les participants, ou s'agit-il seulement d'une préparation ?\nEmployée : C'est de la préparation. Mais le Centre affiche les offres qu'il reçoit des entreprises.\nCandidat : Si je comprends bien, l'atelier m'aiderait à mieux me présenter, et je chercherais ensuite les offres moi-même, c'est bien cela ?\nEmployée : Exactement.\nCandidat : Étant donné que les employeurs apprécient les candidats bilingues, l'atelier se donne-t-il dans les deux langues ?\nEmployée : Oui, le conseiller parle français et anglais.\nCandidat : Pourriez-vous aussi me dire si je dois payer des frais d'inscription ?\nEmployée : Non, l'inscription est gratuite.\nCandidat : Dans ce cas, j'aimerais bien réserver une place. Que me faut-il pour m'inscrire ?\nEmployée : Seulement votre nom et votre adresse courriel.\nCandidat : Je vous remercie sincèrement de votre patience, madame, et je vous souhaite bonne continuation.\nEmployée : Merci à vous, monsieur. À bientôt.",
+   "moves": [
+    {
+     "move": "Polite opening that asks for time",
+     "quote": "Auriez-vous quelques minutes pour répondre à mes questions ?"
+    },
+    {
+     "move": "Gives personal context before the question",
+     "quote": "Je suis arrivé à Winnipeg il y a deux mois et je cherche un poste d'analyste."
+    },
+    {
+     "move": "Clarification request that picks up a claim of the ad",
+     "quote": "Pourriez-vous préciser ce que le conseiller fait pendant la séance ? Vous dites qu'il aide à mieux présenter l'expérience"
+    },
+    {
+     "move": "Polite request tied to a personal reason",
+     "quote": "Comme je travaille de jour dans un entrepôt pour l'instant, est-il envisageable de choisir une séance en soirée ?"
+    },
+    {
+     "move": "Reformulates to confirm understanding",
+     "quote": "Si je comprends bien, l'atelier m'aiderait à mieux me présenter"
+    },
+    {
+     "move": "Uses a reason linked to bilingual candidates",
+     "quote": "Étant donné que les employeurs apprécient les candidats bilingues"
+    },
+    {
+     "move": "Formal closing",
+     "quote": "Je vous remercie sincèrement de votre patience, madame, et je vous souhaite bonne continuation."
+    }
+   ]
+  },
+  {
+   "num": 2,
+   "level": "B1",
+   "text": "Candidat : Bonjour madame. Je m'appelle Karim Haddad. Je téléphone à propos de l'annonce de la boulangerie. Est-ce que je peux parler à Mme Roy ?\nEmployée : C'est moi à l'appareil.\nCandidat : Quel est l'horaire de travail ?\nEmployée : Du mardi au samedi, de six heures à quatorze heures.\nCandidat : Vous voulez dire que je finis à deux heures de l'après-midi ?\nEmployée : Oui, c'est cela.\nCandidat : Quel est le salaire ?\nEmployée : Quinze dollars de l'heure pour commencer.\nCandidat : Est-ce qu'il faut avoir de l'expérience ?\nEmployée : Non, ce n'est pas obligatoire, mais c'est un atout.\nCandidat : Quand le poste commence-t-il ?\nEmployée : Le premier du mois prochain.\nCandidat : Est-ce que je dois porter un uniforme ?\nEmployée : Non, nous donnons un tablier et un chapeau.\nCandidat : Où se trouve la boulangerie ?\nEmployée : Rue Champlain, à Trois-Rivières, près de l'église.\nCandidat : Comment est-ce que je peux envoyer mon curriculum vitæ ?\nEmployée : Par courriel, à info@fournil.example.\nCandidat : Je vous enverrai mon curriculum vitæ ce soir. Je vous remercie, madame. Bonne journée.\nEmployée : Bonne journée, monsieur.",
+   "moves": [
+    {
+     "move": "Opens and asks for the named contact",
+     "quote": "Est-ce que je peux parler à Mme Roy ?"
+    },
+    {
+     "move": "Asks about the schedule",
+     "quote": "Quel est l'horaire de travail ?"
+    },
+    {
+     "move": "Checks understanding of the schedule",
+     "quote": "Vous voulez dire que je finis à deux heures de l'après-midi ?"
+    },
+    {
+     "move": "Asks about pay",
+     "quote": "Quel est le salaire ?"
+    },
+    {
+     "move": "Asks about the experience required",
+     "quote": "Est-ce qu'il faut avoir de l'expérience ?"
+    },
+    {
+     "move": "Asks about the start date",
+     "quote": "Quand le poste commence-t-il ?"
+    },
+    {
+     "move": "Asks where the bakery is",
+     "quote": "Où se trouve la boulangerie ?"
+    },
+    {
+     "move": "Asks how to apply",
+     "quote": "Comment est-ce que je peux envoyer mon curriculum vitæ ?"
+    },
+    {
+     "move": "Closes politely",
+     "quote": "Je vous remercie, madame. Bonne journée."
+    }
+   ]
+  },
+  {
+   "num": 2,
+   "level": "B2",
+   "text": "Candidat : Bonjour, madame Roy. Pardon de vous appeler en pleine matinée. Je me nomme Karim Haddad et je vous contacte au sujet du poste affiché pour votre boulangerie. Avez-vous un moment pour me renseigner ?\nEmployée : Oui, bien sûr. Je vous écoute.\nCandidat : Merci. J'ai travaillé deux ans dans un café, mais jamais derrière un comptoir de boulangerie. Pourriez-vous m'expliquer en quoi consiste l'aide en cuisine ?\nEmployée : Vous prépareriez les plateaux, vous nettoieriez les surfaces et vous aideriez les boulangers, du mardi au samedi.\nCandidat : D'accord. Excusez-moi, pourriez-vous répéter les jours de travail ? Je n'ai pas bien entendu.\nEmployée : Du mardi au samedi, c'est-à-dire cinq jours par semaine.\nCandidat : Je vois. J'aimerais savoir si le premier quart de travail commence avant le passage des autobus, car je n'ai pas de voiture.\nEmployée : Il commence à six heures, donc oui, il faut prévoir un covoiturage ou un taxi.\nCandidat : Je comprends. Est-ce que le poste est à temps plein, ou pourrait-il s'agir d'un temps partiel au début ?\nEmployée : Il est à temps plein, mais on discute volontiers des détails.\nCandidat : Auriez-vous la gentillesse de m'indiquer si une période d'essai est prévue ?\nEmployée : Oui, elle dure trois mois.\nCandidat : Y a-t-il une formation au départ, ou faut-il apprendre sur le tas ?\nEmployée : Un collègue vous accompagne pendant la première semaine.\nCandidat : Y aurait-il moyen de passer une entrevue la semaine prochaine, avant que vous ne receviez trop de candidatures ?\nEmployée : Venez jeudi matin, à dix heures.\nCandidat : Très bien. Dois-je apporter des références ?\nEmployée : Oui, deux, si possible.\nCandidat : Entendu. Je serai là jeudi à dix heures avec mon curriculum vitæ. Je vous suis reconnaissant de votre accueil, madame. Bonne fin de journée.\nEmployée : Merci, à jeudi.",
+   "moves": [
+    {
+     "move": "Polite opening that apologizes for the timing",
+     "quote": "Pardon de vous appeler en pleine matinée."
+    },
+    {
+     "move": "Links own experience to a question",
+     "quote": "J'ai travaillé deux ans dans un café, mais jamais derrière un comptoir de boulangerie."
+    },
+    {
+     "move": "Clarification request on the ad's vague duty",
+     "quote": "Pourriez-vous m'expliquer en quoi consiste l'aide en cuisine ?"
+    },
+    {
+     "move": "Asks for repetition",
+     "quote": "Excusez-moi, pourriez-vous répéter les jours de travail ? Je n'ai pas bien entendu."
+    },
+    {
+     "move": "Raises a practical constraint with a reason",
+     "quote": "J'aimerais savoir si le premier quart de travail commence avant le passage des autobus, car je n'ai pas de voiture."
+    },
+    {
+     "move": "Polite request to take the next step",
+     "quote": "Y aurait-il moyen de passer une entrevue la semaine prochaine"
+    },
+    {
+     "move": "Formal closing",
+     "quote": "Je vous suis reconnaissant de votre accueil, madame. Bonne fin de journée."
+    }
+   ]
+  },
+  {
+   "num": 3,
+   "level": "B1",
+   "text": "Candidate : Bonjour monsieur. Je m'appelle Léa Martin. Je téléphone pour l'appartement à louer à Halifax.\nEmployé : Bonjour madame. Ici Paul Landry. Oui, il est encore libre.\nCandidate : Combien coûte le loyer par mois ?\nEmployé : Il coûte mille cent dollars par mois, avec le chauffage.\nCandidate : Pardon, qu'est-ce que « avec le chauffage » veut dire ?\nEmployé : Cela veut dire que vous ne payez pas le chauffage. Vous payez seulement l'électricité.\nCandidate : Est-ce que les animaux sont acceptés ?\nEmployé : Les petits chats sont acceptés. Les chiens, non.\nCandidate : Y a-t-il un stationnement ?\nEmployé : Oui, il y a une place derrière l'immeuble.\nCandidate : Est-ce que le bail dure un an ?\nEmployé : Oui, il dure un an.\nCandidate : À quelle date l'appartement sera-t-il libre ?\nEmployé : Il sera libre le premier février.\nCandidate : Est-ce qu'il faut payer un dépôt ?\nEmployé : Oui, un demi-mois de loyer.\nCandidate : Est-ce que je peux visiter cette semaine ?\nEmployé : Oui, jeudi à dix-huit heures, si vous voulez.\nCandidate : Oui, jeudi me convient. Merci beaucoup, monsieur Landry. Au revoir.\nEmployé : Au revoir, madame.",
+   "moves": [
+    {
+     "move": "Opens and gives the reason for calling",
+     "quote": "Je téléphone pour l'appartement à louer à Halifax."
+    },
+    {
+     "move": "Asks about rent",
+     "quote": "Combien coûte le loyer par mois ?"
+    },
+    {
+     "move": "Asks what a phrase means",
+     "quote": "Pardon, qu'est-ce que « avec le chauffage » veut dire ?"
+    },
+    {
+     "move": "Asks about parking",
+     "quote": "Y a-t-il un stationnement ?"
+    },
+    {
+     "move": "Asks about the availability date",
+     "quote": "À quelle date l'appartement sera-t-il libre ?"
+    },
+    {
+     "move": "Asks about the deposit",
+     "quote": "Est-ce qu'il faut payer un dépôt ?"
+    },
+    {
+     "move": "Asks for a visit",
+     "quote": "Est-ce que je peux visiter cette semaine ?"
+    },
+    {
+     "move": "Closes politely",
+     "quote": "Merci beaucoup, monsieur Landry. Au revoir."
+    }
+   ]
+  },
+  {
+   "num": 3,
+   "level": "B2",
+   "text": "Candidate : Bonjour, monsieur Landry. Je m'appelle Léa Martin. J'ai lu votre annonce ce matin et l'appartement m'intéresse beaucoup. Est-ce que je vous dérange en ce moment ?\nEmployé : Pas du tout. Qu'est-ce que vous aimeriez savoir ?\nCandidate : Je déménage à Halifax pour un nouvel emploi à l'hôpital et je cherche un logement à long terme. Pourriez-vous me dire quelle est la durée minimale du bail ?\nEmployé : Le bail est d'un an, avec renouvellement possible.\nCandidate : Très bien. Vous mentionnez une cuisine rénovée récemment. Qu'est-ce qui a été refait au juste ?\nEmployé : On a changé les armoires, le comptoir et la cuisinière, l'an dernier.\nCandidate : Je vois. J'aimerais savoir si les frais de chauffage et d'eau sont inclus dans le loyer, car je dois établir mon budget.\nEmployé : L'eau est incluse. Le chauffage coûte environ quatre-vingts dollars par mois, en moyenne.\nCandidate : Merci. Pardon, je n'ai pas bien saisi. Cela signifie-t-il que le chauffage est à ma charge ?\nEmployé : Oui, c'est cela. Il est à votre charge.\nCandidate : D'accord. Auriez-vous une idée du montant du dépôt de garantie ?\nEmployé : C'est l'équivalent d'un demi-mois de loyer.\nCandidate : Y a-t-il aussi un stationnement pour ma voiture ?\nEmployé : Oui, il y a une place derrière l'immeuble.\nCandidate : Je travaille par quarts, donc je voudrais savoir si des voisins se plaignent du bruit pendant la journée.\nEmployé : Non, l'immeuble est tranquille, avec surtout des couples et des retraités.\nCandidate : Comme je suis libre samedi matin, serait-il possible de visiter l'appartement ce jour-là ?\nEmployé : Samedi à dix heures, ça me convient.\nCandidate : Dois-je apporter une pièce d'identité pour la visite ?\nEmployé : Oui, c'est préférable.\nCandidate : Je vous remercie de votre disponibilité, monsieur, et à samedi.\nEmployé : Avec plaisir, madame. Bonne fin de journée.",
+   "moves": [
+    {
+     "move": "Polite opening that checks the caller's availability",
+     "quote": "Est-ce que je vous dérange en ce moment ?"
+    },
+    {
+     "move": "Gives a reason for the search",
+     "quote": "Je déménage à Halifax pour un nouvel emploi à l'hôpital"
+    },
+    {
+     "move": "Clarification request that quotes the ad",
+     "quote": "Vous mentionnez une cuisine rénovée récemment. Qu'est-ce qui a été refait au juste ?"
+    },
+    {
+     "move": "Indirect question with a reason",
+     "quote": "J'aimerais savoir si les frais de chauffage et d'eau sont inclus dans le loyer, car je dois établir mon budget."
+    },
+    {
+     "move": "Checks understanding after a misunderstanding",
+     "quote": "Cela signifie-t-il que le chauffage est à ma charge ?"
+    },
+    {
+     "move": "Asks about the deposit",
+     "quote": "Auriez-vous une idée du montant du dépôt de garantie ?"
+    },
+    {
+     "move": "Polite request for a visit with a reason",
+     "quote": "Comme je suis libre samedi matin, serait-il possible de visiter l'appartement ce jour-là ?"
+    }
+   ]
+  },
+  {
+   "num": 4,
+   "level": "B1",
+   "text": "Candidat : Bonjour madame. Je m'appelle Marc Dubois. Je téléphone pour la chambre à Edmonton.\nEmployée : Bonjour monsieur Dubois. Oui, la chambre est encore libre.\nCandidat : Quel est le prix de la chambre ?\nEmployée : Elle coûte sept cents dollars par mois.\nCandidat : Est-ce qu'Internet est compris dans le prix ?\nEmployée : Oui, tout est compris, sauf la nourriture.\nCandidat : Vous voulez dire que l'électricité est aussi comprise ?\nEmployée : Oui, l'électricité aussi.\nCandidat : Est-ce que la chambre est grande ?\nEmployée : Elle est assez grande, avec un bureau et une fenêtre sur la cour.\nCandidat : Qui sont les autres colocataires ?\nEmployée : Ce sont deux étudiantes et un infirmier.\nCandidat : Est-ce qu'on partage le ménage ?\nEmployée : Oui, chacun nettoie la cuisine une fois par semaine.\nCandidat : Est-ce qu'il faut payer un dépôt ?\nEmployée : Oui, trois cents dollars.\nCandidat : Est-ce que la maison est près d'un autobus ?\nEmployée : Oui, l'arrêt est au coin de la rue.\nCandidat : Quand puis-je visiter la maison ?\nEmployée : Demain soir, après dix-sept heures.\nCandidat : Demain soir, c'est parfait. Merci, madame, et à demain.\nEmployée : À demain, monsieur Dubois.",
+   "moves": [
+    {
+     "move": "Opens and says why he calls",
+     "quote": "Je téléphone pour la chambre à Edmonton."
+    },
+    {
+     "move": "Asks about the price",
+     "quote": "Quel est le prix de la chambre ?"
+    },
+    {
+     "move": "Asks what the price covers",
+     "quote": "Est-ce qu'Internet est compris dans le prix ?"
+    },
+    {
+     "move": "Checks understanding",
+     "quote": "Vous voulez dire que l'électricité est aussi comprise ?"
+    },
+    {
+     "move": "Asks about the housemates",
+     "quote": "Qui sont les autres colocataires ?"
+    },
+    {
+     "move": "Asks about shared chores",
+     "quote": "Est-ce qu'on partage le ménage ?"
+    },
+    {
+     "move": "Asks about a visit",
+     "quote": "Quand puis-je visiter la maison ?"
+    },
+    {
+     "move": "Closes politely",
+     "quote": "Merci, madame, et à demain."
+    }
+   ]
+  },
+  {
+   "num": 4,
+   "level": "B2",
+   "text": "Candidat : Bonjour, madame. Je me présente : Marc Dubois. Je vous appelle au sujet de votre annonce pour une chambre en colocation. Auriez-vous un instant à m'accorder ?\nEmployée : Oui, je suis disponible. Allez-y.\nCandidat : Merci. Pourriez-vous me confirmer le montant du loyer et ce qu'il comprend ?\nEmployée : Il est de sept cents dollars par mois, avec le chauffage et l'eau.\nCandidat : Très bien. Je suis étudiant en génie à l'université et je rentre à Edmonton en août. J'aimerais savoir quel genre de personne vous cherchez, puisque l'annonce parle d'une personne sérieuse et respectueuse.\nEmployée : On veut quelqu'un qui respecte le calme le soir et qui fait sa part des tâches.\nCandidat : Je comprends. Pardon, que voulez-vous dire par « sa part des tâches » ?\nEmployée : On a un tableau : chacun s'occupe d'une pièce par semaine et sort les poubelles à son tour.\nCandidat : C'est clair. Est-ce que les invités sont acceptés, et y a-t-il des règles à ce sujet ?\nEmployée : Oui, mais on demande de prévenir les autres, et pas plus de deux nuits d'affilée.\nCandidat : Très raisonnable. Qu'en est-il de l'électricité et d'Internet ? Comment les factures sont-elles réparties ?\nEmployée : On divise l'électricité et Internet en quatre parts égales.\nCandidat : Je voudrais m'assurer de bien comprendre : un contrat est-il exigé, ou l'entente est-elle verbale ?\nEmployée : On signe un contrat d'un an, mais on peut le résilier avec un préavis de deux mois.\nCandidat : Merci. Je me demande aussi si je pourrais rencontrer les autres colocataires avant de décider, car la bonne entente compte beaucoup pour moi.\nEmployée : Bien sûr. Venez samedi, on fait un souper à la maison.\nCandidat : Avec plaisir. Est-ce que je peux apporter quelque chose ?\nEmployée : Un dessert, si vous voulez.\nCandidat : Entendu. Y a-t-il un stationnement pour une voiture ?\nEmployée : Oui, dans le garage.\nCandidat : Parfait. Je vous remercie pour ces renseignements, madame, et je vous souhaite une agréable soirée.\nEmployée : Merci, à samedi.",
+   "moves": [
+    {
+     "move": "Polite opening that asks for a moment",
+     "quote": "Auriez-vous un instant à m'accorder ?"
+    },
+    {
+     "move": "Asks the rent and what it includes",
+     "quote": "Pourriez-vous me confirmer le montant du loyer et ce qu'il comprend ?"
+    },
+    {
+     "move": "Introduces himself with relevant background",
+     "quote": "Je suis étudiant en génie à l'université et je rentre à Edmonton en août."
+    },
+    {
+     "move": "Clarification request on a vague phrase",
+     "quote": "Pardon, que voulez-vous dire par « sa part des tâches » ?"
+    },
+    {
+     "move": "Asks about house rules",
+     "quote": "Est-ce que les invités sont acceptés, et y a-t-il des règles à ce sujet ?"
+    },
+    {
+     "move": "Question about the bills",
+     "quote": "Qu'en est-il de l'électricité et d'Internet ?"
+    },
+    {
+     "move": "Checks the contract terms",
+     "quote": "Je voudrais m'assurer de bien comprendre : un contrat est-il exigé, ou l'entente est-elle verbale ?"
+    },
+    {
+     "move": "Justifies a request to meet the housemates",
+     "quote": "car la bonne entente compte beaucoup pour moi"
+    }
+   ]
+  },
+  {
+   "num": 5,
+   "level": "B1",
+   "text": "Candidat : Bonjour madame. Je m'appelle Omar Benali. Je téléphone parce que votre clinique accepte de nouveaux patients.\nEmployée : Bonjour monsieur. Oui, c'est exact.\nCandidat : Quelles sont les heures d'ouverture ?\nEmployée : Nous ouvrons de huit heures à vingt heures, du lundi au vendredi.\nCandidat : Est-ce que la clinique est ouverte le samedi ?\nEmployée : Non, elle est fermée la fin de semaine.\nCandidat : Est-ce qu'il faut prendre rendez-vous ?\nEmployée : Pour un premier examen, oui. Ensuite, c'est parfois sans rendez-vous.\nCandidat : Pardon, qu'est-ce que « sans rendez-vous » veut dire ?\nEmployée : Cela veut dire qu'on peut venir sans téléphoner avant.\nCandidat : Est-ce que les médecins parlent français ?\nEmployée : Oui, trois médecins sur quatre parlent français.\nCandidat : Faut-il apporter ma carte d'assurance maladie ?\nEmployée : Oui, et une pièce d'identité avec photo.\nCandidat : Y a-t-il un stationnement près de la clinique ?\nEmployée : Oui, un grand stationnement gratuit.\nCandidat : Quel est le numéro de téléphone pour prendre rendez-vous ?\nEmployée : C'est le 506 555 0172.\nCandidat : Que faut-il faire pour devenir patient ?\nEmployée : Je peux vous inscrire maintenant, par téléphone.\nCandidat : Très bien. Voici mon nom et mon adresse. Merci, madame, bonne journée.\nEmployée : Bonne journée, monsieur Benali.",
+   "moves": [
+    {
+     "move": "Opens and explains why he calls",
+     "quote": "Je téléphone parce que votre clinique accepte de nouveaux patients."
+    },
+    {
+     "move": "Asks about opening hours",
+     "quote": "Quelles sont les heures d'ouverture ?"
+    },
+    {
+     "move": "Asks about appointments",
+     "quote": "Est-ce qu'il faut prendre rendez-vous ?"
+    },
+    {
+     "move": "Asks what a phrase means",
+     "quote": "Pardon, qu'est-ce que « sans rendez-vous » veut dire ?"
+    },
+    {
+     "move": "Asks about the language of service",
+     "quote": "Est-ce que les médecins parlent français ?"
+    },
+    {
+     "move": "Asks what documents to bring",
+     "quote": "Faut-il apporter ma carte d'assurance maladie ?"
+    },
+    {
+     "move": "Asks how to register",
+     "quote": "Que faut-il faire pour devenir patient ?"
+    },
+    {
+     "move": "Closes politely",
+     "quote": "Merci, madame, bonne journée."
+    }
+   ]
+  },
+  {
+   "num": 5,
+   "level": "B2",
+   "text": "Candidat : Allô, bonjour. Ici Omar Benali. Je viens d'emménager à Moncton avec ma femme et nos deux enfants, et nous n'avons pas encore de médecin de famille. Puis-je vous poser quelques questions sur la clinique ?\nEmployée : Bien sûr, monsieur. Je vous écoute.\nCandidat : Merci. Pourriez-vous m'expliquer comment fonctionne l'inscription d'une famille entière ? Je me demande si chacun doit voir le même médecin.\nEmployée : Non, chaque personne peut choisir, mais beaucoup de familles préfèrent un seul médecin.\nCandidat : Je comprends. L'annonce parle de consultations avec ou sans rendez-vous selon les cas. Pourriez-vous préciser dans quels cas on peut venir sans rendez-vous ?\nEmployée : Pour un rhume, une petite blessure ou un renouvellement d'ordonnance, par exemple.\nCandidat : Donc, si j'ai bien compris, un examen complet exige toujours un rendez-vous, c'est bien cela ?\nEmployée : Oui, absolument.\nCandidat : Serait-il possible d'obtenir un rendez-vous en soirée, puisque nous travaillons tous les deux pendant la journée ?\nEmployée : Oui, les consultations de soir se donnent le mardi et le jeudi, jusqu'à vingt heures.\nCandidat : Parfait. J'aimerais savoir si la clinique peut demander mon dossier médical à mon ancien médecin, qui exerce à Québec.\nEmployée : Oui, nous demandons le dossier après votre signature d'un formulaire.\nCandidat : Très bien. La nutritionniste voit-elle aussi les enfants ? Notre fille a des allergies alimentaires.\nEmployée : Oui, elle reçoit les enfants, sur recommandation du médecin.\nCandidat : Combien de temps faut-il compter avant le premier rendez-vous ?\nEmployée : Environ deux semaines.\nCandidat : Dois-je remplir un formulaire avant la visite ?\nEmployée : Nous vous l'enverrons par courriel.\nCandidat : Je vous remercie pour votre aide précieuse, madame, et je vous souhaite une excellente semaine.\nEmployée : Merci à vous. Au plaisir de vous accueillir.",
+   "moves": [
+    {
+     "move": "Explains his family situation and asks permission to put questions",
+     "quote": "nous n'avons pas encore de médecin de famille. Puis-je vous poser quelques questions sur la clinique ?"
+    },
+    {
+     "move": "Polite request for an explanation",
+     "quote": "Pourriez-vous m'expliquer comment fonctionne l'inscription d'une famille entière ?"
+    },
+    {
+     "move": "Clarification request that refers to the ad",
+     "quote": "L'annonce parle de consultations avec ou sans rendez-vous selon les cas. Pourriez-vous préciser dans quels cas on peut venir sans rendez-vous ?"
+    },
+    {
+     "move": "Reformulates to confirm",
+     "quote": "Donc, si j'ai bien compris, un examen complet exige toujours un rendez-vous, c'est bien cela ?"
+    },
+    {
+     "move": "Polite request with a reason",
+     "quote": "Serait-il possible d'obtenir un rendez-vous en soirée, puisque nous travaillons tous les deux pendant la journée ?"
+    },
+    {
+     "move": "Indirect question about the medical file",
+     "quote": "J'aimerais savoir si la clinique peut demander mon dossier médical à mon ancien médecin"
+    },
+    {
+     "move": "Formal closing",
+     "quote": "Je vous remercie pour votre aide précieuse, madame, et je vous souhaite une excellente semaine."
+    }
+   ]
+  }
+ ]
+}

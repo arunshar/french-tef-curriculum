@@ -38,8 +38,30 @@ def parse_mock(txt):
         q["key"] = keys.get(q["n"])
     return out
 
-def parse_items(path):
+def combined_mock(path):
+    """mock-0N.md (questions) + mock-0N-scripts.md (listening scripts) + mock-0N-key.md (answers) -> one text."""
     txt = open(path, encoding="utf-8").read()
+    if "## Answer key" in txt or not re.search(r"mock-\d\d\.md$", path):
+        return txt
+    base = path[:-3]
+    try:
+        scripts = open(base + "-scripts.md", encoding="utf-8").read()
+        key = open(base + "-key.md", encoding="utf-8").read()
+    except OSError:
+        return txt
+    bodies = {}
+    for sec in re.split(r"(?m)^## ", scripts)[1:]:
+        m = re.match(r"Script (\d+)\. (.*)\n", sec)
+        if m:
+            body = sec.split("\n", 1)[1]
+            body = re.sub(r"(?m)^\*\*(Type|Read-aloud note):\*\*.*$", "", body).strip()
+            bodies[m.group(1)] = (m.group(2), body)
+    txt = re.sub(r"(?m)^### Script (\d+)\n", lambda m: f"### Script {m.group(1)}. {bodies[m.group(1)][0]}\n\n{bodies[m.group(1)][1]}\n\n" if m.group(1) in bodies else m.group(0), txt)
+    lines = [l for l in key.split("\n") if re.match(r"^\d+\.\s+[A-D]\b", l)]
+    return txt + "\n## Answer key\n\n" + "\n".join(lines) + "\n"
+
+def parse_items(path):
+    txt = combined_mock(path)
     if "## Answer key" in txt:
         return parse_mock(txt)
     out = []
@@ -132,12 +154,12 @@ def check_items(path):
         fails.append(f"{name}: {len(frag)} correct options end on a dangling word (truncated?): e.g. '{frag[0]['opts'][frag[0]['key']]}'")
     print(f"{name}: n={n} letters={dict(c)} uniqueLongest={100*ul/n:.1f}% uniqueShortest={100*us/n:.1f}% 4wordRun={100*v4/n:.1f}% maxRun={longest}")
 
-ELISION = re.compile(r"(?<![-\w])(le|la|de|que|ne|je|me|te|se|ce|jusque|lorsque|puisque)\s+(?=[aeiouyàâäéèêëîïôöûüœ]|h(?!a(?:ll|ut|ss|ch|ine|nd|ïr|rd|mp|nche|bit|ie|ricot|bleur|sard)|â(?:te)|au(?:sse|t)|o(?:nte|rs|mard|ckey|llande)|é(?:ros)|u(?:it|tte|rl))[a-z])", re.I)
+ELISION = re.compile(r"(?<![-\w])(le|la|de|que|ne|je|me|te|se|ce|jusque|lorsque|puisque)\s+(?=[aeiouàâäéèêëîïôöûüœ]|h(?!a(?:ll|ut|ss|ch|ine|nd|ïr|rd|mp|nche|bit|ie|ricot|bleur|sard)|â(?:te)|au(?:sse|t)|o(?:nte|rs|mard|ckey|llande)|é(?:ros)|u(?:it|tte|rl))[a-z])", re.I)
 BRIT = re.compile(r"\b((?:the|a|an|test|exam|testing|nearest|closest)\s+centres?|memoris\w*|organis(?:e|ed|ing|ation)|colour\w*|favour\w*|realis(?:e|ed|ing|ation)|recognis\w*|analys(?:e|ed|ing)|behaviour\w*|programme|licence|nominalis\w*|practis(?:e|ed|ing)? |judgement)\b", re.I)
 FRENCH_HINT = re.compile(r"[àâçéèêëîïôûùœ]|\b(le|la|les|des|une|est|pour|avec|dans|vous|nous|au|aux|du|et|il|elle)\b", re.I)
 
 for p in sorted(glob.glob(os.path.join(ROOT, "0[457]*", "*.md"))):
-    if "README" in p or "SCORE" in p:
+    if "README" in p or "SCORE" in p or p.endswith(("-key.md", "-scripts.md")) or "RUBRIC" in p or "SCORING" in p:
         continue
     check_items(p)
 

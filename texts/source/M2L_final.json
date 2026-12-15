@@ -1,0 +1,574 @@
+{
+ "chunk": "M2L",
+ "qpt": 5,
+ "texts": [
+  {
+   "num": 1,
+   "title": "Neige et stationnement à Halifax",
+   "level": "A2",
+   "kind": "announcement",
+   "topic": "daily life in Canada",
+   "note": "One speaker, a city employee reading a recorded message. Clear, slow voice, short pauses between paragraphs.",
+   "body": "Bonjour. Ici la Ville d'Halifax. Voici un message pour tous les habitants.\n\nHier soir, il a neigé pendant des heures. Ce matin, il y a vingt centimètres de neige dans les rues. Les camions de la ville ont déjà nettoyé les grandes rues. Ce soir, ils vont nettoyer les petites rues.\n\nAttention ! De minuit à sept heures du matin, il est interdit de laisser sa voiture dans la rue. Les camions travaillent la nuit, et les voitures gênent leur travail. Si votre voiture reste dans la rue, la ville va la déplacer. Vous allez payer soixante-quinze dollars.\n\nMettez votre voiture dans votre cour, ou dans un grand stationnement. Le stationnement du centre communautaire est gratuit pour la nuit, mais il ferme à sept heures du matin.\n\nLes autobus passent, mais ils ont un peu de retard. Si vous prenez l'autobus demain, partez dix minutes plus tôt.\n\nPour savoir où sont les camions, allez sur le site de la ville. Merci et bon hiver !",
+   "questions": [
+    {
+     "stem": "Que font les camions de la ville ce soir ?",
+     "hint": "",
+     "key": "Ils nettoient les petites rues de la ville",
+     "distractors": [
+      "Ils déplacent les voitures des grandes rues",
+      "Ils nettoient encore les grandes rues du centre-ville",
+      "Ils portent la neige au centre communautaire"
+     ],
+     "reason": "The speaker says \"Ce soir, ils vont nettoyer les petites rues.\" The big streets are already done.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quand est-il interdit de laisser sa voiture dans la rue ?",
+     "hint": "",
+     "key": "Pendant la nuit, de minuit jusqu'au matin",
+     "distractors": [
+      "Toute la journée de demain, sans exception",
+      "De sept heures du matin à minuit",
+      "Le soir, de dix-neuf heures à minuit"
+     ],
+     "reason": "The speaker says \"De minuit à sept heures du matin, il est interdit de laisser sa voiture dans la rue.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi la ville interdit-elle les voitures dans la rue la nuit ?",
+     "hint": "",
+     "key": "Les voitures empêchent les camions de bien travailler",
+     "distractors": [
+      "Les rues sont trop étroites pour les gros camions",
+      "La neige tombe plus fort et plus longtemps pendant la nuit",
+      "Le stationnement de la rue est réservé aux autobus"
+     ],
+     "reason": "The speaker says \"Les camions travaillent la nuit, et les voitures gênent leur travail.\" The learner must link the night ban to the trucks.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Combien faut-il payer si la ville déplace la voiture ?",
+     "hint": "",
+     "key": "Soixante-quinze dollars",
+     "distractors": [
+      "Cinquante-sept dollars",
+      "Quatre-vingt-quinze dollars",
+      "Trente-cinq dollars"
+     ],
+     "reason": "The speaker says \"Vous allez payer soixante-quinze dollars.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que conseille le message à une personne qui prend l'autobus demain ?",
+     "hint": "",
+     "key": "Quitter la maison un peu avant l'heure habituelle",
+     "distractors": [
+      "Marcher parce que les autobus sont arrêtés",
+      "Rester à la maison parce que la ville ferme les rues",
+      "Laisser sa voiture au centre communautaire"
+     ],
+     "reason": "The speaker says \"Si vous prenez l'autobus demain, partez dix minutes plus tôt.\" The buses are a little late, so the advice is to leave early.",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 2,
+   "title": "Un message de Tadoussac",
+   "level": "A2",
+   "kind": "voicemail",
+   "topic": "tourism and leisure",
+   "note": "One speaker, Nadia, a friendly tour company employee leaving a message. Slow, clear pace. Say the phone number slowly in groups.",
+   "body": "Bonjour, monsieur Roy. Ici Nadia, de Croisières du Fjord, à Tadoussac. Vous avez réservé deux places pour la sortie de samedi. Vous voulez voir les baleines avec votre fille de huit ans.\n\nJe vous appelle parce que j'ai regardé la météo ce matin. Il va y avoir beaucoup de vent samedi matin. Le bateau ne part pas à neuf heures. Il part à onze heures.\n\nVous trouvez le bateau au quai, derrière le petit musée. Arrivez trente minutes avant le départ. Sur l'eau, il fait froid, même en juillet. Apportez un manteau chaud pour vous et pour votre fille.\n\nLe prix reste le même : quatre-vingt-cinq dollars pour un adulte, et cinquante dollars pour un enfant. Si le nouvel horaire ne vous convient pas, rappelez-moi au plus tard vendredi, à cinq heures du soir. Je peux vous proposer dimanche. Mon numéro est le quatre-un-huit, cinq-cinq-cinq, zéro-un-quatre-sept. Merci, et bonne journée !",
+   "questions": [
+    {
+     "stem": "Pourquoi Nadia téléphone-t-elle à monsieur Roy ?",
+     "hint": "",
+     "key": "Elle doit changer l'heure du départ à cause du vent",
+     "distractors": [
+      "Elle veut annuler la sortie parce qu'il pleut beaucoup",
+      "Elle veut changer le prix de la sortie pour les enfants",
+      "Elle veut vérifier l'âge de la fille de monsieur Roy"
+     ],
+     "reason": "Nadia says there will be a lot of wind and \"Le bateau ne part donc pas à neuf heures. Il part à onze heures.\"",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "À quelle heure le bateau part-il samedi ?",
+     "hint": "",
+     "key": "À onze heures du matin",
+     "distractors": [
+      "À neuf heures du matin, comme prévu",
+      "À dix heures et demie du matin",
+      "À midi, après le repas"
+     ],
+     "reason": "Nadia says \"Il part à onze heures.\" The learner must not confuse it with arriving thirty minutes early.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que doivent apporter monsieur Roy et sa fille sur le bateau ?",
+     "hint": "",
+     "key": "Des vêtements chauds pour tous les deux",
+     "distractors": [
+      "Une pièce d'identité pour sa fille",
+      "Des lunettes de soleil pour chaque personne",
+      "Un repas pour toute la sortie"
+     ],
+     "reason": "Nadia says \"Sur l'eau, il fait froid\" and asks them to bring a warm coat for the father and the daughter.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Combien monsieur Roy va-t-il payer pour sa fille et lui ?",
+     "hint": "",
+     "key": "Cent trente-cinq dollars en tout",
+     "distractors": [
+      "Cent soixante-dix dollars en tout",
+      "Cent dix dollars en tout",
+      "Quatre-vingt-cinq dollars en tout"
+     ],
+     "reason": "An adult costs 85 dollars and a child costs 50 dollars. The daughter is eight, so 85 + 50 = 135.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que peut faire monsieur Roy si le nouvel horaire ne lui convient pas ?",
+     "hint": "",
+     "key": "Rappeler d'ici vendredi après-midi pour passer à dimanche",
+     "distractors": [
+      "Se présenter au quai samedi à neuf heures quand même",
+      "Envoyer un courriel à Nadia avant jeudi à midi pour réserver",
+      "Rappeler samedi matin avant le départ pour changer de bateau"
+     ],
+     "reason": "Nadia says \"rappelez-moi au plus tard vendredi, à cinq heures du soir. Je peux vous proposer dimanche.\"",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 3,
+   "title": "Grêle sur une voiture à Calgary",
+   "level": "B1",
+   "kind": "phone conversation",
+   "topic": "banking and insurance",
+   "note": "Two speakers on the phone. A is Karim, a polite insurance agent. B is Denis, a worried client. Natural pace, with small pauses and hesitations.",
+   "body": "A: Assurances des Prairies, bonjour, Karim à l'appareil. Comment je peux vous aider ?\n\nB: Oui, bonjour. Euh, Denis Lacroix. J'appelle parce que ma voiture a été abîmée par la grêle, mardi soir. Y a des bosses partout, sur le toit et sur le capot.\n\nA: Ah oui, on reçoit beaucoup d'appels depuis mardi. Je suis désolé pour vous. Un instant, j'ouvre votre dossier... Voilà, je l'ai. Bon, d'abord, il faut que vous preniez des photos de la voiture, de chaque côté et du toit. Vous pouvez les mettre dans notre application.\n\nB: D'accord. Et, euh, ça va me coûter combien ? Parce que l'an dernier, j'ai eu un accrochage, et mon assurance a augmenté tout de suite.\n\nA: Ben, pour la grêle, c'est différent. C'est un événement naturel, donc votre prime n'augmente pas. Par contre, vous payez la franchise, c'est-à-dire cinq cents dollars.\n\nB: Cinq cents... Ouf. Bon. Et la voiture de location ? J'en ai besoin, je travaille à Okotoks et y a pas d'autobus.\n\nA: Un instant, je regarde votre contrat... Ah, non, désolé. Vous n'avez pas l'option « véhicule de remplacement ». Vous l'avez refusée quand vous avez signé, il y a deux ans.\n\nB: Ah bon ? Je pensais que c'était compris. Ben, tant pis, je vais demander à un collègue de... enfin, on verra. Et la réparation, ça se fait où ?\n\nA: D'abord, un évaluateur doit voir la voiture. Il y a un rendez-vous jeudi à dix heures, au garage Beaulieu, dans le nord-est. Vous pouvez venir ?\n\nB: Jeudi matin... euh, j'ai une réunion à neuf heures, mais je peux la déplacer. Oui, c'est bon.\n\nA: Parfait. Je vous envoie la confirmation par courriel tantôt.",
+   "questions": [
+    {
+     "stem": "Pourquoi Denis téléphone-t-il à l'assurance ?",
+     "hint": "",
+     "key": "Il veut déclarer des dommages causés à sa voiture par la grêle",
+     "distractors": [
+      "Il veut changer l'heure d'un rendez-vous au garage",
+      "Il veut contester la hausse de sa prime après son accrochage de l'an dernier",
+      "Il veut acheter l'option de véhicule de remplacement"
+     ],
+     "reason": "Denis says \"J'appelle parce que ma voiture a été abîmée par la grêle, mardi soir.\"",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Quelle différence y a-t-il entre la grêle et l'accrochage de l'an dernier pour la prime de Denis ?",
+     "hint": "",
+     "key": "La grêle ne fait pas monter la prime, alors qu'un accrochage la fait monter",
+     "distractors": [
+      "La grêle coûte une franchise plus haute qu'un accrochage",
+      "La grêle se déclare dans l'application, mais un accrochage se déclare au garage",
+      "La grêle est couverte par l'option de remplacement seulement"
+     ],
+     "reason": "Denis says his insurance rose after last year's accident. Karim says \"pour la grêle, c'est différent... votre prime n'augmente pas.\" The learner combines both.",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Que doit payer Denis de sa poche pour ce dossier ?",
+     "hint": "",
+     "key": "Une somme fixe de cinq cents dollars",
+     "distractors": [
+      "Une hausse de cinq cents dollars sur sa prime",
+      "Le prix de l'option de véhicule de remplacement",
+      "Les frais de l'évaluateur au garage"
+     ],
+     "reason": "Karim says \"vous payez la franchise, c'est-à-dire cinq cents dollars.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que comprend-on à propos de l'option de véhicule de remplacement ?",
+     "hint": "",
+     "key": "Denis l'a refusée à la signature, donc aucune location n'est payée",
+     "distractors": [
+      "Elle existe, mais elle ne couvre que les voitures neuves",
+      "Elle était dans le contrat, mais elle a pris fin après l'accrochage",
+      "Elle est comprise, mais seulement pour la grêle de mardi"
+     ],
+     "reason": "Karim says \"Vous n'avez pas l'option... Vous l'avez refusée quand vous avez signé.\" Denis needs a car, but he is not covered for a rental.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que va-t-il se passer jeudi ?",
+     "hint": "",
+     "key": "Un expert examinera la voiture dans un garage",
+     "distractors": [
+      "Le garage commencera à réparer le toit de la voiture",
+      "Denis recevra une voiture de remplacement",
+      "L'agent viendra voir la voiture chez Denis"
+     ],
+     "reason": "Karim says \"un évaluateur doit voir la voiture. Il y a un rendez-vous jeudi à dix heures, au garage Beaulieu.\"",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 4,
+   "title": "Un frigo qui ne reste pas vide à Rimouski",
+   "level": "B1",
+   "kind": "interview",
+   "topic": "family and community",
+   "note": "Two speakers. A is Josée, a radio host with a warm voice. B is Gilles Pelletier, a retired man who organizes a community fridge. Natural radio pace, with a few hesitations.",
+   "body": "A: Bonjour à tous. Ce matin, on parle d'un frigo qui ne reste jamais vide. Gilles Pelletier, bienvenue.\n\nB: Bonjour, Josée. Merci de m'inviter.\n\nA: Alors, Gilles, le frigo communautaire, c'est l'idée de qui ?\n\nB: Ben, au début, c'était l'idée de ma voisine, Colette, une ancienne enseignante. Moi, j'étais pas convaincu, j'avoue. Je pensais que les gens allaient tout prendre en une heure et que le frigo serait vide le soir. Mais c'est l'inverse qui est arrivé.\n\nA: L'inverse ?\n\nB: Oui, les gens en laissent plus qu'ils en prennent. Un monsieur apporte ses tomates du jardin chaque semaine, et une boulangerie nous donne le pain qui reste... enfin, le pain de la veille.\n\nA: Et qui vient chercher de la nourriture ? Je suppose que...\n\nB: Ah, c'est ça qui m'a surpris, justement. Je croyais voir surtout des personnes très pauvres. Mais y a beaucoup d'étudiants, des aînés, des travailleurs qui ont du mal à finir le mois. Y a pas de questions, pas de carte. On prend ce dont on a besoin, point.\n\nA: Et les règles ? Y en a quand même, non ?\n\nB: Oui, oui. Pas de viande crue, pas de produit ouvert. Et des bénévoles vérifient le frigo deux fois par jour, matin et soir, pour jeter ce qui est périmé. Le plus dur, c'est de trouver du monde la fin de semaine.\n\nA: Qu'est-ce que vous aimeriez pour la suite ?\n\nB: Euh, deux choses. D'abord, un deuxième frigo dans le quartier Sainte-Odile, parce que certaines personnes n'ont pas de voiture et le premier est loin. Ensuite, que la ville paie l'électricité. Ça coûte environ vingt dollars par mois. C'est pas énorme, mais pour nous, ça compte.\n\nA: Merci, Gilles.",
+   "questions": [
+    {
+     "stem": "Que pensait Gilles du projet au départ ?",
+     "hint": "",
+     "key": "Il doutait que le frigo reste rempli plus d'une journée",
+     "distractors": [
+      "Il craignait que la ville refuse de payer l'électricité",
+      "Il pensait que les gens apporteraient trop de nourriture",
+      "Il croyait que seuls les étudiants prendraient la nourriture"
+     ],
+     "reason": "Gilles says \"j'étais pas convaincu... je pensais que les gens allaient tout prendre en une heure.\"",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Qu'est-ce qui a surpris Gilles chez les utilisateurs du frigo ?",
+     "hint": "",
+     "key": "Ils viennent de milieux variés, avec des étudiants et des aînés",
+     "distractors": [
+      "Ils prennent presque tout le contenu en une heure",
+      "Ils sont presque tous des personnes très pauvres",
+      "Ils doivent montrer une carte à l'entrée pour prendre quelque chose"
+     ],
+     "reason": "Gilles says \"Je croyais voir surtout des personnes très pauvres. Mais y a beaucoup d'étudiants, des aînés, des travailleurs.\" The expected group and the real group are different.",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Pourquoi Gilles souhaite-t-il un deuxième frigo à Sainte-Odile ?",
+     "hint": "",
+     "key": "Des habitants sans auto trouvent le premier frigo trop loin",
+     "distractors": [
+      "Le premier frigo est devenu beaucoup trop petit pour tous les dons reçus",
+      "Les commerces de ce quartier veulent donner plus de pain",
+      "Les bénévoles habitent presque tous dans ce quartier"
+     ],
+     "reason": "Gilles says \"certaines personnes n'ont pas de voiture et le premier est loin.\" The learner links no car and distance.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quel est le problème le plus difficile pour l'équipe ?",
+     "hint": "",
+     "key": "Trouver assez de volontaires pour les samedis et les dimanches",
+     "distractors": [
+      "Jeter tous les produits ouverts chaque matin",
+      "Payer chaque semaine le pain donné par la boulangerie du quartier",
+      "Empêcher que des gens apportent de la viande crue au frigo"
+     ],
+     "reason": "Gilles says \"Le plus dur, c'est de trouver du monde la fin de semaine.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi Gilles parle-t-il d'un coût de vingt dollars par mois ?",
+     "hint": "",
+     "key": "Il veut montrer que sa demande à la ville est petite mais utile",
+     "distractors": [
+      "Il veut expliquer que les bénévoles paient déjà l'électricité",
+      "Il veut prouver que le frigo manque de dons",
+      "Il veut montrer que la ville a refusé son aide"
+     ],
+     "reason": "Gilles asks that the city pay the electricity: \"C'est pas énorme, mais pour nous, ça compte.\" The amount supports his request.",
+     "qtype": "purpose"
+    }
+   ]
+  },
+  {
+   "num": 5,
+   "title": "Jardin ou stationnement à Saint John",
+   "level": "B1",
+   "kind": "meeting excerpt",
+   "topic": "housing",
+   "note": "Three speakers at a housing co-op meeting. A is Lucie, the chair. B is Hassan, a young resident. C is Madame Arsenault, an older resident. Natural pace, with interruptions.",
+   "body": "A: Bon, on passe au point trois : le terrain vide derrière l'immeuble. Hassan, tu voulais commencer ?\n\nB: Oui. Euh, moi, je propose un jardin. Je sais, je sais, y a seulement huit places de stationnement pour vingt-quatre logements, mais la plupart des gens ici n'ont pas de voiture. Un jardin, ça coûterait environ trois mille dollars. Et la ville rembourse la moitié des frais pour ce genre de projet.\n\nC: Excusez-moi, je peux... Hassan, moi, j'ai quatre-vingt-un ans et c'est mon fils qui vient me chercher pour mes rendez-vous à l'hôpital. Il se gare dans la rue, il reçoit une amende presque chaque mois. Un jardin, c'est joli, mais si on pouvait avoir quelques places de plus, ce serait...\n\nB: Oui, je comprends, madame Arsenault, mais douze places, ça coûterait onze mille dollars, et on n'a pas cet argent dans le fonds de réserve.\n\nA: Attendez, attendez. Le fonds, on vient de le vérifier, y a sept mille dollars. Donc pour douze places, c'est non. Mais, euh, moi, je me demande si on ne pourrait pas faire les deux. Quatre places, plus un petit jardin au fond.\n\nC: Quatre places... ça suffirait pour les visiteurs, oui.\n\nB: Et le jardin serait plus petit, mais je prends. Ça marche. Mais il faut que quelqu'un s'occupe de la demande à la ville.\n\nA: Je m'en occupe. Bon, on vote jeudi prochain. Si tout le monde est d'accord, on commence au printemps.",
+   "questions": [
+    {
+     "stem": "Quelle solution la personne qui dirige la réunion propose-t-elle ?",
+     "hint": "",
+     "key": "Partager le terrain entre un petit stationnement et un jardin réduit",
+     "distractors": [
+      "Construire douze places en utilisant l'argent du fonds de réserve de la coopérative",
+      "Garder le terrain vide jusqu'au printemps prochain",
+      "Faire un jardin plus grand et laisser les visiteurs dans la rue"
+     ],
+     "reason": "Lucie says \"je me demande si on ne pourrait pas faire les deux. Quatre places, plus un petit jardin au fond.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi madame Arsenault préfère-t-elle plus de places de stationnement ?",
+     "hint": "",
+     "key": "Son fils reçoit souvent des contraventions en venant la chercher",
+     "distractors": [
+      "Elle n'a plus de voiture et ne peut plus conduire",
+      "Elle trouve que les huit places actuelles sont mal placées",
+      "Elle trouve que le jardin coûterait trop cher"
+     ],
+     "reason": "She says her son comes to pick her up for hospital appointments, parks in the street, and \"reçoit une amende presque chaque mois.\"",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pourquoi le projet de douze places est-il refusé ?",
+     "hint": "",
+     "key": "Le coût dépasse l'argent qui reste dans la caisse de la coopérative",
+     "distractors": [
+      "Madame Arsenault trouve que douze places sont trop nombreuses",
+      "Le jardin prendrait déjà tout le terrain",
+      "La ville ne paie que la moitié des onze mille dollars"
+     ],
+     "reason": "Twelve places cost eleven thousand dollars and the reserve fund has seven thousand. The learner compares the two amounts.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que rembourse la ville, d'après Hassan ?",
+     "hint": "",
+     "key": "La moitié des dépenses d'un projet de jardin",
+     "distractors": [
+      "Les amendes de stationnement des visiteurs",
+      "Tout le prix du nouveau stationnement",
+      "Un tiers du fonds de réserve de la coopérative"
+     ],
+     "reason": "Hassan says \"la ville rembourse la moitié des frais pour ce genre de projet\" after talking about the garden cost.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Comment Hassan réagit-il à la proposition de la personne qui dirige la réunion ?",
+     "hint": "",
+     "key": "Il accepte la solution mixte, même si son jardin sera plus petit",
+     "distractors": [
+      "Il refuse et demande un vote tout de suite",
+      "Il accepte, mais seulement si la ville paie tout le jardin",
+      "Il accepte, mais il veut un jardin aussi grand qu'au début"
+     ],
+     "reason": "Hassan says \"le jardin serait plus petit, mais je prends. Ça marche.\"",
+     "qtype": "attitude"
+    }
+   ]
+  },
+  {
+   "num": 6,
+   "title": "Les notes de Léa à Whitehorse",
+   "level": "B1",
+   "kind": "dialogue",
+   "topic": "school",
+   "note": "Two speakers. A is Madame Dubé, a mother who is a little worried. B is Monsieur Gagnon, a calm math teacher. They speak at a natural pace, with small hesitations.",
+   "body": "A: Merci de me recevoir, monsieur Gagnon. Je sais que c'est la fin de la journée.\n\nB: Mais non, madame Dubé, pas de problème. Alors, euh, vous avez vu le bulletin de Léa ?\n\nA: Oui, justement. En maths, elle est passée de quatre-vingt-deux à soixante-huit. J'étais, comment dire, surprise. À la maison, elle dit toujours que tout va bien.\n\nB: C'est ça le plus étrange. En classe, elle comprend vite et elle lève la main. Mais depuis janvier, elle rend rarement ses devoirs. Et, ben, elle s'endort parfois au fond de la classe.\n\nA: Elle s'endort ? Ah... ça, je savais pas. Remarquez, depuis qu'elle fait partie de la troupe de théâtre, elle rentre à huit heures le mardi, le mercredi et le jeudi. Après, elle mange, et elle... enfin, elle devrait faire ses devoirs, mais elle est épuisée.\n\nB: Voilà. Je pense que c'est ça. Je ne vous demande pas de lui faire arrêter le théâtre, hein. Elle y tient beaucoup, et c'est bon pour elle. Mais il faudrait trouver un moment pour les devoirs. Par exemple, le midi, à la bibliothèque. Je peux l'aider là-bas le lundi et le vendredi.\n\nA: Ça, c'est une bonne idée. Et si elle rend tous ses devoirs, les notes vont remonter ?\n\nB: Je pense que ça va remonter, mais je ne vous promets rien. On regarde ça au bulletin de mars. Si ça ne va pas mieux, on en reparle, et on pensera à un tutorat avec un élève de douzième année.\n\nA: D'accord. Je vais en parler à Léa ce soir. Je ne veux pas qu'elle pense qu'on la punit.\n\nB: Exactement. Dites-lui que c'est pour l'aider.",
+   "questions": [
+    {
+     "stem": "Pourquoi madame Dubé rencontre-t-elle monsieur Gagnon ?",
+     "hint": "",
+     "key": "Elle veut comprendre pourquoi les résultats de sa fille ont baissé",
+     "distractors": [
+      "Elle veut que sa fille arrête le théâtre avant la fin de la saison",
+      "Elle veut changer sa fille de classe de mathématiques",
+      "Elle veut demander tout de suite un tuteur pour sa fille"
+     ],
+     "reason": "Madame Dubé says Léa went \"de quatre-vingt-deux à soixante-huit\" in math, and she wants to talk about the report card.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Quelle est la cause probable des difficultés de Léa ?",
+     "hint": "",
+     "key": "Les soirées au théâtre la laissent trop fatiguée pour étudier",
+     "distractors": [
+      "Elle ne comprend plus bien les explications que le professeur donne",
+      "Elle travaille dans un magasin après l'école",
+      "Elle a perdu son intérêt pour les mathématiques"
+     ],
+     "reason": "Léa gets home at eight three evenings a week, is \"épuisée\", and falls asleep in class. In class she understands quickly, so the cause is tiredness.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que pense monsieur Gagnon du théâtre ?",
+     "hint": "",
+     "key": "Il trouve que l'activité fait du bien à Léa et veut qu'elle continue",
+     "distractors": [
+      "Il préférerait que Léa choisisse un sport plutôt qu'une troupe de théâtre",
+      "Il pense que Léa doit arrêter jusqu'au bulletin de mars",
+      "Il croit que Léa devrait réduire à deux soirs par semaine"
+     ],
+     "reason": "Monsieur Gagnon says \"Elle y tient beaucoup, et c'est bon pour elle.\"",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Quand l'enseignant propose-t-il d'aider Léa ?",
+     "hint": "",
+     "key": "À l'heure du midi, deux jours par semaine",
+     "distractors": [
+      "Après l'école, le mardi et le jeudi",
+      "Le soir, à la maison, trois fois par semaine",
+      "Pendant la pause du midi, tous les jours"
+     ],
+     "reason": "Monsieur Gagnon says \"le midi, à la bibliothèque. Je peux l'aider là-bas le lundi et le vendredi.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que se passera-t-il si les notes ne remontent pas en mars ?",
+     "hint": "",
+     "key": "L'école envisagera de lui donner un tuteur parmi les grands élèves",
+     "distractors": [
+      "Léa devra quitter la troupe de théâtre jusqu'à la fin de l'année scolaire",
+      "Léa changera de groupe de mathématiques",
+      "Monsieur Gagnon donnera plus de devoirs à Léa"
+     ],
+     "reason": "Monsieur Gagnon says \"Si ça ne va pas mieux, on en reparle, et on pensera à un tutorat avec un élève de douzième année.\"",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 7,
+   "title": "Le sentier de la plage de Caraquet",
+   "level": "B1",
+   "kind": "short news",
+   "topic": "environment",
+   "note": "One news reader with a clear, steady voice. The two short quotations are read in a slightly different, more casual voice.",
+   "body": "Bonsoir. À Caraquet, le sentier de la plage de la Pointe va changer de place. Après les tempêtes de l'automne, la mer a rongé trois mètres de côte. Par endroits, le sentier est maintenant à deux pas du vide.\n\nHier soir, le conseil municipal a décidé de déplacer le sentier de vingt mètres vers l'intérieur des terres. Les travaux commencent lundi et vont durer six semaines. Ils coûteront cent quatre-vingt mille dollars, et la province en paie la moitié.\n\nEn attendant, la partie la plus abîmée est fermée par une clôture, mais la plage reste ouverte. Le maire, Rémi Landry, explique qu'il n'y a pas d'autre choix : « Si on attend, on risque un accident. »\n\nCertains citoyens voudraient un mur de roches devant la plage. Le groupe Littoral vivant s'y oppose. Selon lui, un mur protège un endroit, mais il envoie la mer ronger la côte des voisins, un peu plus loin.\n\nUne résidente, Louise Albert, confie : « Ben, y a dix ans, la plage était deux fois plus large. Tantôt, j'ai vu l'eau tout près de la clôture. Je préfère déplacer le sentier que perdre la plage. »\n\nUne séance d'information a lieu mercredi à dix-neuf heures, à l'hôtel de ville.",
+   "questions": [
+    {
+     "stem": "Quelle décision la municipalité a-t-elle prise ?",
+     "hint": "",
+     "key": "Elle va mettre le sentier plus loin de la mer",
+     "distractors": [
+      "Elle va fermer la plage à tous les visiteurs pour l'été",
+      "Elle va construire un mur de roches devant la côte",
+      "Elle va acheter des terrains chez les voisins"
+     ],
+     "reason": "The reporter says the council decided \"de déplacer le sentier de vingt mètres vers l'intérieur des terres.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Qui paie les travaux ?",
+     "hint": "",
+     "key": "La ville et la province se partagent le coût à parts égales",
+     "distractors": [
+      "La province paie la totalité du coût, et la ville ne donne rien",
+      "Les propriétaires voisins paient le tiers du coût",
+      "La province paie la moitié et le gouvernement fédéral l'autre moitié"
+     ],
+     "reason": "The reporter says the work costs 180 000 dollars and \"la province en paie la moitié.\" The learner infers that the town pays the rest.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pourquoi le groupe Littoral vivant refuse-t-il un mur de roches ?",
+     "hint": "",
+     "key": "Le mur déplacerait l'érosion vers d'autres secteurs de la côte",
+     "distractors": [
+      "Le mur coûterait beaucoup plus cher que le déplacement du sentier",
+      "Le mur cacherait la vue sur la mer depuis la plage",
+      "Le mur ne serait pas terminé avant l'été prochain"
+     ],
+     "reason": "The group says a wall protects one place but \"envoie la mer ronger la côte des voisins, un peu plus loin.\"",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que pense madame Albert du projet ?",
+     "hint": "",
+     "key": "Elle accepte le déplacement parce qu'elle craint de perdre la plage",
+     "distractors": [
+      "Elle veut absolument un mur de roches pour sauver toute la plage",
+      "Elle trouve que la plage est plus large qu'avant",
+      "Elle a peur que les travaux durent trop longtemps"
+     ],
+     "reason": "Louise Albert says the beach was twice as wide ten years ago and \"Je préfère déplacer le sentier que perdre la plage.\"",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Quand les citoyens peuvent-ils poser leurs questions aux responsables ?",
+     "hint": "",
+     "key": "Mercredi soir, pendant une rencontre à la mairie",
+     "distractors": [
+      "Lundi matin, au début des travaux sur le sentier",
+      "Mercredi matin, sur le site de la plage",
+      "Dimanche soir, sur la plage de la Pointe"
+     ],
+     "reason": "The reporter says \"Une séance d'information a lieu mercredi à dix-neuf heures, à l'hôtel de ville.\"",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 8,
+   "title": "Le Journal du Nord à Sudbury",
+   "level": "B1",
+   "kind": "radio ad",
+   "topic": "media",
+   "note": "Radio ad with three voices. A and B are a couple, Marie-Pier and Dominic, chatting in a kitchen in a relaxed way. The announcer reads the last part with energy but at a clear pace.",
+   "body": "A: Dominic, qu'est-ce que tu fais ? Il est sept heures, le café est prêt !\n\nB: Une seconde, je finis un article. C'est le Journal du Nord, sur mon téléphone.\n\nA: Toi ? Tu disais que t'aimais pas lire sur un écran.\n\nB: Oui, ben, c'était avant. Maintenant, y a une fonction qui lit les articles à voix haute. Je les écoute dans l'auto, en allant au travail. Hier, j'ai appris que la patinoire du quartier ouvre plus tôt.\n\nA: Ah oui ? Et le papier ? Tu aimes ton journal du samedi.\n\nB: Je le garde, justement ! Avec l'abonnement numérique, le journal papier du samedi est compris.\n\nA: Et ça coûte combien, tout ça ?\n\nB: Euh, le premier mois, c'est gratuit. Ensuite, neuf dollars par mois. C'est pas cher, hein ?\n\nC: Le Journal du Nord, c'est l'actualité de Sudbury et de toute la région, jour et nuit. Les nouvelles locales, les résultats de hockey, et un cahier cuisine chaque semaine. Essayez le premier mois gratuitement. Ensuite, c'est neuf dollars par mois, et quatre dollars pour les étudiants. Vous pouvez annuler quand vous voulez, sans frais. Cette offre se termine à la fin de janvier. Cherchez « Journal du Nord » dans votre boutique d'applications. Le Journal du Nord : vos nouvelles, à votre rythme.",
+   "questions": [
+    {
+     "stem": "Quel est le but de cette annonce ?",
+     "hint": "",
+     "key": "Inviter les auditeurs à essayer un service de nouvelles sur téléphone",
+     "distractors": [
+      "Annoncer la fin du journal papier du samedi",
+      "Présenter une nouvelle émission de radio consacrée au hockey de la région",
+      "Annoncer une baisse du prix du journal papier"
+     ],
+     "reason": "The ad ends with \"Essayez le premier mois gratuitement\" and \"Cherchez 'Journal du Nord' dans votre boutique d'applications.\"",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Qu'est-ce qui a fait changer d'avis Dominic sur le journal numérique ?",
+     "hint": "",
+     "key": "Il peut écouter les articles pendant son trajet en auto",
+     "distractors": [
+      "Son téléphone a maintenant un écran beaucoup plus grand qu'avant",
+      "Sa conjointe lui a offert l'abonnement",
+      "Il lit seulement les résultats de hockey"
+     ],
+     "reason": "Marie-Pier reminds him he did not like reading on a screen. Dominic answers that the app reads articles aloud and \"Je les écoute dans l'auto.\"",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Combien paie un étudiant après le mois d'essai ?",
+     "hint": "",
+     "key": "Quatre dollars par mois",
+     "distractors": [
+      "Neuf dollars chaque mois",
+      "Deux dollars par mois",
+      "Six dollars par mois"
+     ],
+     "reason": "The announcer says \"neuf dollars par mois, et quatre dollars pour les étudiants.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que comprend-on à propos du journal papier ?",
+     "hint": "",
+     "key": "Les abonnés au numérique le reçoivent toujours le samedi",
+     "distractors": [
+      "Il devient payant en plus du prix de l'abonnement numérique",
+      "Il paraît maintenant chaque jour de la semaine",
+      "Il est offert seulement pendant le premier mois"
+     ],
+     "reason": "Dominic says he keeps it: \"l'abonnement numérique, le journal papier du samedi est compris.\" Marie-Pier first worried because he likes the Saturday paper.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Jusqu'à quand l'offre dure-t-elle ?",
+     "hint": "",
+     "key": "Jusqu'à la dernière journée de janvier",
+     "distractors": [
+      "Jusqu'au milieu du mois de janvier",
+      "Jusqu'au premier jour du mois de mars",
+      "Jusqu'au samedi de la semaine prochaine"
+     ],
+     "reason": "The announcer says \"Cette offre se termine à la fin de janvier.\"",
+     "qtype": "fact"
+    }
+   ]
+  }
+ ]
+}

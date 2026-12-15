@@ -1,0 +1,318 @@
+{
+ "chunk": "WA_s1",
+ "task": "WA",
+ "samples": [
+  {
+   "num": 1,
+   "level": "B1",
+   "opening": "SAINT-HYACINTHE (Québec) – La Laiterie Beaulac a annoncé hier l'embauche de 120 personnes d'ici le mois de mars. La direction ouvrira une deuxième chaîne de production pour répondre à la demande des supermarchés. Le maire, Daniel Rioux, s'est rendu sur place pour saluer la nouvelle. Plusieurs postes restent toutefois à pourvoir, car la région manque de main-d'œuvre depuis deux ans.",
+   "text": "Les nouveaux employés travailleront surtout à la production et à l'emballage du lait et du fromage. La laiterie cherche des opérateurs, des camionneurs et quelques techniciens. Elle offre un bon salaire et une formation de deux semaines.\n\nBeaucoup d'habitants sont contents de cette nouvelle. Une mère de famille dit que son mari pourra enfin travailler près de la maison. Les jeunes diplômés de la région espèrent aussi trouver un emploi stable.\n\nCependant, la laiterie doit encore trouver assez de candidats. La direction va participer à des salons de l'emploi et publier des annonces sur Internet. Elle pense aussi à engager des travailleurs venus de l'étranger.",
+   "moves": [
+    {
+     "move": "Adds concrete details about the jobs",
+     "quote": "La laiterie cherche des opérateurs, des camionneurs et quelques techniciens."
+    },
+    {
+     "move": "Reports local reaction",
+     "quote": "Une mère de famille dit que son mari pourra enfin travailler près de la maison."
+    },
+    {
+     "move": "Turns to the remaining difficulty",
+     "quote": "Cependant, la laiterie doit encore trouver assez de candidats."
+    },
+    {
+     "move": "Gives the company's plan to recruit",
+     "quote": "La direction va participer à des salons de l'emploi"
+    },
+    {
+     "move": "Closes with one more possible solution",
+     "quote": "Elle pense aussi à engager des travailleurs venus de l'étranger."
+    }
+   ]
+  },
+  {
+   "num": 1,
+   "level": "B2",
+   "opening": "SAINT-HYACINTHE (Québec) – La Laiterie Beaulac a annoncé hier l'embauche de 120 personnes d'ici le mois de mars. La direction ouvrira une deuxième chaîne de production pour répondre à la demande des supermarchés. Le maire, Daniel Rioux, s'est rendu sur place pour saluer la nouvelle. Plusieurs postes restent toutefois à pourvoir, car la région manque de main-d'œuvre depuis deux ans.",
+   "text": "Selon la direction, la deuxième chaîne permettra de transformer environ 40 % de lait de plus chaque semaine. « Nos clients nous réclament du yogourt et du fromage frais depuis longtemps, et nous ne pouvions plus suivre la cadence », a expliqué la directrice des ressources humaines, Nathalie Gaudreau. Elle a ajouté que la majorité des postes seraient offerts à des gens de la région, y compris à des personnes sans diplôme, puisque l'entreprise se chargerait de leur formation.\n\nLe maire s'est réjoui de cette annonce, tout en reconnaissant que le recrutement serait difficile. Bien que le chômage soit déjà bas, plusieurs commerces de la ville peinent à garder leur personnel. M. Rioux a donc promis que la Ville améliorerait le transport en commun pour les quarts de nuit. De son côté, le syndicat local a demandé que les salaires soient affichés avant l'ouverture des postes.\n\nSi les embauches se déroulent comme prévu, la nouvelle chaîne démarrera en avril. La direction n'exclut pas d'ajouter un troisième quart de travail l'an prochain, ce qui créerait une vingtaine d'emplois supplémentaires.",
+   "moves": [
+    {
+     "move": "Gives the reason for the expansion with a figure",
+     "quote": "la deuxième chaîne permettra de transformer environ 40 % de lait de plus chaque semaine"
+    },
+    {
+     "move": "Quotes a named company official",
+     "quote": "« Nos clients nous réclament du yogourt et du fromage frais depuis longtemps, et nous ne pouvions plus suivre la cadence »"
+    },
+    {
+     "move": "Reports a promise with a conditional of reported speech",
+     "quote": "la majorité des postes seraient offerts à des gens de la région"
+    },
+    {
+     "move": "Concession with bien que",
+     "quote": "Bien que le chômage soit déjà bas"
+    },
+    {
+     "move": "Adds a second voice, the union",
+     "quote": "De son côté, le syndicat local a demandé que les salaires soient affichés"
+    },
+    {
+     "move": "Closing with the possible third shift",
+     "quote": "La direction n'exclut pas d'ajouter un troisième quart de travail l'an prochain"
+    }
+   ]
+  },
+  {
+   "num": 2,
+   "level": "B1",
+   "opening": "MONCTON (Nouveau-Brunswick) – Depuis le 1er octobre, les 45 employés de l'agence de communication Pixel Nord travaillent quatre jours par semaine, sans baisse de salaire. La directrice, Mélanie Arsenault, précise que l'essai durera six mois. Certains clients se sont déjà plaints de ne pas pouvoir joindre l'équipe le vendredi, mais les employés disent se sentir moins fatigués.",
+   "text": "Les employés profitent de leur vendredi pour se reposer, faire du sport ou passer du temps avec leurs enfants. Une graphiste de 29 ans explique qu'elle dort mieux et qu'elle travaille avec plus d'énergie le lundi.\n\nMais l'organisation n'est pas toujours facile. Les employés doivent finir leurs tâches en quatre jours, alors ils ont moins de temps pour les pauses. Un client important a aussi demandé à parler à un responsable le vendredi.\n\nLa directrice veut donc trouver une solution. Elle va créer un service téléphonique de garde, assuré à tour de rôle par un employé. À la fin de l'essai, l'équipe va décider si elle garde ce nouvel horaire.",
+   "moves": [
+    {
+     "move": "Describes the benefit for employees",
+     "quote": "Les employés profitent de leur vendredi pour se reposer"
+    },
+    {
+     "move": "Gives a personal example",
+     "quote": "Une graphiste de 29 ans explique qu'elle dort mieux"
+    },
+    {
+     "move": "Introduces a difficulty with mais",
+     "quote": "Mais l'organisation n'est pas toujours facile."
+    },
+    {
+     "move": "Links a client problem to the Friday absence",
+     "quote": "Un client important a aussi demandé à parler à un responsable le vendredi."
+    },
+    {
+     "move": "Proposes a solution",
+     "quote": "Elle va créer un service téléphonique de garde"
+    },
+    {
+     "move": "Ends with the decision to come",
+     "quote": "À la fin de l'essai, l'équipe va décider si elle garde ce nouvel horaire."
+    }
+   ]
+  },
+  {
+   "num": 2,
+   "level": "B2",
+   "opening": "MONCTON (Nouveau-Brunswick) – Depuis le 1er octobre, les 45 employés de l'agence de communication Pixel Nord travaillent quatre jours par semaine, sans baisse de salaire. La directrice, Mélanie Arsenault, précise que l'essai durera six mois. Certains clients se sont déjà plaints de ne pas pouvoir joindre l'équipe le vendredi, mais les employés disent se sentir moins fatigués.",
+   "text": "Mme Arsenault justifie ce choix par un constat qu'elle faisait depuis des années : les congés de maladie se multipliaient et deux graphistes avaient quitté l'agence pour des postes moins exigeants. « Je préférais tenter l'expérience plutôt que de perdre d'autres talents », confie-t-elle.\n\nPour compenser la journée perdue, l'équipe a revu l'organisation de ses réunions, qui durent désormais trente minutes au maximum. Une employée, Josée Landry, affirme que cette discipline lui fait gagner près de deux heures par semaine. Un professeur de gestion qui suit l'essai rappelle toutefois que des résultats obtenus en six mois ne prouvent pas que la formule tienne à long terme.\n\nLes clients, pour leur part, disposeront d'un numéro d'urgence qui leur permettra de joindre un responsable le vendredi. La direction fera le bilan au début d'avril et décidera alors si la semaine de quatre jours devient permanente. Si les résultats sont concluants, d'autres agences de la région pourraient suivre l'exemple de Pixel Nord.",
+   "moves": [
+    {
+     "move": "Explains the director's motive with past perfect",
+     "quote": "deux graphistes avaient quitté l'agence pour des postes moins exigeants"
+    },
+    {
+     "move": "Direct quote with attribution",
+     "quote": "« Je préférais tenter l'expérience plutôt que de perdre d'autres talents », confie-t-elle."
+    },
+    {
+     "move": "Shows how the team adapted",
+     "quote": "l'équipe a revu l'organisation de ses réunions"
+    },
+    {
+     "move": "Adds an expert caution",
+     "quote": "des résultats obtenus en six mois ne prouvent pas que la formule tienne à long terme"
+    },
+    {
+     "move": "Answers the clients' complaint",
+     "quote": "Les clients, pour leur part, disposeront d'un numéro d'urgence"
+    },
+    {
+     "move": "Closing with the review date",
+     "quote": "La direction fera le bilan au début d'avril"
+    }
+   ]
+  },
+  {
+   "num": 3,
+   "level": "B1",
+   "opening": "SUDBURY (Ontario) – La quincaillerie Lacroix fermera ses portes le 31 janvier, après quarante ans d'activité. Le propriétaire, Marcel Lacroix, 68 ans, n'a trouvé personne pour reprendre le commerce. Les sept employés ont appris la nouvelle lundi matin. Les clients, eux, ont fait la file toute la journée devant le magasin pour profiter des rabais de liquidation.",
+   "text": "Marcel Lacroix dit qu'il est triste, mais qu'il est aussi fatigué. Il a ouvert le magasin avec son père et il y travaille tous les jours depuis quarante ans. Ses enfants ont choisi d'autres métiers et vivent dans de grandes villes.\n\nLes employés, eux, cherchent déjà un nouveau travail. Certains ont plus de vingt ans d'ancienneté et ils s'inquiètent pour l'avenir. Le propriétaire va les aider à écrire leur curriculum vitæ.\n\nBeaucoup de clients sont venus dire merci. Un voisin raconte qu'il achetait tous ses outils chez Lacroix. Il pense que le quartier va perdre un commerce important.",
+   "moves": [
+    {
+     "move": "Gives the owner's feelings",
+     "quote": "Marcel Lacroix dit qu'il est triste, mais qu'il est aussi fatigué."
+    },
+    {
+     "move": "Explains why no one takes over",
+     "quote": "Ses enfants ont choisi d'autres métiers"
+    },
+    {
+     "move": "Turns to the employees",
+     "quote": "Les employés, eux, cherchent déjà un nouveau travail."
+    },
+    {
+     "move": "Shows what the owner does for them",
+     "quote": "Le propriétaire va les aider à écrire leur curriculum vitæ."
+    },
+    {
+     "move": "Reports a customer's reaction",
+     "quote": "Un voisin raconte qu'il achetait tous ses outils chez Lacroix."
+    }
+   ]
+  },
+  {
+   "num": 3,
+   "level": "B2",
+   "opening": "SUDBURY (Ontario) – La quincaillerie Lacroix fermera ses portes le 31 janvier, après quarante ans d'activité. Le propriétaire, Marcel Lacroix, 68 ans, n'a trouvé personne pour reprendre le commerce. Les sept employés ont appris la nouvelle lundi matin. Les clients, eux, ont fait la file toute la journée devant le magasin pour profiter des rabais de liquidation.",
+   "text": "« J'ai cherché un acheteur pendant trois ans, mais personne n'a voulu prendre le risque », a confié M. Lacroix, la voix émue. Selon lui, la concurrence des grandes chaînes et la hausse des coûts ont rendu le métier de plus en plus difficile. Il avait pourtant espéré que l'un de ses employés reprendrait l'entreprise.\n\nDu côté du personnel, l'inquiétude domine. Les sept employés recevront une indemnité de départ, mais ceux qui ont plus de cinquante ans craignent de ne pas retrouver de poste dans la région. Une vendeuse, Francine Bouchard, qui travaille au magasin depuis dix-huit ans, avoue qu'elle n'a pas encore osé en parler à sa famille.\n\nLa fermeture laissera un vide dans le quartier, où plusieurs clients avaient l'habitude de demander conseil au propriétaire avant de se lancer dans des travaux. La Chambre de commerce a d'ailleurs indiqué qu'elle étudiait des solutions pour attirer un nouveau commerce dans le local. Le bâtiment, lui, sera mis en vente dès février.",
+   "moves": [
+    {
+     "move": "Opens with a quote that explains the cause",
+     "quote": "« J'ai cherché un acheteur pendant trois ans, mais personne n'a voulu prendre le risque »"
+    },
+    {
+     "move": "Gives context on the industry with a nominalization",
+     "quote": "la concurrence des grandes chaînes et la hausse des coûts"
+    },
+    {
+     "move": "Expresses a past hope with pourtant",
+     "quote": "Il avait pourtant espéré que l'un de ses employés reprendrait l'entreprise."
+    },
+    {
+     "move": "Shifts to the staff's point of view",
+     "quote": "Du côté du personnel, l'inquiétude domine."
+    },
+    {
+     "move": "Gives a named witness with a human detail",
+     "quote": "Une vendeuse, Francine Bouchard, qui travaille au magasin depuis dix-huit ans"
+    },
+    {
+     "move": "Closing with the chamber's search for a new tenant",
+     "quote": "La Chambre de commerce a d'ailleurs indiqué qu'elle étudiait des solutions"
+    }
+   ]
+  },
+  {
+   "num": 4,
+   "level": "B1",
+   "opening": "WINNIPEG (Manitoba) – Les 32 locataires d'un immeuble de la rue Provencher vivent sans chauffage depuis jeudi dernier. Une chaudière est tombée en panne pendant la nuit, alors que la température extérieure descendait à moins vingt-deux degrés. Le propriétaire promet une réparation rapide, mais plusieurs familles disent avoir déjà vécu un problème semblable l'an dernier.",
+   "text": "Dans l'immeuble, il fait très froid. Plusieurs familles dorment avec des manteaux et des couvertures. Une mère de deux enfants dit que la température dans son salon est de huit degrés. Elle a acheté un petit radiateur électrique, mais il ne suffit pas pour toutes les pièces.\n\nLes familles ont appelé la Ville. Un inspecteur est venu lundi et il a pris des photos de la chaudière. Il doit maintenant écrire un rapport.\n\nLe propriétaire dit que les pièces arrivent de Toronto cette semaine. Si le travail n'est pas fini rapidement, les locataires veulent demander une réduction de loyer.",
+   "moves": [
+    {
+     "move": "Describes daily life without heat",
+     "quote": "Plusieurs familles dorment avec des manteaux et des couvertures."
+    },
+    {
+     "move": "Gives a precise figure from a resident",
+     "quote": "la température dans son salon est de huit degrés"
+    },
+    {
+     "move": "Shows a personal attempt to cope",
+     "quote": "Elle a acheté un petit radiateur électrique, mais il ne suffit pas pour toutes les pièces."
+    },
+    {
+     "move": "Brings in the authorities",
+     "quote": "Un inspecteur est venu lundi"
+    },
+    {
+     "move": "Reports the owner's answer",
+     "quote": "Le propriétaire dit que les pièces arrivent de Toronto cette semaine."
+    },
+    {
+     "move": "Ends with the tenants' possible action",
+     "quote": "Si le travail n'est pas fini rapidement, les locataires veulent demander une réduction de loyer."
+    }
+   ]
+  },
+  {
+   "num": 4,
+   "level": "B2",
+   "opening": "WINNIPEG (Manitoba) – Les 32 locataires d'un immeuble de la rue Provencher vivent sans chauffage depuis jeudi dernier. Une chaudière est tombée en panne pendant la nuit, alors que la température extérieure descendait à moins vingt-deux degrés. Le propriétaire promet une réparation rapide, mais plusieurs familles disent avoir déjà vécu un problème semblable l'an dernier.",
+   "text": "Dans l'immeuble, les conséquences se font sentir jour et nuit. Une locataire, Hélène Fontaine, a raconté que sa fille asthmatique avait dû passer deux nuits chez une amie. « On nous répète que c'est urgent, mais personne ne nous dit quand le chauffage reviendra », s'est-elle plainte.\n\nLe propriétaire, Gilles Marchand, affirme au contraire que la pièce défectueuse a été commandée et qu'un technicien viendra la remplacer dès sa livraison. Or plusieurs résidents rappellent que la même chaudière avait cessé de fonctionner l'hiver dernier et qu'on leur avait alors promis une révision complète. Un porte-parole de la Ville a précisé qu'un inspecteur visiterait l'immeuble cette semaine afin de vérifier si le règlement sur la température minimale est respecté.\n\nSi l'inspection révèle des manquements, le propriétaire pourrait recevoir une amende et se voir imposer des travaux. Entre-temps, un organisme communautaire distribue des chaufferettes aux familles, et les locataires envisagent de se regrouper pour réclamer une réduction de loyer.",
+   "moves": [
+    {
+     "move": "Shows a human consequence in the past perfect",
+     "quote": "sa fille asthmatique avait dû passer deux nuits chez une amie"
+    },
+    {
+     "move": "Quote that expresses frustration, with attribution",
+     "quote": "« On nous répète que c'est urgent, mais personne ne nous dit quand le chauffage reviendra »"
+    },
+    {
+     "move": "Gives the owner's side",
+     "quote": "Le propriétaire, Gilles Marchand, affirme au contraire"
+    },
+    {
+     "move": "Challenges the promise with or",
+     "quote": "Or plusieurs résidents rappellent que la même chaudière avait cessé de fonctionner"
+    },
+    {
+     "move": "Reports an official's plan in the conditional",
+     "quote": "un inspecteur visiterait l'immeuble cette semaine"
+    },
+    {
+     "move": "Closing with the likely sanction",
+     "quote": "Si l'inspection révèle des manquements, le propriétaire pourrait recevoir une amende"
+    }
+   ]
+  },
+  {
+   "num": 5,
+   "level": "B1",
+   "opening": "HALIFAX (Nouvelle-Écosse) – Selon un rapport publié mardi, le loyer moyen d'un appartement de deux chambres a augmenté de 15 % en un an. Faute de logement, des étudiants dorment dans leur voiture ou chez des amis. La Ville a organisé une rencontre publique samedi pour discuter de solutions. Plus de 200 personnes y ont assisté.",
+   "text": "Les étudiants ont plusieurs problèmes. Les propriétaires demandent un loyer très élevé et acceptent rarement les étudiants sans emploi. Beaucoup de jeunes cherchent un appartement depuis l'été et ils n'ont encore rien trouvé.\n\nPendant la rencontre, une étudiante a raconté qu'elle dormait chez une amie depuis septembre. Elle a dit qu'elle avait du mal à étudier parce qu'elle changeait de maison chaque semaine.\n\nLa mairesse a promis de construire de nouveaux logements près de l'université. Elle veut aussi aider les propriétaires qui louent une chambre à un étudiant. Une autre rencontre aura lieu le mois prochain.",
+   "moves": [
+    {
+     "move": "Names the causes of the problem",
+     "quote": "Les propriétaires demandent un loyer très élevé"
+    },
+    {
+     "move": "Gives a time detail about the search",
+     "quote": "Beaucoup de jeunes cherchent un appartement depuis l'été"
+    },
+    {
+     "move": "Reports a student's story",
+     "quote": "une étudiante a raconté qu'elle dormait chez une amie depuis septembre."
+    },
+    {
+     "move": "Explains the effect on studies",
+     "quote": "Elle a dit qu'elle avait du mal à étudier parce qu'elle changeait de maison chaque semaine."
+    },
+    {
+     "move": "States the official promise",
+     "quote": "La mairesse a promis de construire de nouveaux logements près de l'université."
+    },
+    {
+     "move": "Ends with the next step",
+     "quote": "Une autre rencontre aura lieu le mois prochain."
+    }
+   ]
+  },
+  {
+   "num": 5,
+   "level": "B2",
+   "opening": "HALIFAX (Nouvelle-Écosse) – Selon un rapport publié mardi, le loyer moyen d'un appartement de deux chambres a augmenté de 15 % en un an. Faute de logement, des étudiants dorment dans leur voiture ou chez des amis. La Ville a organisé une rencontre publique samedi pour discuter de solutions. Plus de 200 personnes y ont assisté.",
+   "text": "« Je visite dix appartements par semaine, et chaque fois, il y a une file de vingt personnes devant la porte », a témoigné Samir Haddad, étudiant en génie, au cours de la rencontre de samedi. Comme lui, plusieurs jeunes venus de l'étranger disent que l'absence de références locales les écarte d'emblée des listes de locataires potentiels.\n\nLes universités reconnaissent le problème, mais elles disent avoir peu de moyens d'agir. L'une d'elles a toutefois annoncé qu'elle ouvrirait une centaine de chambres supplémentaires en résidence dès septembre, ce qui ne réglera qu'une partie de la crise. Un économiste invité à la rencontre a expliqué que la hausse des loyers s'explique surtout par le fait qu'on construit moins vite que la population n'augmente.\n\nQuant à la Ville, elle s'est engagée à présenter un plan d'action d'ici la fin de l'année. Il pourrait comprendre des mesures pour accélérer la délivrance des permis de construction et plafonner l'augmentation des loyers. Les participants, eux, ont demandé à être consultés avant l'adoption de ces mesures.",
+   "moves": [
+    {
+     "move": "Opens with a named student's quote",
+     "quote": "Je visite dix appartements par semaine"
+    },
+    {
+     "move": "Adds a second group affected",
+     "quote": "plusieurs jeunes venus de l'étranger disent que l'absence de références locales"
+    },
+    {
+     "move": "Reports a partial response from universities",
+     "quote": "L'une d'elles a toutefois annoncé qu'elle ouvrirait une centaine de chambres supplémentaires"
+    },
+    {
+     "move": "Evaluates the limits of that response",
+     "quote": "ce qui ne réglera qu'une partie de la crise"
+    },
+    {
+     "move": "Brings in an expert explanation",
+     "quote": "Un économiste invité à la rencontre a expliqué que la hausse des loyers"
+    },
+    {
+     "move": "Closing with the city's deadline",
+     "quote": "Quant à la Ville, elle s'est engagée à présenter un plan d'action d'ici la fin de l'année"
+    }
+   ]
+  }
+ ]
+}

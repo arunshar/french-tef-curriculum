@@ -1,0 +1,336 @@
+{
+ "chunk": "WB_s2",
+ "task": "WB",
+ "samples": [
+  {
+   "num": 6,
+   "level": "B1",
+   "format": "text",
+   "salutation": "",
+   "body": "Je ne suis pas d'accord avec cette idée. Les cliniques sans rendez-vous ne devraient pas faire payer les patients qui ont un simple rhume.\n\nPremièrement, beaucoup de personnes ne savent pas si leur maladie est grave. Un rhume peut ressembler à une autre maladie. Si les gens doivent payer, ils vont rester à la maison, et leur état peut devenir pire.\n\nDeuxièmement, les cliniques existent pour aider les gens. Si elles font payer, les patients iront à l'urgence, et l'urgence est déjà pleine. Les malades vont attendre encore plus longtemps pour voir un médecin.\n\nTroisièmement, cette mesure ne résoudrait pas le vrai problème. Les cliniques sont pleines parce qu'il y a trop peu de médecins de famille. Il faut donc former plus de médecins et ouvrir plus de cabinets.\n\nJe pense que ce paiement n'est pas une bonne solution. Il vaut mieux informer la population sur les soins à donner à la maison.",
+   "closing": "",
+   "arguments": 3,
+   "moves": [
+    {
+     "move": "States a clear position against the statement",
+     "quote": "Je ne suis pas d'accord avec cette idée."
+    },
+    {
+     "move": "Argument 1: patients cannot tell how serious an illness is",
+     "quote": "beaucoup de personnes ne savent pas si leur maladie est grave"
+    },
+    {
+     "move": "Argument 2: patients would crowd the emergency room instead",
+     "quote": "les patients iront à l'urgence"
+    },
+    {
+     "move": "Argument 3: the measure misses the real problem",
+     "quote": "cette mesure ne résoudrait pas le vrai problème"
+    },
+    {
+     "move": "Proposes a simple alternative",
+     "quote": "Il faut donc former plus de médecins et ouvrir plus de cabinets."
+    }
+   ]
+  },
+  {
+   "num": 6,
+   "level": "B2",
+   "format": "text",
+   "salutation": "",
+   "body": "Il est exact que certains patients encombrent inutilement les cliniques sans rendez-vous pour un nez qui coule. Faire payer ces visites n'est pourtant pas une solution défendable, et trois raisons m'en convainquent.\n\nD'abord, personne ne peut distinguer un simple rhume d'une pneumonie avant d'avoir été examiné. Un parent dont l'enfant tousse depuis deux jours hésitera à payer une consultation, puis arrivera à l'urgence quand l'état se sera aggravé. La facture finale pour le système serait alors bien plus lourde que celle d'une visite précoce.\n\nEnsuite, une telle mesure frapperait surtout les ménages modestes. Une travailleuse à temps partiel, qui n'a ni assurance complémentaire ni congé de maladie payé, se priverait de soins alors qu'un cadre aisé paierait sans y penser. L'accès aux soins deviendrait ainsi une question de revenu, ce qui contredit le principe même de notre régime public.\n\nEnfin, percevoir un paiement coûte cher. Il faudrait installer des caisses, vérifier les cartes, traiter les remboursements et gérer les plaintes, de sorte qu'une partie des sommes recueillies serait absorbée par l'administration.\n\nSi l'on veut vraiment désengorger les cliniques, mieux vaut renforcer la ligne téléphonique Info-Santé et confier aux pharmaciens l'évaluation des symptômes légers. Ces solutions coûtent bien moins cher que l'imposition d'un tarif.",
+   "closing": "",
+   "arguments": 3,
+   "moves": [
+    {
+     "move": "Concedes a real problem before taking a position",
+     "quote": "Il est exact que certains patients encombrent inutilement les cliniques"
+    },
+    {
+     "move": "Takes a clear position and announces three reasons",
+     "quote": "Faire payer ces visites n'est pourtant pas une solution défendable"
+    },
+    {
+     "move": "Argument 1: a late visit costs the system more",
+     "quote": "La facture finale pour le système serait alors bien plus lourde que celle d'une visite précoce."
+    },
+    {
+     "move": "Argument 2: unequal access by income",
+     "quote": "L'accès aux soins deviendrait ainsi une question de revenu"
+    },
+    {
+     "move": "Argument 3: collecting payment has its own cost",
+     "quote": "percevoir un paiement coûte cher"
+    },
+    {
+     "move": "Offers a concrete alternative",
+     "quote": "confier aux pharmaciens l'évaluation des symptômes légers"
+    }
+   ]
+  },
+  {
+   "num": 7,
+   "level": "B1",
+   "format": "letter",
+   "salutation": "Madame, Monsieur,",
+   "body": "J'ai lu votre article avec surprise. Je ne pense pas que les élèves du primaire doivent arrêter complètement les devoirs.\n\nD'abord, les devoirs aident les enfants à retenir la leçon. Quand un élève lit un petit texte ou fait quelques calculs à la maison, il comprend mieux à l'école le lendemain.\n\nEnsuite, les devoirs apprennent aux enfants à être responsables. Ils doivent noter le travail, sortir leurs cahiers et finir leur tâche seuls. Cette habitude est utile plus tard au secondaire.\n\nEnfin, les parents voient ce que leur enfant apprend. Ils peuvent lui poser des questions et l'aider s'il a des difficultés. C'est un bon moment pour parler de l'école.\n\nBien sûr, les devoirs ne doivent pas être trop longs. Dix ou quinze minutes par jour suffisent pour un jeune élève. Je propose donc de réduire les devoirs, mais pas de les supprimer.",
+   "closing": "Cordialement,\nMarc Tremblay",
+   "arguments": 3,
+   "moves": [
+    {
+     "move": "States the position against the statement",
+     "quote": "Je ne pense pas que les élèves du primaire doivent arrêter complètement les devoirs."
+    },
+    {
+     "move": "Argument 1: homework helps memory",
+     "quote": "les devoirs aident les enfants à retenir la leçon"
+    },
+    {
+     "move": "Argument 2: homework teaches responsibility",
+     "quote": "les devoirs apprennent aux enfants à être responsables"
+    },
+    {
+     "move": "Argument 3: parents see what the child learns",
+     "quote": "les parents voient ce que leur enfant apprend"
+    },
+    {
+     "move": "Qualifies the position with a limit on length",
+     "quote": "Dix ou quinze minutes par jour suffisent pour un jeune élève."
+    }
+   ]
+  },
+  {
+   "num": 7,
+   "level": "B2",
+   "format": "letter",
+   "salutation": "Madame, Monsieur,",
+   "body": "La proposition de supprimer les devoirs au primaire a de quoi surprendre, mais je la trouve raisonnable, à condition qu'elle s'accompagne d'une vraie lecture quotidienne.\n\nLe premier motif tient aux inégalités. Un enfant qui rentre dans une maison calme, où un parent disponible l'aide à comprendre une consigne, ne part pas avec les mêmes chances que celui dont les parents travaillent le soir ou connaissent mal la matière enseignée. Les devoirs creusent ainsi un écart que l'école devrait plutôt réduire.\n\nLe deuxième motif concerne la fatigue. Après six heures de classe, un enfant de huit ans a besoin de jouer dehors, de bouger et de dormir suffisamment. Lorsqu'un cahier de calcul l'attend à la table, les disputes familiales se multiplient et le goût d'apprendre s'émousse. Plusieurs enseignants observent d'ailleurs que les élèves apprennent surtout en classe, où une explication reste à portée de main.\n\nOn objecte que les devoirs forgent le sens des responsabilités. Cet argument est sérieux, mais l'enfant peut acquérir cette autonomie autrement, par exemple en préparant son sac ou en s'occupant d'un animal de compagnie.\n\nEnfin, le temps libéré profiterait à la lecture, qui reste la meilleure habitude scolaire. Une vingtaine de minutes de lecture choisie par l'enfant vaut davantage qu'une feuille d'exercices remplie à contrecœur.",
+   "closing": "Veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\nÉmilie Gagnon",
+   "arguments": 3,
+   "moves": [
+    {
+     "move": "Takes a position with a condition",
+     "quote": "je la trouve raisonnable, à condition qu'elle s'accompagne d'une vraie lecture quotidienne"
+    },
+    {
+     "move": "Argument 1: homework widens inequality between families",
+     "quote": "Les devoirs creusent ainsi un écart que l'école devrait plutôt réduire."
+    },
+    {
+     "move": "Argument 2: tired children after a full school day",
+     "quote": "Après six heures de classe, un enfant de huit ans a besoin de jouer dehors"
+    },
+    {
+     "move": "Raises the opposing view",
+     "quote": "On objecte que les devoirs forgent le sens des responsabilités."
+    },
+    {
+     "move": "Answers the objection with an alternative",
+     "quote": "l'enfant peut acquérir cette autonomie autrement"
+    },
+    {
+     "move": "Argument 3: free time is better used for reading",
+     "quote": "le temps libéré profiterait à la lecture"
+    }
+   ]
+  },
+  {
+   "num": 8,
+   "level": "B1",
+   "format": "text",
+   "salutation": "",
+   "body": "Je suis plutôt d'accord avec cette idée. Les universités devraient offrir la plupart de leurs cours en ligne.\n\nLa première raison est le temps. Beaucoup d'étudiants habitent loin du campus. Avec les cours en ligne, ils ne perdent pas une heure dans l'autobus ou dans le métro chaque jour.\n\nLa deuxième raison est l'argent. Un étudiant qui reste chez ses parents ne paie pas de loyer en ville. Il peut aussi travailler plus d'heures, parce qu'il choisit son horaire.\n\nLa troisième raison est la liberté. On peut regarder le cours le soir et le revoir plusieurs fois si on ne comprend pas. C'est utile pour les étudiants qui ont des enfants ou un emploi.\n\nIl y a quand même un problème, car on se sent seul devant l'ordinateur. Mais les étudiants peuvent aussi se rencontrer sur Internet. Je pense donc que cette solution est bonne pour beaucoup de gens.",
+   "closing": "",
+   "arguments": 3,
+   "moves": [
+    {
+     "move": "States a position in favor",
+     "quote": "Je suis plutôt d'accord avec cette idée."
+    },
+    {
+     "move": "Argument 1: saves travel time",
+     "quote": "Beaucoup d'étudiants habitent loin du campus."
+    },
+    {
+     "move": "Argument 2: saves money and allows work",
+     "quote": "Il peut aussi travailler plus d'heures"
+    },
+    {
+     "move": "Argument 3: freedom to replay lessons",
+     "quote": "On peut regarder le cours le soir et le revoir plusieurs fois"
+    },
+    {
+     "move": "Mentions one drawback and answers it",
+     "quote": "on se sent seul devant l'ordinateur"
+    }
+   ]
+  },
+  {
+   "num": 8,
+   "level": "B2",
+   "format": "text",
+   "salutation": "",
+   "body": "Offrir la plupart des cours universitaires en ligne séduit les administrateurs, car la formule coûte moins cher qu'un campus. Je crois pourtant qu'une telle décision appauvrirait la formation, et je m'explique.\n\nPremièrement, l'université ne se limite pas à la transmission de contenus. Dans un laboratoire ou un séminaire, l'étudiant manipule des appareils, défend une idée devant un professeur et se fait contredire sur-le-champ. Un écran, même de bonne qualité, restitue mal ces échanges spontanés, qui forment l'esprit critique. Un étudiant isolé n'a personne à qui demander conseil, et ses premières difficultés passent inaperçues.\n\nDeuxièmement, l'enseignement à distance exige une discipline que tous n'ont pas. Sans horaire fixe, les étudiants de première année, souvent à peine sortis du secondaire, se découragent et décrochent plus facilement. Selon plusieurs professeurs, les abandons sont d'ailleurs plus fréquents dans les cours à distance.\n\nTroisièmement, les réseaux professionnels se créent en personne. Les stages, les offres d'emploi et les amitiés qui durent toute une carrière naissent souvent d'une conversation dans un couloir ou à la cafétéria.\n\nJe reconnais que les cours en ligne rendent service aux parents et aux travailleurs qui ne peuvent pas se déplacer. Il faudrait donc les conserver pour ces publics, plutôt que d'en faire la règle générale.",
+   "closing": "",
+   "arguments": 3,
+   "moves": [
+    {
+     "move": "Acknowledges the attraction of the idea, then opposes it",
+     "quote": "séduit les administrateurs, car la formule coûte moins cher qu'un campus"
+    },
+    {
+     "move": "Argument 1: universities train critical thinking through live exchange",
+     "quote": "Un écran, même de bonne qualité, restitue mal ces échanges spontanés"
+    },
+    {
+     "move": "Argument 2: distance learning demands discipline",
+     "quote": "l'enseignement à distance exige une discipline que tous n'ont pas"
+    },
+    {
+     "move": "Argument 3: networks form in person",
+     "quote": "les réseaux professionnels se créent en personne"
+    },
+    {
+     "move": "Concedes a legitimate use of online courses",
+     "quote": "Je reconnais que les cours en ligne rendent service"
+    },
+    {
+     "move": "Proposes a limited role as conclusion",
+     "quote": "Il faudrait donc les conserver pour ces publics"
+    }
+   ]
+  },
+  {
+   "num": 9,
+   "level": "B1",
+   "format": "letter",
+   "salutation": "Madame, Monsieur,",
+   "body": "Je souhaite que les autobus et le métro deviennent gratuits dans la métropole. Je crois que tous les habitants en profiteraient.\n\nD'abord, beaucoup de familles ont peu d'argent. Un laissez-passer mensuel coûte cher, et un étudiant ou une personne âgée doit parfois choisir entre le transport et la nourriture. Avec la gratuité, ces personnes pourraient aller travailler ou voir un médecin sans stress.\n\nEnsuite, il y aurait moins de voitures dans les rues. Les gens prendraient l'autobus ou le métro, alors il y aurait moins de bouchons et moins de pollution. L'air de la ville serait meilleur, surtout en hiver.\n\nEnfin, la gratuité serait simple. On n'aurait plus besoin d'acheter des billets ni de chercher de la monnaie. Les touristes aussi trouveraient la ville plus facile.\n\nIl reste une question, celle du coût : il faut payer ce service avec les impôts. Mais je pense que cet argent est bien utilisé quand il aide tout le monde.",
+   "closing": "Cordialement,\nPaul Bouchard",
+   "arguments": 3,
+   "moves": [
+    {
+     "move": "States a clear position in favor",
+     "quote": "Je souhaite que les autobus et le métro deviennent gratuits dans la métropole."
+    },
+    {
+     "move": "Argument 1: helps families with little money",
+     "quote": "beaucoup de familles ont peu d'argent"
+    },
+    {
+     "move": "Argument 2: fewer cars, less pollution",
+     "quote": "il y aurait moins de voitures dans les rues"
+    },
+    {
+     "move": "Argument 3: simplicity for users",
+     "quote": "la gratuité serait simple"
+    },
+    {
+     "move": "Names the cost and defends it",
+     "quote": "il faut payer ce service avec les impôts"
+    }
+   ]
+  },
+  {
+   "num": 9,
+   "level": "B2",
+   "format": "letter",
+   "salutation": "Madame, Monsieur,",
+   "body": "La gratuité totale du transport en commun à Montréal est une idée généreuse, mais je m'y oppose, car elle servirait moins bien les habitants qu'une aide ciblée.\n\nLe premier problème est financier. Les tarifs paient une part importante du fonctionnement des autobus et du métro. Si cette recette disparaît, la Ville devra la remplacer par des taxes ou par des emprunts, ce qui pèsera aussi sur ceux qui n'utilisent jamais le service. L'argent manquerait en outre pour acheter de nouveaux véhicules, alors que les pannes du métro agacent déjà les usagers.\n\nLe deuxième problème tient à la qualité du service. Quand un bien devient gratuit, la demande augmente. Les rames, déjà bondées à l'heure de pointe, le seraient davantage, et les personnes âgées ou handicapées auraient encore plus de mal à trouver une place assise.\n\nEn troisième lieu, la gratuité ne cible pas ceux qui en ont besoin. Un cadre bien payé économiserait autant qu'une étudiante à faible revenu. Un tarif réduit, ou gratuit pour les aînés, les jeunes et les chômeurs, aiderait davantage de personnes pour un coût bien moindre.\n\nJe comprends que la gratuité inciterait certains automobilistes à laisser leur voiture. Cet effet resterait toutefois modeste si les autobus demeuraient lents et peu fréquents. Mieux vaudrait investir dans la fréquence des passages.",
+   "closing": "Veuillez agréer, Madame, Monsieur, l'expression de mes sentiments respectueux.\nSophie Lavoie",
+   "arguments": 3,
+   "moves": [
+    {
+     "move": "Takes a position against free transit for all",
+     "quote": "je m'y oppose, car elle servirait moins bien les habitants qu'une aide ciblée"
+    },
+    {
+     "move": "Argument 1: the lost fare revenue must be replaced",
+     "quote": "Si cette recette disparaît, la Ville devra la remplacer par des taxes ou par des emprunts"
+    },
+    {
+     "move": "Argument 2: free service raises demand and crowding",
+     "quote": "Quand un bien devient gratuit, la demande augmente."
+    },
+    {
+     "move": "Argument 3: free fares are not targeted at those in need",
+     "quote": "la gratuité ne cible pas ceux qui en ont besoin"
+    },
+    {
+     "move": "Concedes the best point of the other side",
+     "quote": "Je comprends que la gratuité inciterait certains automobilistes à laisser leur voiture."
+    },
+    {
+     "move": "Limits the concession and redirects spending",
+     "quote": "Mieux vaudrait investir dans la fréquence des passages."
+    }
+   ]
+  },
+  {
+   "num": 10,
+   "level": "B1",
+   "format": "text",
+   "salutation": "",
+   "body": "Cette interdiction me semble une mauvaise idée. Les voitures personnelles sont encore très utiles dans le centre-ville de Québec.\n\nPremièrement, beaucoup de gens ne peuvent pas marcher longtemps. Les personnes âgées, les personnes handicapées et les parents avec des bébés ont besoin de leur voiture pour aller chez le médecin ou à la pharmacie.\n\nDeuxièmement, les commerces vont perdre des clients. Si les gens ne peuvent plus se garer près des magasins, ils vont aller dans les centres commerciaux de la banlieue. Les petits commerçants du centre-ville vont avoir moins d'argent, et certains vont fermer.\n\nTroisièmement, l'hiver est long et froid à Québec. Attendre l'autobus dehors quand il fait moins vingt degrés n'est pas agréable. Une voiture est plus confortable et plus rapide.\n\nJe comprends que la pollution est un problème. Mais une interdiction complète est trop forte. Je propose plutôt de limiter le nombre de voitures.",
+   "closing": "",
+   "arguments": 3,
+   "moves": [
+    {
+     "move": "States a clear position against the ban",
+     "quote": "Cette interdiction me semble une mauvaise idée."
+    },
+    {
+     "move": "Argument 1: people with limited mobility need cars",
+     "quote": "beaucoup de gens ne peuvent pas marcher longtemps"
+    },
+    {
+     "move": "Argument 2: shops will lose customers",
+     "quote": "les commerces vont perdre des clients"
+    },
+    {
+     "move": "Argument 3: the winter climate",
+     "quote": "l'hiver est long et froid à Québec"
+    },
+    {
+     "move": "Acknowledges pollution, then proposes a milder measure",
+     "quote": "Je propose plutôt de limiter le nombre de voitures."
+    }
+   ]
+  },
+  {
+   "num": 10,
+   "level": "B2",
+   "format": "text",
+   "salutation": "",
+   "body": "Interdire les voitures personnelles dans le centre-ville de Québec paraît radical, et pourtant cette mesure se défend mieux qu'on ne le pense.\n\nLe premier avantage est la sécurité. Dans les rues étroites du Vieux-Québec, des piétons de tous âges se mêlent aux touristes et aux livreurs. Chaque voiture de moins réduirait le risque d'accident, et les enfants pourraient enfin traverser sans que leurs parents les tiennent par la main.\n\nLe deuxième avantage touche à la santé. Les moteurs au ralenti libèrent des particules fines qui aggravent l'asthme et les maladies cardiaques. Un air plus propre bénéficierait d'abord aux résidents du quartier, souvent âgés, mais aussi aux employés qui y passent leur journée.\n\nEnfin, les commerçants n'ont pas à craindre la mesure. Dans plusieurs villes d'Europe, ils avaient redouté la fermeture des rues, puis ont vu les promeneurs, moins pressés, s'arrêter plus souvent devant leurs vitrines. Les rues y gagneraient aussi en calme, un bénéfice que les terrasses et les cafés sauraient exploiter.\n\nIl est vrai qu'une exception s'impose pour les ambulances, les livraisons et les personnes à mobilité réduite. Il faudrait aussi des stationnements incitatifs à l'entrée de la ville, reliés au centre par un service d'autobus fréquent. À ces conditions, l'interdiction rendrait le centre plus agréable à vivre.",
+   "closing": "",
+   "arguments": 3,
+   "moves": [
+    {
+     "move": "Takes a position against a likely first reaction",
+     "quote": "cette mesure se défend mieux qu'on ne le pense"
+    },
+    {
+     "move": "Argument 1: safety for pedestrians",
+     "quote": "Chaque voiture de moins réduirait le risque d'accident"
+    },
+    {
+     "move": "Argument 2: air quality and health",
+     "quote": "Les moteurs au ralenti libèrent des particules fines"
+    },
+    {
+     "move": "Argument 3: businesses need not fear the change",
+     "quote": "les commerçants n'ont pas à craindre la mesure"
+    },
+    {
+     "move": "Concedes necessary exceptions",
+     "quote": "Il est vrai qu'une exception s'impose pour les ambulances"
+    },
+    {
+     "move": "Sets the conditions that make the position workable",
+     "quote": "des stationnements incitatifs à l'entrée de la ville"
+    }
+   ]
+  }
+ ]
+}

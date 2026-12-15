@@ -1,0 +1,574 @@
+{
+ "chunk": "M6L",
+ "qpt": 5,
+ "texts": [
+  {
+   "num": 1,
+   "title": "New hours for the laundry room",
+   "level": "B1",
+   "kind": "announcement",
+   "topic": "Housing",
+   "note": "Recorded message from a building manager in Moncton, played on the tenants' phone line. One woman, friendly and a little rushed, with a few hesitations. Normal pace.",
+   "body": "Bonjour à tous, ici Nadine Léger, la gérante des appartements de la rue Mountain. Euh, c'est un message pour tous les locataires, donc écoutez bien jusqu'à la fin, s'il vous plaît.\n\nVous le savez, la buanderie du sous-sol est de plus en plus occupée, surtout le soir. Plusieurs d'entre vous m'ont écrit pour se plaindre. Donc, à partir du premier février, y a un nouvel horaire. La buanderie sera ouverte de sept heures du matin à vingt et une heures, tous les jours. Après vingt et une heures, c'est fermé, à cause du bruit des machines, parce que les gens du rez-de-chaussée n'arrivent plus à dormir. Ben, c'est normal, on les comprend.\n\nEnsuite, il faut que chaque locataire réserve ses créneaux. Vous avez une feuille sur la porte, avec des cases de deux heures. Vous écrivez votre numéro d'appartement dans une case, et c'est tout. Chacun a droit à deux créneaux par semaine, pas plus. Si vous avez beaucoup de linge, par exemple avec des enfants, passez au bureau, on va s'arranger. Et attention, si vous n'êtes pas là quinze minutes après le début de votre créneau, quelqu'un d'autre peut prendre votre place.\n\nAutre chose : le lavage coûte deux dollars cinquante, et la sécheuse, trois dollars. Ces prix ne changent pas, hein ! Mais on va installer, euh, un lecteur de cartes d'ici le printemps, donc vous n'aurez plus besoin de monnaie.\n\nVoilà. Si vous avez des questions, appelez-moi au 506 555 0142, ou passez au bureau, au sous-sol, le mardi et le jeudi après-midi. Merci beaucoup, et bonne fin de semaine à tous.",
+   "questions": [
+    {
+     "stem": "Quel est le but principal de ce message ?",
+     "hint": "",
+     "key": "Présenter aux locataires les nouvelles règles d'usage de la buanderie",
+     "distractors": [
+      "Annoncer aux locataires que la buanderie fermera pour des travaux cet hiver",
+      "Demander aux locataires de payer davantage pour chaque lavage dès février",
+      "Prévenir les locataires que le bureau de la gérante ferme plus tôt"
+     ],
+     "reason": "The whole message explains the new hours, the reservation sheet, the limit per tenant and the card reader, so it tells tenants how the laundry room will work.",
+     "qtype": "main idea"
+    },
+    {
+     "stem": "Pourquoi la buanderie fermera-t-elle à vingt et une heures ?",
+     "hint": "",
+     "key": "Le bruit des appareils dérange le sommeil des locataires du rez-de-chaussée",
+     "distractors": [
+      "Les machines tombent trop souvent en panne quand la salle est pleine le soir",
+      "La gérante doit nettoyer la salle avant l'arrivée des enfants chaque matin",
+      "Les voisins du dessus se plaignent de l'humidité qui monte du sous-sol"
+     ],
+     "reason": "Nadine says \"à cause du bruit des machines, parce que les gens du rez-de-chaussée n'arrivent plus à dormir\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Une locataire seule avec quatre enfants a beaucoup de linge. Que peut-elle faire ?",
+     "hint": "",
+     "key": "Passer au bureau pour s'entendre avec la gérante sur un horaire adapté",
+     "distractors": [
+      "Réserver quatre créneaux par semaine en écrivant son numéro dans les cases",
+      "Faire sa lessive après vingt et une heures, quand la salle est libre",
+      "Payer un supplément pour obtenir plus de créneaux dans la semaine"
+     ],
+     "reason": "Each tenant gets only two slots a week, and for a lot of laundry Nadine says \"passez au bureau, on va s'arranger\". The learner combines the limit with the exception.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Un locataire arrive vingt minutes après le début de son créneau. Que peut-il arriver ?",
+     "hint": "",
+     "key": "Un autre locataire peut prendre la machine à sa place sans le prévenir",
+     "distractors": [
+      "Il perd ses deux créneaux de la semaine et doit s'inscrire à nouveau",
+      "La gérante lui demande de payer un supplément de deux dollars cinquante",
+      "Il peut finir son lavage, mais seulement après vingt et une heures"
+     ],
+     "reason": "Nadine says anyone absent fifteen minutes after the start loses the slot to someone else, and twenty minutes is more than fifteen. The learner applies the rule to a new case.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Quel changement la gérante prévoit-elle pour le paiement avant le printemps ?",
+     "hint": "",
+     "key": "Un appareil à cartes remplacera l'argent comptant dans la buanderie",
+     "distractors": [
+      "Le prix de chaque lavage diminuera dès le premier février prochain",
+      "La gérante encaissera les paiements au bureau, deux fois par semaine",
+      "Le coût de chaque lavage sera ajouté directement au loyer du mois"
+     ],
+     "reason": "Nadine says \"on va installer un lecteur de cartes d'ici le printemps, donc vous n'aurez plus besoin de monnaie\".",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 2,
+   "title": "A teacher's message about Thursday night",
+   "level": "B1",
+   "kind": "voicemail",
+   "topic": "School",
+   "note": "Voicemail from a teacher in Regina to a parent. One woman, warm and quick, with a small self-correction near the start. Normal pace.",
+   "body": "Bonjour, monsieur Gagnon, c'est Chantal Pelletier, l'enseignante d'Émile, à l'école Jean-Vanier. Euh, je vous appelle parce qu'on a dû changer la soirée des rencontres de parents. Votre rendez-vous était jeudi à dix-huit heures, mais le gymnase sert au tournoi de basketball ce soir-là, euh, de volleyball, pardon. Bref, la direction a déplacé la soirée au mercredi. Donc c'est mercredi, à dix-huit heures, même heure, même salle, la 112. Si ça ne vous convient pas, rappelez-moi avant mardi midi, y a deux places libres, une à dix-sept heures et une à dix-neuf heures.\n\nJe voulais aussi vous rassurer, parce que j'ai bien vu dans votre courriel que vous étiez inquiet. Y a rien de grave, vraiment. Émile lit très bien, il est même parmi les meilleurs de la classe. Ce qu'on va regarder ensemble, c'est les mathématiques. Il comprend tout, mais il va trop vite, ben, il se précipite, et il fait des erreurs d'attention. On en parle mercredi, et j'ai quelques idées à vous proposer.\n\nAutre chose, la sortie au musée, la semaine prochaine. Il me manque encore le formulaire signé. Vous le trouverez dans son sac, dans la pochette bleue, je pense. Il doit être rendu vendredi au plus tard, sinon Émile ne pourra pas monter dans l'autobus avec la classe. Pour les douze dollars, vous pouvez payer sur le portail de l'école ou mettre l'argent dans une enveloppe, comme vous préférez. Bon, voilà. Merci beaucoup, bonne journée, et à mercredi !",
+   "questions": [
+    {
+     "stem": "Pourquoi l'enseignante laisse-t-elle ce message à M. Gagnon ?",
+     "hint": "",
+     "key": "Elle annonce un nouveau jour de rencontre et rappelle un papier à rapporter",
+     "distractors": [
+      "Elle lui annonce que son fils a de graves problèmes de comportement en classe",
+      "Elle lui demande de venir plus tôt pour préparer la sortie au musée",
+      "Elle lui propose de payer en ligne les frais de la soirée des parents"
+     ],
+     "reason": "She changes the meeting from Thursday to Wednesday and says the signed form is still missing, so the call has two purposes.",
+     "qtype": "main idea"
+    },
+    {
+     "stem": "Pourquoi la soirée des rencontres est-elle déplacée ?",
+     "hint": "",
+     "key": "La salle de sport sera occupée jeudi soir par un tournoi sportif",
+     "distractors": [
+      "L'enseignante est absente jeudi à cause d'une formation à l'extérieur",
+      "La direction veut éviter le chevauchement avec la sortie au musée",
+      "Plusieurs parents ont demandé une heure plus tardive pour travailler"
+     ],
+     "reason": "She says \"le gymnase sert au tournoi\" on Thursday, then corrects basketball to volleyball. The reason is the gym.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que peut-on conclure du ton de l'enseignante au début de la deuxième partie du message ?",
+     "hint": "",
+     "key": "Elle veut apaiser un père déjà inquiet, tout en restant honnête sur un point faible",
+     "distractors": [
+      "Elle cherche à convaincre le père de venir plus tôt à la rencontre de mercredi",
+      "Elle veut cacher au père les vraies difficultés de l'enfant en lecture et en calcul",
+      "Elle essaie de justifier un retard dans la correction des examens de son fils"
+     ],
+     "reason": "She says she saw the worry in his email, then \"Y a rien de grave, vraiment\", yet she still mentions that Émile rushes in math. The learner combines the reassurance with the honest reserve.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Quelle est l'opinion de l'enseignante sur les résultats d'Émile ?",
+     "hint": "",
+     "key": "Elle est satisfaite, avec une réserve sur sa rigueur en calcul",
+     "distractors": [
+      "Elle s'inquiète de ses difficultés en lecture et propose du soutien",
+      "Elle est déçue de son manque de compréhension en mathématiques",
+      "Elle trouve ses notes excellentes et ne veut rien changer"
+     ],
+     "reason": "Émile reads very well and understands everything, but he rushes and makes attention errors in math, so she is pleased with one reservation.",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Que risque-t-il d'arriver si le formulaire n'est pas rendu vendredi ?",
+     "hint": "",
+     "key": "L'élève sera privé de la sortie avec sa classe",
+     "distractors": [
+      "Le père devra payer une somme supplémentaire au musée",
+      "La sortie sera reportée pour toute la classe",
+      "Émile fera la visite avec une autre classe"
+     ],
+     "reason": "She says Émile \"ne pourra pas monter dans l'autobus avec la classe\" without the form, so he will miss the trip.",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 3,
+   "title": "The orange notice on the ash tree",
+   "level": "B1",
+   "kind": "dialogue",
+   "topic": "Environment",
+   "note": "Two neighbors in Gatineau talk over the fence. A is Josée and B is Rémi. They use tu, speak quickly and informally, and Rémi sounds worried. Normal pace.",
+   "body": "A: Salut Rémi ! T'as vu le papier orange sur le frêne, devant ta maison ?\n\nB: Oui, je l'ai vu hier soir. C'est quoi, au juste ? Ça dit « arbre infesté », puis une date, le douze octobre.\n\nA: C'est l'agrile du frêne, un petit insecte vert qui vient d'Asie. Il creuse sous l'écorce et l'arbre meurt en trois ou quatre ans. Chez nous, rue des Cèdres, ils ont déjà coupé six arbres.\n\nB: Six ! Mais le mien a l'air correct, euh, il a encore toutes ses feuilles.\n\nA: Justement, c'est ça, le piège. Les feuilles tombent seulement à la fin. Quand tu vois des branches mortes en haut, c'est trop tard. Les inspecteurs de la ville ont regardé ton arbre, et y a des petits trous en forme de D dans l'écorce, c'est le signe de l'insecte.\n\nB: Et ils vont le couper gratuitement ?\n\nA: Si l'arbre est sur le terrain de la ville, oui, et ils en plantent un autre au printemps. Mais si c'est sur ton terrain, c'est toi qui paies, autour de huit cents dollars. Par contre, y a un programme : la ville rembourse la moitié, si tu fais couper avant la fin novembre.\n\nB: Mon arbre est à dix mètres de la rue, donc c'est chez moi. Ah, ben, bravo. Et on peut pas le soigner à la place ? J'ai entendu parler d'une injection.\n\nA: Oui, un produit qu'on injecte tous les deux ans, ça coûte environ deux cents dollars chaque fois. Moi, j'ai fait ça pour le mien, mais fallait que l'arbre soit encore en bonne santé, sinon ça sert à rien. Donc, pour le tien, faut demander à un expert.\n\nB: Deux cents dollars tous les deux ans, ça fait cher à la longue, quand même. Bon, quand est-ce qu'un expert peut passer pour voir si on peut le soigner ?\n\nA: Appelle le 311, ils te donnent un rendez-vous dans la semaine. Et demande aussi quel arbre tu peux planter après, y a une liste, l'érable à sucre, le chêne, le tilleul.\n\nB: D'accord, j'appelle demain matin. Merci Josée, t'es fine.",
+   "questions": [
+    {
+     "stem": "De quoi les deux voisins parlent-ils surtout ?",
+     "hint": "",
+     "key": "D'un arbre malade et des solutions possibles pour son propriétaire",
+     "distractors": [
+      "D'un projet de la ville pour planter des arbres dans toutes les rues du quartier",
+      "D'un insecte qui détruit les jardins de plusieurs quartiers",
+      "Du prix des travaux de coupe pour les arbres de la ville"
+     ],
+     "reason": "They discuss the notice on Rémi's ash tree, the insect, the cost of cutting it and the injection treatment.",
+     "qtype": "main idea"
+    },
+    {
+     "stem": "Pourquoi Rémi croit-il d'abord que son arbre va bien ?",
+     "hint": "",
+     "key": "Il porte encore ses feuilles, mais une infestation ne se voit que tard",
+     "distractors": [
+      "L'inspecteur de la ville lui a assuré que son arbre était en bonne santé",
+      "Josée a soigné son arbre l'an dernier avec une injection",
+      "L'arbre est trop loin de la rue pour être touché"
+     ],
+     "reason": "Rémi says \"il a encore toutes ses feuilles\" and Josée answers that the leaves fall only at the end, so he trusted a sign that comes late.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Combien Rémi paierait-il pour faire couper son arbre si la ville l'aide ?",
+     "hint": "",
+     "key": "Environ quatre cents dollars, s'il agit avant la fin de novembre",
+     "distractors": [
+      "Environ huit cents dollars, car l'arbre se trouve sur son terrain",
+      "Rien du tout, puisque la ville remplace les arbres malades",
+      "Environ deux cents dollars, comme pour le traitement"
+     ],
+     "reason": "The cost is about 800 dollars on private land and the city refunds half before the end of November, so about 400 dollars.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que pense Rémi du traitement par injection ?",
+     "hint": "",
+     "key": "Il le trouve coûteux si on doit le répéter pendant des années",
+     "distractors": [
+      "Il le croit inutile parce que l'arbre est déjà en santé",
+      "Il pense que la ville devrait l'offrir sans frais aux voisins",
+      "Il le préfère à la coupe, même s'il est plus compliqué"
+     ],
+     "reason": "Rémi says \"ça fait cher à la longue\", which means the repeated cost bothers him.",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Que va faire Rémi demain matin ?",
+     "hint": "",
+     "key": "Demander à la ville de faire examiner son arbre malade",
+     "distractors": [
+      "Appeler un expert privé pour faire injecter le produit",
+      "Couper lui-même l'arbre avant la fin de la semaine",
+      "Demander à Josée de choisir un arbre pour le remplacer"
+     ],
+     "reason": "Josée says to call 311 for an appointment and Rémi answers \"j'appelle demain matin\".",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 4,
+   "title": "Cancelling a magazine and getting a refund",
+   "level": "B1",
+   "kind": "phone conversation",
+   "topic": "Media",
+   "note": "Phone call between a customer service agent at a magazine (A, Simon) and a retired customer in Rimouski (B, Mme Ouellet). He is calm and helpful. She hesitates and thinks aloud. Normal pace.",
+   "body": "A: Magazine Horizons du Nord, service à la clientèle, Simon à l'appareil, bonjour.\n\nB: Oui, bonjour. Euh, c'est Lucie Ouellet, à Rimouski. J'appelle pour annuler mon abonnement, enfin, je pense. Je l'ai renouvelé en septembre, mais mon mari et moi, on a déménagé chez notre fille, et on n'a plus de place pour toutes les piles de revues.\n\nA: Je comprends, madame Ouellet. Vous avez payé combien en septembre ?\n\nB: Quatre-vingt-quatre dollars, pour un an. Douze numéros, je crois.\n\nA: D'accord. Et on est à la mi-janvier, donc vous en avez reçu quatre. Il en reste huit. Je peux annuler et vous rembourser la partie non utilisée, soit cinquante-six dollars.\n\nB: Cinquante-six ? Ah bon. Moi, je pensais qu'on remboursait rien après trois mois.\n\nA: Ça, c'était l'ancienne règle. Depuis l'an dernier, on rembourse au prorata. Par contre, y a cinq dollars de frais de dossier.\n\nB: Ah, je vois. Mais, euh, dites-moi, est-ce que je pourrais plutôt garder le magazine ?\n\nA: Bien sûr. Je peux suspendre l'abonnement pour six mois, sans frais, et les numéros reprendraient quand vous aurez de la place. Ou bien vous passez à la version numérique, pour le même prix, sans papier à ranger.\n\nB: Non, non, le numérique, c'est pas pour nous. Mon mari et moi, on aime tourner les pages. Bon, c'est décidé, on annule. Ça sera pour un autre jour.\n\nA: Très bien. Le remboursement va arriver sur votre carte de crédit dans dix jours ouvrables. Vous allez aussi recevoir un courriel de confirmation, et il faut le garder, au cas où il y aurait un problème. Gardez-le bien, celui-là, on ne le jette pas avec les vieux journaux !\n\nB: Ha ! D'accord, merci beaucoup, Simon.",
+   "questions": [
+    {
+     "stem": "Pourquoi Mme Ouellet téléphone-t-elle au magazine ?",
+     "hint": "",
+     "key": "Elle veut mettre fin à son abonnement et se faire rembourser en partie",
+     "distractors": [
+      "Elle veut se plaindre de numéros qu'elle n'a jamais reçus par la poste",
+      "Elle cherche à offrir un abonnement à sa fille pour son anniversaire",
+      "Elle désire changer l'adresse de livraison après son déménagement"
+     ],
+     "reason": "She says \"J'appelle pour annuler mon abonnement\", and the agent then discusses a refund of the unused part.",
+     "qtype": "main idea"
+    },
+    {
+     "stem": "Combien d'argent Mme Ouellet recevra-t-elle, et pourquoi ce montant ?",
+     "hint": "",
+     "key": "La valeur des huit numéros qui restent, diminuée des frais de dossier",
+     "distractors": [
+      "Le prix des quatre numéros déjà reçus, plus cinq dollars de frais",
+      "La somme entière payée en septembre, car elle annule peu de temps après",
+      "Rien du tout, puisque plus de trois mois ont passé depuis le renouvellement"
+     ],
+     "reason": "Eight issues remain, worth 56 dollars, and 5 dollars of fees are deducted. The learner combines the count of issues, the refund rule and the fee. The \"rien du tout\" option is the old rule, which the agent says no longer applies.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que pense Mme Ouellet de la proposition de passer au numérique ?",
+     "hint": "",
+     "key": "Elle ne la retient pas, car le couple préfère les pages imprimées",
+     "distractors": [
+      "Elle la trouve trop chère comparée au prix de son abonnement actuel",
+      "Elle l'accepte volontiers afin de ranger moins de revues chez sa fille",
+      "Elle hésite parce qu'elle ne possède aucune tablette à la maison"
+     ],
+     "reason": "She says \"le numérique, c'est pas pour nous. Mon mari et moi, on aime tourner les pages.\" The learner sees that she rejects the offer for a reason of taste.",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Quand l'argent sera-t-il remis à la cliente ?",
+     "hint": "",
+     "key": "Sur sa carte de crédit, environ dix jours ouvrables plus tard",
+     "distractors": [
+      "Par chèque, dans les quatre jours qui suivent le présent appel",
+      "Sur sa carte de crédit, dès la fin de la conversation",
+      "Par virement bancaire, au début du mois suivant, avec la facture"
+     ],
+     "reason": "Simon says the refund will arrive on her credit card in ten business days.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi l'agent demande-t-il à la cliente de garder le courriel de confirmation ?",
+     "hint": "",
+     "key": "Il pourra servir de preuve si le remboursement tarde ou pose un problème",
+     "distractors": [
+      "Il contient le code pour lire les anciens numéros du magazine en ligne",
+      "Il doit être présenté au bureau pour recevoir le chèque de remboursement",
+      "Il permettra de renouveler l'abonnement plus tard à un prix réduit"
+     ],
+     "reason": "Simon says to keep the email \"au cas où il y aurait un problème\". The learner infers that it serves as proof of the cancellation.",
+     "qtype": "inference"
+    }
+   ]
+  },
+  {
+   "num": 5,
+   "title": "A first spring beside the river",
+   "level": "B2",
+   "kind": "interview",
+   "topic": "Daily life in Canada",
+   "note": "Radio interview in Fredericton. A is the host, Claire. B is Karim, who arrived from Tunis a year ago. He speaks easily, with some hesitations and a few laughs. Normal pace.",
+   "body": "A: Karim Haddad, bonjour. Vous êtes arrivé à Fredericton en novembre, venant de Tunis. Bon, on parle toujours du froid, mais vous me disiez avant l'entrevue que c'est le printemps qui vous a le plus surpris ?\n\nB: Bonjour, Claire. Oui, c'est vrai. Je pensais que l'hiver serait la grosse épreuve, et finalement, je m'étais préparé à tout, sauf à la fonte. Quand les premiers beaux jours sont arrivés, en avril, j'étais content, euh, vraiment content. Le soleil, les oiseaux... Et puis, en deux semaines, tout s'est transformé en boue.\n\nA: Ha, la fameuse saison de la gadoue !\n\nB: Exactement. Chez moi, le printemps, c'est des fleurs. Ici, les rues sont pleines de trous, les trottoirs sont couverts de sable, et on retrouve dans les bancs de neige tout ce qu'on y avait jeté pendant quatre mois, des bouteilles, des gants, même un cône orange de chantier ! Mes bottes d'hiver étaient trop chaudes, mes souliers d'automne, trop fragiles. J'ai fini par m'acheter des bottes de caoutchouc, comme tout le monde.\n\nA: Et la rivière Saint-Jean, j'ai entendu dire qu'elle vous a réveillé une nuit ?\n\nB: Ah oui ! Vers trois heures du matin, j'ai entendu des détonations, des craquements énormes. J'ai cru que quelqu'un tirait des coups de fusil, ou qu'il y avait un tremblement de terre. J'ai failli appeler la police ! En fait, c'était la glace de la rivière qui se brisait. Le lendemain matin, tout le monde était sur le pont, avec un café, à regarder les gros blocs descendre le courant. Personne ne travaillait, c'était comme une fête. Mon collègue m'a même expliqué qu'au bureau, on avait parié sur la date exacte où la glace partirait. Moi, j'avais choisi le vingt avril, au hasard, et je me suis trompé de six jours.\n\nA: Et vous avez perdu combien ?\n\nB: Cinq dollars, ça va ! Mais ce que je retiens, c'est que ces gens-là, qui se plaignent du froid pendant cinq mois, attendent le dégel comme un spectacle. Ils se plaignent de la boue aussi, bien sûr. Mais on dirait que, puisqu'on a traversé l'hiver ensemble, on a le droit de se réjouir ensemble. Si j'avais su ça avant de partir, j'aurais eu moins peur de l'hiver, parce qu'il y a une récompense à la fin.\n\nA: Un conseil pour les nouveaux arrivants ?\n\nB: Oui. Gardez vos bottes de caoutchouc près de la porte dès mars, et allez voir la débâcle, même si vous devez vous lever tôt. Vous comprendrez beaucoup de choses sur les gens d'ici en les regardant attendre au bord de l'eau.",
+   "questions": [
+    {
+     "stem": "Qu'est-ce qui a surpris Karim, par rapport à ce qu'il attendait ?",
+     "hint": "",
+     "key": "Il redoutait l'hiver, mais c'est la fonte du printemps qui l'a dérouté",
+     "distractors": [
+      "Il croyait que l'hiver serait doux, mais le froid l'a beaucoup éprouvé",
+      "Il comptait sur un printemps fleuri, mais la neige est tombée jusqu'en juin",
+      "Il craignait que ses voisins soient froids, mais ils l'ont aidé dès l'arrivée"
+     ],
+     "reason": "He says \"je pensais que l'hiver serait la grosse épreuve\" but he was ready for everything except the thaw, which turned the city into mud. The learner contrasts his expectation with his experience.",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Pourquoi Karim a-t-il failli appeler la police en pleine nuit ?",
+     "hint": "",
+     "key": "Il a pris les craquements de la glace pour des coups de feu ou un séisme",
+     "distractors": [
+      "Il a vu des inconnus marcher sur la glace de la rivière à trois heures",
+      "Un voisin lui avait annoncé qu'un concours bruyant aurait lieu près du pont",
+      "Des camions de déneigement travaillaient devant son immeuble depuis minuit"
+     ],
+     "reason": "He heard huge cracks at 3 a.m. and thought of gunshots or an earthquake, then learned it was the river ice breaking. The learner links the noise to his first guess.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que retient Karim du comportement des habitants devant la débâcle ?",
+     "hint": "",
+     "key": "Ils vivent ce moment comme une fête commune, après avoir enduré l'hiver ensemble",
+     "distractors": [
+      "Ils profitent de la débâcle pour prendre congé et voyager vers le sud du pays",
+      "Ils se plaignent de la boue seulement quand des touristes sont présents sur le pont",
+      "Ils préfèrent regarder la glace de chez eux plutôt que de se retrouver au bord de l'eau"
+     ],
+     "reason": "He says everyone gathers on the bridge, nobody works, and \"puisqu'on a traversé l'hiver ensemble, on a le droit de se réjouir ensemble\".",
+     "qtype": "main idea"
+    },
+    {
+     "stem": "Pourquoi Karim a-t-il perdu son pari au bureau ?",
+     "hint": "",
+     "key": "Sa date, choisie au hasard, était éloignée d'une semaine du départ réel",
+     "distractors": [
+      "Il a oublié de payer sa mise avant la fin du mois d'avril, comme prévu",
+      "Un collègue a choisi la même date que lui et a été déclaré gagnant à sa place",
+      "La glace est partie la nuit même où il avait parié sur le mauvais jour"
+     ],
+     "reason": "He picked 20 April at random and was off by six days, so the date was nearly a week from the real one.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que laisse entendre Karim sur l'intérêt d'assister à la débâcle pour un nouvel arrivant ?",
+     "hint": "",
+     "key": "Y assister aide un nouveau venu à mieux saisir la mentalité des gens de la région",
+     "distractors": [
+      "La regarder permet de gagner de l'argent grâce aux paris organisés au bureau",
+      "La voir de près évite d'abîmer ses bottes de caoutchouc dans la boue de mars",
+      "S'y rendre très tôt est obligatoire pour obtenir une place sur le pont de la ville"
+     ],
+     "reason": "He advises going to see the breakup because \"vous comprendrez beaucoup de choses sur les gens d'ici\". The learner infers that the value lies in understanding the locals.",
+     "qtype": "inference"
+    }
+   ]
+  },
+  {
+   "num": 6,
+   "title": "A shuttle for the Cabot Trail",
+   "level": "B2",
+   "kind": "short news",
+   "topic": "Tourism and leisure",
+   "note": "Evening radio news item read by one announcer. Clear and steady voice, a little faster than a conversation. Read the quoted opinions with a slight change of tone.",
+   "body": "Bonsoir. Au Cap-Breton, en Nouvelle-Écosse, une navette fera le tour des plus beaux points de vue de la piste Cabot dès le premier juillet, pour un essai d'un été. L'annonce a été faite hier à Chéticamp par la directrice du parc, Anne-Marie Doucet, devant une salle pleine de commerçants.\n\nPourquoi une navette ? Parce que la circulation devient un problème. L'an dernier, plus de huit cent mille visiteurs ont emprunté la piste, soit environ vingt pour cent de plus qu'il y a cinq ans. En août, des automobilistes s'arrêtaient en bordure de la route étroite pour photographier la mer, et à deux reprises, une ambulance a été retardée de plus de dix minutes.\n\nLa navette, un petit autobus de vingt-quatre places, partira toutes les quarante minutes de Chéticamp, de neuf heures à dix-sept heures, et desservira six arrêts. Les voyageurs pourront monter et descendre à leur gré avec un seul billet valable pour la journée. Ce billet coûtera huit dollars pour un adulte, mais les enfants de moins de douze ans voyageront sans frais.\n\nLes réactions sont partagées. Marcel Aucoin, propriétaire d'une auberge de Chéticamp, y voit une bonne affaire : ses clients se plaignent chaque été de ne trouver aucune place pour stationner. En revanche, la restauratrice Sylvie Landry craint de voir ses ventes baisser, puisque les touristes qui prennent la navette ne passeront peut-être plus devant son restaurant, situé à deux kilomètres de l'arrêt le plus proche.\n\nParcs Canada précise que les visiteurs en voiture pourront toujours circuler librement. Cependant, le stationnement sera désormais interdit sur les accotements, avec des amendes de cent vingt-cinq dollars. La direction du parc assure toutefois que les premières semaines serviront à informer le public, et que personne ne recevra d'amende avant le premier août.\n\nUn bilan sera présenté à l'automne. Si plus de trente mille passagers ont utilisé la navette, le service sera maintenu l'été suivant, avec un second autobus.",
+   "questions": [
+    {
+     "stem": "Quel est l'objectif principal du projet de navette ?",
+     "hint": "",
+     "key": "Réduire l'encombrement de la route et améliorer la sécurité des usagers",
+     "distractors": [
+      "Attirer davantage de touristes dans les petits villages de l'intérieur du parc",
+      "Remplacer les voitures de location par un transport public gratuit",
+      "Augmenter les revenus des commerçants de toute la région du parc"
+     ],
+     "reason": "The report says traffic is a problem and an ambulance was delayed twice, so the shuttle aims to ease congestion and improve safety.",
+     "qtype": "main idea"
+    },
+    {
+     "stem": "Pourquoi le parc interdit-il aussi le stationnement sur les accotements ?",
+     "hint": "",
+     "key": "Les arrêts de photographes sur la route étroite gênent les ambulances",
+     "distractors": [
+      "Les accotements servent de voie réservée à la navette de huit heures",
+      "Les commerçants veulent garder les places libres pour leurs propres clients",
+      "La ville prépare l'élargissement de la route pour la saison prochaine"
+     ],
+     "reason": "Cars stopped on the roadside to photograph the sea and an ambulance was delayed twice by more than ten minutes, so the ban on roadside parking protects emergency access. The learner combines the two facts.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Quelle différence y a-t-il entre l'avis de l'aubergiste et celui de la restauratrice ?",
+     "hint": "",
+     "key": "Le premier y trouve un avantage pour ses clients, la seconde redoute une baisse de ventes",
+     "distractors": [
+      "Le premier craint les amendes de stationnement, la seconde souhaite plus de places libres",
+      "Le premier critique le prix du billet, la seconde loue la fréquence des départs de navette",
+      "Le premier veut plus d'arrêts, la seconde préfère garder les voitures en ville"
+     ],
+     "reason": "Marcel Aucoin sees it as a good deal because of his guests' parking complaints, while Sylvie Landry fears fewer sales.",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Pourquoi aucune amende ne sera-t-elle imposée avant le premier août ?",
+     "hint": "",
+     "key": "Le parc veut d'abord laisser aux conducteurs le temps de s'informer",
+     "distractors": [
+      "Les accotements doivent d'abord être élargis pour accueillir des voitures",
+      "La navette n'aura pas encore atteint le nombre de voyageurs prévu",
+      "Les commerçants ont demandé un délai pour s'adapter aux interdictions"
+     ],
+     "reason": "The park says the first weeks will serve \"à informer le public\" and that nobody will be fined before 1 August.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Qu'est-ce qui décidera du maintien de la navette après l'essai ?",
+     "hint": "",
+     "key": "Le nombre de personnes transportées durant le premier été",
+     "distractors": [
+      "Le montant des amendes encaissées auprès des automobilistes",
+      "L'opinion des propriétaires d'auberges et de restaurants",
+      "La durée moyenne des trajets entre les six arrêts"
+     ],
+     "reason": "The report says that if more than 30 000 passengers used it, the service continues the next summer.",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 7,
+   "title": "Winter tires before the first snow",
+   "level": "B2",
+   "kind": "radio ad",
+   "topic": "Banking and insurance",
+   "note": "Radio ad from an insurance company in Trois-Rivières. A is the announcer, B is a customer named Sophie, C is an advisor. Lively pace. The last line, A, is read very fast, like a legal notice.",
+   "body": "A: Chaque automne à Trois-Rivières, c'est la même histoire. Les premières gelées arrivent, et tout le monde remet ça au lendemain, les pneus d'hiver compris.\n\nB: Moi, l'an passé, j'ai attendu la première neige, comme d'habitude. Mais le garage était complet pendant trois semaines ! Je roulais avec mes pneus d'été sur la glace, et un matin, un policier m'a arrêtée. Résultat : une amende de deux cents dollars, et en plus, il a fallu faire remorquer la voiture jusqu'au garage.\n\nA: Ce genre de surprise, on peut l'éviter. Chez Assurances Saint-Maurice, on a un conseil simple : prenez rendez-vous dès le mois d'octobre. Chez nous, le changement de pneus est remboursé jusqu'à quarante dollars.\n\nC: Et si vous posez quatre pneus d'hiver certifiés, on vous accorde cinq pour cent de rabais sur votre prime d'automobile, pendant tout l'hiver. Le rabais s'applique du premier décembre au quinze mars, et les travaux prennent une heure, pas plus. Avec le rabais, la dépense pèse donc un peu moins lourd, surtout si votre prime est élevée.\n\nA: Vous louez votre voiture ? Ne vous dites pas : « Ce n'est pas mon problème. » Le concessionnaire fournit les pneus d'été, certes, mais pas ceux d'hiver. Cette dépense revient au conducteur. Pour dix-neuf dollars par mois, notre forfait couvre l'achat de quatre pneus d'hiver, jusqu'à six cents dollars.\n\nC: Ces offres sont valables jusqu'au quinze novembre. Appelez-nous au 1 800 555 0178, ou rendez-vous sur le site assurancesstmaurice.ca, et prenez dix minutes pour poser toutes vos questions à un vrai conseiller.\n\nA: Rabais accordé sur présentation de la facture du garage. Un seul véhicule par contrat. Certaines conditions s'appliquent.",
+   "questions": [
+    {
+     "stem": "Quel message principal cette publicité veut-elle faire passer ?",
+     "hint": "",
+     "key": "Il vaut mieux préparer ses pneus avant l'hiver, et l'assureur peut y contribuer",
+     "distractors": [
+      "Les pneus d'été sont devenus interdits toute l'année sur les routes de la province",
+      "Les garages offrent des prix plus bas dès que la première neige est tombée",
+      "Il faut changer d'assureur chaque automne pour obtenir un meilleur rabais"
+     ],
+     "reason": "Sophie waited too long and paid a fine, and the company offers a refund for the tire change and a discount on the premium, so the message is to prepare early with the insurer's help.",
+     "qtype": "main idea"
+    },
+    {
+     "stem": "Pourquoi la publicité raconte-t-elle l'histoire de cette conductrice arrêtée par un policier ?",
+     "hint": "",
+     "key": "Pour montrer qu'attendre la première neige peut coûter plus cher que prévu",
+     "distractors": [
+      "Pour prouver que cette compagnie rembourse toutes les amendes de la police",
+      "Pour avertir que les garages sont trop chers au moment des premières gelées",
+      "Pour expliquer pourquoi les accidents augmentent chaque année en décembre"
+     ],
+     "reason": "Sophie waited for the first snow, got a 200 dollar fine and a tow. The story is a warning example of the cost of waiting.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Quel avantage obtient un client qui pose quatre pneus d'hiver certifiés ?",
+     "hint": "",
+     "key": "Une réduction sur sa prime d'auto valable pendant toute la saison froide",
+     "distractors": [
+      "Le remboursement complet du prix des pneus dès la pose chez le garagiste",
+      "Un forfait gratuit pour louer sa voiture pendant les mois d'hiver",
+      "Un délai supplémentaire pour profiter de l'offre jusqu'à la fin de décembre"
+     ],
+     "reason": "The advisor says \"cinq pour cent de rabais sur votre prime d'automobile, pendant tout l'hiver\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que dit la publicité de la personne qui loue sa voiture ?",
+     "hint": "",
+     "key": "Les pneus d'été sont inclus, mais le conducteur doit payer lui-même ceux d'hiver",
+     "distractors": [
+      "Le conducteur paie les pneus d'été, mais le concessionnaire fournit ceux d'hiver",
+      "Les deux types de pneus sont à la charge de l'assureur pendant toute une année",
+      "Les pneus sont inclus, mais le conducteur doit payer l'assurance de l'hiver"
+     ],
+     "reason": "The announcer says the dealer supplies summer tires \"mais pas ceux d'hiver. Cette dépense revient au conducteur.\"",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Que laisse comprendre le dernier passage lu très vite ?",
+     "hint": "",
+     "key": "Le rabais ne vaut que pour une voiture, même si le contrat en couvre plusieurs",
+     "distractors": [
+      "Le rabais disparaît si le client change de garage avant la fin de l'hiver prochain",
+      "Les nouveaux clients doivent payer la facture avant la date limite du quinze novembre",
+      "La compagnie rembourse seulement les pneus achetés dans son propre garage"
+     ],
+     "reason": "The fast line says \"Un seul véhicule par contrat\", so the discount applies to one car only. The learner infers the limit even if the contract covers several cars.",
+     "qtype": "inference"
+    }
+   ]
+  },
+  {
+   "num": 8,
+   "title": "One grant, two projects",
+   "level": "B2",
+   "kind": "meeting excerpt",
+   "topic": "Family and community",
+   "note": "Excerpt from a francophone parents' association meeting in Saint-Albert, Alberta. A is the chair, Hélène. B is the treasurer, Omar. C is Gérard, a retired man. D is Valérie, a mother. Friendly but sometimes tense, with interruptions. Normal pace.",
+   "body": "A: Bon, on passe au point trois, la subvention. Rappel pour ceux qui sont arrivés en retard : on a reçu trois mille dollars du fonds communautaire, et faut tout dépenser d'ici un an. Omar, t'as les chiffres ?\n\nB: Oui. Deux propositions sur la table. La première, c'est celle de Valérie : un café-jeux le samedi matin, au sous-sol de l'église, pour les enfants de quatre à huit ans, avec leurs grands-parents. Huit cents dollars pour le matériel, et deux cents dollars par mois pour une animatrice, sur dix mois.\n\nA: Donc, huit cents plus deux mille, ça fait deux mille huit cents. Ça rentre.\n\nB: C'est ça. La deuxième, celle de Gérard : refaire la cuisine de la salle communautaire. Là, par contre, les devis montent à cinq mille deux cents. La subvention couvrirait un peu plus de la moitié, donc y aurait deux mille deux cents à ramasser par nous-mêmes.\n\nC: Oui, mais, euh, la cuisine, tout le monde s'en sert. Le souper de la Saint-Jean, la cabane à sucre, les funérailles, tout. Un café-jeux, ça dure un an ou deux, puis les parents se tannent, et la cuisine, elle, ça sert trente ans.\n\nD: Excuse-moi, Gérard, mais t'as vu combien de nouvelles familles sont arrivées de l'Ontario et du Québec depuis deux ans ? Elles ne connaissent personne, elles ne savent même pas qu'on existe. Le café-jeux, c'est ça qui les amène à nos soupers. Sans lui, ta cuisine va servir aux mêmes quarante personnes.\n\nC: Ben là, c'est un peu...\n\nA: Doucement, doucement. Omar, tu voulais ajouter quelque chose ?\n\nB: Juste une idée. On fait le café-jeux cette année avec la subvention, comme projet pilote. Et en même temps, on prépare une demande pour la cuisine : y a un programme provincial pour les salles communautaires, qui ouvre à l'automne prochain. Si on a déjà un an de café-jeux à montrer, notre dossier sera plus fort.\n\nC: Hmm. Ça se tient. À condition que les parents du café nous aident à ramasser l'argent pour la cuisine. Je veux pas qu'on oublie ça dans deux ans.\n\nD: Ça, aucun problème, je m'engage.\n\nA: Parfait. Mais on vote pas ce soir. Gérard veut d'abord regarder les devis une deuxième fois, et moi, je préfère qu'on ait tous le temps d'y penser. On vote mardi prochain, par courriel. Point suivant : les bénévoles pour la dictée.",
+   "questions": [
+    {
+     "stem": "Quel est le sujet principal de cet extrait de réunion ?",
+     "hint": "",
+     "key": "Le choix entre deux projets pour dépenser un financement limité",
+     "distractors": [
+      "La recherche de bénévoles pour organiser le grand souper de la Saint-Jean",
+      "La façon de fêter l'arrivée de nouvelles familles dans la communauté",
+      "La demande de fonds auprès de la province pour la salle communautaire"
+     ],
+     "reason": "The group must decide how to spend 3 000 dollars between the café-jeux and the kitchen.",
+     "qtype": "main idea"
+    },
+    {
+     "stem": "Pourquoi le café-jeux peut-il être payé entièrement par la subvention ?",
+     "hint": "",
+     "key": "Le total de ses dépenses reste plus bas que la somme obtenue",
+     "distractors": [
+      "Les grands-parents paient eux-mêmes l'animatrice chaque mois",
+      "L'église prête gratuitement le matériel et la salle du samedi",
+      "La subvention ne couvre que les huit premiers mois du projet"
+     ],
+     "reason": "Omar gives 800 dollars plus 200 dollars for ten months, which Hélène adds to 2 800 dollars, less than the 3 000 received.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Sur quoi Valérie et Gérard ne sont-ils pas d'accord ?",
+     "hint": "",
+     "key": "Elle valorise l'accueil de nouvelles familles, lui l'usage durable d'une cuisine commune",
+     "distractors": [
+      "Elle veut dépenser toute la subvention en une fois, lui préfère en garder la moitié",
+      "Elle préfère rénover la cuisine pour les soupers, lui lancer le café du samedi matin",
+      "Elle trouve le budget du café trop élevé, lui juge les devis de la cuisine trop faibles"
+     ],
+     "reason": "Valérie says the café brings new families to the suppers, while Gérard says the kitchen lasts thirty years and a café only one or two.",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Comment Gérard réagit-il à la proposition d'Omar ?",
+     "hint": "",
+     "key": "Il l'accepte à une condition : que les familles du café soutiennent la cuisine ensuite",
+     "distractors": [
+      "Il la refuse parce qu'elle retarde trop la rénovation de la cuisine de la salle",
+      "Il l'accepte sans réserve puisque le programme provincial paiera la totalité des travaux",
+      "Il propose d'abandonner le café-jeux dès la fin de la première année d'essai"
+     ],
+     "reason": "Gérard says \"Ça se tient\", but only \"à condition que les parents du café nous aident\", so he accepts with a condition.",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Pourquoi le vote n'a-t-il pas lieu ce soir-là ?",
+     "hint": "",
+     "key": "Un membre veut examiner une seconde fois les prix de la rénovation",
+     "distractors": [
+      "Le trésorier doit d'abord vérifier le montant exact de la subvention",
+      "Les parents du café n'ont pas encore choisi leur animatrice",
+      "La présidente attend la réponse du programme provincial"
+     ],
+     "reason": "Hélène says \"Gérard veut d'abord regarder les devis une deuxième fois\" and that they will vote next Tuesday.",
+     "qtype": "fact"
+    }
+   ]
+  }
+ ]
+}

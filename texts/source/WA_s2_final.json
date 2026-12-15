@@ -1,0 +1,350 @@
+{
+ "chunk": "WA_s2",
+ "task": "WA",
+ "samples": [
+  {
+   "num": 6,
+   "level": "B1",
+   "opening": "GATINEAU (Québec) – Un promoteur immobilier veut construire deux tours de vingt étages près de la rivière des Outaouais. Le projet prévoit 400 logements et un petit parc. Mercredi soir, les résidents du quartier se sont réunis à l'école primaire pour poser leurs questions au conseil municipal. L'atmosphère était tendue, car certains craignent plus de circulation et moins de soleil dans leur cour.",
+   "text": "Le promoteur, la société Cimes Outaouais, explique que les deux tours sont nécessaires pour loger les nouvelles familles de la région. Il affirme aussi que le parc sera ouvert à tous les résidents.\n\nBeaucoup de voisins disent pourtant non au projet. Une résidente, Hélène Roy, habite dans le quartier depuis trente ans. Elle a peur de perdre le calme de sa rue à cause du bruit et des camions.\n\nLe maire a répondu qu'il n'avait pas encore pris de décision. Il va lire tous les commentaires des citoyens. Une deuxième rencontre aura lieu dans un mois à la mairie, et les voisins espèrent obtenir des changements au projet.",
+   "moves": [
+    {
+     "move": "Gives the developer's side",
+     "quote": "Le promoteur, la société Cimes Outaouais, explique que les deux tours sont nécessaires"
+    },
+    {
+     "move": "Adds a promise about the park",
+     "quote": "Il affirme aussi que le parc sera ouvert à tous les résidents."
+    },
+    {
+     "move": "Introduces the opposing view with a connector",
+     "quote": "Beaucoup de voisins disent pourtant non au projet."
+    },
+    {
+     "move": "Names a resident and her fear",
+     "quote": "Elle a peur de perdre le calme de sa rue"
+    },
+    {
+     "move": "Reports the mayor's position",
+     "quote": "Le maire a répondu qu'il n'avait pas encore pris de décision."
+    },
+    {
+     "move": "Closes with the next meeting",
+     "quote": "Une deuxième rencontre aura lieu dans un mois à la mairie"
+    }
+   ]
+  },
+  {
+   "num": 6,
+   "level": "B2",
+   "opening": "GATINEAU (Québec) – Un promoteur immobilier veut construire deux tours de vingt étages près de la rivière des Outaouais. Le projet prévoit 400 logements et un petit parc. Mercredi soir, les résidents du quartier se sont réunis à l'école primaire pour poser leurs questions au conseil municipal. L'atmosphère était tendue, car certains craignent plus de circulation et moins de soleil dans leur cour.",
+   "text": "Le promoteur a néanmoins tenu à rassurer l'assemblée. Son porte-parole, Marc Tessier, a assuré que les tours seraient construites en retrait de la rue et que le parc, accessible à tous, occuperait près du tiers du terrain. « Nous voulons loger des familles qui travaillent ici, pas défigurer le quartier », a-t-il affirmé.\n\nCes promesses n'ont pas convaincu tout le monde. Hélène Roy, résidente depuis trente ans, a rappelé que la rue Notre-Dame est déjà saturée aux heures de pointe. « Avec 400 logements de plus, des centaines de voitures circuleront chaque matin dans nos rues », a-t-elle lancé sous les applaudissements. Selon elle, une étude indépendante sur la circulation aurait dû précéder l'annonce du projet.\n\nLe conseiller du secteur, Daniel Gagnon, a promis qu'aucune décision ne serait prise avant l'automne. Il a ajouté que la Ville exigerait des modifications si l'étude révélait un risque pour la sécurité des piétons. Une nouvelle assemblée publique aura lieu en septembre, et les voisins demandent déjà que les plans soient rendus publics d'ici là.",
+   "moves": [
+    {
+     "move": "Presents the developer's reassurance with a concession",
+     "quote": "Le promoteur a néanmoins tenu à rassurer l'assemblée."
+    },
+    {
+     "move": "Quotes a named spokesperson",
+     "quote": "« Nous voulons loger des familles qui travaillent ici, pas défigurer le quartier », a-t-il affirmé."
+    },
+    {
+     "move": "Turns to the opposing side",
+     "quote": "Ces promesses n'ont pas convaincu tout le monde."
+    },
+    {
+     "move": "Quotes a resident with a precise concern",
+     "quote": "« Avec 400 logements de plus, des centaines de voitures circuleront chaque matin dans nos rues »"
+    },
+    {
+     "move": "Reports a criticism with a past conditional",
+     "quote": "aurait dû précéder l'annonce du projet"
+    },
+    {
+     "move": "Reports an official's promise in the past",
+     "quote": "a promis qu'aucune décision ne serait prise avant l'automne"
+    },
+    {
+     "move": "Closes by looking ahead",
+     "quote": "Une nouvelle assemblée publique aura lieu en septembre"
+    }
+   ]
+  },
+  {
+   "num": 7,
+   "level": "B1",
+   "opening": "EDMONTON (Alberta) – La nouvelle clinique sans rendez-vous du quartier Bonnie Doon a accueilli lundi ses premiers patients, notamment ceux qui n'ont pas de médecin de famille. Dès sept heures, une quarantaine de personnes attendaient devant la porte. L'infirmière en chef, Karine Dubé, explique que la clinique pourra recevoir 80 patients par jour. L'équipe compte toutefois seulement quatre médecins.",
+   "text": "Pour répondre à tous les patients, la clinique a engagé deux infirmières de plus. Elles vont aider les médecins pour les soins simples, par exemple les vaccins ou les prises de sang. Les patients peuvent venir sans appeler, mais ils doivent attendre leur tour dans la salle.\n\nLundi, un homme de 62 ans, Gilles Marchand, est arrivé très tôt. Il n'a pas vu de médecin depuis cinq ans parce que son docteur a pris sa retraite. Il dit qu'il est content de cette nouvelle clinique.\n\nLa direction pense que la clinique sera très utile cet hiver. Elle espère aussi embaucher d'autres médecins bientôt.",
+   "moves": [
+    {
+     "move": "Describes how the clinic copes with few doctors",
+     "quote": "la clinique a engagé deux infirmières de plus"
+    },
+    {
+     "move": "Gives examples of simple care",
+     "quote": "par exemple les vaccins ou les prises de sang"
+    },
+    {
+     "move": "Explains how patients are seen",
+     "quote": "mais ils doivent attendre leur tour dans la salle"
+    },
+    {
+     "move": "Introduces a named patient",
+     "quote": "un homme de 62 ans, Gilles Marchand, est arrivé très tôt"
+    },
+    {
+     "move": "Gives his reason",
+     "quote": "parce que son docteur a pris sa retraite"
+    },
+    {
+     "move": "Closes with the clinic's hope",
+     "quote": "Elle espère aussi embaucher d'autres médecins bientôt."
+    }
+   ]
+  },
+  {
+   "num": 7,
+   "level": "B2",
+   "opening": "EDMONTON (Alberta) – La nouvelle clinique sans rendez-vous du quartier Bonnie Doon a accueilli lundi ses premiers patients, notamment ceux qui n'ont pas de médecin de famille. Dès sept heures, une quarantaine de personnes attendaient devant la porte. L'infirmière en chef, Karine Dubé, explique que la clinique pourra recevoir 80 patients par jour. L'équipe compte toutefois seulement quatre médecins.",
+   "text": "Pour compenser ce manque de médecins, la direction a revu l'organisation du travail. Des infirmières praticiennes verront les cas simples, comme une toux persistante ou une plaie à nettoyer, et les médecins se concentreront sur les situations plus complexes. Karine Dubé précise que cette méthode devrait raccourcir l'attente, qui atteignait déjà deux heures lundi matin.\n\nLes premiers patients se disent soulagés. Paul Lavoie, 62 ans, n'avait pas revu de médecin depuis que son docteur avait pris sa retraite, cinq ans plus tôt. « Je n'osais plus consulter, parce que les urgences me semblaient trop loin et trop longues », a-t-il confié. Comme lui, plusieurs personnes âgées ont d'ailleurs fait le trajet en autobus.\n\nReste à savoir si la clinique tiendra le rythme. Pour éviter que la file s'allonge dès l'aube, la direction distribuera des numéros à partir de sept heures et gardera les portes ouvertes jusqu'à vingt heures. Les cas les plus urgents passeront cependant en premier, et les autres patients devront accepter d'attendre. Un premier bilan sera présenté dans un mois, et si l'attente dépasse encore deux heures, les heures d'ouverture seront prolongées.",
+   "moves": [
+    {
+     "move": "Links back to the doctor shortage with a purpose clause",
+     "quote": "Pour compenser ce manque de médecins"
+    },
+    {
+     "move": "Explains the new division of work",
+     "quote": "les médecins se concentreront sur les situations plus complexes"
+    },
+    {
+     "move": "Reports the expected effect with a source",
+     "quote": "Karine Dubé précise que cette méthode devrait raccourcir l'attente"
+    },
+    {
+     "move": "Gives a patient's background in the past perfect",
+     "quote": "n'avait pas revu de médecin depuis que son docteur avait pris sa retraite, cinq ans plus tôt"
+    },
+    {
+     "move": "Quotes the patient with attribution",
+     "quote": "« Je n'osais plus consulter, parce que les urgences me semblaient trop loin et trop longues », a-t-il confié."
+    },
+    {
+     "move": "Opens the closing paragraph with an open question about the future",
+     "quote": "Reste à savoir si la clinique tiendra le rythme."
+    },
+    {
+     "move": "Explains a measure to manage the queue with a purpose clause",
+     "quote": "Pour éviter que la file s'allonge dès l'aube"
+    },
+    {
+     "move": "Qualifies the outlook with a condition",
+     "quote": "si l'attente dépasse encore deux heures, les heures d'ouverture seront prolongées"
+    }
+   ]
+  },
+  {
+   "num": 8,
+   "level": "B1",
+   "opening": "RIMOUSKI (Québec) – Samedi soir, certains patients ont attendu plus de quinze heures aux urgences de l'hôpital régional. Selon la direction, une grippe arrivée tôt cette année et le manque de personnel expliquent la situation. Une mère de famille, Julie Pelletier, raconte avoir patienté toute la nuit avec son fils de six ans, qui avait une forte fièvre.",
+   "text": "La direction de l'hôpital s'excuse auprès des familles. Elle explique que les médecins ont soigné d'abord les malades les plus graves. Les autres patients ont dû attendre longtemps dans une salle pleine de monde.\n\nJulie Pelletier dit que son fils a reçu un médicament contre la fièvre vers six heures du matin. Il va mieux maintenant, mais elle est très fatiguée. Elle trouve que les infirmières ont fait de leur mieux.\n\nL'hôpital va ouvrir une deuxième salle d'attente et demander de l'aide à des employés d'une autre ville. Les responsables conseillent aux personnes qui ont une petite grippe d'appeler Info-Santé avant de venir.",
+   "moves": [
+    {
+     "move": "Opens with the hospital's apology",
+     "quote": "La direction de l'hôpital s'excuse auprès des familles."
+    },
+    {
+     "move": "Explains why people waited",
+     "quote": "les médecins ont soigné d'abord les malades les plus graves"
+    },
+    {
+     "move": "Follows up on the mother mentioned in the opening",
+     "quote": "son fils a reçu un médicament contre la fièvre vers six heures du matin"
+    },
+    {
+     "move": "Gives her opinion of the staff",
+     "quote": "Elle trouve que les infirmières ont fait de leur mieux."
+    },
+    {
+     "move": "Announces a first measure",
+     "quote": "L'hôpital va ouvrir une deuxième salle d'attente"
+    },
+    {
+     "move": "Closes with advice to the public",
+     "quote": "Les responsables conseillent aux personnes qui ont une petite grippe d'appeler Info-Santé"
+    }
+   ]
+  },
+  {
+   "num": 8,
+   "level": "B2",
+   "opening": "RIMOUSKI (Québec) – Samedi soir, certains patients ont attendu plus de quinze heures aux urgences de l'hôpital régional. Selon la direction, une grippe arrivée tôt cette année et le manque de personnel expliquent la situation. Une mère de famille, Julie Pelletier, raconte avoir patienté toute la nuit avec son fils de six ans, qui avait une forte fièvre.",
+   "text": "Le syndicat des infirmières juge cette explication incomplète. Sa présidente, Nadia Ouellet, affirme que le personnel est épuisé et que l'hôpital a ignoré ses avertissements. « Nous avions prévenu la direction dès l'automne que l'hiver serait difficile », a-t-elle déclaré. Selon elle, les infirmières enchaînent les quarts de travail supplémentaires.\n\nLe directeur des soins, Alain Bérubé, répond que dix postes sont affichés depuis septembre sans qu'aucun candidat se présente. Il reproche au syndicat de refuser de modifier les horaires, ce que Nadia Ouellet nie. Les deux parties s'accusent donc mutuellement, et une rencontre prévue vendredi a été annulée.\n\nJulie Pelletier, dont le fils a été examiné à l'aube, dit comprendre cette fatigue sans accepter l'attente pour autant. « Je ne veux pas savoir qui a raison, je veux que mon enfant soit soigné vite », a-t-elle lancé.\n\nDevant la polémique, la ministre de la Santé, Caroline Dufour, a annoncé qu'elle rencontrerait les deux parties avant la fin du mois. Elle a promis qu'un plan de renfort serait présenté si aucun accord n'était trouvé d'ici là.",
+   "moves": [
+    {
+     "move": "Opens with the union contesting the official explanation",
+     "quote": "Le syndicat des infirmières juge cette explication incomplète."
+    },
+    {
+     "move": "Quotes the union president with attribution",
+     "quote": "« Nous avions prévenu la direction dès l'automne que l'hiver serait difficile », a-t-elle déclaré."
+    },
+    {
+     "move": "Gives the management's answer with figures",
+     "quote": "dix postes sont affichés depuis septembre sans qu'aucun candidat se présente"
+    },
+    {
+     "move": "Reports a reproach and its denial",
+     "quote": "Il reproche au syndicat de refuser de modifier les horaires, ce que Nadia Ouellet nie."
+    },
+    {
+     "move": "Draws a consequence with donc",
+     "quote": "Les deux parties s'accusent donc mutuellement"
+    },
+    {
+     "move": "Returns to the mother with a nuanced reaction",
+     "quote": "dit comprendre cette fatigue sans accepter l'attente pour autant"
+    },
+    {
+     "move": "Brings in the minister with a promise in the past conditional",
+     "quote": "Elle a promis qu'un plan de renfort serait présenté si aucun accord n'était trouvé d'ici là."
+    }
+   ]
+  },
+  {
+   "num": 9,
+   "level": "B1",
+   "opening": "CHARLOTTETOWN (Île-du-Prince-Édouard) – Plus de 600 personnes ont donné leur sang vendredi lors d'une collecte organisée au centre communautaire. C'est un record pour la province. Les organisateurs espéraient seulement 350 donneurs. Parmi les participants, un jeune homme de 19 ans donnait son sang pour la première fois, après avoir vu un appel de l'hôpital sur les réseaux sociaux.",
+   "text": "Les responsables de la collecte sont très contents de ce résultat. Ils disent que les réserves de sang sont souvent trop basses en hiver. Avec les 600 dons de vendredi, plusieurs hôpitaux de l'île pourront soigner leurs patients pendant quelques semaines.\n\nLe jeune homme de 19 ans, Thomas Arsenault, a eu un peu peur au début. Une infirmière l'a rassuré et son don a duré dix minutes. Ensuite, il a reçu un jus et des biscuits. Il dit qu'il va revenir à la prochaine collecte.\n\nLa prochaine collecte aura lieu en mars. Les organisateurs invitent tous les habitants de la province à venir donner leur sang.",
+   "moves": [
+    {
+     "move": "Opens with the organizers' reaction",
+     "quote": "Les responsables de la collecte sont très contents de ce résultat."
+    },
+    {
+     "move": "Explains why blood is needed",
+     "quote": "les réserves de sang sont souvent trop basses en hiver"
+    },
+    {
+     "move": "Says what the record means for hospitals",
+     "quote": "plusieurs hôpitaux de l'île pourront soigner leurs patients"
+    },
+    {
+     "move": "Follows up on the first-time donor",
+     "quote": "Le jeune homme de 19 ans, Thomas Arsenault, a eu un peu peur au début."
+    },
+    {
+     "move": "Reports his plan",
+     "quote": "Il dit qu'il va revenir à la prochaine collecte."
+    },
+    {
+     "move": "Closes with the next event and an invitation",
+     "quote": "La prochaine collecte aura lieu en mars. Les organisateurs invitent tous les habitants de la province à venir donner leur sang."
+    }
+   ]
+  },
+  {
+   "num": 9,
+   "level": "B2",
+   "opening": "CHARLOTTETOWN (Île-du-Prince-Édouard) – Plus de 600 personnes ont donné leur sang vendredi lors d'une collecte organisée au centre communautaire. C'est un record pour la province. Les organisateurs espéraient seulement 350 donneurs. Parmi les participants, un jeune homme de 19 ans donnait son sang pour la première fois, après avoir vu un appel de l'hôpital sur les réseaux sociaux.",
+   "text": "Pour la responsable de la collecte, Mireille Gallant, ce succès dépasse toutes les attentes. Elle y voit l'effet du message de l'hôpital, partagé des milliers de fois en quarante-huit heures. « Les gens ont compris qu'une seule poche de sang peut sauver trois vies », a-t-elle déclaré. Les bénévoles ont même dû installer des chaises dans le couloir, car la salle principale débordait.\n\nCertains donneurs ont attendu près de deux heures. Samuel Arsenault, le jeune homme de 19 ans, ne s'en plaint pas. Il admet avoir hésité par peur des aiguilles, mais l'appel de l'hôpital l'a convaincu de se lancer. Depuis, il encourage ses amis de l'université à faire de même.\n\nCet élan arrive à point nommé, puisque les réserves de la province baissent chaque hiver. Les organisateurs prévoient donc une nouvelle collecte en mars et espèrent y accueillir au moins 400 donneurs. Ils proposent également aux entreprises locales d'organiser des collectes dans leurs bureaux.",
+   "moves": [
+    {
+     "move": "Gives the organizer's reading of the result",
+     "quote": "ce succès dépasse toutes les attentes"
+    },
+    {
+     "move": "Explains the cause of the turnout",
+     "quote": "l'effet du message de l'hôpital, partagé des milliers de fois en quarante-huit heures"
+    },
+    {
+     "move": "Quotes the organizer with attribution",
+     "quote": "« Les gens ont compris qu'une seule poche de sang peut sauver trois vies », a-t-elle déclaré."
+    },
+    {
+     "move": "Explains why chairs were added, with car",
+     "quote": "car la salle principale débordait"
+    },
+    {
+     "move": "Nuances the donor's feeling with a concession",
+     "quote": "Il admet avoir hésité par peur des aiguilles, mais l'appel de l'hôpital l'a convaincu de se lancer."
+    },
+    {
+     "move": "Explains the timing with puisque",
+     "quote": "puisque les réserves de la province baissent chaque hiver"
+    },
+    {
+     "move": "Closes with a concrete plan",
+     "quote": "Les organisateurs prévoient donc une nouvelle collecte en mars"
+    }
+   ]
+  },
+  {
+   "num": 10,
+   "level": "B1",
+   "opening": "SAINT-QUENTIN (Nouveau-Brunswick) – Le conseil scolaire a annoncé jeudi la fermeture de l'école du village à la fin de l'année. Les 48 élèves devront prendre l'autobus pendant quarante minutes pour rejoindre une école de la ville voisine. Réunis dans le gymnase, une centaine de parents ont exprimé leur colère. La directrice, Sylvie Cormier, travaille dans cette école depuis vingt ans.",
+   "text": "Plusieurs parents pensent que quarante minutes d'autobus, c'est trop long pour de petits enfants. Ils ont peur que les enfants soient fatigués le matin et qu'ils aient moins de temps pour jouer le soir. Un père de famille, Luc Thériault, dit que l'école est le cœur du village.\n\nLe conseil scolaire répond que l'école coûte trop cher pour si peu d'élèves. Il affirme que l'école de la ville a de belles classes et de bons professeurs.\n\nLa directrice est triste, mais elle veut aider les élèves à changer d'école. Les parents vont écrire au ministre de l'Éducation pour demander une autre solution.",
+   "moves": [
+    {
+     "move": "States the parents' main worry",
+     "quote": "quarante minutes d'autobus, c'est trop long pour de petits enfants"
+    },
+    {
+     "move": "Lists two consequences for the children",
+     "quote": "Ils ont peur que les enfants soient fatigués le matin et qu'ils aient moins de temps pour jouer le soir"
+    },
+    {
+     "move": "Gives a named parent's view",
+     "quote": "Un père de famille, Luc Thériault, dit que l'école est le cœur du village."
+    },
+    {
+     "move": "Gives the school board's reason",
+     "quote": "Le conseil scolaire répond que l'école coûte trop cher pour si peu d'élèves."
+    },
+    {
+     "move": "Shows the principal's reaction",
+     "quote": "La directrice est triste, mais elle veut aider les élèves à changer d'école."
+    },
+    {
+     "move": "Closes with the parents' next step",
+     "quote": "Les parents vont écrire au ministre de l'Éducation"
+    }
+   ]
+  },
+  {
+   "num": 10,
+   "level": "B2",
+   "opening": "SAINT-QUENTIN (Nouveau-Brunswick) – Le conseil scolaire a annoncé jeudi la fermeture de l'école du village à la fin de l'année. Les 48 élèves devront prendre l'autobus pendant quarante minutes pour rejoindre une école de la ville voisine. Réunis dans le gymnase, une centaine de parents ont exprimé leur colère. La directrice, Sylvie Cormier, travaille dans cette école depuis vingt ans.",
+   "text": "Le président du conseil scolaire, Réjean Poirier, a défendu la décision avec fermeté. Il a expliqué que le coût d'entretien du bâtiment avait doublé en cinq ans, alors que le nombre d'élèves ne cessait de baisser. « Nous devons investir là où les enfants auront accès à plus de services, comme un orthophoniste ou une bibliothèque », a-t-il soutenu.\n\nCes arguments n'ont pas apaisé les parents, qui craignent surtout pour la survie du village. Luc Thériault, père de deux enfants, estime que sans école, les jeunes familles n'achèteront plus de maison ici. Les commerçants partagent d'ailleurs cette inquiétude, car le dépanneur et le café dépendent en grande partie des familles de l'école.\n\nSylvie Cormier a dit comprendre la colère des parents tout en reconnaissant que la situation était difficile. Elle s'est engagée à accompagner chaque famille pendant la transition. De leur côté, les parents ont formé un comité qui présentera un plan de rechange au conseil avant la fin du mois. Si cette démarche échoue, ils envisagent de s'adresser au ministère de l'Éducation.",
+   "moves": [
+    {
+     "move": "Presents the board's position firmly",
+     "quote": "a défendu la décision avec fermeté"
+    },
+    {
+     "move": "Explains the board's reasoning with a contrast of trends",
+     "quote": "le coût d'entretien du bâtiment avait doublé en cinq ans, alors que le nombre d'élèves ne cessait de baisser"
+    },
+    {
+     "move": "Quotes the board president",
+     "quote": "« Nous devons investir là où les enfants auront accès à plus de services, comme un orthophoniste ou une bibliothèque »"
+    },
+    {
+     "move": "Moves to the parents' deeper fear",
+     "quote": "Ces arguments n'ont pas apaisé les parents"
+    },
+    {
+     "move": "Widens to the local economy with car",
+     "quote": "car le dépanneur et le café dépendent en grande partie des familles de l'école"
+    },
+    {
+     "move": "Reports the principal's attitude with a concession",
+     "quote": "a dit comprendre la colère des parents tout en reconnaissant que la situation était difficile"
+    },
+    {
+     "move": "Looks ahead to the parents' plan and fallback",
+     "quote": "Si cette démarche échoue, ils envisagent de s'adresser au ministère de l'Éducation."
+    }
+   ]
+  }
+ ]
+}

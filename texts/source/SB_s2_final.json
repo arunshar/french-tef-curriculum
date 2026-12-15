@@ -1,0 +1,332 @@
+{
+ "chunk": "SB_s2",
+ "task": "SB",
+ "samples": [
+  {
+   "num": 6,
+   "level": "B1",
+   "text": "Candidat : Salut ! Regarde cette affiche. C'est une grande collecte de sang à Edmonton. La clinique mobile sera au centre commercial Westmount, du 10 au 12 janvier, de 10 h à 19 h. Les réserves de sang sont très basses cet hiver, alors les gens ont besoin de nouveaux donneurs. Un seul don peut sauver jusqu'à trois vies. Moi, je veux y aller, et je voudrais que tu viennes avec moi.\nAmi(e) : Ah, je ne sais pas trop. Moi, j'ai horreur des aiguilles. Rien que d'y penser, j'ai mal au cœur. Je vais peut-être m'évanouir devant tout le monde.\nCandidat : Je comprends, c'est normal d'avoir peur. Mais l'infirmière est très gentille et elle explique tout. Tu peux regarder ailleurs pendant le don. Je serai à côté de toi, et nous allons parler pendant ce temps. Ce n'est pas très long. Tu peux aussi dire à l'infirmière que tu as peur. Elle va t'aider.\nAmi(e) : Bof... Mais j'ai aussi un examen important la semaine prochaine. J'ai lu que certaines personnes se sentent faibles pendant des heures après. Je ne veux pas être malade.\nCandidat : Tu as raison d'y penser. Le don dure environ une heure. Après, on reçoit une collation et un jus, alors on peut se reposer. Tu peux aussi venir le dernier jour, le 12 janvier, et passer une soirée tranquille après. Ensuite, tu étudies pour ton examen. Si tu préfères attendre après ton examen, tu peux donner ton sang plus tard, dans une autre clinique.\nAmi(e) : Hum, d'accord. Ça me rassure un peu.\nCandidat : Alors, on prend rendez-vous ? Il y a un numéro de téléphone sur l'affiche, ou on peut le faire en ligne. Moi, je trouve que c'est une bonne action. Après, on peut aller manger ensemble. Tu dis oui ?\nAmi(e) : D'accord, je vais essayer. Mais tu restes avec moi !\nCandidat : Bien sûr, je te le promets. Moi aussi, je suis un peu nerveux, mais je pense que c'est important de donner quand les réserves sont basses. Un jour, nous pourrions avoir besoin de sang, ou quelqu'un de notre famille. Alors c'est bien d'aider les autres maintenant.",
+   "moves": [
+    {
+     "move": "Presents the document and its key facts",
+     "quote": "La clinique mobile sera au centre commercial Westmount, du 10 au 12 janvier, de 10 h à 19 h."
+    },
+    {
+     "move": "States the main argument (need and impact)",
+     "quote": "Un seul don peut sauver jusqu'à trois vies."
+    },
+    {
+     "move": "Answers objection 1 (fear of needles) with reassurance",
+     "quote": "Je serai à côté de toi, et nous allons parler pendant ce temps."
+    },
+    {
+     "move": "Answers objection 2 (feeling weak before the exam) with facts",
+     "quote": "Le don dure environ une heure."
+    },
+    {
+     "move": "Offers a flexible alternative",
+     "quote": "Si tu préfères attendre après ton examen, tu peux donner ton sang plus tard, dans une autre clinique."
+    },
+    {
+     "move": "Closes by proposing a concrete next step",
+     "quote": "Alors, on prend rendez-vous ?"
+    }
+   ]
+  },
+  {
+   "num": 6,
+   "level": "B2",
+   "text": "Candidat : Salut ! Tu as cinq minutes ? Je voulais te montrer quelque chose. Tiens, c'est l'affiche d'une grande collecte de sang, organisée par Sang-Partage. Une clinique mobile s'installe pendant trois jours, du 10 au 12 janvier, au centre commercial Westmount, et elle reste ouverte de dix heures à dix-neuf heures. Ce qui m'a frappé, c'est que les réserves sont très basses en ce moment. L'hiver, les gens sortent moins et tombent plus souvent malades, donc les hôpitaux manquent de donneurs. Et d'après l'affiche, chaque don peut sauver jusqu'à trois personnes. Franchement, quand je lis ça, j'ai envie d'agir. Alors je me suis dit que nous pourrions y aller ensemble.\nAmi(e) : Ben, les aiguilles, ce n'est vraiment pas mon truc. Je me sens mal rien qu'en regardant une piqûre à la télé, et j'ai peur de tomber dans les pommes devant une salle pleine. Excuse-moi, mais ce n'est pas pour moi.\nCandidat : Je te comprends, vraiment. Honnêtement, moi aussi, j'avais le trac la première fois. Ma sœur avait la même peur, et elle m'a dit que l'attente est pire que la piqûre. Tu sais, euh, la piqûre ne dure que quelques secondes, et personne ne t'oblige à regarder. Tu peux t'allonger, mettre de la musique dans tes écouteurs, ou bavarder avec moi. Si tu te sens pâle, tu le dis à l'infirmière, et elle s'arrête tout de suite. Ces gens-là voient des personnes anxieuses tous les jours. Et puis, voici mon idée : je donne en premier, comme ça, tu vois que ce n'est pas dramatique, et tu décides après.\nAmi(e) : Mouais... Tu me fais presque sourire. Mais il y a autre chose. Certaines personnes restent sans énergie pendant plusieurs heures après un don, paraît-il, et mon examen est la semaine prochaine. Je ne tiens pas à être malade ce jour-là.\nCandidat : Là, je suis d'accord avec toi, il faut y penser. Seulement, regarde : le don lui-même dure environ une heure, enfin, un peu plus avec le court questionnaire de santé avant. Ensuite, on te donne une collation et un jus, et on te demande de rester un moment assis. La plupart des gens repartent en pleine forme, à condition de bien manger et de boire beaucoup d'eau avant. Si ton examen était demain, je ne t'inviterais pas. Mais là, tu as plusieurs jours devant toi. Et même si tu te sentais un peu fatigué, ce serait une fatigue de quelques heures, pas une maladie. En plus, la clinique reste ouverte jusqu'à 19 h : tu pourrais venir en fin de journée et dormir tranquillement après. Et si tu préfères attendre la fin de ton examen, il y a une autre solution. Tu m'accompagnes quand même, tu m'attends en relisant tes notes, et tu t'inscris pour une autre collecte quand tu seras plus à l'aise.\nAmi(e) : Hum, ça tient la route. Et tu resterais vraiment à côté de moi ?\nCandidat : Je ne bouge pas. Même si tu pâlissais, je serais là avec un jus d'orange ! Tiens, on pourrait même fixer le rendez-vous maintenant : il y a un numéro sur l'affiche, le 780 555 0117, ou alors on réserve en ligne. Qu'est-ce que tu en penses ?\nAmi(e) : D'accord, d'accord. Je viens avec toi. Je ne promets rien pour le don, mais je viens.\nCandidat : C'est déjà super ! Tu verras, tu seras fier de toi après. Et franchement, c'est rare qu'on puisse sauver des vies en une heure, assis dans un fauteuil, avec un jus à la fin. Quand j'y pense, c'est presque trop facile pour ne pas essayer.",
+   "moves": [
+    {
+     "move": "Hooks the friend and presents the document",
+     "quote": "c'est l'affiche d'une grande collecte de sang, organisée par Sang-Partage"
+    },
+    {
+     "move": "Gives a reason tied to the season (argument 1)",
+     "quote": "L'hiver, les gens sortent moins et tombent plus souvent malades"
+    },
+    {
+     "move": "Answers objection 1 with a personal example",
+     "quote": "Ma sœur avait la même peur"
+    },
+    {
+     "move": "Proposes a concrete deal to lower the fear",
+     "quote": "je donne en premier, comme ça, tu vois que ce n'est pas dramatique"
+    },
+    {
+     "move": "Answers objection 2 with a condition and a time argument",
+     "quote": "Si ton examen était demain, je ne t'inviterais pas."
+    },
+    {
+     "move": "Offers an alternative (accompany now, donate later)",
+     "quote": "Tu m'accompagnes quand même, tu m'attends en relisant tes notes"
+    },
+    {
+     "move": "Closes with a booking step and a question",
+     "quote": "Qu'est-ce que tu en penses ?"
+    }
+   ]
+  },
+  {
+   "num": 7,
+   "level": "B1",
+   "text": "Candidat : Salut ! J'ai trouvé un cours du soir au collège Foothills, à Calgary. C'est un cours de comptabilité pour les petites entreprises. Il dure douze semaines. On apprend la tenue de livres, les factures, les taxes et un logiciel comptable. Les cours ont lieu le mardi et le jeudi, de 18 h 30 à 20 h 30, à partir du 9 septembre. Ça coûte 420 $, et le livre numérique est compris. Tu veux lancer ton commerce un jour, alors ce cours est bon pour toi.\nAmi(e) : Les chiffres, j'ai toujours détesté ça, même à l'école. Je suis sûr que je vais m'ennuyer et abandonner après trois semaines.\nCandidat : Je comprends, mais ce cours n'est pas comme l'école. Les exemples sont pratiques. Tu apprends à faire une vraie facture et à utiliser un logiciel sur l'ordinateur. Ce ne sont pas des mathématiques difficiles. En plus, quand on a son propre commerce, on est plus motivé, parce que l'argent, c'est le tien. Et moi, je peux t'aider à réviser.\nAmi(e) : Ouais, mais le mardi, j'ai ma pratique de soccer, et j'arrive rarement du travail avant 18 h 30. Je ne pourrais jamais être à l'heure.\nCandidat : Tu as raison, c'est un problème. Mais tu peux parler avec le professeur. Peut-être que tu peux arriver un peu en retard le premier mois. Tu peux aussi changer ta pratique de soccer pour un autre soir. Ou bien tu peux manger au bureau et partir directement au collège. Ce sont seulement douze semaines, ce n'est pas pour toujours.\nAmi(e) : Hmm, je ne sais pas.\nCandidat : À la fin, tu reçois un certificat si tu as la note de passage. C'est utile pour un CV. Écoute, on peut aller à la première séance et décider ensuite. Tu veux bien essayer ?\nAmi(e) : D'accord, on essaie la première séance.\nCandidat : Super ! Je suis content. Si le cours te plaît, tu pourras ouvrir ton commerce avec plus de confiance. Et si le cours ne te plaît pas, tu perds seulement quelques soirées.",
+   "moves": [
+    {
+     "move": "Presents the course and its practical details",
+     "quote": "Les cours ont lieu le mardi et le jeudi, de 18 h 30 à 20 h 30, à partir du 9 septembre."
+    },
+    {
+     "move": "Links the course to the friend's own goal",
+     "quote": "Tu veux lancer ton commerce un jour, alors ce cours est bon pour toi."
+    },
+    {
+     "move": "Answers objection 1 (boredom) by contrasting with school",
+     "quote": "ce cours n'est pas comme l'école"
+    },
+    {
+     "move": "Answers objection 2 (schedule) with simple options",
+     "quote": "Tu peux aussi changer ta pratique de soccer pour un autre soir."
+    },
+    {
+     "move": "Adds a final benefit",
+     "quote": "À la fin, tu reçois un certificat si tu as la note de passage."
+    },
+    {
+     "move": "Proposes a trial session",
+     "quote": "on peut aller à la première séance et décider ensuite"
+    }
+   ]
+  },
+  {
+   "num": 7,
+   "level": "B2",
+   "text": "Candidat : Salut ! Je suis tombé sur une annonce qui m'a tout de suite fait penser à toi. Le collège Foothills, à Calgary, organise un cours du soir, euh, pour les petits commerçants, surtout de la comptabilité. Ça dure douze semaines, enfin, environ trois mois, avec deux soirées par semaine, les mardis et jeudis, entre 18 h 30 et 20 h 30, et ça commence le 9 septembre. Au programme, on apprend à tenir des livres, à préparer des factures, à gérer les taxes, et surtout à se servir d'un vrai logiciel comptable. Le prix est de 420 $, mais le livre numérique est inclus. Tu me parles depuis des mois de ton idée de monter ton atelier. Ben, ce cours te donnerait les bases pour ne pas te perdre dans la paperasse. Moi, je te vois très bien derrière ton comptoir, avec un logiciel qui fait le travail pendant que tu t'occupes de tes clients.\nAmi(e) : Euh... Moi et les chiffres, ça fait deux, depuis toujours. Dès que je vois un tableau de nombres, je m'endors. Je me connais : je vais m'ennuyer à mourir, et j'abandonnerai avant la quatrième semaine.\nCandidat : Je vois ce que tu veux dire, mais je crois que tu compares deux choses très différentes. À l'école, tu faisais des exercices abstraits sans savoir à quoi ça servait. Là, tu travailleras sur des cas concrets, comme une facture pour un client ou une déclaration de taxes, et c'est un logiciel qui fait les calculs. Tu n'auras pas besoin d'être fort en maths. Prends mon cousin : il a ouvert une boulangerie sans rien connaître à la comptabilité, et il a perdu presque une année à cause d'erreurs de taxes. Toi, tu éviterais ça. Et je serai là pour t'aider à réviser, avec des biscuits, en plus ! Et puis, quand c'est ton propre argent qui est en jeu, ça devient tout de suite beaucoup plus intéressant.\nAmi(e) : Sauf qu'il y a un autre problème. Le mardi soir, j'ai déjà mon soccer, et je ne sors presque jamais du bureau avant 18 h 30. Je serais toujours en retard.\nCandidat : Ça, c'est un vrai problème, je ne vais pas dire le contraire. Mais on peut trouver des solutions. D'abord, tu pourrais demander à ton patron de te laisser partir une demi-heure plus tôt le mardi et le jeudi, en échange d'un peu de temps rattrapé pendant ta pause de midi. Ensuite, je peux te déposer en voiture, comme ça tu gagnes le temps du trajet. Et pour le soccer, tu pourrais en parler à ton entraîneur : il existe peut-être une autre pratique dans la semaine. Si vraiment rien ne marche, il reste une solution de rechange : on demande au collège s'il existe une autre session avec un autre horaire, et tu t'inscris à ce moment-là. Mais ce serait dommage d'attendre, tu ne crois pas ?\nAmi(e) : Hum, ça pourrait marcher. Mais douze semaines, c'est long.\nCandidat : Et si on faisait un essai ? Eh bien, on va aux deux premières soirées ensemble, et si tu n'aimes pas, on arrête là, sans rancune. Je t'offrirai même un café pour la pause. Ça te va ?\nAmi(e) : Bon, d'accord. Deux soirées, pas plus !\nCandidat : Génial ! Et pense au certificat de réussite : si tu obtiens la note de passage, tu auras un papier officiel à montrer aux banques ou aux clients. Ça donne du sérieux à un nouveau commerce.",
+   "moves": [
+    {
+     "move": "Hooks by linking the course to the friend's project",
+     "quote": "Tu me parles depuis des mois de ton idée de monter ton atelier."
+    },
+    {
+     "move": "Answers objection 1 by separating school maths from applied work",
+     "quote": "tu faisais des exercices abstraits sans savoir à quoi ça servait"
+    },
+    {
+     "move": "Backs the argument with an example",
+     "quote": "il a ouvert une boulangerie sans rien connaître à la comptabilité"
+    },
+    {
+     "move": "Answers objection 2 with several practical solutions",
+     "quote": "tu pourrais demander à ton patron de te laisser partir une demi-heure plus tôt"
+    },
+    {
+     "move": "Offers a fallback alternative",
+     "quote": "on demande au collège s'il existe une autre session avec un autre horaire"
+    },
+    {
+     "move": "Reduces the commitment with a trial",
+     "quote": "on va aux deux premières soirées ensemble"
+    }
+   ]
+  },
+  {
+   "num": 8,
+   "level": "B1",
+   "text": "Candidat : Salut ! Regarde cette annonce. Le Cégep du Vieux-Montréal offre un cours de langue des signes québécoise pour les débutants. Les séances ont lieu le samedi matin, de 9 h 30 à 11 h 30, pendant dix semaines. On apprend à se présenter, à parler de la famille, à demander son chemin et à commander au restaurant. Le cours coûte 195 $, et il y a un petit examen oral à la fin. Je veux m'inscrire, et je pense que tu peux venir avec moi.\nAmi(e) : C'est intéressant, mais je ne connais aucune personne sourde. Je vais tout oublier après deux mois. Est-ce que je vais vraiment utiliser ça ?\nCandidat : Oui, je pense que oui. Au travail, dans la rue ou au magasin, tu peux rencontrer une personne sourde. On apprend aussi à parler de la vie de tous les jours, alors c'est utile. Pour ne pas oublier, nous pouvons pratiquer ensemble à la maison. Moi, je vais regarder des vidéos. Nous pouvons aussi nous parler avec les mains dans le métro. Ce sera amusant.\nAmi(e) : Ouais, mais si le professeur signe trop vite ? Il est sourd, donc il ne peut pas répéter à voix haute. Je ne comprendrai rien.\nCandidat : Je comprends cette peur, mais le professeur est habitué aux débutants. C'est un cours de niveau débutant, donc il va signer lentement et il va montrer les gestes. Il peut répéter les signes autant de fois qu'on veut. Il peut aussi écrire un mot ou faire un dessin. Et nous avons dix semaines, alors on a le temps d'apprendre.\nAmi(e) : D'accord, c'est un peu plus clair.\nCandidat : Alors, je t'inscris en même temps que moi ? Le samedi matin, c'est bien, on a le reste de la journée libre. Après le cours, on peut prendre un café et pratiquer un peu. C'est une belle langue, et j'ai envie de la connaître. Je suis sûr que tu vas aimer le cours.\nAmi(e) : Bon, d'accord, mais tu m'aides à pratiquer.",
+   "moves": [
+    {
+     "move": "Presents the course and its content",
+     "quote": "On apprend à se présenter, à parler de la famille, à demander son chemin et à commander au restaurant."
+    },
+    {
+     "move": "States the price and the final test",
+     "quote": "Le cours coûte 195 $, et il y a un petit examen oral à la fin."
+    },
+    {
+     "move": "Answers objection 1 (usefulness) with everyday situations",
+     "quote": "Au travail, dans la rue ou au magasin, tu peux rencontrer une personne sourde."
+    },
+    {
+     "move": "Suggests practice to avoid forgetting",
+     "quote": "nous pouvons pratiquer ensemble à la maison"
+    },
+    {
+     "move": "Answers objection 2 (speed) with the teacher's habits",
+     "quote": "le professeur est habitué aux débutants"
+    },
+    {
+     "move": "Closes with a pleasant plan after the course",
+     "quote": "Après le cours, on peut prendre un café et pratiquer un peu."
+    }
+   ]
+  },
+  {
+   "num": 8,
+   "level": "B2",
+   "text": "Candidat : Salut ! Tu as une minute ? J'ai trouvé une annonce qui m'a vraiment donné envie. Le cégep du Vieux-Montréal propose, euh, en formation continue, une initiation à la LSQ, la langue des signes québécoise, destinée aux débutants. C'est une occasion d'apprendre quelque chose de très différent de nos habitudes. Ça se passe le samedi matin, de neuf heures et demie à onze heures et demie, pendant dix semaines. On y travaille des situations de tous les jours : se présenter, parler de sa famille, demander son chemin, commander au restaurant. Le prix, c'est 195 $, et la session se termine par un court examen oral. Ce qui me plaît, c'est que l'enseignant est sourd lui-même. On apprend donc la langue avec quelqu'un dont c'est la langue de tous les jours. Je compte m'inscrire, et j'aimerais beaucoup que tu m'accompagnes. Dix semaines, un samedi matin : c'est un petit investissement pour une compétence qui peut vraiment servir.\nAmi(e) : Je veux bien croire que c'est utile, mais autour de moi, il n'y a personne qui soit sourd. Quand est-ce que je m'en servirais, honnêtement ? Et dans deux mois, j'aurai tout oublié.\nCandidat : C'est une vraie question, et je te réponds franchement. On ne connaît pas forcément de personnes sourdes, mais c'est peut-être parce qu'on ne sait pas les aborder. Moi, j'en croise souvent : une caissière au marché, un voisin dans l'autobus. Si je savais signer quelques phrases, je pourrais enfin leur parler au lieu de rester gêné. Et pour l'oubli, tout dépend de la pratique. Une langue, c'est comme un muscle. Si on s'entraîne chaque semaine pendant dix semaines, avec un examen à la fin pour nous motiver, ça reste dans la tête. On peut aussi se retrouver le dimanche et se raconter notre semaine en signes, juste tous les deux. Ça deviendrait un jeu, et nous n'oublierions rien.\nAmi(e) : Bon, d'accord. Mais s'il signe à toute vitesse ? Lui, il ne peut pas me redire les choses en parlant, et je ne comprendrai rien dès la première séance.\nCandidat : Je comprends ton inquiétude, mais je pense que tu vois la situation à l'envers. Le professeur enseigne à des débutants, alors il connaît très bien les difficultés : il signe lentement, il exagère les expressions du visage, il mime, et s'il le faut, il écrit au tableau. Et pense à ceci : tu ne seras pas seul. Tout le monde dans la classe est débutant, donc on lui demandera de répéter souvent. En fait, comme le cours se donne entièrement en langue des signes, on est obligé de se concentrer sur les gestes, et c'est la meilleure façon d'apprendre. Si tu hésites encore, qu'est-ce que tu dirais de ceci : avant de payer, on cherche quelques vidéos en langue des signes québécoise sur Internet, et on regarde ensemble à quelle vitesse les gens signent. Ça te donnera une idée, et on décidera ensuite.\nAmi(e) : Bon, ça me rassure un peu. Tu es sûr que ce sera facile ?\nCandidat : Facile, non, mais intéressant, oui. Et pense à la fierté de pouvoir dire bonjour à quelqu'un dans sa propre langue : c'est un petit geste, mais je crois qu'on s'en souvient longtemps. Et puis, le samedi matin, ça ne gêne rien : après le cours, on irait prendre un brunch en pratiquant ce qu'on a appris. Alors, qu'est-ce que tu en dis ?\nAmi(e) : D'accord, regardons les vidéos cette semaine, et après, je m'inscris peut-être.\nCandidat : Parfait, on fait ça demain soir !",
+   "moves": [
+    {
+     "move": "Presents the course content",
+     "quote": "On y travaille des situations de tous les jours"
+    },
+    {
+     "move": "Highlights a strong selling point",
+     "quote": "l'enseignant est sourd lui-même"
+    },
+    {
+     "move": "Answers objection 1 with a personal observation",
+     "quote": "j'en croise souvent : une caissière au marché, un voisin dans l'autobus"
+    },
+    {
+     "move": "Uses an image and a practice plan against forgetting",
+     "quote": "Une langue, c'est comme un muscle."
+    },
+    {
+     "move": "Turns objection 2 around by explaining how a deaf teacher teaches",
+     "quote": "je pense que tu vois la situation à l'envers"
+    },
+    {
+     "move": "Offers an alternative test before paying",
+     "quote": "avant de payer, on cherche quelques vidéos en langue des signes québécoise sur Internet"
+    },
+    {
+     "move": "Closes with a pleasant plan",
+     "quote": "on irait prendre un brunch en pratiquant ce qu'on a appris"
+    }
+   ]
+  },
+  {
+   "num": 9,
+   "level": "B1",
+   "text": "Candidat : Salut ! Je veux te parler d'un atelier. La Coopérative Vélo-Capitale organise un atelier de réparation de vélo à Ottawa. Il a lieu le dimanche 21 avril, de 13 h à 16 h, derrière le marché By. Des mécaniciens bénévoles t'apprennent à régler les freins, à changer une chambre à air, à graisser la chaîne et à ajuster les vitesses. Les outils et les pièces de base sont fournis. Ça coûte 10 $, et on reçoit une trousse de dépannage. Ton vélo est dans le garage depuis longtemps, alors c'est une bonne occasion.\nAmi(e) : Mon vélo est vieux et rouillé. Je pense qu'il vaut mieux l'envoyer dans un magasin. Et 10 $ pour une petite trousse, ça ne vaut pas la peine.\nCandidat : Les mécaniciens aiment les vieux vélos, et ils peuvent te dire si on peut le réparer. Dans un magasin, la réparation coûte souvent cinquante dollars ou plus. Ici, c'est seulement 10 $, et tu apprends à le faire toi-même. La trousse est utile aussi. Si tu as un problème en route, tu peux réparer ton vélo sans aide.\nAmi(e) : Bof, mais je préfère rester au chaud ce dimanche-là. En avril, il fait encore froid à Ottawa, et je n'aime pas me salir les mains dehors.\nCandidat : L'atelier est l'après-midi, et il fait plus chaud que le matin. Tu peux porter un manteau chaud et des gants. Les mécaniciens sont gentils, et nous pouvons boire un chocolat chaud ensuite. Et si tes mains sont sales, tu les laves après. Ce n'est pas grave.\nAmi(e) : Hum, je ne sais pas.\nCandidat : Alors, tu viens ? On y va ensemble, et après on achète un café. Tu vas avoir un vélo prêt pour le printemps. Moi, j'ai déjà fait ça l'an dernier avec mon vélo, et j'ai adoré. J'ai appris beaucoup de choses, et je me suis fait un ami. C'est aussi un bon moyen de faire du sport ce printemps.\nAmi(e) : D'accord, je viens.",
+   "moves": [
+    {
+     "move": "Presents the workshop and what is taught",
+     "quote": "Des mécaniciens bénévoles t'apprennent à régler les freins, à changer une chambre à air, à graisser la chaîne et à ajuster les vitesses."
+    },
+    {
+     "move": "Links the workshop to the friend's situation",
+     "quote": "Ton vélo est dans le garage depuis longtemps, alors c'est une bonne occasion."
+    },
+    {
+     "move": "Answers objection 1 with a price comparison",
+     "quote": "Dans un magasin, la réparation coûte souvent cinquante dollars ou plus."
+    },
+    {
+     "move": "Gives a benefit of the kit",
+     "quote": "Si tu as un problème en route, tu peux réparer ton vélo sans aide."
+    },
+    {
+     "move": "Answers objection 2 (cold, dirty hands) with simple solutions",
+     "quote": "Tu peux porter un manteau chaud et des gants."
+    },
+    {
+     "move": "Closes with an invitation",
+     "quote": "Alors, tu viens ? On y va ensemble, et après on achète un café."
+    }
+   ]
+  },
+  {
+   "num": 9,
+   "level": "B2",
+   "text": "Candidat : Salut ! Écoute, j'ai quelque chose à te proposer. Tu m'as dit le mois dernier que ton vélo dormait au fond du garage. Eh bien, l'atelier de la coopérative Vélo-Capitale se tient derrière le marché By, le dimanche 21 avril, de treize heures à seize heures. Des mécaniciens bénévoles t'expliquent comment régler les freins, changer une chambre à air, graisser la chaîne et ajuster les vitesses. Les outils et les pièces de base sont fournis, et ça ne coûte que 10 $. C'est aussi l'occasion de rencontrer des gens du quartier qui aiment le vélo, et de prendre de bons conseils. En plus, chaque participant repart avec une petite trousse de dépannage. Moi, j'y vais, parce que j'en ai marre de payer quelqu'un chaque fois que mon pneu crève. J'aimerais bien que tu me rejoignes. Je pense que tu le regretterais si tu restais chez toi.\nAmi(e) : Franchement, ma bicyclette est une vieille bête rouillée. Un magasin s'en occuperait mieux que moi, non ? Et payer 10 $ pour une trousse, c'est de l'argent jeté par la fenêtre.\nCandidat : Je vois pourquoi tu dis ça, mais fais le calcul. Dans un magasin, un simple réglage des freins te coûterait facilement plus de quarante dollars, enfin, souvent cinquante, et ce serait à refaire dans deux ans. Ici, pour 10 $, tu apprendras à t'en charger seul. Quant au vieux vélo, c'est justement le meilleur candidat : les mécaniciens ont l'habitude de remettre en état des vélos dont plus personne ne veut. Ben, la rouille, ça s'enlève souvent avec un peu d'huile et de patience. Si ton vélo est vraiment fichu, ils te le diront franchement, et tu iras au magasin en sachant ce qu'il faut demander. Au pire, tu n'auras rien perdu. Et la trousse, ce n'est pas un gadget. Le jour où ton pneu crèvera au bord d'un sentier, tu seras bien content d'avoir la trousse.\nAmi(e) : Ouais, mais ce dimanche-là, je serais mieux chez moi, bien au chaud. Il gèle encore parfois à Ottawa à cette époque, et puis, je déteste avoir de la graisse plein les mains.\nCandidat : Là, je ne peux pas te promettre le soleil, c'est vrai. Mais l'atelier a lieu en plein milieu de l'après-midi, donc c'est la partie la plus douce de la journée. Si tu t'habilles en plusieurs couches, tu n'auras pas froid, surtout qu'on bouge tout le temps en travaillant. Tu verras, après vingt minutes, on a chaud en réparant une chaîne. J'apporterai un thermos de chocolat chaud pour nous deux, et des gants jetables, puisque tu as peur de te salir. Et franchement, un peu de graisse sur les doigts, ça se lave. Si la météo est vraiment horrible ce jour-là, on pourra faire autrement : on prendra l'autobus et on restera une heure seulement, le temps d'apprendre l'essentiel.\nAmi(e) : Hum, tu as réponse à tout.\nCandidat : Je te fais une offre : tu apportes ton vélo, on le montre aux mécaniciens, et on en discute. Après, tu décides. Tu me promets d'essayer ? Et pense au plaisir de rouler de nouveau cet été sur un vélo que tu auras remis en état de tes propres mains. Tu pourrais même aller travailler à vélo et économiser le prix des billets d'autobus.\nAmi(e) : D'accord, mais si je gèle, tu m'offres un chocolat chaud.\nCandidat : Ça marche, j'en apporte deux !",
+   "moves": [
+    {
+     "move": "Hooks with something the friend said earlier",
+     "quote": "Tu m'as dit le mois dernier que ton vélo dormait au fond du garage."
+    },
+    {
+     "move": "Gives a personal reason for going",
+     "quote": "j'en ai marre de payer quelqu'un chaque fois que mon pneu crève"
+    },
+    {
+     "move": "Answers objection 1 by calculating the cost",
+     "quote": "fais le calcul"
+    },
+    {
+     "move": "Turns the old bike into an argument",
+     "quote": "c'est justement le meilleur candidat"
+    },
+    {
+     "move": "Answers objection 2 with practical measures",
+     "quote": "J'apporterai un thermos de chocolat chaud pour nous deux"
+    },
+    {
+     "move": "Offers a short-visit alternative for bad weather",
+     "quote": "on restera une heure seulement, le temps d'apprendre l'essentiel"
+    },
+    {
+     "move": "Closes by asking for a small commitment",
+     "quote": "Tu me promets d'essayer ?"
+    }
+   ]
+  },
+  {
+   "num": 10,
+   "level": "B1",
+   "text": "Candidat : Salut ! J'ai vu une publicité pour la Semaine sans auto à Québec, du 16 au 22 septembre. Pendant une semaine, les autobus sont gratuits pour les personnes inscrites sur le site de la Ville. La Ville ajoute des marches guidées tous les soirs à 18 h, des vélos en libre-service et des pistes cyclables temporaires. À la fin, un tirage donne une carte d'autobus pour un an au gagnant. Pour moi, c'est une très bonne idée, et je veux participer. Tu peux le faire avec moi ?\nAmi(e) : Moi, j'habite loin du centre-ville, et l'autobus met une heure pour m'y conduire. Je vais arriver en retard au travail toute la semaine.\nCandidat : Je comprends, c'est long. Mais tu peux partir plus tôt le matin. Dans l'autobus, tu peux lire ou écouter de la musique, et c'est moins stressant que les embouteillages. Tu peux aussi parler avec ton patron. Peut-être qu'il accepte un autre horaire pour une semaine. C'est seulement sept jours.\nAmi(e) : Et puis, la voiture, c'est pratique, surtout quand il pleut ou quand je dois faire l'épicerie. Je ne vois pas comment je porterais mes sacs dans l'autobus.\nCandidat : Pour l'épicerie, tu peux acheter moins de choses chaque fois, ou tu peux utiliser un sac à dos. S'il pleut, tu prends un parapluie. L'autobus est gratuit, alors tu économises aussi l'essence. Et après la semaine, tu choisis ce que tu préfères.\nAmi(e) : Hum, peut-être.\nCandidat : Allez, essaie au moins une journée. Tu peux t'inscrire sur le site de la Ville ce soir. Et si tu gagnes la carte d'autobus, ce sera génial ! Pense à l'environnement : il y a moins de voitures et moins de pollution dans la ville. C'est aussi bon pour la santé, parce qu'on marche plus. Nous pouvons aller aux marches guidées ensemble. Je pense que ça peut être amusant. Ce sera une belle semaine pour essayer quelque chose de nouveau.\nAmi(e) : Bon, ça marche. Je m'inscris ce soir.",
+   "moves": [
+    {
+     "move": "Presents the event and the free buses",
+     "quote": "les autobus sont gratuits pour les personnes inscrites sur le site de la Ville"
+    },
+    {
+     "move": "Announces the prize",
+     "quote": "À la fin, un tirage donne une carte d'autobus pour un an au gagnant."
+    },
+    {
+     "move": "Answers objection 1 (long trip) with advice",
+     "quote": "Mais tu peux partir plus tôt le matin."
+    },
+    {
+     "move": "Presents the bus as less stressful",
+     "quote": "c'est moins stressant que les embouteillages"
+    },
+    {
+     "move": "Answers objection 2 (groceries, rain) with simple tips",
+     "quote": "tu peux utiliser un sac à dos"
+    },
+    {
+     "move": "Closes with a clear step",
+     "quote": "Tu peux t'inscrire sur le site de la Ville ce soir."
+    }
+   ]
+  },
+  {
+   "num": 10,
+   "level": "B2",
+   "text": "Candidat : Salut ! Dis donc, tu as entendu parler de la Semaine sans auto ? C'est une initiative de la Ville de Québec qui se déroule du 16 au 22 septembre. Ben, le principe est simple : on laisse la voiture à la maison et on essaie autre chose. Le Réseau de transport rend ses autobus gratuits durant sept jours pour tous ceux qui s'inscrivent en ligne auprès de la Ville. Pour moi, c'est aussi une manière de voir si on a vraiment besoin de sa voiture tous les jours. Moins de circulation, moins de bruit, de l'air plus propre, bref, tout le monde y gagne. Ce serait aussi l'occasion de voir ta ville à pied, ce qu'on ne fait jamais quand on conduit. Il y a aussi des pistes cyclables temporaires, des vélos à louer en libre-service et, chaque soir à 18 h, des marches guidées pour découvrir la ville autrement. Et pour finir, un tirage au sort : le gagnant reçoit une carte d'autobus valide pendant un an ! Je compte participer, et j'aimerais vraiment que tu le fasses avec moi.\nAmi(e) : Tu sais bien que mon quartier est éloigné du centre. En autobus, il me faut une heure pour arriver, et je serais probablement en retard au bureau tous les matins.\nCandidat : Je sais, ton trajet est plus long que le mien. Mais regarde les choses autrement : une heure d'autobus, ce n'est pas une heure perdue. En voiture, tu es coincé dans les bouchons, tu as les mains sur le volant, tu stresses. Dans l'autobus, tu peux lire, écouter ton balado préféré, ou même répondre à tes courriels. Pour le retard, c'est une question d'organisation : si tu pars trente minutes plus tôt, tu arrives à l'heure, et je suis sûr que ton patron comprendra, puisque c'est une semaine spéciale. Et puis, pense à ce que tu économises : plus d'essence ni de stationnement pendant sept jours.\nAmi(e) : Ouais, mais il y a la pluie, et l'épicerie aussi. Une voiture, ça sert à transporter des choses lourdes. Comment est-ce que je ramènerais mes sacs en autobus ?\nCandidat : Là, tu marques un point, j'avoue. Mais on peut s'arranger. Pour l'épicerie, tu pourrais faire de petits achats pendant la semaine, au dépanneur près de chez toi, ou alors prendre un chariot à roulettes. Ça fait peut-être un peu grand-mère, mais ça marche très bien ! Et s'il pleut, un bon imperméable règle le problème. Ma collègue Sophie a fait l'essai l'an dernier, enfin, il y a presque deux ans, et elle prend maintenant l'autobus deux jours par semaine, tout en gardant sa voiture pour le reste. Si une semaine complète te semble trop, je te propose un compromis : essaie trois jours, du lundi au mercredi, et reprends la voiture pour le jeudi et le vendredi. Tu n'as rien à perdre, puisque l'autobus est gratuit.\nAmi(e) : Trois jours... pourquoi pas.\nCandidat : Et un soir, on pourrait participer ensemble à une marche guidée. Inscris-toi en ligne dès ce soir, d'accord ? Je suis même prêt à t'accompagner jusqu'à l'arrêt le premier matin. Et si tu détestes ça, tu auras au moins une bonne histoire à raconter. Franchement, une semaine, ce n'est pas la fin du monde. Pense aussi à la carte d'autobus pour un an : si tu la gagnes, tu fais de belles économies.\nAmi(e) : D'accord, je m'inscris.",
+   "moves": [
+    {
+     "move": "Explains the principle of the week",
+     "quote": "on laisse la voiture à la maison et on essaie autre chose"
+    },
+    {
+     "move": "Reframes the long bus ride as usable time",
+     "quote": "une heure d'autobus, ce n'est pas une heure perdue"
+    },
+    {
+     "move": "Answers objection 1 with an organizational fix and savings",
+     "quote": "si tu pars trente minutes plus tôt, tu arrives à l'heure"
+    },
+    {
+     "move": "Concedes a point before answering objection 2",
+     "quote": "Là, tu marques un point, j'avoue."
+    },
+    {
+     "move": "Backs the answer with an example",
+     "quote": "Ma collègue Sophie a fait l'essai l'an dernier"
+    },
+    {
+     "move": "Offers a compromise alternative",
+     "quote": "essaie trois jours, du lundi au mercredi"
+    },
+    {
+     "move": "Closes with a concrete step",
+     "quote": "Inscris-toi en ligne dès ce soir, d'accord ?"
+    }
+   ]
+  }
+ ]
+}

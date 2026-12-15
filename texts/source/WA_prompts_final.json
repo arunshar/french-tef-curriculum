@@ -1,0 +1,156 @@
+{
+ "chunk": "WA_prompts",
+ "task": "WA",
+ "prompts": [
+  {
+   "num": 1,
+   "topic": "work",
+   "title": "Une laiterie de Saint-Hyacinthe annonce 120 nouveaux emplois",
+   "opening": "SAINT-HYACINTHE (Québec) – La Laiterie Beaulac a annoncé hier l'embauche de 120 personnes d'ici le mois de mars. La direction ouvrira une deuxième chaîne de production pour répondre à la demande des supermarchés. Le maire, Daniel Rioux, s'est rendu sur place pour saluer la nouvelle. Plusieurs postes restent toutefois à pourvoir, car la région manque de main-d'œuvre depuis deux ans."
+  },
+  {
+   "num": 2,
+   "topic": "work",
+   "title": "Une agence de Moncton passe à la semaine de quatre jours",
+   "opening": "MONCTON (Nouveau-Brunswick) – Depuis le 1er octobre, les 45 employés de l'agence de communication Pixel Nord travaillent quatre jours par semaine, sans baisse de salaire. La directrice, Mélanie Arsenault, précise que l'essai durera six mois. Certains clients se sont déjà plaints de ne pas pouvoir joindre l'équipe le vendredi, mais les employés disent se sentir moins fatigués."
+  },
+  {
+   "num": 3,
+   "topic": "work",
+   "title": "Une quincaillerie de Sudbury ferme après quarante ans",
+   "opening": "SUDBURY (Ontario) – La quincaillerie Lacroix fermera ses portes le 31 janvier, après quarante ans d'activité. Le propriétaire, Marcel Lacroix, 68 ans, n'a trouvé personne pour reprendre le commerce. Les sept employés ont appris la nouvelle lundi matin. Les clients, eux, ont fait la file toute la journée devant le magasin pour profiter des rabais de liquidation."
+  },
+  {
+   "num": 4,
+   "topic": "housing",
+   "title": "Des locataires de Winnipeg sans chauffage en plein hiver",
+   "opening": "WINNIPEG (Manitoba) – Les 32 locataires d'un immeuble de la rue Provencher vivent sans chauffage depuis jeudi dernier. Une chaudière est tombée en panne pendant la nuit, alors que la température extérieure descendait à moins vingt-deux degrés. Le propriétaire promet une réparation rapide, mais plusieurs familles disent avoir déjà vécu un problème semblable l'an dernier."
+  },
+  {
+   "num": 5,
+   "topic": "housing",
+   "title": "À Halifax, des étudiants peinent à trouver un logement",
+   "opening": "HALIFAX (Nouvelle-Écosse) – Selon un rapport publié mardi, le loyer moyen d'un appartement de deux chambres a augmenté de 15 % en un an. Faute de logement, des étudiants dorment dans leur voiture ou chez des amis. La Ville a organisé une rencontre publique samedi pour discuter de solutions. Plus de 200 personnes y ont assisté."
+  },
+  {
+   "num": 6,
+   "topic": "housing",
+   "title": "Un projet de deux tours divise les voisins de Gatineau",
+   "opening": "GATINEAU (Québec) – Un promoteur immobilier veut construire deux tours de vingt étages près de la rivière des Outaouais. Le projet prévoit 400 logements et un petit parc. Mercredi soir, les résidents du quartier se sont réunis à l'école primaire pour poser leurs questions au conseil municipal. L'atmosphère était tendue, car certains craignent plus de circulation et moins de soleil dans leur cour."
+  },
+  {
+   "num": 7,
+   "topic": "health",
+   "title": "Une clinique sans rendez-vous accueille ses premiers patients à Edmonton",
+   "opening": "EDMONTON (Alberta) – La nouvelle clinique sans rendez-vous du quartier Bonnie Doon a accueilli lundi ses premiers patients, dont plusieurs n'ont pas de médecin de famille. Dès sept heures, une quarantaine de personnes attendaient devant la porte. L'infirmière en chef, Karine Dubé, explique que la clinique pourra recevoir 80 patients par jour. L'équipe compte toutefois seulement quatre médecins."
+  },
+  {
+   "num": 8,
+   "topic": "health",
+   "title": "Quinze heures d'attente aux urgences de Rimouski",
+   "opening": "RIMOUSKI (Québec) – Samedi soir, certains patients ont attendu plus de quinze heures aux urgences de l'hôpital régional. Selon la direction, une grippe arrivée tôt cette année et le manque de personnel expliquent la situation. Une mère de famille, Julie Pelletier, raconte avoir patienté toute la nuit avec son fils de six ans, qui avait une forte fièvre."
+  },
+  {
+   "num": 9,
+   "topic": "health",
+   "title": "Un record de dons de sang à Charlottetown",
+   "opening": "CHARLOTTETOWN (Île-du-Prince-Édouard) – Plus de 600 personnes ont donné leur sang vendredi lors d'une collecte organisée au centre communautaire. C'est un record pour la province. Les organisateurs espéraient seulement 350 donneurs. Parmi les participants, un jeune homme de 19 ans donnait son sang pour la première fois, après avoir vu un appel de l'hôpital sur les réseaux sociaux."
+  },
+  {
+   "num": 10,
+   "topic": "school",
+   "title": "L'école d'un petit village du Nouveau-Brunswick fermera ses portes",
+   "opening": "SAINT-QUENTIN (Nouveau-Brunswick) – Le conseil scolaire a annoncé jeudi la fermeture de l'école du village à la fin de l'année. Les 48 élèves devront prendre l'autobus pendant quarante minutes pour rejoindre une école de la ville voisine. Réunis dans le gymnase, une centaine de parents ont exprimé leur colère. La directrice, Sylvie Cormier, travaille dans cette école depuis vingt ans."
+  },
+  {
+   "num": 11,
+   "topic": "school",
+   "title": "Les téléphones cellulaires interdits en classe à Calgary",
+   "opening": "CALGARY (Alberta) – Depuis la rentrée de janvier, les élèves de l'école secondaire Samuel-Bédard doivent laisser leur téléphone cellulaire dans un casier avant chaque cours. La direction veut améliorer la concentration. Les élèves trouvent la règle injuste, mais un parent affirme que les notes de son fils ont déjà monté."
+  },
+  {
+   "num": 12,
+   "topic": "school",
+   "title": "Une enseignante de Whitehorse reçoit un prix national",
+   "opening": "WHITEHORSE (Yukon) – Une enseignante de français, Claire Dufour, a reçu mercredi un prix national pour son travail auprès d'élèves arrivés récemment au Canada. Depuis cinq ans, elle organise des ateliers de conversation après les cours. Ses élèves viennent de huit pays différents. Lors de la remise du prix, elle a dit être très émue."
+  },
+  {
+   "num": 13,
+   "topic": "transport",
+   "title": "Trois stations de métro fermées pendant deux fins de semaine à Montréal",
+   "opening": "MONTRÉAL (Québec) – La Société de transport a annoncé que trois stations de la ligne verte seront fermées les deux prochaines fins de semaine pour des travaux. Des autobus de remplacement circuleront toutes les dix minutes. Les usagers s'inquiètent des retards. Une employée d'hôpital, Nadia Fortin, dit qu'elle devra se lever deux heures plus tôt pour arriver à l'heure."
+  },
+  {
+   "num": 14,
+   "topic": "transport",
+   "title": "Une nouvelle piste cyclable inaugurée à Victoria",
+   "opening": "VICTORIA (Colombie-Britannique) – La Ville a inauguré samedi une piste cyclable de six kilomètres entre le centre-ville et le port. Le projet a coûté trois millions de dollars. Plusieurs cyclistes ont emprunté le nouveau trajet dès l'ouverture. Cependant, des commerçants de la rue Douglas se plaignent de la disparition de vingt places de stationnement devant leurs boutiques."
+  },
+  {
+   "num": 15,
+   "topic": "transport",
+   "title": "Le traversier reste à quai à Port-aux-Basques à cause du vent",
+   "opening": "PORT-AUX-BASQUES (Terre-Neuve-et-Labrador) – Le traversier qui relie l'île au continent est resté à quai pendant trois jours à cause de vents violents. Plus de 200 voyageurs attendaient dans leur voiture ou dans les hôtels de la ville. Des camions chargés de nourriture fraîche sont aussi bloqués. Les épiceries de l'île craignent de manquer de fruits et de légumes."
+  },
+  {
+   "num": 16,
+   "topic": "environment",
+   "title": "Trois cents bénévoles nettoient les berges à Trois-Rivières",
+   "opening": "TROIS-RIVIÈRES (Québec) – Samedi matin, plus de 300 bénévoles ont nettoyé les berges du fleuve Saint-Laurent. En quatre heures, ils ont ramassé près de deux tonnes de déchets, surtout des bouteilles et des sacs. L'organisatrice, Amélie Gagnon, espère répéter l'activité chaque printemps. Parmi les objets trouvés, il y avait un vieux téléviseur et deux pneus de camion."
+  },
+  {
+   "num": 17,
+   "topic": "environment",
+   "title": "Un feu de forêt force l'évacuation de 1 500 résidents à Kelowna",
+   "opening": "KELOWNA (Colombie-Britannique) – Un feu de forêt s'est approché hier soir de plusieurs quartiers de la ville. Environ 1 500 résidents ont reçu l'ordre de quitter leur maison. Les pompiers travaillent depuis l'aube avec des avions-citernes. Un centre d'accueil a ouvert dans l'aréna municipal, où de nombreuses familles ont passé la nuit. Aucune blessure grave n'a été signalée pour le moment."
+  },
+  {
+   "num": 18,
+   "topic": "technology",
+   "title": "Une panne d'Internet paralyse Iqaluit pendant une journée",
+   "opening": "IQALUIT (Nunavut) – Une panne d'Internet a privé la ville de connexion pendant près de vingt-quatre heures. Les banques, les écoles et plusieurs magasins n'ont pas pu fonctionner normalement. Les guichets automatiques étaient hors service, et les clients ne pouvaient pas payer par carte. La compagnie de télécommunications présente ses excuses et explique qu'une liaison satellite principale est tombée en panne."
+  },
+  {
+   "num": 19,
+   "topic": "technology",
+   "title": "Des adolescents initient des aînés au téléphone intelligent à Sherbrooke",
+   "opening": "SHERBROOKE (Québec) – Tous les mardis, des adolescents aident des aînés à utiliser leur téléphone intelligent à la bibliothèque municipale. Le programme a commencé en septembre avec dix participants. Aujourd'hui, une soixantaine de personnes attendent sur une liste. Lucien Gosselin, 78 ans, a envoyé sa première photo à ses petits-enfants la semaine dernière."
+  },
+  {
+   "num": 20,
+   "topic": "media",
+   "title": "Le journal hebdomadaire de Gravelbourg publie son dernier numéro",
+   "opening": "GRAVELBOURG (Saskatchewan) – Après soixante ans d'existence, le journal hebdomadaire Le Courrier des Prairies publiera son dernier numéro vendredi. L'éditeur explique que les revenus de publicité ont beaucoup baissé et que moins de lecteurs achètent la version imprimée. La rédaction compte seulement trois journalistes. Plusieurs habitants regrettent que les nouvelles du village disparaissent."
+  },
+  {
+   "num": 21,
+   "topic": "media",
+   "title": "Une fausse nouvelle sur l'hôpital circule à Brandon",
+   "opening": "BRANDON (Manitoba) – Une fausse nouvelle annonçant la fermeture de l'hôpital de la ville a circulé toute la fin de semaine sur les réseaux sociaux. Le message a été partagé plus de 4 000 fois avant qu'un porte-parole de l'établissement ne le démente lundi matin. Plusieurs patients ont appelé pour annuler leurs rendez-vous. La police cherche l'auteur du message."
+  },
+  {
+   "num": 22,
+   "topic": "government services",
+   "title": "De longues files devant le bureau des passeports de Toronto",
+   "opening": "TORONTO (Ontario) – Depuis lundi, des centaines de personnes font la file dès l'aube devant le bureau des passeports du centre-ville. Le gouvernement fédéral explique que les demandes ont augmenté de 40 % avec la reprise des voyages. Certains voyageurs risquent de rater leur départ. Un homme, Antoine Leclerc, dit qu'il attend depuis trois heures pour renouveler le passeport de sa fille."
+  },
+  {
+   "num": 23,
+   "topic": "government services",
+   "title": "Un centre d'accueil pour nouveaux arrivants ouvre à Regina",
+   "opening": "REGINA (Saskatchewan) – Un centre d'accueil pour les nouveaux arrivants a ouvert ses portes mardi. On peut y obtenir de l'aide pour remplir des formulaires, demander une carte d'assurance maladie et s'inscrire à des cours de français. Le gouvernement provincial finance le projet pendant trois ans. Dès la première journée, une trentaine de familles se sont présentées. L'équipe compte six employés, dont deux parlent arabe."
+  },
+  {
+   "num": 24,
+   "topic": "daily life",
+   "title": "Un retraité de Chicoutimi déneige gratuitement les entrées de ses voisins",
+   "opening": "CHICOUTIMI (Québec) – Chaque matin, avant sept heures, Gilles Tremblay, 71 ans, déneige les entrées de huit maisons de sa rue. Il le fait gratuitement depuis trois hivers. La tempête de lundi a laissé 40 centimètres de neige. Cette semaine, les voisins ont décidé de lui faire une surprise pour le remercier."
+  },
+  {
+   "num": 25,
+   "topic": "daily life",
+   "title": "La patinoire du parc Champlain rouvre à Dieppe",
+   "opening": "DIEPPE (Nouveau-Brunswick) – La patinoire extérieure du parc Champlain a rouvert samedi après deux ans de fermeture. Des bénévoles ont refait la glace et réparé les bandes avec l'aide de la municipalité. Plus de 200 enfants et parents ont chaussé leurs patins pour l'occasion. Un organisateur a annoncé qu'une soirée de hockey aura lieu chaque vendredi."
+  }
+ ]
+}

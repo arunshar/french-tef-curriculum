@@ -1,0 +1,574 @@
+{
+ "chunk": "M8R",
+ "qpt": 5,
+ "texts": [
+  {
+   "num": 1,
+   "title": "Le petit chiffre sur l'étiquette",
+   "level": "B2",
+   "kind": "Opinion column",
+   "topic": "Shopping and money",
+   "note": "",
+   "body": "L'automne dernier, j'ai passé une soirée entière dans une épicerie de Moncton, armée d'une calculatrice. Je ne cherchais pas les rabais. Je voulais comprendre pourquoi le grand format de détergent, annoncé comme « économique », me coûtait plus cher au litre que deux petites bouteilles posées sur l'étagère d'à côté.\n\nLa réponse tient en quelques lignes de petits caractères. Le prix au litre figure sur l'étiquette, mais il est imprimé dans un coin, souvent dans une couleur pâle, alors que le prix de vente occupe toute la place. Le client pressé regarde le gros chiffre, voit un grand contenant et conclut qu'il fait une bonne affaire. Les marchands le savent très bien. Ils ne mentent pas, puisque l'information existe. Ils comptent simplement sur notre fatigue.\n\nUn directeur de magasin m'a expliqué sa position avec franchise. Selon lui, la loi demande d'afficher le prix unitaire, et son magasin respecte cette règle à la lettre. Il ajoute que les clients qui voudraient comparer n'ont qu'à lire. J'ai trouvé l'argument juste en théorie et bien commode en pratique. Personne ne lit les étiquettes quand les enfants s'impatientent dans le chariot.\n\nCertains lecteurs me répondront que chacun doit prendre ses responsabilités. Je suis d'accord, jusqu'à un certain point. Mais une règle qui rend l'information légale sans la rendre lisible protège surtout celui qui l'applique. Une taille minimale de caractères pour le prix unitaire, comme on l'exige déjà pour les ingrédients, ne coûterait presque rien aux magasins. Elle changerait beaucoup de choses pour les familles.\n\nEn attendant, voici ma méthode. Je ne regarde plus que le petit chiffre. Je le compare avec celui du produit voisin, puis avec celui de la marque du magasin. Sur mes quarante premiers achats de ce genre, le grand format n'a gagné que dix-sept fois. Ce n'est pas une catastrophe, mais cela fait beaucoup de dollars oubliés dans les paniers de ceux qui croient bien faire.",
+   "questions": [
+    {
+     "stem": "Quel est le but principal de la chroniqueuse ?",
+     "hint": "",
+     "key": "Elle veut montrer que l'information sur les prix existe, mais qu'elle est difficile à repérer.",
+     "distractors": [
+      "Elle veut prouver que les grands formats coûtent toujours plus cher au litre que les petits formats.",
+      "Elle veut accuser les marchands d'afficher sur leurs étiquettes des prix qui sont faux ou trompeurs.",
+      "Elle veut conseiller aux familles d'éviter les grandes épiceries de la ville, jugées trop chères."
+     ],
+     "reason": "The author describes the unit price printed \"dans un coin\" and says \"Ils ne mentent pas, puisque l'information existe.\" Combine the legal display with its poor visibility.",
+     "qtype": "main idea"
+    },
+    {
+     "stem": "Que pense la chroniqueuse de l'argument du directeur ?",
+     "hint": "",
+     "key": "Il est exact sur la règle, mais il oublie la réalité des clients pressés.",
+     "distractors": [
+      "Il est faux, puisque le magasin n'affiche pas le prix unitaire que la loi exige.",
+      "Il est convaincant, car les clients qui veulent comparer devraient simplement mieux lire.",
+      "Il est surprenant, car la loi n'impose aucun prix unitaire aux magasins d'alimentation."
+     ],
+     "reason": "She calls it \"juste en théorie et bien commode en pratique\" and adds that nobody reads labels with impatient children. The learner joins the two halves.",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Pourquoi propose-t-elle une taille minimale de caractères ?",
+     "hint": "",
+     "key": "Parce qu'une obligation respectée peut tout de même laisser les clients mal informés.",
+     "distractors": [
+      "Parce que les magasins n'affichent plus le prix unitaire depuis quelques années déjà.",
+      "Parce que les ingrédients sont déjà écrits en caractères beaucoup trop petits.",
+      "Parce que cette mesure coûterait cher aux magasins, mais aiderait les familles."
+     ],
+     "reason": "She writes that a rule making information legal without making it readable protects the store, and that the measure \"ne coûterait presque rien\". The first idea gives the reason, the second removes the cost distractor.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Que montre le résultat de ses quarante achats comparés ?",
+     "hint": "",
+     "key": "Le grand format l'emporte moins d'une fois sur deux, ce qui contredit une idée courante.",
+     "distractors": [
+      "Le grand format gagne presque toujours, ce qui confirme l'idée courante.",
+      "Le grand format perd presque toujours, ce qui prouve que les marchands mentent.",
+      "Le grand format coûte autant que les autres, ce qui rend la comparaison inutile."
+     ],
+     "reason": "Seventeen wins out of forty is under half, and the opening and second paragraphs show that customers assume the big size is the bargain. The learner must compare the number with the assumption.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que fait la chroniqueuse maintenant avant d'acheter ?",
+     "hint": "",
+     "key": "Elle compare les prix unitaires de plusieurs produits, dont la marque maison.",
+     "distractors": [
+      "Elle calcule d'abord le prix total de son panier avant de passer à la caisse.",
+      "Elle lit d'abord les ingrédients, puis elle choisit toujours le plus grand format.",
+      "Elle demande au directeur de comparer les prix à sa place pendant ses achats."
+     ],
+     "reason": "\"Je le compare avec celui du produit voisin, puis avec celui de la marque du magasin.\"",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 2,
+   "title": "Sous la terre, la lumière",
+   "level": "B2",
+   "kind": "Review",
+   "topic": "Culture and arts",
+   "note": "",
+   "body": "Pour sa première exposition solo, le photographe Gilles Laframboise a choisi de retourner dans la mine où son père a travaillé trente-deux ans. On s'attend à de la nostalgie, et la première salle de la Galerie du Nickel, à Sudbury, ne déçoit pas ceux qui en cherchent : des casques usés, des visages couverts de poussière, des repas pris sur des caisses de bois. Les images sont belles, et elles le savent un peu trop.\n\nLe propos change dans la deuxième salle. Laframboise y expose des photographies prises l'an dernier, au même endroit, par de jeunes employés qui travaillent aujourd'hui sous terre. Il leur a prêté des appareils et n'a rien corrigé de leurs cadrages. Les résultats sont moins élégants : une botte posée sur un tuyau, un téléphone qui éclaire un mur, un autoportrait flou devant une cage d'ascenseur. Pourtant, c'est ici que l'on comprend ce que l'artiste voulait dire. Le métier n'a pas disparu, il s'est déplacé, et ceux qui le font ne se reconnaissent pas dans l'image héroïque que leurs aînés ont laissée.\n\nJe regrette que les textes affichés dans les salles passent sous silence cette tension. Signés par la commissaire, ils parlent d'« hommage » et de « mémoire », comme si les deux générations racontaient la même histoire. Elles ne la racontent pas. Le père regardait la mine comme un lieu de fierté collective. Les jeunes la regardent comme un lieu de travail, parfois ennuyeux, parfois dangereux, toujours payé.\n\nL'exposition vaut donc le déplacement, surtout pour son deuxième mouvement. Je conseille de la visiter à l'envers : commencer par la deuxième salle, puis revenir à la première. Les beaux portraits en noir et blanc y gagnent une profondeur qu'ils n'ont pas à l'entrée. L'exposition se termine le 22 mars, et l'entrée est gratuite le jeudi soir.",
+   "questions": [
+    {
+     "stem": "Que pense la critique de la première salle ?",
+     "hint": "",
+     "key": "Elle la juge belle mais prévisible, et moins révélatrice que la salle suivante.",
+     "distractors": [
+      "Elle la trouve maladroite, parce que les photographies manquent de qualité technique.",
+      "Elle la trouve touchante, parce qu'elle évite toute forme de nostalgie.",
+      "Elle la juge belle, mais trop longue pour le peu d'images qui y sont exposées."
+     ],
+     "reason": "\"Les images sont belles, et elles le savent un peu trop\" and the room gives the nostalgia one expects, while the second paragraph says the meaning appears \"ici\", in the next room. The learner combines both paragraphs.",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Selon la critique, que veut montrer l'artiste dans la deuxième salle ?",
+     "hint": "",
+     "key": "Le travail minier existe toujours, mais les jeunes le vivent autrement que leurs aînés.",
+     "distractors": [
+      "Le travail minier a disparu, et seuls les souvenirs des aînés en gardent encore la trace.",
+      "Les jeunes photographient mieux que leurs aînés, grâce à de meilleurs appareils.",
+      "Les jeunes mineurs rêvent d'un autre métier, plus sûr et mieux payé."
+     ],
+     "reason": "\"Le métier n'a pas disparu, il s'est déplacé\" and the young do not recognize \"l'image héroïque\" of their elders. The learner combines the two halves of the sentence.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pourquoi la critique regrette-t-elle les textes de la commissaire ?",
+     "hint": "",
+     "key": "Ils présentent comme identiques deux regards qui diffèrent beaucoup.",
+     "distractors": [
+      "Ils critiquent les jeunes photographes sans avoir expliqué leurs raisons.",
+      "Ils sont trop longs et cachent les images de la première salle.",
+      "Ils ignorent le passé de la mine et le travail du père de l'artiste."
+     ],
+     "reason": "The texts speak of \"hommage\" and \"mémoire\" as if both generations told one story, but \"Elles ne la racontent pas.\" The father saw pride, the young see a job.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Pourquoi la critique conseille-t-elle de visiter l'exposition à l'envers ?",
+     "hint": "",
+     "key": "Parce que voir d'abord le travail des jeunes donne plus de poids aux portraits de la première salle.",
+     "distractors": [
+      "Parce que la première salle est trop sombre pour qu'on la regarde en arrivant.",
+      "Parce que les jeunes photographes y expliquent eux-mêmes leur démarche aux visiteurs.",
+      "Parce que l'entrée est gratuite pour la deuxième salle seulement le jeudi soir."
+     ],
+     "reason": "She advises starting with the second room because the black-and-white portraits \"y gagnent une profondeur qu'ils n'ont pas à l'entrée\". The learner links the advice with its reason.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Qu'est-ce qui distingue les photographies de la deuxième salle ?",
+     "hint": "",
+     "key": "De jeunes employés les ont prises avec des appareils prêtés par l'artiste.",
+     "distractors": [
+      "L'artiste les a prises l'an dernier, en compagnie d'anciens collègues de son père.",
+      "Des élèves d'une école d'art les ont prises pendant une visite guidée de la mine.",
+      "Les archives de l'entreprise les ont fournies, et la commissaire les a choisies."
+     ],
+     "reason": "\"Il leur a prêté des appareils et n'a rien corrigé de leurs cadrages.\"",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 3,
+   "title": "Trois groupes le mardi soir",
+   "level": "B2",
+   "kind": "Email",
+   "topic": "Sports and fitness",
+   "note": "",
+   "body": "Objet : Changements à l'entraînement du mardi\n\nBonjour à tous,\n\nAprès trois mois d'essai, le comité du Club de course de Saguenay a décidé de modifier l'entraînement du mardi soir. Je vous écris pour expliquer cette décision avant la séance de la semaine prochaine, parce que plusieurs membres m'ont dit qu'ils l'avaient apprise par un autre membre et non par nous. C'est de notre faute, et je m'en excuse.\n\nJusqu'ici, tout le monde partait du stationnement de la marina à 18 h 30 et suivait le même parcours de huit kilomètres. Cette formule avait un avantage : elle créait de l'ambiance. Elle avait aussi un défaut que nous avons remarqué à l'automne. Les débutants finissaient épuisés, les coureurs expérimentés s'ennuyaient, et deux personnes se sont blessées au genou en essayant de suivre un rythme trop rapide pour elles.\n\nÀ partir du 12 janvier, nous formerons donc trois groupes. Le premier courra cinq kilomètres à un rythme lent, avec des pauses de marche. Le deuxième fera huit kilomètres, comme avant. Le troisième s'entraînera sur des intervalles, à l'intérieur du gymnase de l'école Mgr-Lapointe, tant que la neige couvrira les sentiers. Les trois groupes commenceront à 18 h 30 et se retrouveront à 19 h 30 pour des étirements et un chocolat chaud au local du club.\n\nJe sais que certains regrettent déjà la course en grand groupe. Moi aussi, un peu. Mais un club qui perd ses débutants au bout de deux mois ne grandit pas, et nous en avons perdu six depuis septembre. Si vous voulez changer de groupe en cours de saison, parlez-en à l'entraîneur, qui acceptera sans difficulté tant que le groupe n'est pas complet.\n\nLes inscriptions pour l'hiver restent ouvertes jusqu'au 8 janvier. Le tarif ne change pas, et le plan des parcours est en pièce jointe.\n\nCaroline Boudreault\nPrésidente",
+   "questions": [
+    {
+     "stem": "Pourquoi la présidente écrit-elle ce courriel ?",
+     "hint": "",
+     "key": "Pour justifier une décision déjà prise et reconnaître une erreur de communication.",
+     "distractors": [
+      "Pour demander l'avis des membres avant de choisir définitivement une nouvelle formule.",
+      "Pour annoncer la fermeture du club pendant les mois les plus froids de l'hiver.",
+      "Pour présenter un nouveau tarif et ouvrir les inscriptions de la saison d'hiver."
+     ],
+     "reason": "She says the committee \"a décidé de modifier\", explains the reasons, and apologizes because members heard it from another member: \"C'est de notre faute\".",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Quel problème la nouvelle formule veut-elle surtout régler ?",
+     "hint": "",
+     "key": "Le départ des débutants, que le parcours unique fatigue ou blesse.",
+     "distractors": [
+      "Le manque de places dans le stationnement de la marina, qui est trop petit.",
+      "Le coût du local réservé pour les étirements et le chocolat chaud.",
+      "Le manque d'ambiance pendant les séances du mardi soir au club."
+     ],
+     "reason": "Beginners ended exhausted, two people hurt their knees, and \"nous en avons perdu six depuis septembre\". Ambiance was an advantage of the old format.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Quelle est l'attitude de la présidente envers l'ancienne formule ?",
+     "hint": "",
+     "key": "Elle en garde un bon souvenir, mais elle juge qu'elle ne convient plus au club.",
+     "distractors": [
+      "Elle la trouve sans intérêt depuis longtemps et ne comprend pas qu'on la regrette.",
+      "Elle la préfère encore et cède seulement à la pression des blessés.",
+      "Elle la juge trop ambitieuse et regrette de ne pas l'avoir arrêtée plus tôt."
+     ],
+     "reason": "She names its advantage (ambiance) and says \"Moi aussi, un peu\", but argues that a club that loses beginners does not grow.",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Que peut faire un membre qui trouve son groupe mal choisi ?",
+     "hint": "",
+     "key": "Changer de groupe si l'entraîneur accepte et s'il reste encore de la place.",
+     "distractors": [
+      "Changer de groupe seulement au début de la saison suivante, au printemps.",
+      "Choisir librement son groupe chaque semaine sans en parler à personne.",
+      "Demander un remboursement partiel de son inscription d'hiver au comité."
+     ],
+     "reason": "\"parlez-en à l'entraîneur, qui acceptera sans difficulté tant que le groupe n'est pas complet.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Qu'est-ce que les trois groupes ont en commun ?",
+     "hint": "",
+     "key": "Ils commencent à la même heure et terminent la soirée ensemble au local.",
+     "distractors": [
+      "Ils suivent le même parcours de huit kilomètres, mais à des vitesses différentes.",
+      "Ils s'entraînent tous à l'extérieur, sur les sentiers enneigés de la marina.",
+      "Ils se retrouvent tous au gymnase de l'école pour faire leurs étirements."
+     ],
+     "reason": "The groups differ in distance and place (five km, eight km, gym intervals), but all \"commenceront à 18 h 30 et se retrouveront à 19 h 30\" at the club room.",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 4,
+   "title": "Le rapport que son collègue présente",
+   "level": "B2",
+   "kind": "Advice column",
+   "topic": "Work",
+   "note": "",
+   "body": "La question de la semaine\n\n« Depuis un an, je prépare chaque mois le rapport de ventes de notre équipe, à Rimouski. Mon collègue Yvan le présente à la direction et il en parle comme de son travail. Hier, la directrice l'a félicité devant tout le monde. Je suis resté silencieux, mais je bouillonne. Dois-je lui parler, écrire à la directrice ou laisser tomber ? » Julien, 34 ans\n\nLa réponse de Marie-Ève Dubois, conseillère en ressources humaines\n\nVotre colère est compréhensible, mais je remarque d'abord un détail dans votre lettre. Vous dites qu'Yvan « en parle comme de son travail ». Vous ne dites pas qu'il a affirmé l'avoir écrit seul. La nuance compte, parce que la manière d'aborder la discussion dépend de ce qu'il a réellement dit.\n\nMon premier conseil est de ne pas écrire à la directrice. Un courriel envoyé directement à la directrice, avant toute conversation avec l'intéressé, aura l'air d'une accusation, même si vous avez raison. Beaucoup de gestionnaires réagissent mal à cela, et vous risquez de perdre sur les deux tableaux : la reconnaissance que vous cherchez et la confiance de l'équipe.\n\nParlez plutôt à Yvan, en privé et au calme. Dites-lui ce que vous avez observé, sans l'accuser de mauvaise foi. Par exemple : « J'ai été surpris que mon nom ne soit pas mentionné hier. J'aimerais qu'on trouve une manière de présenter le rapport ensemble. » Il est possible qu'il ait simplement oublié. Il est aussi possible qu'il profite de la situation. Sa réponse vous renseignera.\n\nSi la discussion ne change rien, vous pourrez alors en parler à la directrice, mais avec des faits : les dates des versions du rapport et les courriels où vous le transmettez. À l'avenir, envoyez-le vous-même à la direction, ou proposez de le présenter à tour de rôle. Ce n'est pas une marque de défiance. C'est une façon de rendre visible un travail qui ne l'est pas.\n\nMon dernier conseil est le plus difficile : ne tardez pas. Un an de silence a déjà créé une habitude, et chaque mois supplémentaire la rend plus difficile à modifier.",
+   "questions": [
+    {
+     "stem": "Pourquoi la conseillère relève-t-elle l'expression « son travail » dans la lettre ?",
+     "hint": "",
+     "key": "Parce que la lettre n'établit pas qu'Yvan prétend avoir tout fait seul.",
+     "distractors": [
+      "Parce que la lettre montre qu'Yvan a menti à la directrice sans hésiter.",
+      "Parce que Julien n'a pas précisé qui prépare le rapport chaque mois.",
+      "Parce que la directrice a félicité l'employé qui n'a rien fait."
+     ],
+     "reason": "She notes that Julien writes Yvan talks about it \"comme de son travail\" but never says he claimed to have written it alone, so the approach depends on what Yvan actually said.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pourquoi déconseille-t-elle d'écrire d'abord à la directrice ?",
+     "hint": "",
+     "key": "Parce que cette démarche ressemblerait à une accusation et pourrait nuire à Julien.",
+     "distractors": [
+      "Parce que la directrice a déjà félicité l'équipe et ne veut pas revenir là-dessus.",
+      "Parce que les gestionnaires ne lisent jamais les courriels qu'on leur adresse.",
+      "Parce que Julien ne possède aucune preuve de son travail sur le rapport depuis un an."
+     ],
+     "reason": "\"aura l'air d'une accusation\" and Julien \"risque de perdre sur les deux tableaux\". Later she mentions dates and emails as evidence, which removes the last option.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Quelle est l'attitude de la conseillère envers Yvan ?",
+     "hint": "",
+     "key": "Elle reste prudente, car elle ignore s'il a agi par oubli ou par calcul.",
+     "distractors": [
+      "Elle le soupçonne fortement et conseille de le signaler à la direction.",
+      "Elle l'excuse entièrement, puisque Julien est resté silencieux pendant toute l'année.",
+      "Elle le juge incompétent, mais elle évite de le dire à Julien."
+     ],
+     "reason": "\"Il est possible qu'il ait simplement oublié. Il est aussi possible qu'il profite de la situation. Sa réponse vous renseignera.\"",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "À quoi sert la phrase d'exemple proposée à Julien ?",
+     "hint": "",
+     "key": "Elle montre comment exprimer un malaise tout en proposant une solution concrète.",
+     "distractors": [
+      "Elle fournit un texte à copier presque tel quel dans un courriel adressé à la directrice.",
+      "Elle sert à reprocher à Yvan son manque d'honnêteté devant ses collègues.",
+      "Elle indique à Julien comment s'excuser auprès d'Yvan pour son silence de l'an dernier."
+     ],
+     "reason": "The example says Julien was surprised his name was missing and proposes presenting the report together. It states the feeling without accusing.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Quelle raison donne-t-elle pour agir sans attendre ?",
+     "hint": "",
+     "key": "Plus le silence dure, plus il devient une habitude que l'on change avec peine.",
+     "distractors": [
+      "Yvan présentera bientôt le prochain rapport à toute la direction de l'entreprise.",
+      "La directrice doit décider des promotions dans les prochaines semaines.",
+      "Yvan risque de quitter l'entreprise avant d'avoir discuté avec Julien."
+     ],
+     "reason": "\"Un an de silence a déjà créé une habitude, et chaque mois supplémentaire la rend plus difficile à modifier.\"",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 5,
+   "title": "Prolonger une ordonnance chez le pharmacien",
+   "level": "B2",
+   "kind": "FAQ",
+   "topic": "Health",
+   "note": "",
+   "body": "Service de prolongation d'ordonnance, pharmacies de Charlottetown : questions fréquentes\n\nQui peut demander une prolongation ?\nTout patient dont l'ordonnance est arrivée à échéance, à condition qu'un médecin lui ait déjà prescrit ce médicament et que son traitement soit stable depuis au moins six mois. Sont exclus les somnifères, les opioïdes et les médicaments dont la dose demande des ajustements réguliers, comme certains anticoagulants.\n\nCombien de temps la prolongation dure-t-elle ?\nLe pharmacien peut prolonger l'ordonnance pour trois mois au maximum. Cette période laisse le temps d'obtenir un rendez-vous chez le médecin de famille. Il ne peut pas prolonger deux fois de suite le même médicament, et le patient doit tout de même voir son médecin avant la fin de la période.\n\nCombien cela coûte-t-il ?\nLe service est gratuit pour les titulaires d'une carte santé provinciale valide. Le prix du médicament lui-même est facturé comme d'habitude, selon la couverture de son régime d'assurance. Les personnes sans carte santé paient des frais de service de 15 $, en plus du prix du médicament.\n\nFaut-il prendre rendez-vous ?\nCe n'est pas obligatoire, mais le pharmacien consacre plus de temps au dossier quand on a téléphoné d'avance. Sans rendez-vous, il faut parfois attendre jusqu'à une heure à l'heure du dîner. Après chaque prolongation, la pharmacie informe le médecin de famille, mais elle n'a pas besoin de son autorisation.\n\nQue se passe-t-il si le pharmacien refuse ?\nIl doit donner au patient la raison de son refus et, si l'état de santé de celui-ci l'exige, l'orienter vers une clinique sans rendez-vous. Un refus ne constitue pas une sanction. Le pharmacien peut simplement juger que le dossier du patient est incomplet ou que son état a changé depuis la dernière ordonnance.\n\nCe service remplace-t-il le suivi médical ?\nNon. Il a été créé pour éviter qu'un traitement s'interrompe pendant que le patient attend de voir son médecin. Il ne remplace ni l'examen, ni le suivi régulier.",
+   "questions": [
+    {
+     "stem": "Laquelle de ces personnes peut obtenir une prolongation ?",
+     "hint": "",
+     "key": "Une patiente dont le traitement contre l'hypertension est stable depuis un an.",
+     "distractors": [
+      "Un patient qui prend des somnifères depuis plusieurs années sans changement.",
+      "Une patiente qui réclame un médicament que son médecin ne lui a jamais prescrit.",
+      "Un patient dont la dose d'anticoagulant doit être ajustée chaque mois."
+     ],
+     "reason": "Eligibility requires an earlier prescription and six months of stability. Sleeping pills and regularly adjusted drugs are excluded. The learner applies the rules to four cases.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Quel est l'objectif principal du service ?",
+     "hint": "",
+     "key": "Empêcher qu'un patient interrompe son traitement avant d'avoir pu consulter.",
+     "distractors": [
+      "Remplacer le médecin de famille par le pharmacien pour les cas simples.",
+      "Réduire le prix des médicaments pour les titulaires d'une carte santé.",
+      "Diminuer le nombre de patients qui consultent des cliniques sans rendez-vous."
+     ],
+     "reason": "\"Il a été créé pour éviter qu'un traitement s'interrompe...\" and the last answer says it replaces neither exam nor follow-up.",
+     "qtype": "main idea"
+    },
+    {
+     "stem": "Quelle différence de coût y a-t-il entre une patiente qui a une carte santé et une patiente qui n'en a pas ?",
+     "hint": "",
+     "key": "La seconde paie en plus un montant pour le service, alors que la première en est dispensée.",
+     "distractors": [
+      "La première paie le médicament plus cher, parce que son régime d'assurance le couvre moins.",
+      "Les deux paient le même montant, mais la seconde le règle en deux versements.",
+      "La seconde ne paie que le service, car le médicament est couvert par la province."
+     ],
+     "reason": "The service is free for cardholders, the drug is billed as usual for everyone, and people without a card pay 15 $ \"en plus du prix du médicament\". The learner contrasts the two patients.",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Que signifie un refus du pharmacien selon la FAQ ?",
+     "hint": "",
+     "key": "Il juge la prolongation inadaptée au cas, et il doit en donner la raison.",
+     "distractors": [
+      "Il tient le patient responsable d'une erreur commise dans son dossier médical.",
+      "Le médecin de famille a interdit toute prolongation de cette ordonnance.",
+      "Le patient doit attendre trois mois avant de pouvoir refaire sa demande."
+     ],
+     "reason": "\"Un refus ne constitue pas une sanction\" and the pharmacist \"doit vous donner la raison\". The learner combines the two statements.",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Que se passe-t-il après une prolongation ?",
+     "hint": "",
+     "key": "Le médecin traitant du patient est prévenu, puis ce dernier doit le revoir avant que la prolongation prenne fin.",
+     "distractors": [
+      "Le médecin doit signer un formulaire avant que le patient puisse récupérer son médicament.",
+      "Le pharmacien peut prolonger de nouveau l'ordonnance si le patient le demande.",
+      "Le dossier est transféré à une clinique qui assure le suivi du traitement."
+     ],
+     "reason": "The pharmacy informs the doctor without needing authorization, and the patient \"doit tout de même voir son médecin avant la fin de la période\".",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 6,
+   "title": "La navette de l'aéroport de Gander en hiver",
+   "level": "B2",
+   "kind": "Schedule",
+   "topic": "Transport",
+   "note": "",
+   "body": "Horaire d'hiver de la navette de l'aéroport de Gander, du 7 décembre au 30 avril\n\nLa navette relie la place du Marché, au centre-ville, à l'aéroport. Le trajet dure vingt-cinq minutes. Du lundi au vendredi, il y a six départs de la place du Marché, à 5 h 30, 8 h, 11 h 30, 14 h 30, 17 h 30 et 20 h. Les départs de l'aéroport ont lieu quarante-cinq minutes après ceux du centre-ville, soit à 6 h 15, 8 h 45, 12 h 15, 15 h 15, 18 h 15 et 20 h 45.\n\nLe service est réduit la fin de semaine, car la plupart des vols d'hiver partent en semaine. Le samedi, la navette quitte la place du Marché à 7 h, 12 h et 17 h, et elle repart de l'aéroport à 7 h 45, 12 h 45 et 17 h 45. Le dimanche et les jours fériés, il y a seulement deux départs de la place du Marché, à 9 h et à 18 h, et deux départs de l'aéroport, à 9 h 45 et à 18 h 45.\n\nLes groupes de quatre personnes ou moins n'ont pas besoin de réserver, et chacun paie à bord, par carte ou en argent comptant. La navette compte toutefois quatorze places, et les passagers sans réservation montent tant qu'il reste des sièges libres. Un groupe de cinq personnes ou plus doit donc réserver avant midi, la veille du départ, auprès du bureau de la place du Marché, au 709 555 0162. Une place réservée est gardée jusqu'à cinq minutes avant l'heure du départ. Passé ce délai, elle est offerte aux personnes qui attendent.\n\nEn cas de tempête ou de route fermée, un départ peut être annulé. La compagnie envoie alors un message texte aux personnes qui ont réservé, et elle publie l'avis sur sa page. Les passagers touchés peuvent prendre le départ suivant sans frais. Elle ne rembourse toutefois pas un vol manqué, et elle ne paie pas non plus l'hébergement des voyageurs bloqués.\n\nEnfin, une personne qui prend l'avion pour un rendez-vous médical hors de la province, et dont le vol ne correspond à aucun départ de l'horaire, peut demander un départ spécial au même numéro. Il faut prévenir au moins vingt-quatre heures à l'avance. L'accompagnateur de la personne voyage sans frais.",
+   "questions": [
+    {
+     "stem": "Une passagère habite le centre-ville et doit être à l'aéroport avant 9 h un mardi. Quel est le dernier départ de la place du Marché qui le lui permet ?",
+     "hint": "",
+     "key": "Celui de 8 h, car il arrive à l'aéroport vers 8 h 25.",
+     "distractors": [
+      "Celui de 11 h 30, parce qu'il arrive juste avant l'heure de son vol.",
+      "Celui de 8 h 45, qui part de l'aéroport vers le centre-ville.",
+      "Celui de 5 h 30, parce que c'est le seul départ du matin qui arrive à l'heure."
+     ],
+     "reason": "Weekday departures from the square are at 5:30, 8:00, 11:30, and so on, and the trip takes 25 minutes, so 8:00 arrives at about 8:25. The 8:45 departure leaves the airport, and 11:30 arrives too late.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Une famille de six personnes veut aller de la place du Marché à l'aéroport un dimanche soir. Que doit-elle faire ?",
+     "hint": "",
+     "key": "Réserver par téléphone avant midi le samedi, puis prendre le départ de 18 h.",
+     "distractors": [
+      "Réserver avant midi le dimanche, puis prendre le départ de 18 h 45.",
+      "Réserver avant midi le samedi, puis prendre le départ de 17 h 30.",
+      "Se présenter à 17 h 55 sans réserver, puisque la navette compte quatorze places."
+     ],
+     "reason": "A group of five or more must book before noon \"la veille du départ\", and Sunday departures from the square are at 9 h and 18 h. 18:45 leaves the airport and 17:30 is a weekday time.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Quelle est la plus longue période qu'une personne peut passer à l'aéroport un samedi, entre son arrivée en navette et son départ de retour ?",
+     "hint": "",
+     "key": "Dix heures et vingt minutes, en arrivant à 7 h 25 et en repartant à 17 h 45.",
+     "distractors": [
+      "Cinq heures et vingt minutes, en arrivant à 7 h 25 et en repartant à 12 h 45.",
+      "Onze heures et vingt minutes, en arrivant à 7 h 25 et en repartant à 18 h 45.",
+      "Quatorze heures et cinquante minutes, en arrivant à 5 h 55 et en repartant à 20 h 45."
+     ],
+     "reason": "Saturday: leave the square at 7 h, arrive about 7:25, and take the last airport departure at 17:45, which gives 10 h 20. The 18:45 and 20:45 times belong to Sunday and weekdays.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pourquoi les groupes de cinq personnes ou plus doivent-ils réserver ?",
+     "hint": "",
+     "key": "Parce que la navette est petite et qu'il faut garder des places libres pour tout le groupe.",
+     "distractors": [
+      "Parce que les groupes paient à l'avance, alors que les autres passagers paient à bord.",
+      "Parce que la compagnie ajoute un deuxième minibus chaque fois qu'un groupe réserve.",
+      "Parce que la place d'un groupe est gardée toute la journée, même s'il arrive en retard."
+     ],
+     "reason": "The shuttle has fourteen seats and unbooked passengers board while seats remain, so a group \"doit donc réserver\". Everyone pays on board, and a seat is held only until five minutes before departure.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "À qui s'adresse le départ spécial mentionné à la fin ?",
+     "hint": "",
+     "key": "Aux voyageurs qui doivent se faire soigner ailleurs, avec un vol que l'horaire ne couvre pas.",
+     "distractors": [
+      "Aux voyageurs dont le départ habituel a été annulé par une tempête.",
+      "Aux groupes de plus de quatorze personnes qui ne peuvent pas monter ensemble.",
+      "Aux voyageurs qui ont manqué leur vol et veulent se faire rembourser."
+     ],
+     "reason": "\"une personne qui prend l'avion pour un rendez-vous médical ... dont le vol ne correspond à aucun départ de l'horaire peut demander un départ spécial\".",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 7,
+   "title": "Trois mois avec un bracelet d'activité",
+   "level": "B2",
+   "kind": "Blog post",
+   "topic": "Technology",
+   "note": "",
+   "body": "En septembre, j'ai acheté un bracelet d'activité pour mes promenades à Iqaluit. La publicité promettait dix mille pas par jour sans effort et une forme physique « transformée en trois mois ». Trois mois plus tard, je peux vous dire que la réalité est plus nuancée, et que mes chiffres ne sont pas la seule chose qui a changé.\n\nCommençons par les pas. L'application affiche fièrement une moyenne de 9 400 pas par jour. Or, chaque soir, je note dans un carnet les kilomètres que j'ai vraiment marchés, et ces notes donnent environ 6 000 pas, soit un tiers de moins. L'écart s'explique en partie par l'appareil, qui prend certains gestes du bras pour des pas : il compte la cuisine, le pelletage et même mes trajets en motoneige. Mais il vient aussi de l'hiver. Quand il fait moins trente, je reste dehors le moins longtemps possible, et ma vraie marche diminue.\n\nLe rappel d'inactivité, lui, fonctionne très bien. Le bracelet vibre quand je suis resté assis plus d'une heure, et ce petit signal m'a donné l'habitude de sortir dix minutes, même par grand froid. Ma conjointe, qui me reprochait de passer mes soirées devant l'écran, a cessé de me le dire. Ce détail compte plus que les statistiques, et c'est peut-être la vraie raison de garder l'appareil.\n\nIl y a un revers. Pour bien fonctionner, l'application demande ma position, mon rythme cardiaque et l'heure de mes sorties. Les conditions d'utilisation précisent que ces données peuvent être partagées avec des « partenaires ». Je n'ai pas réussi à savoir lesquels. J'ai refusé le partage de ma position, et le bracelet fonctionne quand même, sans différence que j'aie remarquée.\n\nMon verdict ? Je le recommande, mais pas pour les raisons que l'annonce met en avant. Si vous cherchez avant tout un compteur de pas exact, notez vos marches dans un carnet et comparez. Si vous voulez qu'on vous rappelle de bouger, c'est un bon achat. Et lisez les conditions d'utilisation, même si c'est ennuyeux.",
+   "questions": [
+    {
+     "stem": "Quelle est l'opinion générale de l'auteur sur le bracelet ?",
+     "hint": "",
+     "key": "Il est content de l'appareil, mais pour une autre raison que celle de l'annonce.",
+     "distractors": [
+      "Il est déçu, parce que le bracelet ne tient aucune des promesses de la publicité.",
+      "Il est enthousiaste, parce que ses pas réels dépassent même ceux de l'application.",
+      "Il est mitigé, parce que le rappel de mouvement l'agace sans lui apporter de bénéfice."
+     ],
+     "reason": "\"Je le recommande, mais pas pour les raisons que l'annonce met en avant.\" The step count is inflated, while the inactivity reminder changed his habits.",
+     "qtype": "main idea"
+    },
+    {
+     "stem": "Pourquoi le chiffre de l'application est-il plus élevé que celui du carnet ?",
+     "hint": "",
+     "key": "L'appareil compte des gestes faits à la maison, et l'hiver réduit la vraie marche de l'auteur.",
+     "distractors": [
+      "Le carnet de l'auteur omet ses déplacements du matin, que l'application enregistre bien.",
+      "Le refus de l'auteur de partager sa position fausse les calculs de l'application.",
+      "Le froid fait geler l'écran du bracelet, qui continue alors de compter à vide."
+     ],
+     "reason": "9 400 steps displayed versus about 6 000 in the notebook. The device counts arm movements (cooking, shoveling, snowmobile), and at minus thirty he walks less. The learner combines two causes.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Quelle différence l'auteur voit-il entre le compteur de pas et le rappel d'inactivité ?",
+     "hint": "",
+     "key": "Le compteur est peu fiable, alors que le rappel change vraiment ses habitudes.",
+     "distractors": [
+      "Le compteur est très précis, alors que le rappel l'agace et qu'il l'a désactivé.",
+      "Les deux fonctions sont décevantes, mais le rappel coûte moins cher à utiliser.",
+      "Les deux fonctions sont excellentes, et le carnet confirme les chiffres de l'application."
+     ],
+     "reason": "The counter overstates steps by a third, while the reminder \"fonctionne très bien\" and \"m'a donné l'habitude de sortir\". The learner contrasts two features.",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Que pense l'auteur des conditions d'utilisation ?",
+     "hint": "",
+     "key": "Elles restent vagues sur le partage des données, ce qui le rend méfiant.",
+     "distractors": [
+      "Elles interdisent tout partage des données avec des entreprises tierces.",
+      "Elles sont claires, mais il les trouve trop longues pour les lire.",
+      "Elles obligent à partager sa position pour pouvoir utiliser le bracelet."
+     ],
+     "reason": "Data may go to \"partenaires\" and \"Je n'ai pas réussi à savoir lesquels\". The bracelet still works without location sharing, which rules out the last option.",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Selon le dernier paragraphe, à qui l'achat convient-il le mieux ?",
+     "hint": "",
+     "key": "À quelqu'un qui cherche surtout un rappel pour bouger, sans exiger de chiffres exacts.",
+     "distractors": [
+      "À quelqu'un qui compte sur le bracelet pour mesurer ses pas avec précision.",
+      "À quelqu'un qui refuse tout partage de ses habitudes avec des partenaires inconnus.",
+      "À quelqu'un qui veut seulement remplacer un ancien bracelet tombé en panne."
+     ],
+     "reason": "He tells buyers who want an exact step counter to compare with a notebook, and says it is a good buy for someone who wants to be reminded to move.",
+     "qtype": "inference"
+    }
+   ]
+  },
+  {
+   "num": 8,
+   "title": "Une contribution révisée pour la garderie",
+   "level": "B2",
+   "kind": "Letter",
+   "topic": "Government services",
+   "note": "",
+   "body": "Trois-Rivières, le 9 décembre 2026\n\nMadame Sophie Lachance\nObjet : Révision de votre contribution aux frais de garde\n\nMadame,\n\nNous avons bien reçu, le 28 novembre, votre déclaration de changement de situation familiale. Elle indique que votre revenu familial net est passé de 41 000 $ à 58 500 $ depuis votre retour au travail à temps plein, en septembre. Nous avons donc révisé votre dossier conformément au règlement sur les services de garde subventionnés.\n\nAvec ce nouveau revenu, vous ne faites plus partie de la catégorie qui paie le tarif réduit. À compter du 1er février 2027, votre contribution quotidienne passera de 9,10 $ à 14,30 $ par enfant, pour vos deux enfants inscrits au centre La Coccinelle. Cette hausse ne s'applique pas rétroactivement. Les mois de septembre à janvier ne seront pas révisés, même si votre revenu a changé dès septembre.\n\nNous comprenons que cette annonce puisse être difficile à recevoir. Le montant indiqué est toutefois le résultat d'un calcul automatique, fait à partir des données que vous nous avez fournies. Si l'une d'entre elles est inexacte, par exemple si votre revenu comprend une prime ponctuelle que vous ne recevrez pas l'an prochain, vous pouvez demander une révision en joignant vos deux derniers bulletins de paie.\n\nVotre demande doit nous parvenir au plus tard le 8 janvier 2027, soit trente jours après la date de cette lettre. Passé ce délai, la décision devient définitive pour l'année en cours, et vous devrez attendre le renouvellement annuel d'avril pour demander un nouvel examen. Vous pouvez nous joindre au 819 555 0172 ou écrire à l'adresse revision@servicesdegarde-mauricie.example.\n\nVeuillez agréer, Madame, l'expression de nos salutations distinguées.\n\nClaude Gendron\nAgent de révision, Office des services de garde de la Mauricie",
+   "questions": [
+    {
+     "stem": "Pourquoi la contribution de Mme Lachance augmente-t-elle ?",
+     "hint": "",
+     "key": "Parce que son revenu a augmenté et qu'elle quitte la catégorie du tarif réduit.",
+     "distractors": [
+      "Parce que le règlement sur les services de garde subventionnés a changé en septembre.",
+      "Parce qu'elle a inscrit un deuxième enfant au centre La Coccinelle cet automne.",
+      "Parce qu'elle n'a pas fourni ses bulletins de paie à temps cet automne."
+     ],
+     "reason": "Her income went from 41 000 $ to 58 500 $ and \"vous ne faites plus partie de la catégorie qui paie le tarif réduit\".",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que peut-on conclure sur la période de septembre à janvier ?",
+     "hint": "",
+     "key": "Ces mois resteront facturés à l'ancien tarif, malgré la hausse de revenu.",
+     "distractors": [
+      "Elle devra rembourser la différence de tarif pour ces cinq mois de garde.",
+      "Elle paiera le nouveau tarif seulement à partir du renouvellement annuel d'avril.",
+      "Elle recevra un crédit pour les mois où son revenu était plus bas qu'avant."
+     ],
+     "reason": "The increase starts on 1 February, is not retroactive, and the income rose in September. The learner connects the dates.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pourquoi la lettre mentionne-t-elle une prime ponctuelle ?",
+     "hint": "",
+     "key": "Pour donner un exemple d'erreur qui permettrait de faire corriger le calcul.",
+     "distractors": [
+      "Pour expliquer pourquoi le revenu de Mme Lachance a augmenté en septembre.",
+      "Pour avertir que les primes de l'an prochain seront aussi comptées.",
+      "Pour reprocher à Mme Lachance d'avoir mal rempli sa déclaration."
+     ],
+     "reason": "\"Si l'une d'entre elles est inexacte, par exemple si votre revenu comprend une prime ponctuelle...\" The example illustrates an inaccurate datum that justifies a review.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Quel ton adopte la lettre ?",
+     "hint": "",
+     "key": "Un ton poli et compréhensif, mais ferme sur le caractère automatique du calcul.",
+     "distractors": [
+      "Un ton froid et menaçant, qui rappelle les sanctions possibles en cas de retard.",
+      "Un ton amical et incertain, qui laisse penser que la décision peut changer.",
+      "Un ton hésitant, qui s'excuse d'une erreur de l'administration."
+     ],
+     "reason": "\"Nous comprenons que cette annonce puisse être difficile à recevoir\" followed by \"Le montant indiqué est toutefois le résultat d'un calcul automatique\".",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Que se passe-t-il si Mme Lachance envoie sa demande le 15 janvier ?",
+     "hint": "",
+     "key": "Sa demande arrive trop tard, et elle devra attendre le renouvellement d'avril.",
+     "distractors": [
+      "Sa demande est étudiée normalement, car le délai court depuis la réception.",
+      "Sa demande est refusée, et le nouveau tarif s'applique dès septembre.",
+      "Sa demande est acceptée, à condition d'ajouter ses bulletins de paie."
+     ],
+     "reason": "The deadline is 8 January, thirty days after the letter date. After it the decision is final until the April renewal.",
+     "qtype": "inference"
+    }
+   ]
+  }
+ ]
+}

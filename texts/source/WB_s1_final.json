@@ -1,0 +1,380 @@
+{
+ "chunk": "WB_s1",
+ "task": "WB",
+ "samples": [
+  {
+   "num": 1,
+   "level": "B1",
+   "format": "letter",
+   "salutation": "Madame, Monsieur,",
+   "body": "Je suis d'accord avec cette idée. Je pense que tous les employés qui travaillent sur ordinateur doivent avoir le droit de faire du télétravail.\n\nPremièrement, le télétravail permet de gagner du temps. Un employé qui habite loin du bureau perd souvent deux heures dans les transports chaque jour. À la maison, il peut commencer son travail plus tôt et il est moins fatigué.\n\nDeuxièmement, c'est une bonne chose pour l'argent. Les employés dépensent moins pour l'essence, pour les repas et pour les vêtements. Les entreprises paient aussi moins cher pour les bureaux.\n\nTroisièmement, le télétravail aide les familles. Un parent peut rester près de ses enfants quand ils sont malades. Il peut aussi aller les chercher à l'école.\n\nBien sûr, certains employés se sentent seuls à la maison. Mais ils peuvent venir au bureau un jour par semaine. En conclusion, je crois que le télétravail est utile pour tout le monde.",
+   "closing": "Veuillez agréer, Madame, Monsieur, mes salutations distinguées.",
+   "arguments": 3,
+   "moves": [
+    {
+     "move": "States the position",
+     "quote": "Je suis d'accord avec cette idée."
+    },
+    {
+     "move": "Argument 1: time saved",
+     "quote": "le télétravail permet de gagner du temps"
+    },
+    {
+     "move": "Argument 2: money",
+     "quote": "c'est une bonne chose pour l'argent"
+    },
+    {
+     "move": "Argument 3: families",
+     "quote": "le télétravail aide les familles"
+    },
+    {
+     "move": "Brief counterargument",
+     "quote": "certains employés se sentent seuls à la maison"
+    },
+    {
+     "move": "Simple answer to it",
+     "quote": "ils peuvent venir au bureau un jour par semaine"
+    }
+   ]
+  },
+  {
+   "num": 1,
+   "level": "B2",
+   "format": "letter",
+   "salutation": "Madame, Monsieur,",
+   "body": "Je soutiens cette idée, à condition de bien la comprendre. Un droit au télétravail ne signifie pas une obligation de rester chez soi, et il ne retire pas aux employeurs la possibilité de convoquer leurs équipes certains jours.\n\nD'abord, ce droit élargirait le bassin d'embauche. Une comptable de Rimouski ou un programmeur en fauteuil roulant à Thunder Bay accepteraient peut-être un emploi qu'ils refusent aujourd'hui, faute de pouvoir déménager ou de se déplacer chaque matin. Les entreprises y gagneraient des candidats compétents, et les régions garderaient leurs jeunes diplômés.\n\nEnsuite, beaucoup d'employés constatent qu'ils terminent un dossier complexe plus vite chez eux, où personne ne les interrompt toutes les dix minutes. Moins de bruit signifie souvent un travail de meilleure qualité.\n\nEnfin, moins de navetteurs veut dire moins de circulation sur les ponts et sur les autoroutes. Par conséquent, les villes dépensent moins pour élargir les routes, et l'air y est plus propre.\n\nOn m'objectera que l'isolement fragilise l'esprit d'équipe, et cette crainte est légitime. Or une entreprise bien organisée prévoit des journées de rencontre et des réunions vidéo régulières, ce qui limite ce risque sans retirer le droit lui-même. Le gouvernement devrait toutefois laisser aux employeurs la possibilité de refuser quand la présence physique est indispensable, par exemple pour former un nouvel employé. Le droit reste ainsi la règle, c'est-à-dire que le refus demeure l'exception.",
+   "closing": "Je vous prie de recevoir mes salutations respectueuses.",
+   "arguments": 3,
+   "moves": [
+    {
+     "move": "Position with a condition (understand the right correctly)",
+     "quote": "à condition de bien la comprendre"
+    },
+    {
+     "move": "Clarifies what the right means and does not mean",
+     "quote": "ne signifie pas une obligation de rester chez soi"
+    },
+    {
+     "move": "Argument 1 with concrete cases: hiring pool",
+     "quote": "ce droit élargirait le bassin d'embauche"
+    },
+    {
+     "move": "Argument 2: concentration",
+     "quote": "où personne ne les interrompt toutes les dix minutes"
+    },
+    {
+     "move": "Argument 3 with a consequence: traffic",
+     "quote": "Par conséquent, les villes dépensent moins pour élargir les routes"
+    },
+    {
+     "move": "Concedes the objection",
+     "quote": "cette crainte est légitime"
+    },
+    {
+     "move": "Answers the objection",
+     "quote": "Or une entreprise bien organisée prévoit des journées de rencontre et des réunions vidéo régulières"
+    },
+    {
+     "move": "Limits the claim, with the right as the rule",
+     "quote": "Le gouvernement devrait toutefois laisser aux employeurs la possibilité de refuser"
+    }
+   ]
+  },
+  {
+   "num": 2,
+   "level": "B1",
+   "format": "text",
+   "salutation": "",
+   "body": "Je pense que la semaine de quatre jours est une bonne idée. Elle rend les employés plus heureux et elle peut aider les entreprises.\n\nLe premier avantage est le repos. Avec trois jours de congé, les gens se reposent mieux. Ils sont moins stressés le lundi et ils travaillent avec plus d'énergie. Une personne reposée fait moins d'erreurs et travaille mieux, donc l'entreprise y gagne aussi.\n\nLe deuxième avantage est la famille. Les parents passent plus de temps avec leurs enfants. Ils font aussi du sport, de la cuisine ou du bénévolat. Une personne qui a une bonne vie en dehors du travail est plus contente.\n\nLe troisième avantage est le prix du transport. Les employés vont au travail quatre fois par semaine, pas cinq fois. Ils achètent moins d'essence.\n\nIl y a un problème : certains magasins ont besoin d'employés cinq jours par semaine. Mais ils peuvent organiser des horaires différents. Je crois donc que cette idée est bonne pour beaucoup de personnes.",
+   "closing": "",
+   "arguments": 3,
+   "moves": [
+    {
+     "move": "States the position",
+     "quote": "Je pense que la semaine de quatre jours est une bonne idée."
+    },
+    {
+     "move": "Argument 1: rest",
+     "quote": "Le premier avantage est le repos."
+    },
+    {
+     "move": "Argument 2: family",
+     "quote": "Le deuxième avantage est la famille."
+    },
+    {
+     "move": "Argument 3: transport cost",
+     "quote": "Le troisième avantage est le prix du transport."
+    },
+    {
+     "move": "Names a problem",
+     "quote": "certains magasins ont besoin d'employés cinq jours par semaine"
+    },
+    {
+     "move": "Gives a solution",
+     "quote": "ils peuvent organiser des horaires différents"
+    }
+   ]
+  },
+  {
+   "num": 2,
+   "level": "B2",
+   "format": "text",
+   "salutation": "",
+   "body": "Cette affirmation est en grande partie juste, mais elle suppose que les entreprises réorganisent réellement le travail. Raccourcir la semaine sans changer les habitudes ne produirait aucun miracle.\n\nLe premier argument concerne la concentration. Quand le temps manque, on supprime les réunions inutiles, on répond plus vite aux courriels et on cesse de remettre les tâches difficiles à plus tard. Plusieurs essais pilotes menés à l'étranger ont d'ailleurs montré que le chiffre d'affaires restait stable malgré la journée en moins.\n\nLe deuxième argument touche au recrutement. Une petite entreprise de Moncton ne peut pas toujours offrir le salaire d'une grande société de Toronto. En revanche, elle peut proposer un jour de congé supplémentaire, ce qui attire des candidats et réduit le roulement du personnel. Or chaque départ coûte cher en formation.\n\nLe troisième argument touche à la santé. L'épuisement professionnel provoque des arrêts de travail longs et coûteux. Un employé qui récupère trois jours de suite revient en meilleur état, et l'employeur y gagne, car les absences sont moins nombreuses.\n\nIl faut pourtant reconnaître qu'un hôpital ou un restaurant ne peut pas fermer un jour de plus. Dans ces secteurs, on devrait étaler les congés sur toute la semaine, quitte à embaucher davantage. La mesure ne conviendrait donc pas à tous les métiers, mais elle mérite d'être appliquée partout où elle est possible.",
+   "closing": "",
+   "arguments": 3,
+   "moves": [
+    {
+     "move": "Partial agreement and condition",
+     "quote": "mais elle suppose que les entreprises réorganisent réellement le travail"
+    },
+    {
+     "move": "Argument 1: concentration, with evidence",
+     "quote": "Le premier argument concerne la concentration."
+    },
+    {
+     "move": "Argument 2: recruitment and turnover",
+     "quote": "Le deuxième argument touche au recrutement."
+    },
+    {
+     "move": "Contrast between salary and time off",
+     "quote": "En revanche, elle peut proposer un jour de congé supplémentaire"
+    },
+    {
+     "move": "Argument 3: health costs",
+     "quote": "L'épuisement professionnel provoque des arrêts de travail longs et coûteux"
+    },
+    {
+     "move": "Concession about some sectors",
+     "quote": "un hôpital ou un restaurant ne peut pas fermer un jour de plus"
+    },
+    {
+     "move": "Qualified conclusion",
+     "quote": "La mesure ne conviendrait donc pas à tous les métiers"
+    }
+   ]
+  },
+  {
+   "num": 3,
+   "level": "B1",
+   "format": "letter",
+   "salutation": "Monsieur le rédacteur en chef,",
+   "body": "Je suis tout à fait pour l'interdiction de la location à court terme aux touristes à Vancouver. Cette ville a un grave problème de logement.\n\nD'abord, les loyers sont très chers. Quand un propriétaire loue son appartement aux touristes, il gagne plus d'argent qu'avec un locataire. Il y a donc moins d'appartements pour les familles, et les prix montent encore.\n\nEnsuite, les voisins ont des problèmes. Les touristes arrivent à toute heure avec leurs valises. Ils font du bruit le soir et ils ne connaissent pas les règles de l'immeuble.\n\nEnfin, les travailleurs ne trouvent pas de logement près de leur travail. Une infirmière ou un serveur doit habiter très loin et prendre l'autobus pendant une heure.\n\nCertaines personnes disent que le tourisme est important pour la ville. C'est vrai, mais les touristes peuvent aller à l'hôtel. Pour cette raison, je crois que cette loi est nécessaire.",
+   "closing": "Je vous remercie de votre attention.",
+   "arguments": 3,
+   "moves": [
+    {
+     "move": "States the position",
+     "quote": "Je suis tout à fait pour l'interdiction"
+    },
+    {
+     "move": "Argument 1: rents",
+     "quote": "les loyers sont très chers"
+    },
+    {
+     "move": "Argument 2: neighbors",
+     "quote": "les voisins ont des problèmes"
+    },
+    {
+     "move": "Argument 3: workers",
+     "quote": "les travailleurs ne trouvent pas de logement près de leur travail"
+    },
+    {
+     "move": "Mentions the opposing view",
+     "quote": "le tourisme est important pour la ville"
+    },
+    {
+     "move": "Answers it",
+     "quote": "les touristes peuvent aller à l'hôtel"
+    }
+   ]
+  },
+  {
+   "num": 3,
+   "level": "B2",
+   "format": "letter",
+   "salutation": "Madame la rédactrice en chef,",
+   "body": "Je défends cette interdiction, mais je la limiterais aux logements entiers loués de façon répétée. Un résident qui loue une chambre de sa maison de temps en temps ne cause pas le problème que cette règle veut résoudre.\n\nLa raison principale est la pénurie. Vancouver compte très peu de logements vacants, et chaque appartement offert aux touristes est un appartement qu'une famille ne peut plus occuper. Si l'on retirait ces unités du marché touristique, l'offre de logements à louer augmenterait, et la pression sur les loyers diminuerait un peu. Certes, l'effet ne serait pas immédiat, mais il serait réel dans les quartiers centraux.\n\nLe deuxième argument porte sur la justice entre les commerces. Un hôtel paie des taxes spéciales, respecte des normes d'incendie strictes et emploie du personnel déclaré. Un propriétaire qui loue dix appartements sur une plateforme en ligne mène la même activité sans ces obligations. L'interdiction rétablirait donc une concurrence équitable.\n\nTroisièmement, la vie de quartier se dégrade quand les voisins changent chaque semaine. Personne ne connaît plus personne, les concierges se plaignent des déchets, et les résidents de longue date finissent par partir.\n\nOn répondra que le tourisme fait vivre la ville et que certains propriétaires remboursent leur prêt grâce à ces revenus. Cet argument mérite d'être entendu. Pourtant, les hôtels, les auberges et les chambres chez l'habitant accueillent déjà les visiteurs, tandis que les résidents n'ont pas d'autre endroit où vivre.",
+   "closing": "Je vous prie d'agréer l'expression de mes salutations respectueuses.",
+   "arguments": 3,
+   "moves": [
+    {
+     "move": "Position with a limit on its scope",
+     "quote": "je la limiterais aux logements entiers loués de façon répétée"
+    },
+    {
+     "move": "Argument 1: scarcity, with a cause and effect chain",
+     "quote": "l'offre de logements à louer augmenterait"
+    },
+    {
+     "move": "Concession inside the argument",
+     "quote": "Certes, l'effet ne serait pas immédiat"
+    },
+    {
+     "move": "Argument 2: fairness between businesses",
+     "quote": "Le deuxième argument porte sur la justice entre les commerces."
+    },
+    {
+     "move": "Argument 3: neighborhood life",
+     "quote": "la vie de quartier se dégrade quand les voisins changent chaque semaine"
+    },
+    {
+     "move": "States the opposing view",
+     "quote": "certains propriétaires remboursent leur prêt grâce à ces revenus"
+    },
+    {
+     "move": "Rebuts it with a contrast",
+     "quote": "les résidents n'ont pas d'autre endroit où vivre"
+    }
+   ]
+  },
+  {
+   "num": 4,
+   "level": "B1",
+   "format": "text",
+   "salutation": "",
+   "body": "Je suis d'accord avec cette phrase. Acheter une maison est presque toujours meilleur que de louer.\n\nD'abord, quand on loue, on paie chaque mois et on ne garde rien. Quand on achète, l'argent sert à payer une maison qui est à nous. Après vingt ou trente ans, on n'a plus de dette.\n\nEnsuite, le propriétaire du logement peut augmenter le loyer chaque année. Un locataire ne sait pas combien il va payer dans cinq ans. Avec une maison, le paiement reste souvent le même et la famille est plus tranquille.\n\nEnfin, une maison prend de la valeur avec le temps. On peut la vendre plus cher ou la laisser à ses enfants. On peut aussi changer les murs, le jardin ou la cuisine, ce qui est impossible dans un logement loué.\n\nIl est vrai que l'achat demande beaucoup d'argent au début. Mais la banque peut prêter cet argent. C'est pourquoi je pense que l'achat est un meilleur choix.",
+   "closing": "",
+   "arguments": 3,
+   "moves": [
+    {
+     "move": "States the position",
+     "quote": "Je suis d'accord avec cette phrase."
+    },
+    {
+     "move": "Argument 1: paying rent leaves nothing",
+     "quote": "quand on loue, on paie chaque mois et on ne garde rien"
+    },
+    {
+     "move": "Argument 2: rent can rise",
+     "quote": "le propriétaire du logement peut augmenter le loyer chaque année"
+    },
+    {
+     "move": "Argument 3: the house gains value",
+     "quote": "une maison prend de la valeur avec le temps"
+    },
+    {
+     "move": "Admits a difficulty",
+     "quote": "l'achat demande beaucoup d'argent au début"
+    },
+    {
+     "move": "Simple answer",
+     "quote": "la banque peut prêter cet argent"
+    }
+   ]
+  },
+  {
+   "num": 4,
+   "level": "B2",
+   "format": "text",
+   "salutation": "",
+   "body": "Cette phrase a le défaut du mot « toujours ». Acheter reste souvent avantageux, mais l'affirmer sans nuance ignore la situation de beaucoup de ménages.\n\nPrenons d'abord la mobilité. Une personne qui vient d'arriver au pays, ou un jeune qui change de ville pour un emploi, ne savent pas où ils vivront dans trois ans. Or vendre une maison coûte cher en frais de courtier et en taxes, alors qu'un locataire peut simplement quitter son logement à la fin du bail.\n\nIl y a ensuite les coûts cachés. Le propriétaire paie des taxes foncières, une assurance et les réparations, par exemple un toit à refaire pour dix mille dollars ou une chaudière en panne en plein hiver. Le locataire, lui, connaît sa dépense mensuelle et appelle le propriétaire quand quelque chose casse.\n\nLe troisième point concerne l'argent mis de côté. Dans une ville comme Toronto, la mise de fonds atteint des dizaines de milliers de dollars. Si un couple plaçait cette somme dans un fonds de retraite et louait un logement plus petit, il pourrait très bien se retrouver plus riche à soixante-cinq ans qu'un couple endetté pendant trente ans.\n\nJe reconnais pourtant que la propriété offre une vraie stabilité, surtout à la retraite, quand le loyer pèse sur une pension modeste. Bien que l'achat convienne à une famille installée durablement, il ne constitue pas une règle universelle. Chacun devrait comparer ses revenus, ses projets et le prix du marché avant de décider.",
+   "closing": "",
+   "arguments": 3,
+   "moves": [
+    {
+     "move": "Challenges the absolute word in the statement",
+     "quote": "Cette phrase a le défaut du mot « toujours »."
+    },
+    {
+     "move": "Argument 1: mobility, with a contrast",
+     "quote": "alors qu'un locataire peut simplement quitter son logement à la fin du bail"
+    },
+    {
+     "move": "Argument 2: hidden costs, with examples",
+     "quote": "un toit à refaire pour dix mille dollars"
+    },
+    {
+     "move": "Argument 3: opportunity cost, with a hypothesis",
+     "quote": "Si un couple plaçait cette somme dans un fonds de retraite"
+    },
+    {
+     "move": "Concession about stability",
+     "quote": "la propriété offre une vraie stabilité"
+    },
+    {
+     "move": "Concession with the subjunctive",
+     "quote": "Bien que l'achat convienne à une famille installée durablement"
+    },
+    {
+     "move": "Qualified conclusion",
+     "quote": "il ne constitue pas une règle universelle"
+    }
+   ]
+  },
+  {
+   "num": 5,
+   "level": "B1",
+   "format": "letter",
+   "salutation": "Madame, Monsieur,",
+   "body": "Cette idée me paraît bonne. En Ontario, les médicaments sur ordonnance devraient être gratuits pour tous les résidents.\n\nLa première raison est la santé. Certaines personnes n'achètent pas leurs médicaments parce qu'ils coûtent trop cher. Elles deviennent plus malades et elles doivent ensuite aller à l'hôpital.\n\nLa deuxième raison est l'égalité. Les riches peuvent payer facilement, mais les familles pauvres et les personnes âgées ont des difficultés. Tout le monde doit avoir les mêmes soins dans un pays comme le Canada.\n\nLa troisième raison est l'argent du gouvernement. Si les gens restent en bonne santé, l'État dépense moins pour les hôpitaux. C'est une économie à long terme.\n\nCertains disent que ce programme coûte trop cher. C'est possible, mais la santé est plus importante que l'argent. Je pense donc que le gouvernement de l'Ontario doit adopter cette mesure.",
+   "closing": "Veuillez agréer, Madame, Monsieur, mes salutations distinguées.",
+   "arguments": 3,
+   "moves": [
+    {
+     "move": "States the position",
+     "quote": "Cette idée me paraît bonne."
+    },
+    {
+     "move": "Argument 1: health",
+     "quote": "La première raison est la santé."
+    },
+    {
+     "move": "Argument 2: equality",
+     "quote": "La deuxième raison est l'égalité."
+    },
+    {
+     "move": "Argument 3: government savings",
+     "quote": "Si les gens restent en bonne santé, l'État dépense moins pour les hôpitaux"
+    },
+    {
+     "move": "Mentions the cost objection",
+     "quote": "ce programme coûte trop cher"
+    },
+    {
+     "move": "Short answer and conclusion",
+     "quote": "la santé est plus importante que l'argent"
+    }
+   ]
+  },
+  {
+   "num": 5,
+   "level": "B2",
+   "format": "letter",
+   "salutation": "À la rédaction,",
+   "body": "Je suis résolument favorable à cette mesure, car l'argent ne devrait jamais décider de qui se soigne.\n\nUn premier constat est médical. Au Canada, des patients atteints de diabète ou d'hypertension réduisent leurs doses, voire arrêtent leur traitement, parce qu'ils n'ont pas les moyens de renouveler leur ordonnance. Leur état s'aggrave alors, et ils se retrouvent aux urgences, où les soins coûtent bien plus cher que le médicament qui aurait évité l'hospitalisation.\n\nIl faut aussi tenir compte de l'inégalité actuelle. Aujourd'hui, l'accès aux médicaments dépend souvent de l'assurance que fournit l'employeur. Une personne qui occupe un emploi précaire, qui travaille à son compte ou qui vient d'immigrer n'en a pas toujours une, et elle doit choisir entre la pharmacie et le loyer. Un régime public mettrait tous les résidents sur le même pied.\n\nUn troisième argument touche au coût, car un acheteur public unique négocie de meilleurs prix auprès des fabricants qu'une multitude de petits régimes privés. En achetant de grandes quantités, la province pourrait donc compenser une partie de la dépense.\n\nOn objectera que les contribuables paieraient la facture et que certains patients demanderaient des produits inutiles. Cette crainte est fondée. Pourtant, chaque ordonnance reste signée par un médecin, et une liste de médicaments essentiels, pour commencer, limiterait les abus. À long terme, la prévention coûte moins cher que le traitement des complications. Je souhaite donc que le gouvernement avance, mais avec prudence.",
+   "closing": "Avec mes salutations distinguées,",
+   "arguments": 3,
+   "moves": [
+    {
+     "move": "Firm, unconditional position",
+     "quote": "Je suis résolument favorable à cette mesure"
+    },
+    {
+     "move": "Argument 1: patients who stop treatment, with a chain of consequences",
+     "quote": "ils se retrouvent aux urgences"
+    },
+    {
+     "move": "Argument 2: inequality linked to employer insurance",
+     "quote": "l'accès aux médicaments dépend souvent de l'assurance que fournit l'employeur"
+    },
+    {
+     "move": "Concrete cases",
+     "quote": "qui travaille à son compte ou qui vient d'immigrer"
+    },
+    {
+     "move": "Argument 3: bulk purchasing",
+     "quote": "un acheteur public unique négocie de meilleurs prix"
+    },
+    {
+     "move": "States the objection",
+     "quote": "les contribuables paieraient la facture"
+    },
+    {
+     "move": "Answers it and ends with a measured stance",
+     "quote": "limiterait les abus"
+    }
+   ]
+  }
+ ]
+}

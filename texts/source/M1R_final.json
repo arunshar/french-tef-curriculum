@@ -1,0 +1,574 @@
+{
+ "chunk": "M1R",
+ "qpt": 5,
+ "texts": [
+  {
+   "num": 1,
+   "title": "Votre première semaine au Centre jardin Pommier",
+   "level": "A2",
+   "kind": "Email",
+   "topic": "Work",
+   "note": "",
+   "body": "Objet : Votre première semaine\n\nBonjour Marc,\n\nBienvenue dans notre équipe ! Votre première journée est lundi 12 avril. Venez à 7 h 30 devant l'entrée des employés, derrière le magasin. Apportez des bottes et des gants. Nous vous donnerons les vêtements de travail verts mardi.\n\nLundi, vous allez rencontrer Karim, le chef des plantes. Il va vous montrer les serres et vous expliquer comment on arrose les fleurs. L'après-midi, vous allez aider à la caisse, parce que le magasin est très occupé au printemps. Vous ne travaillerez pas seul. Une collègue, Anne, restera avec vous toute la journée.\n\nLe dîner est à midi. Il y a un micro-ondes dans la salle de repos, mais il n'y a pas de cuisine. Apportez votre repas ou achetez-le au café en face du magasin.\n\nSi vous avez un problème lundi matin, téléphonez-moi au 250 555 0142.\n\nÀ lundi,\nSophie Ouellet\nCentre jardin Pommier, Kelowna",
+   "questions": [
+    {
+     "stem": "Par où Marc doit-il entrer lundi matin ?",
+     "hint": "",
+     "key": "Par une porte à l'arrière, réservée au personnel",
+     "distractors": [
+      "Par la grande porte, avec les clients du magasin",
+      "Par la serre, où travaille le chef des plantes",
+      "Par la caisse, à côté du café en face"
+     ],
+     "reason": "Sophie écrit \"devant l'entrée des employés, derrière le magasin.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi Marc aidera-t-il à la caisse l'après-midi ?",
+     "hint": "",
+     "key": "Les clients sont nombreux au printemps",
+     "distractors": [
+      "Karim est absent lundi après-midi",
+      "Anne a besoin de repos pendant la journée",
+      "Marc a déjà travaillé comme caissier"
+     ],
+     "reason": "Sophie écrit \"parce que le magasin est très occupé au printemps.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quand Marc aura-t-il les vêtements de travail verts ?",
+     "hint": "",
+     "key": "Le lendemain de son premier jour",
+     "distractors": [
+      "Dès lundi matin, à son arrivée",
+      "À la fin de la première semaine",
+      "Après sa rencontre avec Karim"
+     ],
+     "reason": "Sophie écrit \"Nous vous donnerons les vêtements de travail verts mardi.\" Le premier jour est lundi, donc mardi est le lendemain.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que peut faire Marc pour le repas de midi ?",
+     "hint": "",
+     "key": "Apporter son repas ou l'acheter au café",
+     "distractors": [
+      "Cuisiner son repas dans la salle de repos",
+      "Manger au café avec Anne, aux frais du centre",
+      "Demander un repas préparé à Karim"
+     ],
+     "reason": "Sophie écrit \"il n'y a pas de cuisine. Apportez votre repas ou achetez-le au café en face du magasin.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi Sophie écrit-elle ce courriel ?",
+     "hint": "",
+     "key": "Pour donner à Marc les informations de son premier jour",
+     "distractors": [
+      "Pour changer la date de début de son travail au centre",
+      "Pour demander à Marc de remplacer Karim cette semaine",
+      "Pour expliquer le salaire et les jours de congé de Marc"
+     ],
+     "reason": "Le courriel donne l'heure, l'entrée, le programme du lundi et un numéro de téléphone. Le but est de donner à Marc ce qu'il doit savoir pour son premier jour.",
+     "qtype": "purpose"
+    }
+   ]
+  },
+  {
+   "num": 2,
+   "title": "Le vaccin contre la grippe à la pharmacie",
+   "level": "A2",
+   "kind": "Notice",
+   "topic": "Health",
+   "note": "",
+   "body": "Avis aux clients : le vaccin contre la grippe\n\nLa pharmacie Gagnon, à Sudbury, offre le vaccin contre la grippe à partir du 3 octobre. Le vaccin est gratuit pour toutes les personnes de six mois et plus, mais il faut apporter la carte d'assurance maladie.\n\nDu lundi au vendredi, le pharmacien donne les vaccins de 9 h à 12 h, sans rendez-vous. L'après-midi, de 13 h à 17 h, il faut prendre rendez-vous au 705 555 0187 ou sur le site de la pharmacie. Le samedi, la pharmacie est ouverte, mais elle ne donne pas de vaccins.\n\nAprès le vaccin, restez quinze minutes dans la salle d'attente. Le pharmacien veut voir si vous vous sentez bien. Certaines personnes ont un peu mal au bras pendant un ou deux jours. C'est normal.\n\nSi vous avez de la fièvre le jour du vaccin, ne venez pas. Téléphonez à la pharmacie et choisissez un autre jour. Les enfants de moins de douze ans doivent venir avec un adulte.",
+   "questions": [
+    {
+     "stem": "Que doit apporter le client pour recevoir le vaccin ?",
+     "hint": "",
+     "key": "Sa carte de l'assurance maladie",
+     "distractors": [
+      "Une lettre de son médecin de famille",
+      "Un papier qui prouve son adresse",
+      "Un carnet avec ses vaccins précédents"
+     ],
+     "reason": "L'avis dit \"il faut apporter la carte d'assurance maladie.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Un client arrive un mardi à 10 h, sans rendez-vous. Que peut-il faire ?",
+     "hint": "",
+     "key": "Se faire vacciner pendant sa visite",
+     "distractors": [
+      "Revenir le samedi, quand on donne des vaccins",
+      "Attendre l'après-midi, quand le vaccin est gratuit",
+      "Téléphoner d'abord pour choisir un autre jour"
+     ],
+     "reason": "Les vaccins se donnent \"du lundi au vendredi\" de 9 h à 12 h \"sans rendez-vous\", et mardi à 10 h entre dans ces heures.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pourquoi le client reste-t-il quinze minutes après le vaccin ?",
+     "hint": "",
+     "key": "Le pharmacien veut vérifier qu'il se sent bien",
+     "distractors": [
+      "Le vaccin a besoin de temps pour agir sur lui",
+      "La pharmacie doit préparer sa carte d'assurance",
+      "Un médecin doit lui poser plusieurs questions"
+     ],
+     "reason": "L'avis dit \"Le pharmacien veut voir si vous vous sentez bien.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que doit faire une personne qui a de la fièvre le jour prévu ?",
+     "hint": "",
+     "key": "Rester chez elle et fixer une autre date",
+     "distractors": [
+      "Venir quand même et attendre plus longtemps",
+      "Venir avec un adulte pour se faire vacciner",
+      "Aller directement voir un médecin de famille"
+     ],
+     "reason": "L'avis dit \"ne venez pas. Téléphonez à la pharmacie et choisissez un autre jour.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quelle différence y a-t-il entre le matin et l'après-midi en semaine ?",
+     "hint": "",
+     "key": "Le matin, aucun rendez-vous n'est nécessaire",
+     "distractors": [
+      "Le matin, le vaccin coûte plus cher qu'à 13 h",
+      "L'après-midi, seuls les enfants peuvent venir",
+      "L'après-midi, la pharmacie ne demande aucune carte"
+     ],
+     "reason": "Le matin les vaccins sont donnés sans rendez-vous, et l'après-midi \"il faut prendre rendez-vous\".",
+     "qtype": "contrast"
+    }
+   ]
+  },
+  {
+   "num": 3,
+   "title": "L'horaire d'hiver du traversier de l'île du Phare",
+   "level": "A2",
+   "kind": "Schedule",
+   "topic": "Transport",
+   "note": "",
+   "body": "Horaire d'hiver du traversier de l'île du Phare\n\nLe traversier part du quai de Matane et il va à l'île du Phare. Le voyage dure 25 minutes.\n\nDu lundi au vendredi, il y a quatre départs de Matane : à 7 h, à 10 h, à 15 h et à 18 h. Les départs de l'île ont lieu 30 minutes plus tard : à 7 h 30, à 10 h 30, à 15 h 30 et à 18 h 30. Le samedi, il y a seulement deux départs de Matane : à 9 h et à 16 h. Le dimanche, le traversier ne fonctionne pas.\n\nUn billet coûte 12 $ pour un adulte et 6 $ pour un enfant. Les enfants de moins de cinq ans voyagent gratuitement. Pour une voiture, ajoutez 20 $.\n\nOn peut acheter les billets au quai, mais il faut arriver 20 minutes avant le départ, parce que les voitures embarquent d'abord. Quand il y a beaucoup de vent ou de neige, le traversier reste au quai. Téléphonez au 418 555 0163 avant de partir.",
+   "questions": [
+    {
+     "stem": "Combien de temps dure le voyage ?",
+     "hint": "",
+     "key": "Un peu moins d'une demi-heure",
+     "distractors": [
+      "Un peu plus de quarante minutes",
+      "Environ quarante-cinq minutes",
+      "Presque une heure entière"
+     ],
+     "reason": "Le texte dit \"Le voyage dure 25 minutes.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Mme Roy habite sur l'île. Un mardi, elle doit être à Matane à 8 h. Quel départ doit-elle prendre ?",
+     "hint": "",
+     "key": "Celui de 7 h 30, depuis l'île",
+     "distractors": [
+      "Celui de 7 h, depuis le quai de Matane",
+      "Celui de 10 h 30, depuis l'île",
+      "Celui de 7 h 30, depuis le quai de Matane"
+     ],
+     "reason": "Les départs de l'île sont à 7 h 30, et le voyage dure 25 minutes, donc elle arrive à 7 h 55.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Un adulte, un enfant de huit ans et une voiture voyagent un mercredi. Combien paient-ils en tout ?",
+     "hint": "",
+     "key": "Trente-huit dollars",
+     "distractors": [
+      "Trente-deux dollars",
+      "Quarante-quatre dollars",
+      "Dix-huit dollars"
+     ],
+     "reason": "Adulte 12 $ plus enfant 6 $ plus voiture 20 $ font 38 $.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pourquoi faut-il arriver vingt minutes avant le départ ?",
+     "hint": "",
+     "key": "Les voitures montent à bord avant les passagers",
+     "distractors": [
+      "Le quai ferme ses portes vingt minutes avant",
+      "Les billets coûtent plus cher à la dernière minute",
+      "Le traversier part parfois plus tôt que prévu"
+     ],
+     "reason": "Le texte dit \"il faut arriver 20 minutes avant le départ, parce que les voitures embarquent d'abord.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que doit faire un voyageur quand il neige beaucoup ?",
+     "hint": "",
+     "key": "Appeler le service avant de quitter la maison",
+     "distractors": [
+      "Venir plus tôt pour avoir une bonne place",
+      "Acheter son billet à l'avance au quai",
+      "Choisir un départ plus tard le même jour"
+     ],
+     "reason": "Le traversier \"reste au quai\" par grand vent ou beaucoup de neige, et le texte dit \"Téléphonez au 418 555 0163 avant de partir.\"",
+     "qtype": "inference"
+    }
+   ]
+  },
+  {
+   "num": 4,
+   "title": "Le Wi-Fi gratuit de la bibliothèque",
+   "level": "A2",
+   "kind": "Instructions",
+   "topic": "Technology",
+   "note": "",
+   "body": "Comment utiliser le Wi-Fi gratuit de la bibliothèque\n\nLe Wi-Fi de la bibliothèque, à Yellowknife, est gratuit pour tous les visiteurs, mais il faut suivre quelques étapes la première fois.\n\nPremière étape : ouvrez les réglages de votre téléphone et choisissez le réseau qui s'appelle BiblioNord. Vous n'avez pas besoin de mot de passe pour cette étape. Après cela, une page s'ouvre toute seule. Si elle ne s'ouvre pas, ouvrez le navigateur et écrivez n'importe quelle adresse.\n\nSur cette page, entrez votre numéro de carte de bibliothèque. Il y a dix chiffres au dos de la carte. Si vous n'avez pas de carte, demandez un code de visiteur au comptoir. Ce code est valable une journée seulement.\n\nPour terminer, cliquez sur le bouton « Se connecter ». Vous pouvez rester connecté pendant trois heures. Après trois heures, le réseau vous déconnecte et vous devez recommencer.\n\nDans les salles d'étude, le signal est faible. Asseyez-vous près des grandes fenêtres, parce que la réception y est meilleure. Ne téléchargez pas de gros films : le réseau devient lent pour tout le monde.",
+   "questions": [
+    {
+     "stem": "Que faut-il choisir en premier dans les réglages du téléphone ?",
+     "hint": "",
+     "key": "Le réseau sans fil de la bibliothèque",
+     "distractors": [
+      "La page où l'on écrit son code de visiteur",
+      "Le navigateur avec une adresse quelconque",
+      "Le bouton pour rester connecté trois heures"
+     ],
+     "reason": "Le texte dit \"ouvrez les réglages de votre téléphone et choisissez le réseau qui s'appelle BiblioNord.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que peut faire un visiteur qui n'a pas de carte de bibliothèque ?",
+     "hint": "",
+     "key": "Demander un code pour la journée au comptoir",
+     "distractors": [
+      "Écrire dix chiffres au dos d'une autre carte",
+      "Utiliser le réseau trois heures sans aucun code",
+      "Acheter un code valable pour toute la semaine"
+     ],
+     "reason": "Le texte dit \"demandez un code de visiteur au comptoir. Ce code est valable une journée seulement.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que se passe-t-il après trois heures de connexion ?",
+     "hint": "",
+     "key": "Le réseau coupe l'accès et il faut recommencer",
+     "distractors": [
+      "Le visiteur reçoit un nouveau code au comptoir",
+      "Le signal devient plus faible dans les salles",
+      "La carte de bibliothèque ne fonctionne plus"
+     ],
+     "reason": "Le texte dit \"le réseau vous déconnecte et vous devez recommencer.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi le texte conseille-t-il de s'asseoir près des fenêtres ?",
+     "hint": "",
+     "key": "La réception est meilleure à cet endroit",
+     "distractors": [
+      "Les salles d'étude sont réservées aux étudiants",
+      "Le comptoir donne des codes près des fenêtres",
+      "La page de connexion s'ouvre plus vite dehors"
+     ],
+     "reason": "Le signal est faible dans les salles d'étude, et près des grandes fenêtres \"la réception y est meilleure.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi la bibliothèque demande-t-elle de ne pas télécharger de gros films ?",
+     "hint": "",
+     "key": "Elle ne veut pas ralentir le réseau pour les autres visiteurs",
+     "distractors": [
+      "Elle veut garder les visiteurs trois heures dans la salle",
+      "Elle veut garder le meilleur signal pour les salles d'étude",
+      "Elle veut limiter le nombre de visiteurs par jour"
+     ],
+     "reason": "Le texte dit \"le réseau devient lent pour tout le monde.\" La règle protège la vitesse commune.",
+     "qtype": "purpose"
+    }
+   ]
+  },
+  {
+   "num": 5,
+   "title": "Une lettre pour renouveler le permis",
+   "level": "B1",
+   "kind": "Letter",
+   "topic": "Government services",
+   "note": "",
+   "body": "Regina, le 8 mars\n\nMadame Boudreau,\n\nVotre permis de conduire expire le 30 avril. Il faut que vous le renouveliez avant cette date. Si vous attendez, vous devrez repasser l'examen de la vue et payer 25 $ de frais supplémentaires.\n\nVous avez trois façons de renouveler votre permis. La première est le renouvellement en ligne. Cette option est la plus rapide, mais elle n'est possible que si votre adresse n'a pas changé et si votre photo date de moins de cinq ans. Or, d'après notre dossier, votre photo a été prise il y a plus de six ans. Le renouvellement en ligne ne fonctionnera donc pas pour vous.\n\nLa deuxième est de vous présenter à l'un de nos trois bureaux, où une employée prendra une nouvelle photo. Le bureau de la rue Victoria reste ouvert jusqu'à 19 h le jeudi. Si vous préférez éviter les files d'attente, nous vous suggérons de venir un matin de semaine.\n\nLa troisième est d'envoyer le formulaire par la poste, mais nous vous conseillons de ne pas le faire. Le courrier est parfois lent, et nous devons recevoir votre dossier au plus tard le 20 avril pour le traiter à temps.\n\nLe renouvellement coûte 90 $ pour cinq ans. Nous acceptons la carte de crédit et la carte de débit, mais nous n'acceptons pas l'argent comptant. Si vous avez des questions, téléphonez-nous au 306 555 0129 avant le 15 avril.\n\nVeuillez agréer, Madame, nos salutations distinguées.\n\nHélène Gauthier\nService des permis de conduire",
+   "questions": [
+    {
+     "stem": "Pourquoi Mme Boudreau ne peut-elle pas renouveler son permis en ligne ?",
+     "hint": "",
+     "key": "Sa photo est trop vieille pour ce service",
+     "distractors": [
+      "Son adresse a changé depuis l'an dernier",
+      "Elle a déjà dépassé la date limite du 30 avril",
+      "Elle n'a pas encore payé les frais supplémentaires"
+     ],
+     "reason": "La lettre dit que la photo doit dater de moins de cinq ans et que la sienne a plus de six ans.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que se passera-t-il si Mme Boudreau attend après le 30 avril ?",
+     "hint": "",
+     "key": "Elle paiera un supplément et refera le test de vision",
+     "distractors": [
+      "Elle perdra le droit de conduire pour cinq ans",
+      "Elle devra reprendre tout l'examen de conduite en ville",
+      "Elle devra venir le jeudi soir à la rue Victoria"
+     ],
+     "reason": "La lettre dit \"vous devrez repasser l'examen de la vue et payer 25 $ de frais supplémentaires.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi le service déconseille-t-il l'envoi par la poste ?",
+     "hint": "",
+     "key": "Le courrier risque d'arriver après la date de traitement",
+     "distractors": [
+      "Le formulaire doit être signé devant une employée",
+      "Le service ne lit pas le courrier avant le 30 avril",
+      "Les frais sont plus élevés pour un dossier envoyé"
+     ],
+     "reason": "Le courrier est parfois lent et le dossier doit arriver au plus tard le 20 avril, donc l'envoi est risqué.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Dans la phrase « Cette option est la plus rapide », à quoi « Cette option » renvoie-t-elle ?",
+     "hint": "",
+     "key": "Au renouvellement par Internet",
+     "distractors": [
+      "Au passage dans l'un des trois bureaux",
+      "À l'envoi du formulaire par la poste",
+      "À l'examen de la vue avec une employée"
+     ],
+     "reason": "\"La première est le renouvellement en ligne. Cette option est la plus rapide.\"",
+     "qtype": "reference"
+    },
+    {
+     "stem": "Comment Mme Boudreau peut-elle payer le renouvellement ?",
+     "hint": "",
+     "key": "Avec une carte, mais pas avec des billets",
+     "distractors": [
+      "Seulement avec de l'argent comptant au bureau",
+      "Avec une carte de crédit, mais pas de débit",
+      "Par chèque, joint au formulaire envoyé par la poste"
+     ],
+     "reason": "La lettre dit \"Nous acceptons la carte de crédit et la carte de débit, mais nous n'acceptons pas l'argent comptant.\"",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 6,
+   "title": "Mon défi de trois mois sans achats inutiles",
+   "level": "B1",
+   "kind": "Blog post",
+   "topic": "Shopping and money",
+   "note": "",
+   "body": "Mon défi : trois mois sans achats inutiles\n\nLe mois dernier, j'ai ouvert mon relevé de carte de crédit et j'ai eu une surprise. J'avais dépensé 340 $ en vêtements, en gadgets et en livres que je n'utilise presque jamais. Je me suis lancé un défi : pendant trois mois, je n'achète rien qui ne soit pas nécessaire.\n\nVoici mes règles. D'abord, j'attends 48 heures avant tout achat de plus de 30 $. Souvent, l'envie disparaît pendant ce temps. Ensuite, je regarde dans les magasins d'occasion avant d'aller dans un centre commercial. Cet automne, j'ai trouvé un manteau d'hiver à 45 $ dans un magasin de l'avenue Corydon, à Winnipeg. Il coûtait 220 $ neuf. Enfin, je note chaque dépense dans une application, même un café.\n\nCe n'est pas toujours facile. Ma sœur, qui adore les soldes, m'a dit que mon défi était ridicule. Selon elle, on économise plus en achetant beaucoup quand les prix baissent. Mais j'ai constaté le contraire. Le mois passé, elle a acheté six chandails en solde, et elle en porte deux. Moi, je n'ai rien acheté, et mon compte d'épargne a grossi de 120 $.\n\nJe ne dis pas qu'il faut tout arrêter. Si vous avez vraiment besoin de quelque chose, achetez-le sans culpabilité. Je vous conseille seulement de prendre le temps de réfléchir. Mon prochain objectif est de mettre 500 $ de côté pour un voyage à Churchill, où j'aimerais voir les ours polaires en octobre.",
+   "questions": [
+    {
+     "stem": "Pourquoi l'auteur a-t-il lancé son défi ?",
+     "hint": "",
+     "key": "Il a vu qu'il achetait beaucoup de choses peu utiles",
+     "distractors": [
+      "Il voulait économiser pour acheter un manteau neuf",
+      "Sa sœur lui avait proposé de tester une application",
+      "Il avait perdu sa carte de crédit le mois dernier"
+     ],
+     "reason": "Son relevé montre 340 $ dépensés en objets qu'il n'utilise presque pas, et il décide alors de n'acheter que le nécessaire.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que fait l'auteur avant un achat de plus de 30 $ ?",
+     "hint": "",
+     "key": "Il patiente deux jours pour voir si l'envie reste",
+     "distractors": [
+      "Il compare le prix dans trois centres commerciaux",
+      "Il demande l'avis de sa sœur au téléphone",
+      "Il met la somme dans son compte d'épargne"
+     ],
+     "reason": "Le texte dit \"j'attends 48 heures avant tout achat de plus de 30 $. Souvent, l'envie disparaît.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quelle différence y a-t-il entre l'opinion de l'auteur et celle de sa sœur ?",
+     "hint": "",
+     "key": "Il préfère ne rien acheter, tandis qu'elle profite des soldes",
+     "distractors": [
+      "Elle veut arrêter les achats, tandis qu'il aime les soldes",
+      "Elle trouve le défi utile, tandis qu'il le trouve ridicule",
+      "Il achète beaucoup, tandis qu'elle compare les prix"
+     ],
+     "reason": "La sœur adore les soldes et juge le défi ridicule, alors que l'auteur économise en n'achetant rien.",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Combien l'auteur a-t-il économisé avec le manteau d'occasion ?",
+     "hint": "",
+     "key": "Cent soixante-quinze dollars",
+     "distractors": [
+      "Deux cent vingt dollars",
+      "Quarante-cinq dollars",
+      "Cent vingt dollars"
+     ],
+     "reason": "Le manteau coûtait 220 $ neuf et il l'a payé 45 $, donc la différence est de 175 $.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Quelle est l'attitude de l'auteur envers les achats nécessaires ?",
+     "hint": "",
+     "key": "Il les accepte, mais il veut réfléchir d'abord",
+     "distractors": [
+      "Il les interdit, même pendant son défi de trois mois",
+      "Il les remet toujours au mois suivant, par principe",
+      "Il les évite parce que sa sœur les critique"
+     ],
+     "reason": "Il écrit \"Si vous avez vraiment besoin de quelque chose, achetez-le sans culpabilité\" et conseille de \"prendre le temps de réfléchir.\"",
+     "qtype": "attitude"
+    }
+   ]
+  },
+  {
+   "num": 7,
+   "title": "La dernière traversée au Théâtre de la Baie",
+   "level": "B1",
+   "kind": "Review",
+   "topic": "Culture and arts",
+   "note": "",
+   "body": "Critique : La dernière traversée au Théâtre de la Baie, à Caraquet\n\nHier soir, j'ai vu la nouvelle pièce de la troupe locale, et je dois avouer que je n'en attendais pas grand-chose. Les trois dernières productions m'avaient déçu, car leurs histoires étaient longues et les décors presque vides. Cette fois, j'ai été agréablement surpris.\n\nLa pièce raconte l'histoire d'une famille de pêcheurs qui doit décider s'il faut vendre le bateau du grand-père. Le rôle de la fille aînée, joué par Julie Arsenault, est le meilleur : elle réussit à être drôle et touchante dans la même scène. Il faut aussi féliciter le décorateur, qui a construit un vrai quai sur la scène. Quand les vagues sont projetées au fond, on a l'impression d'entendre la mer.\n\nTout n'est pas parfait, pourtant. Le deuxième acte dure trop longtemps, et deux personnages secondaires disparaissent sans explication. De plus, la musique est parfois si forte qu'on n'entend pas les acteurs.\n\nEn résumé, je recommande la pièce, surtout si vous aimez les histoires de famille. Il vaut mieux réserver tôt : la salle compte seulement 120 places, et la troupe joue quatre soirs, jusqu'à samedi. Les billets coûtent 28 $, ou 18 $ pour les étudiants.",
+   "questions": [
+    {
+     "stem": "Que pensait l'auteur de la troupe avant la soirée ?",
+     "hint": "",
+     "key": "Il craignait de voir un spectacle ennuyeux",
+     "distractors": [
+      "Il croyait que le décor serait magnifique",
+      "Il était sûr que la pièce serait trop courte",
+      "Il connaissait déjà toute l'histoire de la pièce"
+     ],
+     "reason": "Il écrit qu'il n'attendait pas grand-chose, car les trois dernières productions l'avaient déçu.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Qu'est-ce que l'auteur admire chez Julie Arsenault ?",
+     "hint": "",
+     "key": "Elle fait rire et émeut le public à la fois",
+     "distractors": [
+      "Elle a écrit le texte de la pièce elle-même",
+      "Elle a construit le quai sur la scène",
+      "Elle joue le rôle du grand-père pêcheur"
+     ],
+     "reason": "Il écrit \"elle réussit à être drôle et touchante dans la même scène.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Dans la phrase « Cette fois, j'ai été agréablement surpris », que signifie « Cette fois » ?",
+     "hint": "",
+     "key": "La soirée où il a découvert la nouvelle pièce",
+     "distractors": [
+      "La fois où il a vu les trois dernières productions",
+      "Le moment où la troupe a changé de décorateur",
+      "La saison où le théâtre a ouvert ses portes"
+     ],
+     "reason": "\"Cette fois, j'ai été agréablement surpris\" s'oppose aux trois productions précédentes et désigne la soirée de la nouvelle pièce.",
+     "qtype": "reference"
+    },
+    {
+     "stem": "Quel est le jugement général de l'auteur ?",
+     "hint": "",
+     "key": "Un bon spectacle, malgré quelques défauts de rythme et de son",
+     "distractors": [
+      "Un spectacle raté, même si les décors sont très beaux",
+      "Un spectacle parfait, sans aucun défaut de rythme ni de son",
+      "Une pièce moyenne, que le public a très peu applaudie à la fin"
+     ],
+     "reason": "Il félicite l'actrice et le décor, critique le deuxième acte, les personnages secondaires et la musique, puis écrit \"je recommande la pièce.\"",
+     "qtype": "main idea"
+    },
+    {
+     "stem": "Pourquoi l'auteur conseille-t-il de réserver tôt ?",
+     "hint": "",
+     "key": "La salle est petite et la série de soirées est courte",
+     "distractors": [
+      "Les billets coûtent plus cher le jour du spectacle",
+      "La troupe joue seulement le soir de la première",
+      "Les étudiants doivent confirmer leur présence"
+     ],
+     "reason": "La salle compte 120 places et la troupe joue quatre soirs seulement, donc les places partiront vite.",
+     "qtype": "inference"
+    }
+   ]
+  },
+  {
+   "num": 8,
+   "title": "Le Club de ski de fond de Whitehorse",
+   "level": "B1",
+   "kind": "FAQ",
+   "topic": "Sports and fitness",
+   "note": "",
+   "body": "Foire aux questions du Club de ski de fond de Whitehorse\n\nJe n'ai jamais fait de ski de fond. Puis-je m'inscrire ?\nOui, bien sûr. Le groupe du mardi soir est conçu pour les débutants. Pendant six semaines, un entraîneur vous enseigne les bases sur les pistes près de la rivière. Il vaut mieux que vous veniez avec un ami, mais ce n'est pas obligatoire.\n\nFaut-il acheter son équipement ?\nNon, pas au début. Le club prête des skis, des bâtons et des bottes aux débutants. En revanche, il faut que vous apportiez vos propres vêtements d'hiver, avec des gants et un bonnet. Si vous aimez ce sport, attendez la fin de la session avant de dépenser de l'argent. Un équipement neuf coûte souvent plus de 400 $, et l'entraîneur pourra vous dire quel modèle vous convient. Les magasins d'occasion en offrent aussi.\n\nQue se passe-t-il quand il fait très froid ?\nQuand la température descend sous -25 °C, nous annulons la séance et nous envoyons un courriel avant 16 h. Si vous ne recevez rien, la séance a lieu.\n\nCombien coûte l'inscription ?\nLes six semaines coûtent 90 $ pour un adulte. Les étudiants paient la moitié. Il faut payer avant le 15 novembre pour que votre place soit confirmée.\n\nMon ami skie depuis des années. Peut-il venir avec moi ?\nOui, mais il ne pourra pas s'entraîner avec vous le mardi. Le groupe du jeudi s'adresse aux skieurs expérimentés. Ils skient plus vite et plus longtemps, ce qui n'est pas idéal pour un débutant.",
+   "questions": [
+    {
+     "stem": "Que veut le club en conseillant d'attendre la fin de la session ?",
+     "hint": "",
+     "key": "Que le débutant sache d'abord s'il aime ce sport",
+     "distractors": [
+      "Que le débutant paie moins cher son inscription",
+      "Que le club ait le temps de vendre son matériel",
+      "Que le débutant trouve un ami pour skier avec lui"
+     ],
+     "reason": "Le texte dit \"Si vous aimez ce sport, attendez la fin de la session avant de dépenser de l'argent.\" Il faut combiner la condition (aimer le sport) et le conseil d'attendre : le club veut que le débutant soit sûr de son choix.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Un soir de grand froid, vous ne recevez aucun courriel à 16 h 30. Que devez-vous conclure ?",
+     "hint": "",
+     "key": "Que l'entraînement aura lieu comme prévu",
+     "distractors": [
+      "Que la séance est reportée au lendemain",
+      "Que le club vous téléphonera plus tard",
+      "Que le groupe du jeudi remplace celui du mardi"
+     ],
+     "reason": "Le club envoie un courriel avant 16 h pour annuler. Le texte dit \"Si vous ne recevez rien, la séance a lieu.\"",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Combien un étudiant paie-t-il pour les six semaines ?",
+     "hint": "",
+     "key": "Quarante-cinq dollars",
+     "distractors": [
+      "Quatre-vingt-dix dollars",
+      "Soixante dollars",
+      "Trente dollars"
+     ],
+     "reason": "Les adultes paient 90 $ et \"Les étudiants paient la moitié\", donc 45 $.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Qu'est-ce qu'un débutant doit apporter à la séance ?",
+     "hint": "",
+     "key": "Ses habits d'hiver, mais pas son équipement de ski",
+     "distractors": [
+      "Ses propres skis, ses bâtons et ses bottes",
+      "Un équipement neuf d'environ 400 $",
+      "Seulement son numéro d'inscription"
+     ],
+     "reason": "Le club prête le matériel, \"en revanche, il faut que vous apportiez vos propres vêtements d'hiver.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi l'ami expérimenté ne rejoindra-t-il pas le groupe du mardi ?",
+     "hint": "",
+     "key": "Son niveau est trop élevé pour ce groupe",
+     "distractors": [
+      "Il doit d'abord payer avant le 15 novembre",
+      "Le groupe du mardi est réservé aux étudiants",
+      "Il n'a pas de bottes de ski adaptées"
+     ],
+     "reason": "Le groupe du jeudi s'adresse aux skieurs expérimentés qui skient plus vite, donc le mardi ne lui convient pas.",
+     "qtype": "inference"
+    }
+   ]
+  }
+ ]
+}

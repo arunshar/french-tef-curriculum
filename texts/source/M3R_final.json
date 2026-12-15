@@ -1,0 +1,574 @@
+{
+ "chunk": "M3R",
+ "qpt": 5,
+ "texts": [
+  {
+   "num": 1,
+   "title": "Le dernier gardien au Théâtre de la Baie",
+   "level": "B1",
+   "kind": "Review",
+   "topic": "Culture and arts",
+   "note": "",
+   "body": "Critique : « Le dernier gardien » au Théâtre de la Baie, à Caraquet\n\nIl faut le dire d'emblée : je suis arrivé à la salle avec peu d'attentes. Le résumé de la pièce, l'histoire d'un vieux gardien de phare qui refuse de quitter son poste quand on automatise la lumière, m'a semblé usé. J'ai pourtant passé une soirée remarquable.\n\nLe décor tient presque tout entier dans une seule pièce, avec un escalier en colimaçon qui monte vers le plafond. Les comédiens y vont et viennent sans cesse, et cet escalier devient peu à peu un personnage à part entière. Marcel Doiron, dans le rôle du gardien, ne dit presque rien pendant la première demi-heure. Il fait du café, il astique une lampe, il écoute la radio. Près de moi, des spectateurs ont toussé et regardé leur montre. Moi, je trouvais ces silences plus parlants que bien des discours.\n\nLa deuxième partie est moins réussie. L'arrivée d'une jeune ingénieure, chargée d'installer le nouveau système, apporte des dialogues plus rapides, mais l'auteur, Léo Haché, y explique trop ce que le public avait déjà compris. Une scène de dispute, par exemple, répète trois fois la même idée. Heureusement, la dernière image, où le gardien éteint lui-même la vieille lampe, m'a donné la chair de poule.\n\nSi vous aimez les spectacles lents, courez-y. Si vous cherchez de l'action, passez votre tour. Il ne reste que quelques places pour les représentations du 14 et du 15 novembre, les dernières de la série, et la salle ne compte que cent vingt sièges. Il vaut mieux réserver.",
+   "questions": [
+    {
+     "stem": "Quelle est l'opinion générale du critique sur la pièce ?",
+     "hint": "",
+     "key": "Il a été agréablement surpris, car il en attendait moins",
+     "distractors": [
+      "Il a trouvé la pièce décevante dès les premières minutes",
+      "Il a aimé la pièce surtout pour son rythme rapide et son action",
+      "Il a été conquis d'avance par le résumé, qu'il jugeait original"
+     ],
+     "reason": "He begins with \"peu d'attentes\" and ends with \"J'ai pourtant passé une soirée remarquable\"; he praises the silences and the last image.",
+     "qtype": "main idea"
+    },
+    {
+     "stem": "Pourquoi certains spectateurs ont-ils regardé leur montre ?",
+     "hint": "",
+     "key": "Le début de la pièce leur a paru trop calme",
+     "distractors": [
+      "Les dialogues de l'ingénieure allaient trop vite pour eux",
+      "La scène de dispute durait plus longtemps que prévu",
+      "Ils craignaient que la pièce finisse après l'heure annoncée"
+     ],
+     "reason": "They coughed and looked at their watches during the first half hour, when the keeper \"ne dit presque rien\". The dispute and the engineer come only in the second part.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que reproche le critique à la deuxième partie de la pièce ?",
+     "hint": "",
+     "key": "L'auteur y insiste sur des idées que le public connaît déjà",
+     "distractors": [
+      "Les comédiens y parlent si peu que l'histoire devient confuse",
+      "Le rôle de l'ingénieure est joué de façon peu crédible",
+      "Le décor y change trop souvent d'une scène à l'autre"
+     ],
+     "reason": "\"l'auteur ... y explique trop ce que le public avait déjà compris\", with a dispute that repeats the same idea three times.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que signifie l'expression « un personnage à part entière » à propos de l'escalier ?",
+     "hint": "",
+     "key": "L'escalier joue un rôle important dans l'histoire",
+     "distractors": [
+      "L'escalier occupe plus de place que les comédiens sur scène",
+      "Un comédien reste caché dans l'escalier pendant la pièce",
+      "L'escalier porte le nom d'un des personnages de la pièce"
+     ],
+     "reason": "The actors use the staircase constantly, and \"cet escalier devient peu à peu un personnage à part entière\": it takes on a role of its own.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pourquoi le critique conseille-t-il de réserver rapidement ?",
+     "hint": "",
+     "key": "Il reste peu de places, car la salle est petite",
+     "distractors": [
+      "La pièce sera jouée ensuite dans une salle plus grande",
+      "Les billets coûtent plus cher le soir même",
+      "Les deux dernières soirées sont réservées aux abonnés"
+     ],
+     "reason": "\"Il ne reste que quelques places\" for the last two shows, and the hall has only 120 seats.",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 2,
+   "title": "Mon premier 10 km au bord de l'eau",
+   "level": "B1",
+   "kind": "Blog post",
+   "topic": "Sports and fitness",
+   "note": "",
+   "body": "Il y a six mois, je ne courais même pas pour attraper l'autobus. Mon médecin m'a dit de bouger davantage, et un soir de mai, je me suis inscrit à un groupe de débutants à Charlottetown. Le dimanche matin, quinze personnes se retrouvent au parc Victoria, près du port. Notre entraîneuse, Josée, a une règle simple : on ne vise jamais la vitesse, on vise la régularité.\n\nLes premières semaines ont été dures. On alternait une minute de course et deux minutes de marche, et j'avais l'impression de mourir. J'ai failli abandonner en juin, quand mes genoux ont commencé à me faire mal. Josée m'a posé deux questions : quelles chaussures je portais, et à quelle vitesse je partais. Mes chaussures avaient cinq ans, et je partais toujours comme si quelqu'un me poursuivait. J'ai acheté une nouvelle paire dans un magasin spécialisé et j'ai appris à ralentir. La douleur a disparu en dix jours.\n\nLe week-end dernier, j'ai couru mon premier 10 km, la course de la Marée d'automne. Je n'ai pas battu de record : j'ai terminé en une heure et sept minutes, presque dernier de mon groupe. Mais quand j'ai vu la ligne d'arrivée, mes amis du groupe m'attendaient avec une pancarte, et j'ai pleuré de joie comme un enfant.\n\nSi vous pensez que vous n'êtes pas fait pour la course, essayez au moins un dimanche. Il faut seulement que vous soyez patient avec vous-même. Le prochain groupe de débutants commence le 5 janvier. L'inscription coûte quarante dollars pour dix semaines, et les chaussures ne sont pas comprises.",
+   "questions": [
+    {
+     "stem": "Pourquoi l'auteur a-t-il failli abandonner en juin ?",
+     "hint": "",
+     "key": "Une douleur aux genoux l'a fait douter de continuer",
+     "distractors": [
+      "Josée lui a demandé de courir plus vite que les autres",
+      "Ses amis du groupe se moquaient de sa lenteur",
+      "Son médecin lui a dit de s'arrêter un mois"
+     ],
+     "reason": "\"J'ai failli abandonner en juin, quand mes genoux ont commencé à me faire mal.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Qu'est-ce qui expliquait le mal aux genoux de l'auteur ?",
+     "hint": "",
+     "key": "Il portait de vieilles chaussures et partait trop vite",
+     "distractors": [
+      "Il courait plus longtemps que le reste du groupe",
+      "Il marchait trop peu pendant les séances du dimanche",
+      "Il s'entraînait chaque jour sans repos entre les séances"
+     ],
+     "reason": "Josée asks about shoes and speed; his shoes were five years old and he always started too fast. The pain stopped after new shoes and slower starts.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que veut dire l'auteur par « comme si quelqu'un me poursuivait » ?",
+     "hint": "",
+     "key": "Il commençait chaque sortie à toute vitesse",
+     "distractors": [
+      "Il avait peur que son entraîneuse le renvoie du groupe",
+      "Il voulait rattraper un autre coureur du groupe",
+      "Il courait toujours derrière son entraîneuse"
+     ],
+     "reason": "Josée's second question was about his starting speed, and he learned \"à ralentir\": the phrase describes a fast, anxious start.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Comment l'auteur juge-t-il sa première course de 10 km ?",
+     "hint": "",
+     "key": "Il est fier d'avoir terminé, même sans bon temps",
+     "distractors": [
+      "Il regrette d'avoir fini presque dernier du groupe",
+      "Il est déçu de ne pas avoir battu son record personnel",
+      "Il pense que la distance était trop facile pour lui"
+     ],
+     "reason": "He did not set a record and finished almost last, but his friends waited with a sign and he \"pleuré de joie\".",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Que faut-il acheter en plus de l'inscription de quarante dollars ?",
+     "hint": "",
+     "key": "Une paire de chaussures de course, que l'inscription ne comprend pas",
+     "distractors": [
+      "Un abonnement annuel pour entrer dans le parc Victoria",
+      "Un billet pour assister à la course de la Marée d'automne",
+      "Un certificat du médecin avant le premier dimanche"
+     ],
+     "reason": "\"L'inscription coûte quarante dollars pour dix semaines, et les chaussures ne sont pas comprises.\"",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 3,
+   "title": "Questions des nouveaux employés de la boulangerie",
+   "level": "B1",
+   "kind": "FAQ",
+   "topic": "Work",
+   "note": "",
+   "body": "Questions fréquentes des nouveaux employés\nBoulangerie coopérative Les Trois Épis, Edmonton\n\nÀ quelle heure faut-il arriver ?\nL'équipe de production commence à 5 h. Le vendredi, tout le monde arrive à 4 h 30, parce que les restaurants passent leurs commandes pour la fin de semaine. Si vous venez en autobus, sachez que le premier passe à 4 h 50 près de la boulangerie. Il vaudrait mieux demander un covoiturage à un collègue pendant les deux premières semaines.\n\nQui paie l'uniforme ?\nLa coopérative offre deux tabliers et un chapeau. Les chaussures de sécurité, dont vous aurez besoin dès le premier jour, sont à votre charge. Si vous nous apportez la facture, vous recevrez soixante dollars de remboursement sur votre troisième paie.\n\nQuand reçoit-on la paie ?\nToutes les deux semaines, le jeudi, par dépôt direct. Chaque période de paie commence le lundi et dure deux semaines, et l'argent arrive le jeudi de la semaine suivante. La coopérative attend ainsi pour vérifier les heures de chacun.\n\nPuis-je prendre congé en décembre ?\nC'est la période la plus chargée de l'année. Les employés qui ont moins de six mois d'ancienneté ne peuvent pas prendre de vacances en décembre. Ils ont tout de même droit à deux jours de congé payé, à condition d'en parler à leur chef d'équipe au moins deux semaines à l'avance.\n\nQue faire si je suis malade ?\nAppelez le numéro de la production avant 4 h 30. Le chef d'équipe, Yannick, ne lit pas ses courriels avant 6 h, donc un message écrit arrive trop tard. Si vous manquez plus de deux jours de suite, un billet du médecin est demandé.\n\nFaut-il devenir membre de la coopérative ?\nNon, c'est un choix. Mais après un an, la plupart des employés décident de le faire, parce que cela donne le droit de voter aux assemblées et de recevoir une part des profits à la fin de l'année.",
+   "questions": [
+    {
+     "stem": "Pourquoi l'équipe arrive-t-elle plus tôt le vendredi ?",
+     "hint": "",
+     "key": "Des restaurants commandent du pain à livrer avant le week-end",
+     "distractors": [
+      "Le premier autobus du matin arrive plus tôt près de la boulangerie",
+      "La paie se prépare avant l'ouverture de la boulangerie le vendredi",
+      "Les nouveaux employés suivent une formation supplémentaire ce jour-là"
+     ],
+     "reason": "\"Le vendredi, tout le monde arrive à 4 h 30, parce que les restaurants passent leurs commandes pour la fin de semaine.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Une nouvelle employée commence un lundi, au début d'une période de paie. Quand recevra-t-elle sa première paie ?",
+     "hint": "",
+     "key": "Dix-sept jours après son arrivée, le troisième jeudi",
+     "distractors": [
+      "À la fin de sa toute première semaine de travail",
+      "Deux semaines exactement après son premier jour",
+      "Après le premier mois complet de travail"
+     ],
+     "reason": "Each pay period starts on Monday and lasts two weeks, and the money arrives on the Thursday of the following week. Starting on a Monday, she is paid on the third Thursday, 17 days later.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que doit faire un employé de trois mois qui a besoin de deux jours en décembre ?",
+     "hint": "",
+     "key": "Prévenir son chef d'équipe quinze jours à l'avance",
+     "distractors": [
+      "Attendre six mois avant de poser sa demande",
+      "Écrire à la direction de la coopérative en novembre",
+      "Trouver un collègue qui accepte de le remplacer"
+     ],
+     "reason": "New staff cannot take vacation in December, but they get two paid days if they speak to the team leader at least two weeks ahead.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que doit faire l'employé pour obtenir les soixante dollars ?",
+     "hint": "",
+     "key": "Acheter ses chaussures lui-même et montrer la facture",
+     "distractors": [
+      "Acheter ses chaussures à la boulangerie à prix réduit",
+      "Porter les chaussures pendant trois mois de suite",
+      "Remplir un formulaire de la coopérative après un an"
+     ],
+     "reason": "Safety shoes are at the employee's expense, and \"Si vous nous apportez la facture, vous recevrez soixante dollars\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que laisse comprendre le texte sur le statut de membre ?",
+     "hint": "",
+     "key": "Il est libre, mais beaucoup de gens le choisissent avec le temps",
+     "distractors": [
+      "Il est imposé à tous les employés après une année complète de travail",
+      "Il est refusé à la plupart des personnes qui en font la demande",
+      "Il est réservé aux chefs d'équipe qui ont plus d'un an d'expérience"
+     ],
+     "reason": "\"Non, c'est un choix. Mais, après un an, la plupart des employés décident de le faire.\"",
+     "qtype": "contrast"
+    }
+   ]
+  },
+  {
+   "num": 4,
+   "title": "Courrier santé : réveillé à trois heures du matin",
+   "level": "B1",
+   "kind": "Advice column",
+   "topic": "Health",
+   "note": "",
+   "body": "Courrier santé du Saguenay\n\nChère docteure Pelletier,\n\nDepuis la rentrée, je me réveille à trois heures du matin et je n'arrive plus à me rendormir. Je travaille dans un entrepôt de Chicoutimi, souvent de nuit en semaine, et je dors le jour. Le café m'aide à tenir, mais j'en prends maintenant six tasses par jour. Mon conjoint dit que je suis devenu irritable. Que me conseillez-vous ?\nFatigué au Saguenay\n\nCher lecteur,\n\nVous n'êtes pas seul : le travail de nuit dérègle l'horloge interne de beaucoup de gens. Je ne peux pas vous soigner par une chronique, mais voici trois pistes. D'abord, essayez de garder les mêmes heures de sommeil même les jours de congé, à une heure près. Ensuite, cessez de prendre du café au moins six heures avant d'aller dormir. Enfin, rendez votre chambre aussi sombre que possible : des rideaux épais ou un masque pour les yeux font souvent une grande différence quand on dort en plein jour.\n\nOr, la fatigue n'explique pas tout. Si, après un mois, vous vous réveillez encore en pleine nuit, ou si vous vous endormez au volant, prenez rendez-vous avec votre médecin de famille. Certaines personnes ont une apnée du sommeil, un problème dont elles ne s'aperçoivent pas, et seul un test peut le confirmer. Ne comptez pas non plus sur les somnifères en vente libre : ils aident pour une nuit, mais ils ne règlent rien à long terme.\n\nParlez aussi à votre employeur. Certaines entreprises acceptent de changer l'horaire d'un employé qui le demande, et un horaire fixe vaut mieux qu'un horaire qui change toutes les semaines.\n\nBonne chance,\nDre Laurence Pelletier",
+   "questions": [
+    {
+     "stem": "Quel est le but principal de la réponse de la docteure ?",
+     "hint": "",
+     "key": "Donner des conseils pratiques et indiquer quand voir un médecin",
+     "distractors": [
+      "Prescrire un médicament qui calme ses réveils pendant la nuit",
+      "Conseiller au lecteur de quitter son poste dans l'entrepôt de nuit",
+      "Promettre au lecteur un retour rapide à un sommeil normal"
+     ],
+     "reason": "She says she cannot treat him by column but gives three tips, then explains when to see a doctor and what to ask the employer.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Pourquoi la docteure recommande-t-elle de rendre la chambre très sombre ?",
+     "hint": "",
+     "key": "Le lecteur dort pendant que le soleil est levé",
+     "distractors": [
+      "La lumière de l'entrepôt le fatigue pendant la nuit",
+      "Son conjoint se couche tard et allume souvent la lumière",
+      "Le café rend les yeux plus sensibles à la lumière"
+     ],
+     "reason": "He works nights and \"dors le jour\"; she writes that curtains or a mask help \"quand on dort en plein jour\".",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que désigne « un problème dont elles ne s'aperçoivent pas » et comment le reconnaît-on ?",
+     "hint": "",
+     "key": "L'apnée du sommeil, que seul un examen permet de confirmer",
+     "distractors": [
+      "Un effet du café, que l'on reconnaît à une humeur irritable",
+      "Une fatigue passagère, qui passe seule après un mois",
+      "Un effet des somnifères, que l'on remarque après une nuit"
+     ],
+     "reason": "The phrase follows \"une apnée du sommeil\", and the sentence adds that only a test can confirm it.",
+     "qtype": "reference"
+    },
+    {
+     "stem": "À quel moment la docteure conseille-t-elle de consulter si les réveils continuent ?",
+     "hint": "",
+     "key": "Si les réveils de nuit durent encore après quatre semaines",
+     "distractors": [
+      "Dès la première nuit sans sommeil complet, par précaution",
+      "Quand il prend plus de quatre tasses de café chaque jour de travail",
+      "Après avoir essayé des somnifères pendant un mois entier"
+     ],
+     "reason": "\"Si, après un mois, vous vous réveillez encore en pleine nuit ... prenez rendez-vous avec votre médecin de famille.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que pense la docteure des somnifères en vente libre ?",
+     "hint": "",
+     "key": "Elle les juge peu utiles pour résoudre le problème",
+     "distractors": [
+      "Elle les recommande pour la première semaine seulement",
+      "Elle les trouve dangereux dans tous les cas",
+      "Elle les réserve aux personnes qui travaillent la nuit"
+     ],
+     "reason": "\"ils aident pour une nuit, mais ils ne règlent rien à long terme.\"",
+     "qtype": "attitude"
+    }
+   ]
+  },
+  {
+   "num": 5,
+   "title": "Horaire d'hiver du traversier de la rive nord",
+   "level": "B1",
+   "kind": "Notice",
+   "topic": "Transport",
+   "note": "",
+   "body": "AVIS AUX PASSAGERS\nHoraire d'hiver du traversier, du 5 décembre au 28 mars\n\nÀ partir du lundi 5 décembre, le traversier ne fera plus que huit traversées par jour, au lieu de douze. Le premier départ aura lieu à 7 h depuis la rive nord, et le dernier à 19 h 30. Les départs de 21 h et de 22 h sont supprimés, parce que la glace du fleuve rend la navigation de nuit moins sûre.\n\nLes passagers à pied n'ont pas besoin de réserver. Pour les voitures, la situation est différente : la réservation devient obligatoire pour les départs de 7 h, de 8 h 30 et de 17 h, qui sont habituellement pleins. Il faut que vous réserviez au moins 24 heures à l'avance, en ligne ou au comptoir. Si vous arrivez sans réservation à l'un de ces départs, vous serez placé sur la liste d'attente, et rien ne garantit que vous pourrez embarquer.\n\nLes camions de plus de douze tonnes devront se présenter 45 minutes avant le départ, au lieu de trente. La compagnie demande aussi aux automobilistes de rester près de leur véhicule pendant l'embarquement, afin que l'équipage puisse dégager la rampe rapidement si la glace se forme.\n\nQuand le vent dépasse soixante kilomètres à l'heure, il arrive que la traversée soit annulée. Les passagers qui ont réservé reçoivent alors un message texte, et leur billet est remboursé ou échangé pour un autre jour, selon leur choix. Nous vous invitons à vérifier l'état de la traversée avant de partir de chez vous, surtout si vous avez un rendez-vous important de l'autre côté du fleuve.\n\nNous remercions les usagers de leur patience.",
+   "questions": [
+    {
+     "stem": "Pourquoi les départs de nuit sont-ils supprimés ?",
+     "hint": "",
+     "key": "La glace rend les traversées nocturnes plus risquées",
+     "distractors": [
+      "Peu de gens voyagent après 20 h pendant l'hiver",
+      "L'équipage est trop petit pour travailler la nuit",
+      "Le vent est toujours trop fort après la tombée du jour"
+     ],
+     "reason": "\"les départs de 21 h et de 22 h sont supprimés, parce que la glace du fleuve rend la navigation de nuit moins sûre.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que risque un conducteur qui arrive sans réservation pour le départ de 17 h ?",
+     "hint": "",
+     "key": "Rester en attente sans être sûr de pouvoir partir",
+     "distractors": [
+      "Payer un tarif plus élevé que les autres conducteurs",
+      "Devoir se présenter 45 minutes avant le départ",
+      "Être placé automatiquement sur le départ suivant"
+     ],
+     "reason": "Reservation is required for the 5 p.m. crossing; without one the driver goes on the waiting list \"et rien ne garantit\".",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Qui n'est pas touché par l'obligation de réserver ?",
+     "hint": "",
+     "key": "Un piéton qui prend le départ de 7 h",
+     "distractors": [
+      "Un automobiliste qui prend le départ de 8 h 30",
+      "Une conductrice qui prend le départ de 17 h",
+      "Un couple en voiture qui prend le départ de 7 h"
+     ],
+     "reason": "Walkers need no reservation, while cars must book for the 7:00, 8:30 and 5:00 crossings.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pourquoi la compagnie demande-t-elle aux automobilistes de rester près de leur véhicule ?",
+     "hint": "",
+     "key": "Pour que l'équipage dégage vite la rampe en cas de glace",
+     "distractors": [
+      "Pour vérifier leur réservation avant le départ du bateau",
+      "Pour éviter que le vent déplace les voitures sur le pont du bateau",
+      "Pour laisser les piétons embarquer avant les voitures"
+     ],
+     "reason": "Drivers stay near the vehicle \"afin que l'équipage puisse dégager la rampe rapidement si la glace se forme\".",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Que se passe-t-il quand une traversée est annulée à cause du vent ?",
+     "hint": "",
+     "key": "Un passager qui a réservé peut se faire rembourser ou choisir un autre jour",
+     "distractors": [
+      "Les passagers doivent attendre le prochain départ prévu au port",
+      "La compagnie offre un billet gratuit valable pour le mois suivant",
+      "Seuls les automobilistes qui ont réservé peuvent faire changer leur billet"
+     ],
+     "reason": "\"reçoivent alors un message texte, et leur billet est remboursé ou échangé pour un autre jour, selon leur choix.\"",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 6,
+   "title": "Internet rapide, un service essentiel",
+   "level": "B1",
+   "kind": "Opinion piece",
+   "topic": "Technology",
+   "note": "",
+   "body": "Opinion : Internet rapide, un service aussi essentiel que l'eau courante\n\nMa fille de quinze ans fait ses devoirs dans le stationnement de la bibliothèque de Kapuskasing. Ce n'est pas une blague. Chez nous, à douze kilomètres de la ville, la connexion est si lente qu'une vidéo de cinq minutes met un quart d'heure à charger. Le soir, nous faisons comme beaucoup de familles de la région : nous prenons la voiture et nous allons chercher le signal gratuit de la bibliothèque, même quand elle est fermée.\n\nOn me répond souvent que la campagne a son charme et qu'il faut en accepter les inconvénients. Je comprends l'argument, mais il est dépassé. Aujourd'hui, une demande de permis, une consultation avec un spécialiste ou l'inscription d'un enfant au camp d'été se font par Internet. Un village qui n'a pas de bonne connexion n'est pas plus tranquille : on l'a simplement laissé de côté.\n\nLes compagnies de télécommunications affirment qu'il coûte trop cher de poser des câbles pour si peu de clients. Pourtant, ces mêmes compagnies ont reçu des millions de dollars de subventions publiques depuis dix ans, et leurs promesses de couverture ont été repoussées trois fois. Je ne dis pas qu'il faut tout leur retirer. Je dis que l'argent public doit être lié à des résultats : pas de subvention sans date de fin des travaux, et une amende si cette date n'est pas respectée.\n\nCertains lecteurs répondront que le satellite règle le problème. C'est vrai pour ceux qui peuvent payer l'installation, puis un abonnement qui coûte près de cent dollars par mois. Une famille qui a déjà du mal à payer l'épicerie ne pourra pas se le permettre. Un service aussi important ne devrait pas dépendre du portefeuille de chacun.\n\nLa prochaine réunion du conseil municipal a lieu le 12 décembre. J'y serai avec ma fille et ses devoirs. Venez, vous aussi.",
+   "questions": [
+    {
+     "stem": "Quelle est l'idée centrale de ce texte d'opinion ?",
+     "hint": "",
+     "key": "Chaque famille devrait avoir une bonne connexion, même loin des villes",
+     "distractors": [
+      "Les familles rurales devraient déménager plus près des grandes villes",
+      "Les bibliothèques devraient garder leur signal ouvert le soir et la nuit",
+      "Le satellite est la meilleure solution pour les villages très isolés du nord"
+     ],
+     "reason": "The author argues that fast Internet is as essential as running water, including for rural families, and that public money should force companies to deliver.",
+     "qtype": "main idea"
+    },
+    {
+     "stem": "Pourquoi l'auteur cite-t-il les permis, les consultations et les camps d'été ?",
+     "hint": "",
+     "key": "Pour montrer que beaucoup de démarches se font désormais en ligne",
+     "distractors": [
+      "Pour reprocher aux services publics leur lenteur dans les villages",
+      "Pour proposer des activités d'été aux enfants des petits villages",
+      "Pour dire que ces démarches coûtent trop cher aux familles rurales"
+     ],
+     "reason": "He answers \"il faut accepter les inconvénients\" by listing everyday tasks that \"se font par Internet\".",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Comment l'auteur juge-t-il les compagnies de télécommunications ?",
+     "hint": "",
+     "key": "Il leur reproche de ne pas avoir tenu leurs engagements",
+     "distractors": [
+      "Il voudrait leur retirer toutes les subventions",
+      "Il pense qu'elles ont raison de négliger les petits villages",
+      "Il pense qu'elles ont déjà bien rempli leurs promesses dans la région"
+     ],
+     "reason": "They received millions in subsidies and their promises were \"repoussées trois fois\", yet he says \"Je ne dis pas qu'il faut tout leur retirer\".",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Pourquoi le satellite ne résout-il pas le problème pour tout le monde ?",
+     "hint": "",
+     "key": "Son prix empêche les familles modestes de s'y abonner",
+     "distractors": [
+      "Il ne fonctionne pas dans les villages très éloignés du nord",
+      "Il est plus lent que la connexion de la bibliothèque",
+      "Son installation prend plusieurs mois dans la région"
+     ],
+     "reason": "It works for people who can pay \"près de cent dollars par mois\", but a family struggling with groceries cannot afford it.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que propose l'auteur à propos des subventions publiques ?",
+     "hint": "",
+     "key": "Obliger les compagnies à respecter un calendrier, sous peine d'amende",
+     "distractors": [
+      "Les réserver aux compagnies locales établies dans le nord de l'Ontario",
+      "Les réduire de moitié pendant les dix prochaines années",
+      "Les remplacer par une aide directe aux familles de la région"
+     ],
+     "reason": "\"pas de subvention sans date de fin des travaux, et une amende si cette date n'est pas respectée.\"",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 7,
+   "title": "Renouveler l'immatriculation de votre véhicule en ligne",
+   "level": "B1",
+   "kind": "Instructions",
+   "topic": "Government services",
+   "note": "",
+   "body": "Renouveler l'immatriculation de votre véhicule en ligne\nService provincial du Nouveau-Brunswick\n\nVous pouvez renouveler l'immatriculation de votre voiture en moins de dix minutes, à condition que votre assurance soit valide et que vous n'ayez pas d'amende impayée. Voici comment procéder.\n\nPremière étape : préparez vos documents. Il vous faut le numéro de la plaque, le numéro de l'avis de renouvellement reçu par la poste (il se trouve en haut à droite) et votre carte de crédit. Si vous avez perdu l'avis, vous pouvez utiliser votre permis de conduire à la place, mais le traitement sera un peu plus long.\n\nDeuxième étape : ouvrez le site du service et choisissez « Véhicules », puis « Renouveler ». Entrez vos renseignements et vérifiez que l'adresse affichée est la bonne. Si elle a changé, il faut d'abord la modifier. Le nouvel autocollant sera envoyé à l'adresse inscrite au dossier, et la poste ne le renvoie pas si vous avez déménagé.\n\nTroisième étape : payez les frais. Pour une voiture de tourisme, ils sont de quatre-vingt-dix dollars par année. Les personnes de soixante-cinq ans et plus ont droit à la moitié du prix pour un seul véhicule. Gardez le reçu électronique : il vous sert de preuve valide pendant quinze jours, le temps que l'autocollant arrive.\n\nDernière étape : collez le nouvel autocollant sur la plaque arrière dès qu'il arrive. Enlevez d'abord l'ancien avec un grattoir, sans abîmer la plaque, car deux autocollants superposés peuvent valoir une amende.\n\nSi vous n'avez pas reçu l'autocollant après dix jours ouvrables, appelez le service plutôt que de payer une deuxième fois. Votre paiement est enregistré dès que vous recevez le reçu.",
+   "questions": [
+    {
+     "stem": "Quelle condition faut-il remplir pour renouveler en ligne ?",
+     "hint": "",
+     "key": "Avoir une assurance en règle et aucune amende à payer",
+     "distractors": [
+      "Avoir plus de soixante-cinq ans et un seul véhicule",
+      "Avoir demandé l'avis de renouvellement le mois précédent",
+      "Avoir payé les frais de l'an dernier au comptoir"
+     ],
+     "reason": "\"à condition que votre assurance soit valide et que vous n'ayez pas d'amende impayée.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que se passe-t-il si une personne a perdu son avis de renouvellement ?",
+     "hint": "",
+     "key": "Elle peut utiliser son permis, mais cela prend plus de temps",
+     "distractors": [
+      "Elle doit se présenter au bureau du service avec sa plaque",
+      "Elle ne peut pas renouveler avant le début du prochain mois",
+      "Elle doit payer des frais supplémentaires pour cette demande"
+     ],
+     "reason": "\"vous pouvez utiliser votre permis de conduire à la place, mais le traitement sera un peu plus long.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi faut-il vérifier l'adresse avant de payer ?",
+     "hint": "",
+     "key": "L'autocollant serait posté à l'ancienne adresse et ne reviendrait pas",
+     "distractors": [
+      "Le site refuse les paiements faits depuis une autre adresse",
+      "L'assurance serait annulée après un changement d'adresse",
+      "Les frais d'immatriculation changent d'une ville à l'autre"
+     ],
+     "reason": "The sticker goes to the address on file, and \"la poste ne le renvoie pas si vous avez déménagé\".",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Une femme de soixante-dix ans n'a qu'une voiture de tourisme. Quel montant doit-elle payer pour l'année ?",
+     "hint": "",
+     "key": "Quarante-cinq dollars pour l'année",
+     "distractors": [
+      "Quatre-vingt-dix dollars pour l'année",
+      "Soixante-cinq dollars pour l'année",
+      "Vingt-deux dollars pour l'année"
+     ],
+     "reason": "The fee is 90 dollars and people aged 65 and over pay half price for one vehicle, so 45 dollars.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pourquoi faut-il garder le reçu électronique ?",
+     "hint": "",
+     "key": "Il prouve que le véhicule est en règle pendant l'attente",
+     "distractors": [
+      "Il remplace définitivement l'autocollant sur la plaque",
+      "Il permet un remboursement après dix jours ouvrables",
+      "Il sert de preuve pour demander un nouveau permis de conduire"
+     ],
+     "reason": "\"il vous sert de preuve valide pendant quinze jours, le temps que l'autocollant arrive.\"",
+     "qtype": "purpose"
+    }
+   ]
+  },
+  {
+   "num": 8,
+   "title": "Une tente défectueuse à Whitehorse",
+   "level": "B1",
+   "kind": "Email",
+   "topic": "Shopping and money",
+   "note": "",
+   "body": "Objet : Votre demande concernant la tente Aurora 4\n\nBonjour madame Gagnon,\n\nMerci pour votre courriel du 3 novembre et pour les photos jointes. Je suis désolé d'apprendre que la fermeture éclair de votre tente s'est cassée après seulement deux sorties.\n\nNotre politique de retour est de trente jours, et vous avez acheté la tente le 2 octobre, soit trente-deux jours avant votre message. Normalement, je devrais donc refuser un remboursement. Or, la fermeture éclair est couverte par la garantie du fabricant, qui dure un an, et le défaut est bien visible sur vos photos. Je peux vous proposer deux solutions.\n\nLa première est un échange contre une tente identique, sans frais. Il faudrait alors l'apporter au magasin avec votre reçu. L'échange est immédiat si nous avons le modèle en stock, ce qui est rare en novembre, car la saison est terminée. Dans le cas contraire, la commande prendra deux à trois semaines.\n\nLa seconde solution est un crédit de 249 $ à dépenser dans notre magasin, sans date limite. Je ne vous le recommande que si vous comptez acheter d'autres articles chez nous, parce que ce crédit ne peut pas être converti en argent.\n\nDites-moi laquelle des deux vous convient. Si vous préférez l'échange, vous pouvez passer jeudi ou vendredi, quand Mathieu, notre technicien, est présent. Il vérifiera la fermeture éclair devant vous et notera l'état de la tente dans votre dossier.\n\nCordialement,\nÉtienne Lavoie\nService à la clientèle, Nord-Équipement, Whitehorse",
+   "questions": [
+    {
+     "stem": "Pourquoi Étienne Lavoie propose-t-il deux solutions à la cliente ?",
+     "hint": "",
+     "key": "Parce que sa tente reste protégée un an par le fabricant",
+     "distractors": [
+      "Parce que le magasin a fait une erreur dans le suivi de sa commande",
+      "Parce que le délai de retour n'est pas encore terminé pour elle",
+      "Parce que le fabricant a rappelé tous les modèles Aurora 4"
+     ],
+     "reason": "The 30-day return period had passed, \"Or\" the zipper is covered by the one-year manufacturer warranty.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Pourquoi un remboursement n'est-il pas possible ?",
+     "hint": "",
+     "key": "Elle a écrit deux jours après la fin du délai de retour",
+     "distractors": [
+      "La garantie du fabricant est déjà terminée depuis un mois",
+      "Les photos ne montrent aucun défaut visible sur la tente",
+      "La tente a déjà servi plus de deux fois cet automne"
+     ],
+     "reason": "The return policy is 30 days; she bought on 2 October and wrote 32 days later.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pourquoi l'échange pourrait-il prendre plusieurs semaines ?",
+     "hint": "",
+     "key": "Le modèle est rarement en stock après la saison des tentes",
+     "distractors": [
+      "Le technicien ne travaille pas au magasin avant le mois de décembre",
+      "La garantie exige un envoi de la tente chez le fabricant",
+      "Le magasin ferme ses portes pour tout le reste de l'automne"
+     ],
+     "reason": "The exchange is immediate only if the model is in stock, \"ce qui est rare en novembre, car la saison est terminée\"; otherwise two to three weeks.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que pense Étienne Lavoie du crédit en magasin ?",
+     "hint": "",
+     "key": "Il le juge peu avantageux si elle veut acheter ailleurs",
+     "distractors": [
+      "Il le juge plus rapide à obtenir que l'échange en magasin",
+      "Il refuse qu'elle l'utilise pour acheter d'autres articles",
+      "Il le limite à une durée d'une année à partir de l'achat"
+     ],
+     "reason": "He recommends it only if she will buy other items there, because it \"ne peut pas être converti en argent\" and has no time limit.",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Quand la cliente peut-elle rencontrer le technicien ?",
+     "hint": "",
+     "key": "Vers la fin de la semaine, quand il est au magasin",
+     "distractors": [
+      "Au début de la semaine, quand le magasin est calme",
+      "Tous les matins d'ouverture, sauf le lundi matin",
+      "Seulement le samedi, avec un rendez-vous préalable"
+     ],
+     "reason": "\"vous pouvez passer jeudi ou vendredi, quand Mathieu, notre technicien, est présent.\"",
+     "qtype": "fact"
+    }
+   ]
+  }
+ ]
+}

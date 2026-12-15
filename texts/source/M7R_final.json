@@ -1,0 +1,574 @@
+{
+ "chunk": "M7R",
+ "qpt": 5,
+ "texts": [
+  {
+   "num": 1,
+   "title": "Le parcours 12 change à Lethbridge",
+   "level": "B1",
+   "kind": "Notice",
+   "topic": "Transport",
+   "note": "",
+   "body": "Avis aux usagers : le parcours 12 change le 8 février\n\nTransport Lethbridge-Sud modifie le parcours 12, qui relie le centre-ville au collège. L'avenue Cardinal ferme à la circulation jusqu'à la fin de juin, car la Ville y remplace les conduites d'eau. Pendant les travaux, les autobus passent par la rue du Moulin.\n\nVoici ce qui change pour vous. Quatre arrêts de l'avenue Cardinal sont supprimés. Deux arrêts temporaires ouvrent sur la rue du Moulin, l'un devant la bibliothèque et l'autre devant l'aréna. Le trajet dure maintenant environ huit minutes de plus. Pour que les étudiants arrivent au collège avant 8 h, les départs de 7 h 10 et de 7 h 40 sont avancés de dix minutes. Les autres départs gardent leur heure habituelle, et les correspondances avec le parcours 4 à la gare routière restent garanties.\n\nLe soir, le service est réduit. Après 20 h, aucun autobus ne circule sur le parcours 12, parce qu'une douzaine de personnes seulement l'utilisent en moyenne à cette heure. À la place, un taxi partagé vient vous chercher à n'importe quel arrêt du parcours. Il faut réserver au moins trente minutes à l'avance en téléphonant au 403-555-0147. Le prix est celui d'un passage ordinaire, et les titulaires d'un laissez-passer mensuel ne paient rien de plus.\n\nSi vous avez de la difficulté à marcher jusqu'à un arrêt temporaire, téléphonez au même numéro. Une employée vous dira si le chauffeur peut vous prendre plus près de chez vous. Nous vous remercions de votre patience.",
+   "questions": [
+    {
+     "stem": "Pourquoi le parcours 12 est-il modifié ?",
+     "hint": "",
+     "key": "La Ville refait des conduites sous la rue que l'autobus prenait avant",
+     "distractors": [
+      "Le collège a déménagé hors de la ville, et les étudiants vont maintenant ailleurs",
+      "Les autobus sont en réparation jusqu'à la fin de juin, faute de pièces",
+      "Le parcours a trop peu de passagers pour garder tous ses départs"
+     ],
+     "reason": "L'avenue Cardinal ferme \"car la Ville y remplace les conduites d'eau\", so the buses must use another street.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Un étudiant prenait l'autobus de 7 h 40 pour arriver avant 8 h. Que doit-il faire à partir du 8 février ?",
+     "hint": "",
+     "key": "Monter dans l'autobus de 7 h 30, parce que ce départ a été avancé",
+     "distractors": [
+      "Rester sur le départ de 7 h 40, qui garde son heure habituelle",
+      "Choisir le départ de 7 h 50, puisque le trajet dure plus longtemps",
+      "Réserver un taxi partagé, car l'autobus du matin est supprimé"
+     ],
+     "reason": "\"les départs de 7 h 10 et de 7 h 40 sont avancés de dix minutes\": the learner must compute that 7 h 40 becomes 7 h 30.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pourquoi un taxi partagé remplace-t-il l'autobus après 20 h, et pourquoi faut-il le réserver ?",
+     "hint": "",
+     "key": "Très peu de gens voyagent le soir, donc une voiture vient seulement quand on l'a demandée",
+     "distractors": [
+      "Les chauffeurs refusent de travailler le soir, donc la Ville limite le nombre de voitures libres",
+      "Le taxi arrive plus vite que l'autobus, donc il faut le réserver pour éviter les files",
+      "Le taxi coûte moins cher que l'autobus, donc la Ville limite le nombre de places par soir"
+     ],
+     "reason": "\"aucun autobus ne circule ... parce qu'une douzaine de personnes seulement l'utilisent\" and \"Il faut réserver au moins trente minutes à l'avance\": the learner combines the low ridership with the booking rule to see that a car comes only on request.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Combien de temps à l'avance faut-il réserver le taxi partagé ?",
+     "hint": "",
+     "key": "Au moins une demi-heure avant le moment où l'on veut partir",
+     "distractors": [
+      "Au moins une heure avant, comme pour un taxi ordinaire",
+      "Au moins quinze minutes avant le départ souhaité",
+      "La veille avant 20 h, pour que le taxi soit prévu"
+     ],
+     "reason": "\"Il faut réserver au moins trente minutes à l'avance\": thirty minutes is half an hour.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que cherche à protéger l'avis quand il avance les départs du matin et garantit les correspondances avec le parcours 4 ?",
+     "hint": "",
+     "key": "L'arrivée des étudiants au collège à temps et la possibilité de changer de ligne à la gare",
+     "distractors": [
+      "Le temps de trajet des usagers du soir, qui attendent moins longtemps le taxi partagé",
+      "Le prix du passage pour les titulaires d'un laissez-passer mensuel sur toute la ligne",
+      "Les arrêts de l'avenue Cardinal, que les autobus continuent à desservir le matin"
+     ],
+     "reason": "The notice advances the 7 h 10 and 7 h 40 departures \"pour que les étudiants arrivent au collège avant 8 h\" and says the connections with route 4 \"restent garanties\": the learner combines both to see that the change protects students' timely arrival and their transfers.",
+     "qtype": "purpose"
+    }
+   ]
+  },
+  {
+   "num": 2,
+   "title": "Un nuage trop plein à Yellowknife",
+   "level": "B1",
+   "kind": "Email",
+   "topic": "Technology",
+   "note": "",
+   "body": "Objet : Votre question sur l'espace de stockage\n\nBonjour Madame Gaudet,\n\nMerci de nous avoir écrit. Vous nous dites que votre téléphone affiche « mémoire pleine », alors que vous venez de payer votre abonnement à Nuage-Nord. Je comprends votre confusion, car deux espaces différents sont en cause.\n\nLe premier est la mémoire du téléphone. Elle est de 64 Go, et les photos de votre voyage de l'été dernier en occupent déjà la moitié. Le second est votre espace dans notre nuage, qui compte 50 Go et dont vous avez utilisé 49 Go hier soir. Votre abonnement ne change que le second espace. Acheter plus de place chez nous ne libère donc pas votre téléphone.\n\nPour régler le problème, je vous propose trois solutions. D'abord, vous pouvez supprimer les vidéos en double. Il y en a une centaine dans votre compte, surtout des enregistrements envoyés deux fois par erreur. Ensuite, vous pouvez passer à l'offre de 200 Go, qui coûte 3,99 $ par mois au lieu de 1,99 $. Enfin, vous pouvez copier vos photos sur un ordinateur, puis les retirer du nuage.\n\nSi vous ne faites rien, vos prochaines photos ne seront plus sauvegardées à partir du 15 février. Elles resteront sur le téléphone, mais elles disparaîtront si l'appareil tombe en panne ou se perd. Il serait donc prudent de choisir une solution avant cette date.\n\nJe reste à votre disposition par téléphone, du lundi au vendredi, de 8 h à 17 h.\n\nCordialement,\n\nKarim Ouellet\nService à la clientèle, Nuage-Nord, Yellowknife",
+   "questions": [
+    {
+     "stem": "Pourquoi Mme Gaudet est-elle confuse, selon Karim ?",
+     "hint": "",
+     "key": "Elle croit que son abonnement agrandit aussi la mémoire de son appareil",
+     "distractors": [
+      "Elle pense que le nuage a effacé les photos de son voyage de l'été dernier",
+      "Elle ignore que son abonnement a pris fin le mois dernier",
+      "Elle croit que son téléphone ne peut pas utiliser le nuage"
+     ],
+     "reason": "Karim writes that the subscription only changes the cloud space and that buying more \"ne libère donc pas votre téléphone\"; the learner infers what the client believed.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "De combien l'offre de 200 Go est-elle plus chère que l'offre actuelle ?",
+     "hint": "",
+     "key": "Elle coûte deux dollars de plus par mois que l'offre actuelle",
+     "distractors": [
+      "Elle coûte un dollar de plus par mois que l'offre actuelle",
+      "Elle coûte trois dollars de plus par mois que l'offre actuelle",
+      "Elle coûte quatre dollars de plus par mois que l'offre actuelle"
+     ],
+     "reason": "The new plan costs 3,99 $ instead of 1,99 $, so the learner must subtract to get two dollars.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que se passera-t-il le 15 février si la cliente ne change rien ?",
+     "hint": "",
+     "key": "Ses nouvelles photos resteront seulement dans la mémoire de son téléphone",
+     "distractors": [
+      "Son abonnement passera automatiquement à l'offre de 200 Go à 3,99 $ par mois",
+      "Ses photos actuelles seront supprimées du nuage pour libérer de la place",
+      "Son téléphone ne pourra plus prendre aucune photo ni vidéo"
+     ],
+     "reason": "\"vos prochaines photos ne seront plus sauvegardées ... Elles resteront sur le téléphone\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi Karim précise-t-il que les photos disparaîtraient si l'appareil tombe en panne ?",
+     "hint": "",
+     "key": "Pour montrer le risque de garder des photos sans copie dans le nuage",
+     "distractors": [
+      "Pour expliquer que le téléphone de la cliente est trop ancien",
+      "Pour lui conseiller d'acheter un nouveau téléphone plus grand",
+      "Pour expliquer que les photos du voyage de l'été dernier sont déjà perdues"
+     ],
+     "reason": "He says the photos \"disparaîtront si l'appareil tombe en panne ou se perd\"; the purpose is to warn about the risk of having no backup.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Quel ton Karim adopte-t-il dans son courriel ?",
+     "hint": "",
+     "key": "Il est poli et explique calmement, sans faire de reproche à la cliente",
+     "distractors": [
+      "Il est pressé et lui demande de choisir tout de suite l'offre de 200 Go",
+      "Il est surpris qu'elle n'ait pas lu les conditions de son abonnement",
+      "Il doute de sa version et lui demande de prouver son paiement"
+     ],
+     "reason": "He opens with \"Je comprends votre confusion\", explains patiently, and offers three solutions without blaming her.",
+     "qtype": "attitude"
+    }
+   ]
+  },
+  {
+   "num": 3,
+   "title": "Une clinique d'impôt gratuite à Saint-Boniface",
+   "level": "B2",
+   "kind": "FAQ",
+   "topic": "Government services",
+   "note": "",
+   "body": "Clinique d'impôt du Centre communautaire de Saint-Boniface : vos questions\n\nQui peut venir ?\nLe service s'adresse aux personnes dont la situation fiscale est simple et dont le revenu est modeste. Un adulte seul doit gagner moins de 35 000 $ par an, et un couple, moins de 45 000 $. Les travailleurs autonomes et les propriétaires qui louent un logement ne sont pas admissibles, parce que leur déclaration demande bien plus de temps que les quarante-cinq minutes prévues pour chaque séance.\n\nFaut-il prendre rendez-vous ?\nOui, de la mi-février à la fin d'avril. Les rendez-vous se donnent par téléphone le lundi matin seulement, et la ligne est souvent saturée dès 9 h 05. Si vous n'avez pas réussi à joindre quelqu'un, quinze numéros sont distribués le jeudi après-midi aux premières personnes qui se présentent, dès l'ouverture à 12 h 30. Mieux vaut donc arriver tôt.\n\nQue dois-je apporter ?\nApportez vos feuillets de renseignements, votre avis de cotisation de l'an dernier et une pièce d'identité. Si vous avez perdu un feuillet, vous pouvez le télécharger dans votre dossier en ligne. Cependant, les bénévoles n'ont pas le droit d'entrer dans votre dossier avec vos codes : ils vous regardent faire et vous guident pas à pas.\n\nLes bénévoles sont-ils des comptables ?\nNon. Ce sont des citoyens formés par l'Agence du revenu et supervisés par une comptable à la retraite. Ils préparent votre déclaration et l'envoient par voie électronique, mais ils ne donnent aucun conseil de placement et ne vous représentent pas si l'Agence vous demande des explications.\n\nEt si mon cas est compliqué ?\nLe bénévole vous le dira tout de suite, dès les premières minutes de la séance, par exemple si vous avez une dette envers l'Agence ou un désaccord avec elle. Il vous proposera alors de consulter un service juridique gratuit. Cette règle protège votre temps : mieux vaut être redirigé tout de suite que de découvrir à la fin que la clinique ne peut rien faire pour vous.\n\nQuand recevrai-je mon remboursement ?\nVotre déclaration part le jour même. Le remboursement arrive en général en deux semaines, pourvu que vos coordonnées bancaires soient à jour. Sinon, il peut tarder jusqu'à huit semaines.",
+   "questions": [
+    {
+     "stem": "Un couple gagne 40 000 $ par an et loue un logement à un locataire. Peut-il utiliser la clinique ?",
+     "hint": "",
+     "key": "Non, car malgré son revenu assez bas, sa déclaration serait trop longue pour une séance",
+     "distractors": [
+      "Oui, puisque son revenu est inférieur au plafond fixé pour un couple",
+      "Non, parce que son revenu dépasse le plafond fixé pour un couple",
+      "Oui, mais seulement après une première séance de quarante-cinq minutes"
+     ],
+     "reason": "A couple earning under 45 000 $ meets the income limit, but landlords are excluded \"parce que leur déclaration demande bien plus de temps\": the learner combines the income ceiling with the exclusion.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que peut faire une personne qui n'a pas réussi à joindre la clinique le lundi et qui veut une consultation cette semaine-là ?",
+     "hint": "",
+     "key": "Se présenter tôt le jeudi après-midi pour tenter d'obtenir un des numéros",
+     "distractors": [
+      "Téléphoner le mardi matin, quand la ligne est moins occupée que la veille",
+      "Téléphoner le jeudi matin à une bénévole qui garde des rendez-vous",
+      "Remplir sa déclaration en ligne avec l'aide d'une comptable"
+     ],
+     "reason": "\"quinze numéros sont distribués le jeudi après-midi aux premières personnes qui se présentent\"; the learner adds that arriving early matters.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Une cliente a perdu un de ses feuillets. Que fera le bénévole ?",
+     "hint": "",
+     "key": "Il la guidera pendant qu'elle ouvre elle-même son dossier en ligne",
+     "distractors": [
+      "Il ouvrira son dossier en ligne avec les codes qu'elle lui donne",
+      "Il refusera de préparer sa déclaration avant qu'elle retrouve le feuillet",
+      "Il téléphonera à l'Agence du revenu pour obtenir une copie"
+     ],
+     "reason": "Volunteers cannot enter the file with the client's codes: \"ils vous regardent faire et vous guident pas à pas\".",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que peut faire un bénévole de la clinique, et que ne peut-il pas faire ?",
+     "hint": "",
+     "key": "Il prépare et envoie la déclaration, mais il ne conseille pas de placements et ne défend pas le client",
+     "distractors": [
+      "Il conseille sur les placements, mais il ne prépare pas la déclaration du client",
+      "Il transmet la déclaration et défend le client devant l'Agence, mais il ne conseille pas de placement",
+      "Il prépare la déclaration, mais il laisse le client l'envoyer lui-même à l'Agence"
+     ],
+     "reason": "Volunteers \"préparent votre déclaration et l'envoient par voie électronique\", but give no investment advice and do not represent clients before the Agency.",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Pourquoi le bénévole annonce-t-il tout de suite qu'un cas est compliqué ?",
+     "hint": "",
+     "key": "Pour éviter que la personne perde une séance entière sans résultat",
+     "distractors": [
+      "Pour obliger les clients à consulter un comptable choisi par l'Agence",
+      "Pour réduire le nombre de rendez-vous pris le lundi matin",
+      "Pour que la comptable à la retraite puisse refaire la déclaration"
+     ],
+     "reason": "\"Cette règle protège votre temps : mieux vaut être redirigé tout de suite\"; the purpose is to save the client's time.",
+     "qtype": "purpose"
+    }
+   ]
+  },
+  {
+   "num": 4,
+   "title": "Acheter maintenant, regretter plus tard à Rouyn-Noranda",
+   "level": "B2",
+   "kind": "Opinion piece",
+   "topic": "Shopping and money",
+   "note": "",
+   "body": "Chronique : acheter maintenant, regretter plus tard ?\n\nPar Julie Brassard, conseillère budgétaire à Rouyn-Noranda\n\nChaque semaine, je rencontre des gens qui ont du mal à finir le mois. Depuis un an, une phrase revient souvent dans nos conversations : « J'ai tout payé en quatre fois. » Les boutiques en ligne proposent en effet de diviser un achat en quatre versements égaux, sans intérêts, en quelques secondes et sans vérification sérieuse du crédit. Bien que l'offre paraisse honnête, je crois qu'elle mérite plus de méfiance qu'on ne le dit.\n\nD'abord, ce procédé change la manière de regarder un prix. Une paire de bottes à 180 $ fait hésiter, alors que quatre versements de 45 $ semblent presque insignifiants. Le cerveau retient le petit chiffre et oublie le total. Les gens achètent donc plus souvent, et plus cher, qu'ils ne l'auraient fait en réglant la facture d'un seul coup.\n\nEnsuite, l'absence d'intérêts est trompeuse. Ces entreprises ne travaillent pas gratuitement : elles gagnent leur argent grâce aux frais de retard, souvent 8 $ par versement manqué, et grâce à une commission versée par les commerçants. Or, un client manque généralement un versement parce qu'un autre paiement, comme le loyer ou la facture d'électricité, arrive au même moment. Les frais s'ajoutent alors à un budget déjà serré. Dans notre centre, le tiers des clients de moins de trente ans qui utilisent ces services ont déjà raté au moins un versement.\n\nJe ne prétends pas que ces services n'aient aucun mérite. Même si je les critique, je reconnais qu'ils aident parfois une famille à remplacer une laveuse brisée sans vider ses économies. Le problème n'est donc pas l'outil, mais la facilité avec laquelle il pousse à acheter ce dont on n'avait pas besoin.\n\nQue faudrait-il faire ? Je propose que la loi oblige ces plateformes à afficher le prix total en gros caractères avant la confirmation, et à imposer une pause de vingt-quatre heures pour les achats de plus de 100 $. Cette contrainte serait légère, mais elle nous éviterait bien des regrets.",
+   "questions": [
+    {
+     "stem": "Quelle est la position générale de l'auteure sur ces services de paiement ?",
+     "hint": "",
+     "key": "Elle reconnaît quelques avantages, mais juge ces services risqués pour un budget serré",
+     "distractors": [
+      "Elle voudrait les interdire, parce que les plateformes mentent sur les intérêts réels",
+      "Elle les recommande aux familles qui ont déjà du mal à finir le mois",
+      "Elle pense que la faute revient surtout aux commerçants qui gonflent leurs prix"
+     ],
+     "reason": "She calls the offer worthy of mistrust, concedes \"Même si je les critique, je reconnais\" some merit, and warns about tight budgets.",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Pourquoi diviser 180 $ en versements de 45 $ pousse-t-il à acheter ?",
+     "hint": "",
+     "key": "Le petit montant fait perdre de vue le prix complet de l'article",
+     "distractors": [
+      "Les versements permettent de rendre la paire de bottes en cas de regret",
+      "Le premier versement donne droit à un rabais sur les achats suivants",
+      "La plateforme vérifie le crédit et rassure ainsi l'acheteur"
+     ],
+     "reason": "\"Le cerveau retient le petit chiffre et oublie le total\": the learner infers the psychological effect.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Comment ces entreprises gagnent-elles de l'argent malgré l'absence d'intérêts ?",
+     "hint": "",
+     "key": "Grâce aux pénalités facturées sur les versements manqués et à une commission des boutiques",
+     "distractors": [
+      "Grâce aux intérêts cachés dans le prix des articles que les boutiques affichent en ligne",
+      "Grâce aux abonnements mensuels que les clients acceptent sans toujours s'en rendre compte",
+      "Grâce aux frais de livraison, qui augmentent à chaque versement effectué par le client"
+     ],
+     "reason": "\"elles gagnent leur argent grâce aux frais de retard ... et grâce à une commission versée par les commerçants\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi l'auteure parle-t-elle d'une laveuse brisée ?",
+     "hint": "",
+     "key": "Pour admettre que ces services peuvent aider dans certains cas précis",
+     "distractors": [
+      "Pour prouver que les familles achètent trop d'appareils neufs",
+      "Pour montrer que les frais de retard touchent surtout les gros achats",
+      "Pour expliquer pourquoi les commerçants aiment ces plateformes"
+     ],
+     "reason": "She writes that they sometimes help a family replace a broken washer, which is a concession to the other side.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Que propose l'auteure à la fin de sa chronique ?",
+     "hint": "",
+     "key": "Obliger les plateformes à montrer le total et à imposer un délai avant les gros achats",
+     "distractors": [
+      "Limiter à 100 $ la valeur de chaque achat qu'on peut régler en plusieurs versements",
+      "Faire vérifier le crédit des clients avant chaque versement par une agence indépendante",
+      "Demander aux commerçants de retirer l'option de paiement en quatre fois des petits achats"
+     ],
+     "reason": "She proposes that the law require the total price to be shown and \"une pause de vingt-quatre heures pour les achats de plus de 100 $\".",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 5,
+   "title": "Mon premier festival de contes à Edmundston",
+   "level": "B2",
+   "kind": "Blog post",
+   "topic": "Culture and arts",
+   "note": "",
+   "body": "Mon premier festival de contes, et sûrement pas le dernier\n\nJe l'avoue : quand ma tante m'a demandé de servir le café aux bénévoles du Festival de contes d'Edmundston, j'avais d'abord dit non. J'imaginais quelques vieux messieurs racontant des histoires de loups-garous devant une salle à moitié vide, et je me voyais déjà regarder l'horloge. Si j'avais su ce qui m'attendait, j'aurais accepté tout de suite.\n\nLe vendredi soir, la salle de l'ancienne école était pleine à craquer, et il a fallu ajouter trente chaises. Un conteur de quatre-vingts ans, Armand Thibodeau, est monté sur la petite estrade sans micro et sans notes, avec pour seul accessoire un vieux chapeau de feutre. Pendant vingt minutes, en parlant presque à voix basse, il a décrit le dernier voyage de son père sur la rivière Madawaska. Au premier rang, des adolescents n'ont pas sorti leur téléphone une seule fois. Quand il a terminé, personne n'a applaudi tout de suite. Il y a eu un long silence, puis la salle a explosé.\n\nLe samedi, j'ai découvert l'envers du décor. Le festival fonctionne avec quarante bénévoles et un budget de 12 000 $, soit le tiers de ce qu'il coûtait il y a dix ans, parce que la subvention de la province a diminué d'année en année. Les conteurs ne reçoivent aucun cachet. Ils sont logés chez des gens du quartier et nourris par des familles. Ma tante, elle, a hébergé trois conteurs pendant tout le week-end.\n\nLe dimanche, à la clôture, on a fait passer le chapeau. Un homme d'une soixantaine d'années m'a confié qu'il venait depuis la première édition et qu'il n'avait jamais rien donné, parce qu'il croyait que la Ville payait tout. Un peu gêné, il a glissé un billet de 50 $ dans le chapeau, puis il est parti avant que je puisse le remercier.\n\nJe ne conçois plus mon mois de février sans ce festival. L'an prochain, je ne servirai plus le café. J'ai déjà téléphoné à M. Thibodeau, qui donne un atelier de conte le mardi soir à la bibliothèque, pour qu'il me garde une place.",
+   "questions": [
+    {
+     "stem": "Qu'est-ce qui a changé entre ce que l'auteure imaginait avant le festival et ce qu'elle a vu le vendredi soir ?",
+     "hint": "",
+     "key": "Elle attendait un public clairsemé et indifférent, mais elle a trouvé une salle comble et très attentive",
+     "distractors": [
+      "Elle attendait une salle comble et bruyante, mais elle a trouvé quelques spectateurs qui bavardaient",
+      "Elle attendait des conteurs célèbres, mais elle a trouvé des bénévoles sans expérience sur l'estrade",
+      "Elle attendait un public très jeune, mais elle a trouvé seulement des aînés dans une petite salle"
+     ],
+     "reason": "She imagined \"quelques vieux messieurs ... devant une salle à moitié vide\", but on Friday the room was \"pleine à craquer\" and even the teenagers never took out their phones; the learner contrasts the two.",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Pourquoi l'auteure note-t-elle que les adolescents n'ont pas sorti leur téléphone ?",
+     "hint": "",
+     "key": "Pour montrer qu'un conteur peut captiver même les jeunes spectateurs",
+     "distractors": [
+      "Pour critiquer les adolescents qui dérangent habituellement les spectacles",
+      "Pour expliquer que la salle manquait de lumière et de place",
+      "Pour souligner que le conteur avait interdit les appareils"
+     ],
+     "reason": "The detail about the teenagers' phones shows the story held even a young audience; the learner infers her purpose.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Que révèle le budget du festival sur sa situation ?",
+     "hint": "",
+     "key": "Il survit avec beaucoup moins d'argent public qu'avant, grâce aux habitants",
+     "distractors": [
+      "Il grandit chaque année, parce que la province soutient de plus en plus les conteurs",
+      "Il rémunère très bien les conteurs, mais il manque de bénévoles pour tout organiser",
+      "Il dépend surtout de la Ville, qui loge et nourrit elle-même tous les artistes invités"
+     ],
+     "reason": "The budget is \"le tiers de ce qu'il coûtait il y a dix ans\" because of falling subsidies, while locals house and feed the storytellers.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pourquoi l'homme du dimanche glisse-t-il un billet de 50 $ dans le chapeau ?",
+     "hint": "",
+     "key": "Il comprend que le festival vit de dons et veut réparer son oubli",
+     "distractors": [
+      "Il veut remercier l'auteure d'avoir servi le café aux conteurs",
+      "Il a gagné ce billet en participant à un concours du festival",
+      "Il souhaite payer les places de toute sa famille pour l'an prochain"
+     ],
+     "reason": "He had never given anything because he thought the city paid; he is embarrassed and gives 50 $, so he now understands and wants to make up for it.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que ressent l'auteure à la fin du texte ?",
+     "hint": "",
+     "key": "Elle est conquise au point de vouloir devenir participante l'an prochain",
+     "distractors": [
+      "Elle regrette d'avoir passé tant de temps à servir le café sans rien apprendre",
+      "Elle craint que le festival disparaisse faute de bénévoles et d'argent",
+      "Elle est soulagée que le festival soit terminé et ne veut plus aider"
+     ],
+     "reason": "She says she will no longer serve coffee and has already phoned M. Thibodeau to reserve a place in his workshop.",
+     "qtype": "attitude"
+    }
+   ]
+  },
+  {
+   "num": 6,
+   "title": "Une lettre pour garder les heures de marche à Kapuskasing",
+   "level": "B2",
+   "kind": "Letter",
+   "topic": "Sports and fitness",
+   "note": "",
+   "body": "Kapuskasing, le 3 mars\n\nMadame Chantal Rancourt\nDirectrice des loisirs\nVille de Kapuskasing\n\nObjet : maintien des heures de marche au Complexe Lavoie\n\nMadame la Directrice,\n\nJ'ai appris dans le bulletin municipal que la Ville comptait réserver le gymnase du Complexe Lavoie, tous les mardis et jeudis matin à partir d'avril, aux élèves de l'école secondaire, dont le gymnase est en rénovation. Au nom du Club de marche des aînés, qui compte soixante-deux membres, je vous écris pour demander que nos deux plages de marche ne disparaissent pas.\n\nNous ne contestons pas les besoins de l'école. Même si ces élèves n'ont aucun autre endroit pour leurs cours d'éducation physique, il serait regrettable que des personnes de plus de soixante-dix ans perdent leur seul lieu d'exercice sûr de l'hiver. Les trottoirs de la ville sont glacés de décembre à mars, et plusieurs de nos membres se remettent d'une chute ou d'une opération. Leur médecin leur a recommandé de marcher sur un sol plat et sec. Par ailleurs, nous ne pouvons pas venir l'après-midi, puisque la salle est alors occupée par les ligues de badminton et par les enfants de l'école primaire. Le matin est donc la seule période possible.\n\nNous vous proposons un compromis. Nous garderions le mardi matin et nous céderions le jeudi à l'école, qui pourrait aussi utiliser le gymnase le vendredi matin. En échange, la Ville nous prêterait le gymnase le mercredi matin. Les élèves disposeraient ainsi de la salle deux matins par semaine, comme prévu, et nos membres garderaient deux plages de marche.\n\nJe serais heureux de vous rencontrer avant le 20 mars pour en discuter. Dans l'attente de votre réponse, je vous prie d'agréer, Madame la Directrice, l'expression de mes salutations distinguées.\n\nRaymond Gagnon\nPrésident du Club de marche des aînés",
+   "questions": [
+    {
+     "stem": "Pourquoi M. Gagnon écrit-il cette lettre à la directrice ?",
+     "hint": "",
+     "key": "Pour éviter que les membres âgés du club perdent leur créneau de marche",
+     "distractors": [
+      "Pour demander que la Ville accélère la rénovation du gymnase de l'école secondaire",
+      "Pour inscrire de nouveaux membres au programme d'éducation physique des élèves",
+      "Pour se plaindre du bruit que font les ligues de badminton le matin"
+     ],
+     "reason": "He asks that \"nos deux plages de marche ne disparaissent pas\" after learning the city wants the gym for students.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Pourquoi la Ville veut-elle réserver le gymnase les mardis et jeudis matin ?",
+     "hint": "",
+     "key": "Le gymnase de leur école est fermé durant des travaux, et il leur faut une salle",
+     "distractors": [
+      "Les ligues de badminton cherchent un nouvel horaire pour jouer leurs parties du matin",
+      "Les enfants de l'école primaire ont besoin de plus de cours d'éducation physique",
+      "Le club de marche utilise trop rarement le gymnase le matin pour le garder"
+     ],
+     "reason": "The school's own gym is \"en rénovation\", so students need the city gym on those mornings.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quelle est l'attitude de l'auteur envers le programme destiné aux élèves ?",
+     "hint": "",
+     "key": "Il le juge légitime, mais il refuse que les aînés en fassent les frais",
+     "distractors": [
+      "Il le trouve inutile, car les élèves pourraient aller dans d'autres salles de la ville",
+      "Il l'approuve sans réserve et propose même que le club y participe",
+      "Il le critique surtout parce que la Ville ne l'a pas consulté avant de décider"
+     ],
+     "reason": "\"Nous ne contestons pas les besoins de l'école\", but he does not want older people to lose their only safe place.",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Pourquoi le club tient-il à marcher dans le gymnase, et pourquoi le matin précisément ?",
+     "hint": "",
+     "key": "L'hiver rend la rue dangereuse et la salle est occupée l'après-midi",
+     "distractors": [
+      "Leur médecin leur interdit de sortir avant midi pendant l'hiver",
+      "Ils préfèrent marcher tôt pour éviter la foule des ligues de badminton",
+      "Les trottoirs sont glacés le matin, mais ils sont secs l'après-midi"
+     ],
+     "reason": "The sidewalks are icy from December to March, which explains the gym, and the afternoon is taken by the badminton leagues and the primary-school children, which explains the morning; the learner combines both.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Quel compromis l'auteur propose-t-il à la Ville ?",
+     "hint": "",
+     "key": "Garder le mardi, recevoir le mercredi matin et laisser le jeudi et le vendredi aux élèves",
+     "distractors": [
+      "Garder le jeudi, recevoir le vendredi matin et laisser le mardi et le mercredi aux élèves",
+      "Déplacer la marche du club à l'après-midi, avec les ligues de badminton",
+      "Céder le mardi et le jeudi, mais garder le gymnase pour tout le mois d'avril"
+     ],
+     "reason": "\"Nous garderions le mardi matin et nous céderions le jeudi ... qui pourrait aussi utiliser le gymnase le vendredi matin\" and the city would lend the gym on Wednesday morning, so the students get Thursday and Friday.",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 7,
+   "title": "Quatre jours au bureau : peut-on refuser ?",
+   "level": "B2",
+   "kind": "Advice column",
+   "topic": "Work",
+   "note": "",
+   "body": "Courrier du travail : quatre jours au bureau, puis-je refuser ?\n\nQuestion de Sophie, 44 ans, comptable à Trois-Rivières :\n\n« Depuis deux ans, je travaille à la maison trois jours par semaine et au bureau deux jours. En avril, mon patron veut que toute l'équipe revienne quatre jours. J'habite à Louiseville, à cinquante-cinq minutes de route, et ma fille de neuf ans a besoin que je sois là à la fin des classes. Je suis tentée de démissionner, car mon travail ne s'est jamais mieux fait que depuis que je télétravaille. Ai-je le droit de dire non ? »\n\nRéponse :\n\nChère Sophie, votre irritation est compréhensible, mais ne démissionnez surtout pas avant d'avoir vérifié trois choses.\n\nLa première est juridique. En règle générale, c'est l'employeur qui décide du lieu de travail. Toutefois, si votre contrat ou la politique de l'entreprise prévoit deux jours de télétravail, le changement n'est pas aussi simple qu'une note de service. Relisez ces documents et, au besoin, demandez l'avis de votre syndicat ou d'un service juridique.\n\nLa deuxième est de chiffrer votre cas. Quatre jours de bureau représentent plus de sept heures de route par semaine, sans compter le carburant et l'usure de la voiture. Ces chiffres montrent que votre demande n'est pas un caprice, et vous pourrez les présenter calmement.\n\nLa troisième est de choisir votre ton. Les patrons réagissent mal quand on leur parle de ce qu'on perd, et mieux quand on leur parle de ce qu'ils gagnent. Rappelez que vos dossiers ont toujours été remis à temps. Proposez ensuite deux jours fixes au bureau, plus un jour supplémentaire seulement quand une réunion l'exige, avec un bilan au bout de quelques mois. Vous donnez ainsi à votre gestionnaire une façon de reculer sans perdre la face.\n\nSi la réponse reste négative, vous aurez au moins une base solide pour décider. Démissionner sur un coup de tête vous ferait perdre un revenu stable, alors qu'un emploi à distance équivalent ne se trouve pas en un mois.",
+   "questions": [
+    {
+     "stem": "Pourquoi Sophie songe-t-elle à démissionner ?",
+     "hint": "",
+     "key": "Le long trajet et l'horaire de sa fille compliquent trop ce retour",
+     "distractors": [
+      "Son patron lui a refusé une augmentation de salaire après deux ans de télétravail",
+      "Elle a trouvé un autre emploi plus près de chez elle et mieux payé",
+      "Son travail s'est détérioré depuis qu'elle télétravaille à la maison"
+     ],
+     "reason": "She lives fifty-five minutes away and her nine-year-old daughter needs her at the end of school; she says she is tempted to quit.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Dans la phrase « Ces chiffres montrent que votre demande n'est pas un caprice », que désignent ces chiffres ?",
+     "hint": "",
+     "key": "Les heures de route et les frais de voiture que quatre jours causeraient",
+     "distractors": [
+      "Les jours de télétravail que la comptable a déjà obtenus depuis deux ans",
+      "Le nombre d'employés que le patron veut faire revenir au bureau en avril",
+      "Les mois pendant lesquels le bilan serait repoussé, selon la chronique"
+     ],
+     "reason": "The figures are the \"plus de sept heures de route par semaine\" and the fuel and wear costs from the previous sentence.",
+     "qtype": "reference"
+    },
+    {
+     "stem": "Pourquoi la chronique suggère-t-elle deux jours fixes, un jour sur demande et un bilan ?",
+     "hint": "",
+     "key": "Le gestionnaire pourrait accepter ce compromis sans avoir l'air de céder",
+     "distractors": [
+      "Le contrat de Sophie impose un essai de quelques mois avant tout changement",
+      "Le syndicat exige ce bilan avant de défendre une employée devant l'entreprise",
+      "Deux jours fixes coûtent moins cher à l'entreprise que quatre jours entiers"
+     ],
+     "reason": "The compromise with a review gives the manager \"une façon de reculer sans perdre la face\"; the learner links this to the advice about choosing a tone.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Que pense l'auteur de la réponse d'une démission immédiate ?",
+     "hint": "",
+     "key": "Elle serait risquée, car Sophie perdrait son revenu sans solution de rechange",
+     "distractors": [
+      "Elle serait raisonnable, puisque le patron ne veut visiblement pas négocier du tout",
+      "Elle serait inutile, car l'entreprise refuserait de la prendre au sérieux",
+      "Elle serait juste, si Sophie trouve un autre emploi en moins d'un mois"
+     ],
+     "reason": "\"Démissionner sur un coup de tête vous ferait perdre un revenu stable\" while a similar remote job takes more than a month to find.",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Quels documents Sophie doit-elle relire pour savoir si le changement est permis ?",
+     "hint": "",
+     "key": "Son contrat de travail et le règlement de l'employeur sur le télétravail",
+     "distractors": [
+      "La note de service de son patron et son évaluation de rendement de l'an dernier",
+      "L'horaire scolaire de sa fille et la convention collective de son syndicat",
+      "Le règlement de la ville de Louiseville sur la circulation aux heures de pointe"
+     ],
+     "reason": "\"si votre contrat ou la politique de l'entreprise prévoit deux jours de télétravail ... Relisez ces documents\".",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 8,
+   "title": "La pharmacie, première porte de la santé à Truro",
+   "level": "B2",
+   "kind": "Short article",
+   "topic": "Health",
+   "note": "",
+   "body": "À Truro, la pharmacie devient la première porte du système de santé\n\nDepuis le 1er mars, les pharmaciens de la Nouvelle-Écosse peuvent prescrire un médicament pour une vingtaine de problèmes courants, comme la conjonctivite, les infections urinaires simples ou les brûlures légères. À Truro, huit des dix pharmacies ont déjà adopté le programme.\n\nÀ la Pharmacie du Marché, Lucie Comeau reçoit en moyenne six patients par jour pour ce service. « Avant, une femme qui avait une infection urinaire attendait parfois trois jours pour un rendez-vous, raconte-t-elle. Maintenant, elle repart avec son médicament en vingt minutes. » La consultation se déroule dans un petit bureau fermé, et elle ne coûte rien aux personnes qui ont une carte d'assurance-maladie.\n\nLe programme a pourtant ses limites. Les pharmaciens ne peuvent pas soigner un enfant de moins de deux ans, ni une personne dont les symptômes durent depuis plus de dix jours. Dans ces cas, ils dirigent le patient vers un médecin. Pendant les trois premiers mois, 540 ordonnances ont été remises à Truro, et seulement 21 patients ont dû être envoyés ailleurs.\n\nDu côté des médecins, l'accueil est mitigé. La docteure Nadia Arseneau, qui travaille dans une clinique de la ville, se réjouit de voir sa salle d'attente se vider un peu. Les problèmes simples lui prenaient jusqu'à quinze consultations par jour, et elle a maintenant plus de temps pour les cas lourds. Elle s'inquiète toutefois d'une chose : « Quand un patient revient me voir après un traitement fait à la pharmacie, je ne sais pas toujours ce qu'on lui a donné. » Les deux ordres professionnels ont promis un système commun pour partager les dossiers d'ici l'automne, mais ils n'ont fixé aucune date précise.\n\nPour Mme Comeau, le plus grand défi n'est pas médical. Certaines personnes âgées préfèrent encore attendre leur médecin habituel, même pour un problème banal. Il faudra du temps, dit-elle, pour que les habitudes changent.",
+   "questions": [
+    {
+     "stem": "Quel est le sujet principal de cet article ?",
+     "hint": "",
+     "key": "Un nouveau service de pharmacie qui allège les cliniques, malgré quelques limites et réticences",
+     "distractors": [
+      "Une pénurie de médecins de famille qui oblige les pharmacies de la région à ouvrir plus tard",
+      "Un programme qui remplacera bientôt toutes les cliniques de la province par des pharmacies",
+      "Un projet de dossier commun que les pharmaciens refusent d'adopter depuis le début du programme"
+     ],
+     "reason": "The article describes pharmacists prescribing for minor conditions, the program's limits, the doctors' mixed welcome and the reluctance of some older patients.",
+     "qtype": "main idea"
+    },
+    {
+     "stem": "Pourquoi la docteure Arseneau se dit-elle à la fois contente et inquiète ?",
+     "hint": "",
+     "key": "Elle libère des heures pour les patients graves, mais perd la trace de certains traitements",
+     "distractors": [
+      "Elle perd des patients, mais elle espère obtenir plus de subventions de la province",
+      "Elle voit moins de malades, mais elle doit remplir plus de dossiers qu'avant",
+      "Elle peut prescrire davantage de médicaments, mais elle manque de places en clinique"
+     ],
+     "reason": "She is glad her waiting room is emptier and she has \"plus de temps pour les cas lourds\", but she does not always know what was given at the pharmacy.",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Un enfant de dix-huit mois a une conjonctivite. Que fera la pharmacienne ?",
+     "hint": "",
+     "key": "Elle le dirigera vers un médecin, car il est trop jeune pour ce service",
+     "distractors": [
+      "Elle lui remettra un médicament, puisque la conjonctivite fait partie de la liste",
+      "Elle attendra dix jours pour voir si les symptômes disparaissent",
+      "Elle demandera à la docteure Arseneau de venir à la pharmacie"
+     ],
+     "reason": "Conjunctivitis is on the list, but pharmacists \"ne peuvent pas soigner un enfant de moins de deux ans\"; the learner combines both facts and converts eighteen months.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Selon Mme Comeau, quel est le principal obstacle à long terme ?",
+     "hint": "",
+     "key": "Convaincre certains aînés de consulter la pharmacie avant leur médecin",
+     "distractors": [
+      "Trouver assez de pharmaciens formés dans la région pour répondre à la demande",
+      "Obtenir l'argent nécessaire pour continuer à offrir les consultations gratuitement",
+      "Réduire l'attente de trois jours qui existe encore dans toutes les pharmacies"
+     ],
+     "reason": "\"Certaines personnes âgées préfèrent encore attendre leur médecin habituel\", and habits take time to change.",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Que montrent les chiffres des trois premiers mois à Truro ?",
+     "hint": "",
+     "key": "Les pharmaciens règlent seuls la grande majorité des cas qu'ils reçoivent",
+     "distractors": [
+      "Les pharmaciens renvoient la moitié de leurs patients vers un médecin",
+      "Les cliniques ont perdu la plupart de leurs patients au profit des pharmacies",
+      "Les pharmacies ont reçu surtout des enfants de moins de deux ans"
+     ],
+     "reason": "\"540 ordonnances ont été remises ... et seulement 21 patients ont dû être envoyés ailleurs\": the learner compares the two numbers to see that only a small share needed a doctor.",
+     "qtype": "inference"
+    }
+   ]
+  }
+ ]
+}

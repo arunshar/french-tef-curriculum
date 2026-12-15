@@ -1,0 +1,574 @@
+{
+ "chunk": "M1L",
+ "qpt": 5,
+ "texts": [
+  {
+   "num": 1,
+   "title": "Une sortie au musée des sciences",
+   "level": "A2",
+   "kind": "announcement",
+   "topic": "school",
+   "note": "One speaker. The school secretary leaves a message for parents. Clear, friendly voice, slow pace.",
+   "body": "Bonjour, chers parents. Ici madame Gagnon, la secrétaire de l'école des Pins, à Moncton. Les élèves de quatrième année iront au musée des sciences jeudi prochain. L'autobus partira de l'école à huit heures trente. Les enfants seront de retour à quinze heures.\n\nLa sortie coûte douze dollars par enfant. Vous pouvez payer en argent ou avec un chèque. Il faut aussi signer le papier rose que votre enfant a reçu lundi. Remettez-le à l'enseignante avant mercredi matin. Sans ce papier, l'enfant ne pourra pas partir et il restera à l'école avec une autre classe.\n\nPour le repas de midi, préparez un lunch dans un sac. Attention, les noix sont interdites, parce qu'un élève de la classe est allergique. Mettez aussi un manteau chaud dans le sac, car il fera froid près de la rivière, où les enfants regarderont les oiseaux.\n\nMerci de votre aide. Si vous avez une question, téléphonez au secrétariat. Bonne journée.",
+   "questions": [
+    {
+     "stem": "Combien les parents doivent-ils payer pour la sortie ?",
+     "hint": "",
+     "key": "Douze dollars pour chaque enfant",
+     "distractors": [
+      "Vingt dollars pour chaque enfant",
+      "Douze dollars pour toute la famille",
+      "Deux dollars pour le repas de midi"
+     ],
+     "reason": "Madame Gagnon says \"La sortie coûte douze dollars par enfant.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "À quelle heure les enfants reviendront-ils à l'école ?",
+     "hint": "",
+     "key": "En fin d'après-midi, vers trois heures",
+     "distractors": [
+      "Au début de l'après-midi, vers une heure",
+      "Tôt le matin, vers huit heures et demie",
+      "À midi, après le repas au musée"
+     ],
+     "reason": "The secretary says \"Les enfants seront de retour à quinze heures.\" (15 h is 3 p.m.; 8 h 30 is the departure time).",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que se passera-t-il si un enfant n'a pas rendu le papier rose ?",
+     "hint": "",
+     "key": "Il manquera la sortie et passera la journée à l'école",
+     "distractors": [
+      "Il paiera douze dollars de plus le matin du départ",
+      "Il voyagera dans l'autobus d'une autre classe avec un parent",
+      "Il ira au musée plus tard avec l'enseignante"
+     ],
+     "reason": "She says \"Sans ce papier, l'enfant ne pourra pas partir et il restera à l'école avec une autre classe.\" The learner must link the pink paper to the consequence.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pourquoi les noix sont-elles interdites dans le lunch ?",
+     "hint": "",
+     "key": "Un camarade pourrait tomber malade à cause de cet aliment",
+     "distractors": [
+      "Le musée interdit tous les aliments dans ses salles",
+      "L'autobus n'a pas assez de place pour les gros sacs",
+      "L'enseignante prépare déjà une collation pour toute la classe"
+     ],
+     "reason": "She says \"les noix sont interdites, parce qu'un élève de la classe est allergique.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quel est le but de ce message ?",
+     "hint": "",
+     "key": "Expliquer aux parents ce qu'il faut préparer avant la sortie",
+     "distractors": [
+      "Demander à des parents d'accompagner les élèves au musée",
+      "Annoncer que la sortie au musée est annulée à cause du froid",
+      "Présenter les nouvelles règles du secrétariat de l'école des Pins"
+     ],
+     "reason": "The message gives the day, the price, the paper to sign and what to pack. The learner must see that it prepares parents for the trip.",
+     "qtype": "purpose"
+    }
+   ]
+  },
+  {
+   "num": 2,
+   "title": "Un message de l'écocentre",
+   "level": "A2",
+   "kind": "voicemail",
+   "topic": "environment",
+   "note": "One speaker. A man from the city recycling center leaves a voicemail for a client. Polite, calm, slow pace.",
+   "body": "Bonjour, madame Roy. Ici Étienne Pelletier, de l'écocentre de Rimouski. Vous avez téléphoné hier pour votre vieille télévision et pour deux pots de peinture. Voici les réponses à vos questions.\n\nNous prenons la télévision, et c'est gratuit. Pour la peinture, par contre, il ne faut pas venir chez nous. Vous devez la porter à la quincaillerie Dubé, rue Saint-Germain. Le magasin reprend les pots tous les jours.\n\nNotre écocentre est ouvert du mercredi au dimanche, de neuf heures à seize heures. Le lundi et le mardi, nous sommes fermés. Apportez une facture avec votre adresse, parce que le service est seulement pour les gens de la ville.\n\nSi vous venez samedi, il y aura beaucoup de monde le matin. L'après-midi, c'est plus calme. Pour toute question, rappelez-moi au 418 555 0147. Bonne journée, madame.",
+   "questions": [
+    {
+     "stem": "Pourquoi monsieur Pelletier téléphone-t-il à madame Roy ?",
+     "hint": "",
+     "key": "Il répond aux questions qu'elle a posées la veille",
+     "distractors": [
+      "Il veut lui vendre un nouvel appareil",
+      "Il lui confirme un rendez-vous pour déposer la peinture",
+      "Il lui explique comment réparer sa télévision"
+     ],
+     "reason": "He says \"Vous avez téléphoné hier\" and then \"Voici les réponses à vos questions.\"",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Où madame Roy doit-elle porter ses pots de peinture ?",
+     "hint": "",
+     "key": "Dans un magasin de la rue Saint-Germain",
+     "distractors": [
+      "À l'écocentre, dans une boîte spéciale",
+      "À la mairie, au service de l'eau et des déchets",
+      "Chez un voisin qui fait des travaux"
+     ],
+     "reason": "He says \"Vous devez la porter à la quincaillerie Dubé, rue Saint-Germain.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quand l'écocentre est-il fermé ?",
+     "hint": "",
+     "key": "Pendant les deux premiers jours de la semaine",
+     "distractors": [
+      "Pendant la fin de semaine, du samedi au dimanche",
+      "Les mercredis et les jeudis de chaque mois",
+      "Seulement le dimanche, dans l'après-midi et le soir"
+     ],
+     "reason": "He says \"Le lundi et le mardi, nous sommes fermés.\" The learner must see that Monday and Tuesday are the first two days.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que madame Roy doit-elle apporter à l'écocentre ?",
+     "hint": "",
+     "key": "Un papier qui montre qu'elle habite dans la ville",
+     "distractors": [
+      "Une carte de crédit pour payer la télévision",
+      "Un sac solide pour transporter les pots de peinture",
+      "Une lettre de la quincaillerie"
+     ],
+     "reason": "He says \"Apportez une facture avec votre adresse, parce que le service est seulement pour les gens de la ville.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quel est le meilleur moment pour venir un samedi ?",
+     "hint": "",
+     "key": "Plus tard dans la journée, après midi",
+     "distractors": [
+      "Tôt le matin, dès l'ouverture",
+      "Au milieu de la matinée, vers dix heures",
+      "À la fin de la journée, après seize heures"
+     ],
+     "reason": "He says \"Si vous venez samedi, il y aura beaucoup de monde le matin. L'après-midi, c'est plus calme.\"",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 3,
+   "title": "Le journal quitte le papier",
+   "level": "A2",
+   "kind": "dialogue",
+   "topic": "media",
+   "note": "Two friends in Edmonton. A is Inès and B is Karim. They use tu. Natural, slow pace. Use two different voices and pause between turns.",
+   "body": "A: Karim, tu as vu La Voix du quartier ce matin ?\n\nB: Non. Pourquoi ?\n\nA: Le journal ne sera plus en papier à partir de mars. Il sera seulement sur Internet.\n\nB: Ah non ! J'aimais lire le journal le samedi, avec mon café.\n\nA: Moi aussi. Mais le directeur a expliqué que le papier coûtait trop cher. Il y aura aussi une nouvelle application.\n\nB: Est-ce qu'elle sera gratuite ?\n\nA: Les dix premiers articles du mois seront gratuits. Après, il faudra payer cinq dollars par mois.\n\nB: Cinq dollars, ce n'est pas cher. Mais ma grand-mère a quatre-vingts ans et elle n'a pas d'ordinateur.\n\nA: Le journal a pensé à elle. Les personnes de plus de soixante-dix ans recevront une version papier chaque semaine, gratuitement.\n\nB: C'est une bonne idée. Je vais lui en parler dimanche. Et toi, tu vas t'abonner ?\n\nA: Oui, je crois. Je lis déjà les nouvelles sur mon téléphone dans l'autobus, donc c'est pratique. Hier, j'ai regardé le site et j'ai trouvé les photos très belles.\n\nB: Bon, moi aussi, je vais essayer le premier mois.",
+   "questions": [
+    {
+     "stem": "Quel changement le journal annonce-t-il ?",
+     "hint": "",
+     "key": "Il passera de la version imprimée à une version numérique",
+     "distractors": [
+      "Il sera publié chaque semaine, au lieu d'une fois par mois",
+      "Il changera de directeur et de nom en mars",
+      "Il sera distribué gratuitement dans chaque maison"
+     ],
+     "reason": "Inès says \"Le journal ne sera plus en papier à partir de mars. Il sera seulement sur Internet.\"",
+     "qtype": "main idea"
+    },
+    {
+     "stem": "Pourquoi le journal fait-il ce changement ?",
+     "hint": "",
+     "key": "L'impression sur papier devient trop chère pour lui",
+     "distractors": [
+      "Les lecteurs préfèrent lire sur leur téléphone dans l'autobus",
+      "Le journal veut offrir une application plus chère que le papier",
+      "Les lecteurs trouvent les photos trop petites sur le papier"
+     ],
+     "reason": "Inès says \"le directeur a expliqué que le papier coûtait trop cher.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Combien l'abonnement coûtera-t-il après les articles gratuits ?",
+     "hint": "",
+     "key": "Cinq dollars pour chaque mois d'accès",
+     "distractors": [
+      "Dix dollars pour chaque mois d'accès",
+      "Cinq dollars pour chaque semaine d'accès",
+      "Cinq dollars pour une année complète"
+     ],
+     "reason": "Inès says \"il faudra payer cinq dollars par mois.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que recevra la grand-mère de Karim ?",
+     "hint": "",
+     "key": "Une version papier du journal chaque semaine, sans payer",
+     "distractors": [
+      "Un ordinateur offert par le journal pour lire les articles",
+      "Une visite de l'équipe pour installer l'application",
+      "Dix articles gratuits chaque mois sur papier"
+     ],
+     "reason": "Karim says his grandmother is eighty and has no computer. Inès says people over seventy get \"une version papier chaque semaine, gratuitement.\" The learner must combine both.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que pense Karim du prix de l'abonnement ?",
+     "hint": "",
+     "key": "Il trouve ce montant acceptable pour un mois",
+     "distractors": [
+      "Il pense que c'est trop pour un journal numérique",
+      "Il refuse de payer et lira ailleurs",
+      "Il voudrait un prix plus bas pour les jeunes"
+     ],
+     "reason": "Karim says \"Cinq dollars, ce n'est pas cher.\" and later \"je vais essayer le premier mois.\"",
+     "qtype": "attitude"
+    }
+   ]
+  },
+  {
+   "num": 4,
+   "title": "Des pneus d'hiver à Winnipeg",
+   "level": "A2",
+   "kind": "phone conversation",
+   "topic": "daily life in Canada",
+   "note": "Two speakers on the phone. A is an employee at a garage in Winnipeg. B is Samir Haddad, a customer. They use vous. Clear, slow pace. Use two different voices.",
+   "body": "A: Garage Provencher, bonjour.\n\nB: Bonjour. Je voudrais changer mes pneus pour l'hiver. Est-ce que vous avez de la place cette semaine ?\n\nA: Oui. Vous avez déjà vos pneus d'hiver ?\n\nB: Oui, ils sont dans mon garage. Je les ai achetés l'an dernier.\n\nA: Parfait. Nous avons de la place jeudi à quatorze heures ou samedi à neuf heures.\n\nB: Le samedi, c'est mieux, parce que je travaille jeudi. Combien ça coûte ?\n\nA: Quatre-vingts dollars pour les quatre pneus. Ça prend environ quarante-cinq minutes.\n\nB: D'accord. Je peux payer avec ma carte ?\n\nA: Oui, bien sûr. Votre nom, s'il vous plaît ?\n\nB: Samir Haddad. Haddad, H, A, D, D, A, D.\n\nA: Merci, monsieur Haddad. Une chose importante : apportez la petite clé antivol de vos roues, si vous en avez une. Sans elle, nous perdons du temps.\n\nB: Je crois qu'elle est dans la boîte à gants. Je vais vérifier ce soir.\n\nA: Très bien. À samedi, neuf heures.\n\nB: À samedi. Merci, madame.",
+   "questions": [
+    {
+     "stem": "Pourquoi monsieur Haddad téléphone-t-il au garage ?",
+     "hint": "",
+     "key": "Il veut prendre rendez-vous pour mettre ses pneus d'hiver",
+     "distractors": [
+      "Il veut acheter quatre pneus neufs avant la première neige",
+      "Il veut savoir si le garage ouvre le samedi",
+      "Il veut demander le prix d'un lavage de voiture"
+     ],
+     "reason": "He says \"Je voudrais changer mes pneus pour l'hiver\" and then takes an appointment.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Pourquoi choisit-il le samedi plutôt que le jeudi ?",
+     "hint": "",
+     "key": "Il est occupé par son travail le jeudi",
+     "distractors": [
+      "Le garage coûte moins cher le samedi",
+      "Ses pneus ne seront prêts que samedi",
+      "Le jeudi, le garage ferme à quatorze heures"
+     ],
+     "reason": "He says \"Le samedi, c'est mieux, parce que je travaille jeudi.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Combien de temps le travail dure-t-il ?",
+     "hint": "",
+     "key": "Un peu moins d'une heure",
+     "distractors": [
+      "Environ deux heures",
+      "Une quinzaine de minutes",
+      "Toute la matinée"
+     ],
+     "reason": "The employee says \"Ça prend environ quarante-cinq minutes.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que monsieur Haddad va-t-il vérifier ce soir ?",
+     "hint": "",
+     "key": "Où se trouve la clé antivol de ses roues",
+     "distractors": [
+      "Si ses pneus sont encore en bon état",
+      "Si sa carte de crédit fonctionne bien",
+      "Quel jour le garage sera ouvert la semaine prochaine"
+     ],
+     "reason": "The employee asks for the wheel-lock key (\"la petite clé antivol de vos roues\"). He answers \"Je crois qu'elle est dans la boîte à gants. Je vais vérifier ce soir.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Où sont les pneus d'hiver de monsieur Haddad ?",
+     "hint": "",
+     "key": "Dans le garage de sa propre maison",
+     "distractors": [
+      "Dans le coffre de sa voiture",
+      "Chez le garagiste depuis l'an dernier",
+      "Au magasin où il les a achetés"
+     ],
+     "reason": "He says \"ils sont dans mon garage. Je les ai achetés l'an dernier.\"",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 5,
+   "title": "Le kayak au coucher du soleil",
+   "level": "B1",
+   "kind": "interview",
+   "topic": "tourism and leisure",
+   "note": "Radio interview in Nova Scotia. A is Marie-Ève, the host. B is Pascal Doucet, who runs a kayak business in Chéticamp. Lively, natural pace with some hesitations. Use two different voices.",
+   "body": "A: Pascal Doucet, bonjour. Vous ouvrez votre entreprise de kayak à Chéticamp pour une quatrième saison. Qu'est-ce qui change cette année ?\n\nB: Bonjour, Marie-Ève. Ben, y a une grosse nouveauté : la sortie au coucher du soleil. Euh, on l'essaie depuis l'été passé avec quelques clients, pis ils ont tous adoré. Donc cette année, c'est offert trois soirs par semaine, le mercredi, le vendredi pis le dimanche.\n\nA: Et le reste des sorties, c'est comme avant ?\n\nB: Presque. Les sorties du matin durent toujours trois heures, mais on a, comment dire, on a réduit les groupes. Avant, on partait à douze, maintenant c'est huit personnes maximum. C'est plus agréable, parce que le guide peut parler avec tout le monde, pis c'est plus sécuritaire aussi.\n\nA: Ça veut dire que c'est plus cher ?\n\nB: Un peu, oui. Le prix passe de soixante à soixante-cinq dollars... non, attendez, excusez-moi, de cinquante-cinq à soixante-cinq. Mais le gilet et le casque sont inclus, pis y a une collation à la fin.\n\nA: Est-ce que les enfants peuvent participer ?\n\nB: À partir de huit ans, oui, s'ils sont avec un adulte dans un kayak double. Pour les plus petits, on propose plutôt une promenade sur la plage avec un naturaliste.\n\nA: Et si le temps est mauvais ?\n\nB: Ça dépend. Si c'est juste de la pluie, on part quand même, les gens ont des imperméables. Mais s'il y a du vent fort, on annule, pis le client choisit : on le rembourse ou on change la date. Ça, c'est pas négociable.\n\nA: Comment on réserve ?\n\nB: Le mieux, c'est sur notre site, parce que les places partent vite en juillet. Mais on prend aussi les appels, tous les jours après neuf heures. Pis, honnêtement, je conseillerais de réserver au moins une semaine d'avance.\n\nA: Merci beaucoup, Pascal, et bonne saison.\n\nB: Merci à vous.",
+   "questions": [
+    {
+     "stem": "Qu'est-ce qui distingue cette saison des précédentes ?",
+     "hint": "",
+     "key": "Une sortie en soirée s'ajoute et les groupes sont plus petits",
+     "distractors": [
+      "Les sorties du matin durent plus longtemps et coûtent moins cher",
+      "Les enfants de tous âges peuvent maintenant ramer seuls",
+      "Le site de réservation remplace les appels téléphoniques"
+     ],
+     "reason": "Pascal announces the sunset outing, and says \"on a réduit les groupes... huit personnes maximum.\" The learner must combine two changes.",
+     "qtype": "main idea"
+    },
+    {
+     "stem": "Pourquoi Pascal a-t-il réduit la taille des groupes ?",
+     "hint": "",
+     "key": "Pour mieux s'occuper de chaque client et protéger tout le monde",
+     "distractors": [
+      "Parce qu'il possède moins de kayaks qu'avant et ne peut pas en acheter",
+      "Parce que les clients se plaignaient du prix",
+      "Parce que le guide est fatigué après trois heures"
+     ],
+     "reason": "He says \"le guide peut parler avec tout le monde, pis c'est plus sécuritaire aussi.\"",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Quel est le prix actuel d'une sortie ?",
+     "hint": "",
+     "key": "Soixante-cinq dollars, avec l'équipement de sécurité",
+     "distractors": [
+      "Cinquante-cinq dollars, avec l'équipement de sécurité",
+      "Soixante dollars, avec une collation en plus",
+      "Soixante-quinze dollars, avec le casque seulement"
+     ],
+     "reason": "He corrects himself: \"de cinquante-cinq à soixante-cinq,\" and adds \"le gilet et le casque sont inclus.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quelle différence y a-t-il entre la pluie et le vent fort ?",
+     "hint": "",
+     "key": "La pluie n'arrête pas la sortie, mais le vent fort la fait annuler",
+     "distractors": [
+      "La pluie coûte plus cher au client que le vent fort",
+      "Le vent fort retarde la sortie d'une heure seulement",
+      "La pluie fait annuler la sortie, mais le vent fort la fait seulement reporter"
+     ],
+     "reason": "He says \"Si c'est juste de la pluie, on part quand même\" and \"s'il y a du vent fort, on annule.\"",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Quel conseil Pascal donne-t-il aux auditeurs ?",
+     "hint": "",
+     "key": "Réserver tôt, de préférence en ligne, surtout pour l'été",
+     "distractors": [
+      "Venir sans réservation, car il y a toujours de la place",
+      "Choisir une sortie du matin pour éviter la pluie",
+      "Téléphoner seulement le soir, après la dernière sortie de la journée"
+     ],
+     "reason": "He says \"Le mieux, c'est sur notre site, parce que les places partent vite en juillet\" and \"réserver au moins une semaine d'avance.\"",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 6,
+   "title": "Réunion après la grêle",
+   "level": "B1",
+   "kind": "meeting excerpt",
+   "topic": "banking and insurance",
+   "note": "Staff meeting at an insurance office in Calgary. A is Mme Lavoie, the manager. B is Marc and C is Amina, two agents. Quick, informal pace, with interruptions. Use three different voices.",
+   "body": "A: Bon, on commence. Merci d'être là, je sais que c'est tôt. Premier point : la grêle de la semaine passée. On a reçu, euh, deux cent trente appels depuis lundi. Pour nous, c'est énorme.\n\nB: Pis la plupart, c'est pour les toits ou pour les voitures ?\n\nA: Surtout les voitures, mais y a aussi beaucoup de fenêtres cassées. Bon, voici ce qu'on change. D'abord, les clients peuvent déclarer leur dommage en ligne, avec des photos. Ça évite d'envoyer un expert chaque fois. Ensuite, pour les dommages sous mille cinq cents dollars, on rembourse sans visite.\n\nB: Même sans la facture ?\n\nA: Non, non, il faut quand même une soumission d'un réparateur. Pas la facture finale, juste la soumission. Enfin, les experts vont se concentrer sur les gros dossiers, ceux de plus de cinq mille dollars... non, de plus de dix mille, pardon.\n\nC: Et les clients qui ont une franchise de mille dollars ? Y en a beaucoup, non ?\n\nA: Bonne question. Pour eux, la franchise reste la même. Mais on va le dire clairement au téléphone, parce que sinon ils pensent qu'on leur doit tout.\n\nC: Et le délai de paiement ?\n\nA: Dix jours ouvrables, au lieu de quinze, pour les dossiers simples. Bon, ça, c'est l'objectif, hein. Je promets rien pour la semaine prochaine, vu le volume.\n\nB: On a combien de personnes en renfort ?\n\nA: Quatre, du bureau de Red Deer, à partir de mercredi. Ils font juste les appels simples. Pis moi, je vous demande une chose : notez tout dans le système le jour même. Si on perd un dossier, on est mal pris.",
+   "questions": [
+    {
+     "stem": "Sur quels dossiers les experts vont-ils surtout se concentrer ?",
+     "hint": "",
+     "key": "Sur ceux dont les dégâts dépassent dix mille dollars",
+     "distractors": [
+      "Sur ceux dont les dégâts dépassent mille cinq cents dollars",
+      "Sur ceux dont les dégâts dépassent cinq mille dollars",
+      "Sur ceux des clients qui ont une franchise de mille dollars"
+     ],
+     "reason": "She corrects herself: \"les experts vont se concentrer sur les gros dossiers, ceux de plus de cinq mille dollars... non, de plus de dix mille, pardon.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi l'agence permet-elle les photos et rembourse-t-elle les petits dommages sans visite ?",
+     "hint": "",
+     "key": "Pour traiter vite un grand nombre d'appels sans envoyer d'expert partout",
+     "distractors": [
+      "Pour que les clients paient moins cher leur franchise",
+      "Pour remplacer la soumission du réparateur",
+      "Pour que les agents n'aient plus à répondre au téléphone"
+     ],
+     "reason": "She says \"Ça évite d'envoyer un expert chaque fois\" and \"on rembourse sans visite\". The learner must combine both with the 230 calls since Monday.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Qu'est-ce qui ne change pas pour les clients qui ont une franchise de mille dollars ?",
+     "hint": "",
+     "key": "La somme qu'ils doivent payer eux-mêmes reste identique",
+     "distractors": [
+      "Le montant maximal que l'assurance rembourse reste de cinq mille dollars",
+      "Ils doivent toujours recevoir la visite d'un expert à domicile",
+      "Ils ne paient rien si le dommage est petit"
+     ],
+     "reason": "She says \"Pour eux, la franchise reste la même.\"",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Que pense la gestionnaire du délai de dix jours ?",
+     "hint": "",
+     "key": "Elle espère le respecter, mais elle ne le garantit pas encore",
+     "distractors": [
+      "Elle est certaine que tous les dossiers seront réglés la semaine prochaine",
+      "Elle trouve que quinze jours est déjà trop rapide",
+      "Elle refuse de changer le délai pour les dossiers simples"
+     ],
+     "reason": "She says \"c'est l'objectif, hein. Je promets rien pour la semaine prochaine, vu le volume.\"",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Qui arrive en renfort mercredi ?",
+     "hint": "",
+     "key": "Quatre employés d'un autre bureau, pour les appels simples",
+     "distractors": [
+      "Quatre experts du même bureau, pour s'occuper des gros dossiers",
+      "Deux réparateurs, pour faire les soumissions",
+      "Quatre agents d'un autre bureau, pour les dossiers urgents"
+     ],
+     "reason": "She says \"Quatre, du bureau de Red Deer, à partir de mercredi. Ils font juste les appels simples.\"",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 7,
+   "title": "Une cuisine communautaire au Yukon",
+   "level": "B1",
+   "kind": "short news",
+   "topic": "family and community",
+   "note": "Short radio news item from Whitehorse. One reporter reads it. Madame Baril and Hassan are quoted in their own words: use three different voices, with a natural, slightly hesitant manner for the two quotes. Moderate pace.",
+   "body": "À Whitehorse, au Yukon, une cuisine communautaire attire de plus en plus de familles francophones. Depuis septembre, une quarantaine de personnes se retrouvent un dimanche par mois dans la cuisine du centre communautaire. Ensemble, elles préparent des plats, et chaque famille rapporte à la maison des repas pour la semaine.\n\nL'idée est venue d'une infirmière, Josée Baril, qui voyait que les parents manquaient de temps pour cuisiner le soir. Écoutons-la. « Au début, euh, on pensait juste faire des repas congelés, tu sais. Mais ben vite, on a vu que le plus important, c'était, c'était le monde qui se rencontre. Y a des nouveaux arrivants qui connaissaient personne, pis là ils ont des amis. »\n\nLe projet coûte environ huit cents dollars par mois, surtout pour la nourriture. Une fondation locale paie la plus grande partie, et chaque famille donne dix dollars. Une famille qui n'a pas cet argent peut aider à éplucher les légumes à la place.\n\nLe défi, maintenant, c'est la place. La cuisine du centre accueille au plus quarante-cinq personnes, et dix familles attendent sur une liste. Le centre pense ajouter un deuxième dimanche par mois à partir de janvier, mais la décision n'est pas prise.\n\nUn père de famille, Hassan, est content. « Mes enfants, ils goûtent des affaires qu'ils auraient jamais mangées, comme la soupe aux pois. Pis moi, j'ai appris à faire du pain, imagine ! »",
+   "questions": [
+    {
+     "stem": "Selon madame Baril, qu'est-ce qui compte le plus dans ce projet ?",
+     "hint": "",
+     "key": "Les liens que les familles créent entre elles",
+     "distractors": [
+      "Les économies faites sur l'épicerie du mois",
+      "L'apprentissage du français pour les enfants",
+      "Les recettes traditionnelles de la région du Yukon"
+     ],
+     "reason": "She says \"le plus important, c'était le monde qui se rencontre.\" The reporter adds that newcomers now have friends.",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Pourquoi madame Baril a-t-elle lancé cette cuisine ?",
+     "hint": "",
+     "key": "Les parents avaient peu de temps pour faire à manger le soir",
+     "distractors": [
+      "Les familles voulaient apprendre ensemble des recettes du Yukon",
+      "Le centre cherchait une activité pour l'hiver",
+      "Elle voulait ouvrir un petit restaurant près du centre"
+     ],
+     "reason": "The reporter says \"les parents manquaient de temps pour cuisiner le soir.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que peut faire une famille qui ne peut pas donner les dix dollars ?",
+     "hint": "",
+     "key": "Participer en aidant à préparer les légumes",
+     "distractors": [
+      "Venir seulement le deuxième dimanche du mois",
+      "Attendre que la fondation paie à sa place",
+      "Rapporter moins de repas à la maison"
+     ],
+     "reason": "The reporter says \"chaque famille donne dix dollars. Une famille qui n'a pas cet argent peut aider à éplucher les légumes à la place.\" The learner must see that peeling replaces the payment.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quel est le problème actuel du projet ?",
+     "hint": "",
+     "key": "Plus de familles veulent venir que la cuisine ne peut en accueillir",
+     "distractors": [
+      "Le centre veut fermer la cuisine en janvier faute d'argent",
+      "Le centre veut arrêter les dimanches de janvier",
+      "Il manque des infirmières pour surveiller les enfants"
+     ],
+     "reason": "The kitchen holds at most 45 people, around 40 already come, and ten families are waiting. The learner must combine these facts.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que pense Hassan de cette expérience ?",
+     "hint": "",
+     "key": "Elle fait découvrir de nouveaux plats à ses enfants et lui a appris un savoir-faire",
+     "distractors": [
+      "Elle l'a déçu parce que ses enfants refusent la soupe aux pois",
+      "Elle lui a fait perdre du temps le dimanche",
+      "Elle lui a donné envie d'ouvrir une boulangerie"
+     ],
+     "reason": "Hassan says his children taste things they would never have eaten, and \"moi, j'ai appris à faire du pain.\"",
+     "qtype": "attitude"
+    }
+   ]
+  },
+  {
+   "num": 8,
+   "title": "Des logements en coopérative à Regina",
+   "level": "B1",
+   "kind": "radio ad",
+   "topic": "housing",
+   "note": "Radio ad on a station in Saskatchewan. A is the announcer and B is Lucie, a tenant who gives a short testimony in a spontaneous, slightly hesitant voice. Use two different voices. Moderate pace.",
+   "body": "A: Vous cherchez un logement qui ne prend pas la moitié de votre paye ? Ici Habitat Prairie, à Regina. Nous agrandissons la coopérative Les Érables : douze nouveaux logements de deux et trois chambres, dans le quartier Cathedral. Le loyer ? Il représente trente pour cent du revenu de la famille. Pas plus.\n\nB: Moi, c'est Lucie, je suis arrivée en septembre. Euh, avant, je payais mille cent dollars pour un deux-pièces humide, pis je dormais mal. Aujourd'hui, ben, je paie sept cents... sept cent cinquante, pardon, et j'ai trois chambres pour mes enfants. Mais attention, c'est une coopérative : on s'occupe de l'immeuble ensemble, une fin de semaine par mois, pour le ménage et le jardin. Moi, ça me dérange pas, c'est comme ça que j'ai rencontré tout le monde.\n\nA: Pour déposer une demande, il faut un revenu familial de moins de cinquante-cinq mille dollars, et il faut accepter de participer aux tâches. Les demandes sont acceptées jusqu'au trente avril, mais les logements seront donnés par tirage au sort, pas dans l'ordre d'arrivée. Donc inutile de courir à la porte à sept heures du matin !\n\nUne visite des lieux est organisée samedi prochain, de dix heures à midi, au 220, rue Smith. Pas besoin d'apporter de papiers ce jour-là. Pour la demande, par contre, préparez vos deux derniers bulletins de paye et une pièce d'identité. Le formulaire est sur le site d'Habitat Prairie ou au bureau de la rue Albert. Habitat Prairie : un chez-soi, ça se construit ensemble.",
+   "questions": [
+    {
+     "stem": "Pourquoi l'annonce fait-elle parler une locataire ?",
+     "hint": "",
+     "key": "Pour montrer par un exemple réel que ce mode de vie convient",
+     "distractors": [
+      "Pour expliquer pas à pas comment remplir le formulaire de demande en ligne",
+      "Pour annoncer que le loyer va bientôt baisser",
+      "Pour répondre aux plaintes des anciens locataires"
+     ],
+     "reason": "Lucie describes her cheaper rent, her three bedrooms and the friends she made. The learner must infer that the ad uses her story to persuade.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Quel inconvénient Lucie reconnaît-elle, et comment le prend-elle ?",
+     "hint": "",
+     "key": "Elle donne du temps à l'immeuble, mais elle s'y est fait des amis",
+     "distractors": [
+      "Elle paie plus cher qu'avant, mais elle dort beaucoup mieux depuis septembre",
+      "Elle partage sa chambre, mais elle y est habituée",
+      "Elle doit faire le jardin seule, mais cela lui plaît"
+     ],
+     "reason": "She says \"une fin de semaine par mois, pour le ménage et le jardin. Moi, ça me dérange pas, c'est comme ça que j'ai rencontré tout le monde.\"",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Comment les logements seront-ils attribués ?",
+     "hint": "",
+     "key": "Au hasard, parmi toutes les demandes déposées avant la date limite",
+     "distractors": [
+      "Au premier arrivé, le matin de l'ouverture",
+      "Selon le nombre d'enfants de chaque famille",
+      "Aux familles qui ont le revenu le plus bas parmi les demandeurs"
+     ],
+     "reason": "The announcer says \"tirage au sort, pas dans l'ordre d'arrivée\" and \"jusqu'au trente avril\". The learner must combine the lottery with the 30 April deadline.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que faut-il préparer pour la demande ?",
+     "hint": "",
+     "key": "Des documents qui prouvent son salaire et son identité",
+     "distractors": [
+      "Un dépôt en argent et une lettre de l'ancien propriétaire",
+      "Un contrat de travail et une preuve d'assurance",
+      "Une copie du bail actuel et deux photos"
+     ],
+     "reason": "The announcer says \"préparez vos deux derniers bulletins de paye et une pièce d'identité.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Combien Lucie paie-t-elle de loyer maintenant ?",
+     "hint": "",
+     "key": "Sept cent cinquante dollars",
+     "distractors": [
+      "Sept cents dollars",
+      "Mille cent dollars",
+      "Cinq cent cinquante dollars"
+     ],
+     "reason": "She corrects herself: \"sept cents... sept cent cinquante, pardon.\"",
+     "qtype": "fact"
+    }
+   ]
+  }
+ ]
+}

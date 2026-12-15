@@ -1,0 +1,356 @@
+{
+ "chunk": "SA_s2",
+ "task": "SA",
+ "samples": [
+  {
+   "num": 6,
+   "level": "B1",
+   "text": "Employée : Centre communautaire de Saskatoon, bonjour.\nCandidat : Bonjour madame. Je téléphone au sujet de la formation en secourisme. Est-ce que je peux poser quelques questions ?\nEmployée : Bien sûr.\nCandidat : Quand commence la formation ?\nEmployée : Le premier samedi du mois prochain.\nCandidat : Pardon, pouvez-vous répéter la date, s'il vous plaît ?\nEmployée : Le premier samedi du mois prochain, à neuf heures.\nCandidat : Merci. Combien de temps dure la formation ?\nEmployée : Deux journées complètes.\nCandidat : Quel est le prix ?\nEmployée : Cent vingt dollars.\nCandidat : Est-ce que je peux m'inscrire par téléphone ?\nEmployée : Oui, tout de suite.\nCandidat : Est-ce qu'il reste des places ?\nEmployée : Oui, il en reste huit.\nCandidat : Merci beaucoup pour ces renseignements. Au revoir, madame.\nEmployée : Au revoir.",
+   "moves": [
+    {
+     "move": "Polite opening and request to ask questions",
+     "quote": "Je téléphone au sujet de la formation en secourisme."
+    },
+    {
+     "move": "Basic question on the start date",
+     "quote": "Quand commence la formation ?"
+    },
+    {
+     "move": "Simple clarification request",
+     "quote": "Pardon, pouvez-vous répéter la date, s'il vous plaît ?"
+    },
+    {
+     "move": "Question on the price",
+     "quote": "Quel est le prix ?"
+    },
+    {
+     "move": "Question on registration by phone",
+     "quote": "Est-ce que je peux m'inscrire par téléphone ?"
+    },
+    {
+     "move": "Plain closing",
+     "quote": "Merci beaucoup pour ces renseignements. Au revoir, madame."
+    }
+   ]
+  },
+  {
+   "num": 6,
+   "level": "B2",
+   "text": "Employée : Centre communautaire de Saskatoon, bonjour.\nCandidat : Bonjour madame, je vous appelle au sujet de l'annonce concernant la formation en secourisme. Auriez-vous quelques minutes à me consacrer ?\nEmployée : Oui, je vous écoute.\nCandidat : Ma fille a quinze ans et j'aimerais me former en même temps qu'elle. Serait-il possible de suivre le cours dans le même groupe ?\nEmployée : Oui, les groupes réunissent des adultes et des adolescents à partir de quatorze ans.\nCandidat : Très bien. L'annonce parle de blessures, de brûlures et de malaises. Pourriez-vous préciser ce que vous entendez par malaise ?\nEmployée : Ce sont des évanouissements ou une crise d'asthme, par exemple.\nCandidat : D'accord, c'est plus clair. Y a-t-il des exercices pratiques, ou la formation se limite-t-elle à la théorie ?\nEmployée : Les deux tiers du temps sont consacrés à la pratique, sur des mannequins.\nCandidat : Pourriez-vous m'indiquer le tarif pour deux personnes ?\nEmployée : Cent dix dollars chacune si vous venez ensemble.\nCandidat : Pourriez-vous me dire quels jours et à quelle heure les séances ont lieu ?\nEmployée : Les deux premiers samedis du mois prochain, de neuf heures à seize heures.\nCandidat : Faut-il apporter du matériel pour la pratique ?\nEmployée : Non, tout est fourni sur place.\nCandidat : Le cours est-il donné seulement en français ?\nEmployée : Oui, mais l'instructrice parle aussi anglais.\nCandidat : Le certificat est-il reconnu par les employeurs, par exemple dans une garderie ?\nEmployée : Oui, les garderies l'exigent, et il reste valable pendant trois ans.\nCandidat : Une dernière question. Si je m'inscrivais aujourd'hui, pourrais-je annuler plus tard ?\nEmployée : Jusqu'à une semaine avant le début.\nCandidat : Je vous remercie pour votre patience et vos explications. Je vous souhaite une bonne fin de journée, madame.",
+   "moves": [
+    {
+     "move": "Formal opening with a polite request for time",
+     "quote": "Auriez-vous quelques minutes à me consacrer ?"
+    },
+    {
+     "move": "Gives a personal context to justify the question",
+     "quote": "Ma fille a quinze ans et j'aimerais me former en même temps qu'elle."
+    },
+    {
+     "move": "Conditional request about the group",
+     "quote": "Serait-il possible de suivre le cours dans le même groupe ?"
+    },
+    {
+     "move": "Clarification request on a word of the ad",
+     "quote": "Pourriez-vous préciser ce que vous entendez par malaise ?"
+    },
+    {
+     "move": "Confirms understanding",
+     "quote": "D'accord, c'est plus clair."
+    },
+    {
+     "move": "Indirect question on the price",
+     "quote": "Pourriez-vous m'indiquer le tarif pour deux personnes ?"
+    },
+    {
+     "move": "Indirect question on the session dates and times",
+     "quote": "Pourriez-vous me dire quels jours et à quelle heure les séances ont lieu ?"
+    },
+    {
+     "move": "Hypothetical question on cancellation",
+     "quote": "Si je m'inscrivais aujourd'hui, pourrais-je annuler plus tard ?"
+    }
+   ]
+  },
+  {
+   "num": 7,
+   "level": "B1",
+   "text": "Employé : Collège Rideau, service de l'éducation permanente, bonjour.\nCandidat : Bonjour monsieur. Je téléphone pour avoir des renseignements sur les cours du soir en comptabilité.\nEmployé : Oui, bien sûr.\nCandidat : À quelle heure commencent les cours ?\nEmployé : À dix-huit heures trente.\nCandidat : Combien de soirs par semaine y a-t-il des cours ?\nEmployé : Deux soirs, le mardi et le jeudi.\nCandidat : Combien coûte le programme ?\nEmployé : Environ deux mille dollars.\nCandidat : Excusez-moi, je n'ai pas bien compris. Pouvez-vous préciser le prix ?\nEmployé : Environ deux mille dollars, tout compris.\nCandidat : Quel est le dernier jour pour s'inscrire ?\nEmployé : Le trente et un du mois.\nCandidat : Est-ce que je dois avoir un diplôme pour commencer ?\nEmployé : Non, ce n'est pas nécessaire.\nCandidat : Je vous remercie, monsieur. Bonne soirée.",
+   "moves": [
+    {
+     "move": "Polite opening that states the reason for the call",
+     "quote": "Je téléphone pour avoir des renseignements sur les cours du soir en comptabilité."
+    },
+    {
+     "move": "Question on the schedule",
+     "quote": "À quelle heure commencent les cours ?"
+    },
+    {
+     "move": "Question on the weekly rhythm",
+     "quote": "Combien de soirs par semaine y a-t-il des cours ?"
+    },
+    {
+     "move": "Simple request to repeat",
+     "quote": "Excusez-moi, je n'ai pas bien compris. Pouvez-vous préciser le prix ?"
+    },
+    {
+     "move": "Question on the registration deadline",
+     "quote": "Quel est le dernier jour pour s'inscrire ?"
+    },
+    {
+     "move": "Short closing",
+     "quote": "Je vous remercie, monsieur. Bonne soirée."
+    }
+   ]
+  },
+  {
+   "num": 7,
+   "level": "B2",
+   "text": "Employé : Collège Rideau, service de l'éducation permanente, bonsoir.\nCandidat : Bonsoir monsieur, je vous téléphone à propos de l'annonce du Collège Rideau sur les cours du soir en comptabilité. Auriez-vous un instant à m'accorder ?\nEmployé : Oui, allez-y.\nCandidat : Je travaille dans un entrepôt et je songe à changer de métier. Pourriez-vous m'expliquer à qui s'adresse exactement ce programme ?\nEmployé : À des adultes en emploi, sans diplôme exigé, mais avec de bonnes bases en mathématiques.\nCandidat : Quelle est la durée totale du programme, et combien d'heures faut-il prévoir chaque semaine ?\nEmployé : Huit mois, avec six heures de cours par semaine, le mardi soir et le samedi matin, plus le travail à la maison.\nCandidat : Excusez-moi, je n'ai pas bien compris. Vous voulez dire que les cours ont aussi lieu le samedi ?\nEmployé : Oui, le samedi matin, de neuf heures à midi.\nCandidat : Je vois. Serait-il possible de manquer un cours si mon horaire change à l'entrepôt ?\nEmployé : Oui, les enregistrements restent accessibles en ligne.\nCandidat : Quel titre obtient-on à la fin des études ?\nEmployé : Une attestation d'études collégiales.\nCandidat : Combien coûte le programme au total ?\nEmployé : Environ deux mille dollars, manuels compris.\nCandidat : J'aimerais savoir si le collège offre une aide financière aux travailleurs, par exemple une bourse ?\nEmployé : Une bourse partielle existe, sur dossier.\nCandidat : Pourriez-vous me dire jusqu'à quand on peut s'inscrire ?\nEmployé : Jusqu'au trente et un du mois.\nCandidat : Auriez-vous la possibilité de m'envoyer le formulaire d'inscription par courriel ?\nEmployé : Bien sûr, je le fais dès ce soir.\nCandidat : Je vous remercie de votre disponibilité. Je vous souhaite une bonne soirée, monsieur.",
+   "moves": [
+    {
+     "move": "Formal opening",
+     "quote": "Auriez-vous un instant à m'accorder ?"
+    },
+    {
+     "move": "Explains personal situation then asks an indirect question",
+     "quote": "Pourriez-vous m'expliquer à qui s'adresse exactement ce programme ?"
+    },
+    {
+     "move": "Double question on duration and workload",
+     "quote": "Quelle est la durée totale du programme, et combien d'heures faut-il prévoir chaque semaine ?"
+    },
+    {
+     "move": "Clarification request that checks understanding",
+     "quote": "Vous voulez dire que les cours ont aussi lieu le samedi ?"
+    },
+    {
+     "move": "Conditional question on missing a class",
+     "quote": "Serait-il possible de manquer un cours si mon horaire change à l'entrepôt ?"
+    },
+    {
+     "move": "Indirect question on financial aid",
+     "quote": "J'aimerais savoir si le collège offre une aide financière aux travailleurs, par exemple une bourse ?"
+    },
+    {
+     "move": "Indirect question on the registration deadline",
+     "quote": "Pourriez-vous me dire jusqu'à quand on peut s'inscrire ?"
+    },
+    {
+     "move": "Polite request to receive documents",
+     "quote": "Auriez-vous la possibilité de m'envoyer le formulaire d'inscription par courriel ?"
+    }
+   ]
+  },
+  {
+   "num": 8,
+   "level": "B1",
+   "text": "Employée : Camp Géométrix, bonjour.\nCandidat : Bonjour madame. Mon fils a treize ans et il aime les mathématiques. Je voudrais des renseignements sur le camp.\nEmployée : Avec plaisir.\nCandidat : Quelles sont les dates des semaines cette année ?\nEmployée : Il y a quatre semaines, et la première commence le 6 juillet.\nCandidat : Combien coûte une semaine ?\nEmployée : Trois cents dollars.\nCandidat : Vous voulez dire trois cents dollars pour une semaine ?\nEmployée : Oui, trois cents dollars pour une semaine.\nCandidat : À quelle heure commencent les activités le matin ?\nEmployée : À neuf heures.\nCandidat : Est-ce que les enfants mangent au camp ?\nEmployée : Oui, le dîner est compris.\nCandidat : Combien d'enfants y a-t-il dans chaque groupe ?\nEmployée : Dix enfants.\nCandidat : Est-ce que je peux inscrire mon fils par téléphone ?\nEmployée : Oui, bien sûr.\nCandidat : Merci pour tout, madame. Bonne fin de journée.",
+   "moves": [
+    {
+     "move": "Introduces the child and the reason for calling",
+     "quote": "Mon fils a treize ans et il aime les mathématiques."
+    },
+    {
+     "move": "Question on the dates",
+     "quote": "Quelles sont les dates des semaines cette année ?"
+    },
+    {
+     "move": "Question on the cost",
+     "quote": "Combien coûte une semaine ?"
+    },
+    {
+     "move": "Request to confirm the price",
+     "quote": "Vous voulez dire trois cents dollars pour une semaine ?"
+    },
+    {
+     "move": "Question on meals",
+     "quote": "Est-ce que les enfants mangent au camp ?"
+    },
+    {
+     "move": "Plain closing",
+     "quote": "Merci pour tout, madame. Bonne fin de journée."
+    }
+   ]
+  },
+  {
+   "num": 8,
+   "level": "B2",
+   "text": "Employée : Camp Géométrix, bonjour.\nCandidat : Bonjour madame, j'appelle au sujet de l'annonce du camp d'été Géométrix. Auriez-vous quelques minutes pour me renseigner ?\nEmployée : Bien sûr.\nCandidat : Pourriez-vous me dire à quelles dates le camp a lieu cette année ?\nEmployée : Il y a quatre semaines, et la première commence le 6 juillet.\nCandidat : Mon fils vient d'avoir douze ans. Il adore les casse-tête, mais il est plutôt timide. Pourriez-vous me dire comment vous formez les groupes ?\nEmployée : Selon l'âge, et nous mélangeons les jeunes qui ne se connaissent pas.\nCandidat : L'annonce mentionne des projets en équipe. Pourriez-vous préciser en quoi ils consistent, au juste ?\nEmployée : Les équipes construisent par exemple une maquette de pont, puis la présentent aux autres.\nCandidat : Intéressant. Quelle formation les étudiants qui encadrent les groupes ont-ils suivie ?\nEmployée : Tous ont un cours de premiers soins, et ils étudient en enseignement.\nCandidat : Y a-t-il un service de garde après quinze heures, pour les parents qui travaillent ?\nEmployée : Oui, jusqu'à dix-sept heures trente.\nCandidat : Combien coûte une semaine, dîner compris ?\nEmployée : Trois cents dollars, dîner compris.\nCandidat : Serait-il possible d'inscrire mon fils pour deux semaines de suite, avec un tarif réduit ?\nEmployée : Oui, la deuxième semaine coûte vingt pour cent de moins.\nCandidat : Et si mon fils ne s'y plaisait pas dès le premier jour, pourrait-on le rembourser ?\nEmployée : Oui, avant le mercredi midi.\nCandidat : Quels documents dois-je fournir au moment de l'inscription ?\nEmployée : Une carte d'assurance maladie et une fiche médicale.\nCandidat : J'aimerais aussi savoir si les parents sont invités à la présentation finale.\nEmployée : Oui, le vendredi à quinze heures.\nCandidat : Je vous remercie de votre accueil. Passez une excellente journée, madame.",
+   "moves": [
+    {
+     "move": "Formal opening",
+     "quote": "Auriez-vous quelques minutes pour me renseigner ?"
+    },
+    {
+     "move": "Gives context about the child then asks an indirect question",
+     "quote": "Pourriez-vous me dire comment vous formez les groupes ?"
+    },
+    {
+     "move": "Indirect question on the dates of the weeks",
+     "quote": "Pourriez-vous me dire à quelles dates le camp a lieu cette année ?"
+    },
+    {
+     "move": "Asks for precision on a phrase of the ad",
+     "quote": "Pourriez-vous préciser en quoi ils consistent, au juste ?"
+    },
+    {
+     "move": "Question on the supervisors' training",
+     "quote": "Quelle formation les étudiants qui encadrent les groupes ont-ils suivie ?"
+    },
+    {
+     "move": "Conditional request for a discount",
+     "quote": "Serait-il possible d'inscrire mon fils pour deux semaines de suite, avec un tarif réduit ?"
+    },
+    {
+     "move": "Hypothetical question on a refund",
+     "quote": "Et si mon fils ne s'y plaisait pas dès le premier jour, pourrait-on le rembourser ?"
+    },
+    {
+     "move": "Indirect question to finish",
+     "quote": "J'aimerais aussi savoir si les parents sont invités à la présentation finale."
+    }
+   ]
+  },
+  {
+   "num": 9,
+   "level": "B1",
+   "text": "Employé : Route Partagée, bonjour.\nCandidat : Bonjour monsieur. Je voyage souvent de Calgary à Edmonton et je voudrais utiliser l'application.\nEmployé : D'accord.\nCandidat : Comment est-ce que je crée un compte ?\nEmployé : Vous téléchargez l'application et vous entrez votre nom et votre courriel.\nCandidat : Est-ce que l'application est gratuite ?\nEmployé : Le compte de base est gratuit, mais il y a des frais par trajet.\nCandidat : Comment ? Je n'ai pas compris. Pouvez-vous répéter, s'il vous plaît ?\nEmployé : Le compte est gratuit. Vous payez seulement le trajet.\nCandidat : À quelle heure partent les voitures le matin ?\nEmployé : Entre six heures et neuf heures.\nCandidat : Combien est-ce que je dois payer pour un trajet ?\nEmployé : Environ vingt dollars.\nCandidat : Est-ce que les conducteurs sont vérifiés ?\nEmployé : Oui, on vérifie leur permis.\nCandidat : Y a-t-il des départs la fin de semaine ?\nEmployé : Oui, tous les jours.\nCandidat : Merci de votre aide, monsieur. Bonne journée.",
+   "moves": [
+    {
+     "move": "States the reason for the call",
+     "quote": "Je voyage souvent de Calgary à Edmonton et je voudrais utiliser l'application."
+    },
+    {
+     "move": "Question on creating an account",
+     "quote": "Comment est-ce que je crée un compte ?"
+    },
+    {
+     "move": "Simple request to repeat",
+     "quote": "Comment ? Je n'ai pas compris. Pouvez-vous répéter, s'il vous plaît ?"
+    },
+    {
+     "move": "Question on departure times",
+     "quote": "À quelle heure partent les voitures le matin ?"
+    },
+    {
+     "move": "Question on safety",
+     "quote": "Est-ce que les conducteurs sont vérifiés ?"
+    },
+    {
+     "move": "Short closing",
+     "quote": "Merci de votre aide, monsieur. Bonne journée."
+    }
+   ]
+  },
+  {
+   "num": 9,
+   "level": "B2",
+   "text": "Employé : Route Partagée, bonjour.\nCandidat : Bonjour, monsieur. Je vous appelle au sujet de votre annonce sur le covoiturage entre Calgary et Edmonton. Auriez-vous quelques minutes à m'accorder ?\nEmployé : Bien sûr, je vous écoute.\nCandidat : Merci. J'habite à Calgary, et ma sœur vient d'avoir un bébé à Edmonton, donc j'y vais toutes les deux semaines. Pourriez-vous m'expliquer comment on trouve un conducteur qui fait le même trajet ?\nEmployé : Le conducteur publie son trajet dans l'application, puis les passagers lui envoient une demande.\nCandidat : Pardon, vous voulez dire que le conducteur choisit lui-même ses passagers ?\nEmployé : Exactement, il accepte ou refuse chaque demande.\nCandidat : Dans ce cas, combien de temps à l'avance faut-il réserver pour garantir ma place ?\nEmployé : Environ trois jours avant, surtout pour le vendredi.\nCandidat : Votre annonce précise que les départs ont lieu tous les jours de la semaine. Y en a-t-il aussi le dimanche soir, pour rentrer à Calgary ?\nEmployé : Oui, le dimanche soir est même très demandé.\nCandidat : Très bien. J'aimerais savoir comment les frais d'essence sont répartis entre le conducteur et les passagers.\nEmployé : On divise le coût du carburant à parts égales entre tous les occupants de la voiture.\nCandidat : Si je comprends bien, ma part diminue quand la voiture est pleine ?\nEmployé : C'est cela, plus il y a de passagers, moins chacun paie.\nCandidat : Serait-il possible de consulter le profil du conducteur avant de confirmer ? Je voyage plus facilement quand je connais un peu la personne.\nEmployé : Oui, vous voyez son profil et les commentaires des anciens passagers.\nCandidat : Que se passe-t-il si un conducteur annule peu avant le départ ?\nEmployé : Vous recevez une notification tout de suite, et l'application propose d'autres trajets.\nCandidat : Puisque votre annonce indique qu'on peut créer un compte par téléphone, pourrais-je le faire dès aujourd'hui ?\nEmployé : Oui, je peux m'en occuper maintenant.\nCandidat : Auriez-vous l'amabilité de me préciser les renseignements dont vous avez besoin ?\nEmployé : Votre nom, votre adresse courriel et un numéro de téléphone.\nCandidat : Parfait, je vous les donne. Je vous remercie de vos explications et je vous souhaite une très bonne journée.\nEmployé : Merci à vous, bonne journée.",
+   "moves": [
+    {
+     "move": "Formal opening with a request for time",
+     "quote": "Auriez-vous quelques minutes à m'accorder ?"
+    },
+    {
+     "move": "Personal reason woven in, then indirect question",
+     "quote": "ma sœur vient d'avoir un bébé à Edmonton, donc j'y vais toutes les deux semaines. Pourriez-vous m'expliquer comment on trouve un conducteur qui fait le même trajet ?"
+    },
+    {
+     "move": "Clarification that rephrases the answer",
+     "quote": "Pardon, vous voulez dire que le conducteur choisit lui-même ses passagers ?"
+    },
+    {
+     "move": "Question that builds on the ad's daily departures",
+     "quote": "Votre annonce précise que les départs ont lieu tous les jours de la semaine."
+    },
+    {
+     "move": "Indirect question about cost sharing",
+     "quote": "J'aimerais savoir comment les frais d'essence sont répartis entre le conducteur et les passagers."
+    },
+    {
+     "move": "Follow-up check of understanding",
+     "quote": "Si je comprends bien, ma part diminue quand la voiture est pleine ?"
+    },
+    {
+     "move": "Conditional request",
+     "quote": "Serait-il possible de consulter le profil du conducteur avant de confirmer ?"
+    },
+    {
+     "move": "Polite closing",
+     "quote": "Je vous remercie de vos explications et je vous souhaite une très bonne journée."
+    }
+   ]
+  },
+  {
+   "num": 10,
+   "level": "B1",
+   "text": "Employée : Vélo Urbain, bonjour.\nCandidat : Bonjour madame. Je voudrais des renseignements sur les vélos électriques.\nEmployée : Oui, je vous écoute.\nCandidat : Combien coûte l'abonnement pour un mois ?\nEmployée : Quarante-cinq dollars.\nCandidat : Je n'ai pas bien entendu. Pouvez-vous répéter le prix, s'il vous plaît ?\nEmployée : Quarante-cinq dollars par mois.\nCandidat : Où sont les stations ?\nEmployée : Il y en a douze au centre-ville et dans les quartiers voisins.\nCandidat : Est-ce que je peux garder le vélo toute la journée ?\nEmployée : Oui, sans problème.\nCandidat : Est-ce qu'il y a un casque avec chaque vélo ?\nEmployée : Oui, il est offert.\nCandidat : Qu'est-ce que je dois faire si le vélo a un problème ?\nEmployée : Vous appelez notre numéro et un technicien arrive.\nCandidat : Merci beaucoup. Bonne journée, madame.",
+   "moves": [
+    {
+     "move": "Opening that states the need",
+     "quote": "Je voudrais des renseignements sur les vélos électriques."
+    },
+    {
+     "move": "Question on the monthly price",
+     "quote": "Combien coûte l'abonnement pour un mois ?"
+    },
+    {
+     "move": "Simple request to repeat",
+     "quote": "Je n'ai pas bien entendu. Pouvez-vous répéter le prix, s'il vous plaît ?"
+    },
+    {
+     "move": "Question on the stations",
+     "quote": "Où sont les stations ?"
+    },
+    {
+     "move": "Question on the helmet",
+     "quote": "Est-ce qu'il y a un casque avec chaque vélo ?"
+    },
+    {
+     "move": "Question on a breakdown",
+     "quote": "Qu'est-ce que je dois faire si le vélo a un problème ?"
+    }
+   ]
+  },
+  {
+   "num": 10,
+   "level": "B2",
+   "text": "Employée : Vélo Urbain, bonjour.\nCandidat : Bonjour madame, je vous contacte au sujet de l'abonnement offert par la coopérative Vélo Urbain. Puis-je vous poser quelques questions ?\nEmployée : Certainement.\nCandidat : Je travaille dans le Vieux-Montréal et j'habite à Rosemont. Pourriez-vous préciser ce que vous entendez par quartiers voisins ?\nEmployée : Ce sont Rosemont, le Plateau et Villeray, entre autres.\nCandidat : Pourriez-vous m'indiquer le prix de l'abonnement pour un mois ?\nEmployée : Quarante-cinq dollars, ou trente-cinq par mois avec l'abonnement annuel.\nCandidat : Parfait. Quelle distance peut-on parcourir avec une seule charge de batterie ?\nEmployée : Environ soixante kilomètres.\nCandidat : Est-ce qu'un casque est fourni avec le vélo ?\nEmployée : Oui, il est offert.\nCandidat : J'aimerais savoir si l'abonnement permet de prendre le vélo à une station et de le laisser dans une autre.\nEmployée : Oui, c'est le principe du service.\nCandidat : Et si je n'arrivais pas à trouver une place libre à la station d'arrivée, que se passerait-il ?\nEmployée : Vous avez quinze minutes de plus pour en chercher une autre.\nCandidat : Y a-t-il une limite de temps pour chaque trajet ?\nEmployée : Non, tant que le vélo est rendu avant la fermeture.\nCandidat : Serait-il possible de bénéficier d'un tarif réduit, puisque je prévois de rouler chaque jour ?\nEmployée : Oui, l'abonnement annuel revient moins cher par mois.\nCandidat : Auriez-vous l'obligeance de m'expliquer qui paie en cas de vol du vélo ?\nEmployée : La coopérative, sauf si le cadenas n'a pas été utilisé.\nCandidat : Pourriez-vous répéter la dernière condition ? Je ne l'ai pas bien comprise.\nEmployée : Si vous ne verrouillez pas le vélo, c'est vous qui payez.\nCandidat : Je comprends. Je vous remercie pour ces précisions et je vous souhaite une très bonne journée.",
+   "moves": [
+    {
+     "move": "Polite opening asking permission",
+     "quote": "Puis-je vous poser quelques questions ?"
+    },
+    {
+     "move": "Gives context then asks for precision",
+     "quote": "Pourriez-vous préciser ce que vous entendez par quartiers voisins ?"
+    },
+    {
+     "move": "Indirect question on the monthly price",
+     "quote": "Pourriez-vous m'indiquer le prix de l'abonnement pour un mois ?"
+    },
+    {
+     "move": "Indirect question on the service",
+     "quote": "J'aimerais savoir si l'abonnement permet de prendre le vélo à une station et de le laisser dans une autre."
+    },
+    {
+     "move": "Hypothetical question with a conditional",
+     "quote": "Et si je n'arrivais pas à trouver une place libre à la station d'arrivée, que se passerait-il ?"
+    },
+    {
+     "move": "Request for a discount with a justification",
+     "quote": "Serait-il possible de bénéficier d'un tarif réduit, puisque je prévois de rouler chaque jour ?"
+    },
+    {
+     "move": "Clarification request after a condition",
+     "quote": "Pourriez-vous répéter la dernière condition ?"
+    },
+    {
+     "move": "Formal closing",
+     "quote": "Je vous remercie pour ces précisions et je vous souhaite une très bonne journée."
+    }
+   ]
+  }
+ ]
+}

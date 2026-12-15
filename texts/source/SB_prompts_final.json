@@ -1,0 +1,231 @@
+{
+ "chunk": "SB_prompts",
+ "task": "SB",
+ "prompts": [
+  {
+   "num": 1,
+   "topic": "work",
+   "document": "ATELIER : RÉUSSIR SON ENTRETIEN D'EMBAUCHE\nCentre d'emploi Rive-Sud, Sherbrooke (Québec)\nVous cherchez du travail et vous êtes nerveux avant les entretiens ? Venez vous entraîner avec nos conseillers en carrière. Au programme : simulation d'entretien filmée, conseils pour parler de vos points forts et correction personnalisée de votre curriculum vitæ. Trois samedis de suite, de 9 h à 12 h, du 8 au 22 mars. Le prix est de 25 $ pour les trois séances, café et collations inclus. Les places sont limitées à douze personnes. Inscription : 819 555 0142.",
+   "objections": [
+    "Franchement, je suis déjà fatigué de chercher du travail, et passer trois samedis matin dans une salle, ça ne m'enchante pas. Mes fins de semaine sont les seuls moments où je me repose.",
+    "Et puis, être filmé pendant une simulation, ça me gêne beaucoup. Je ne veux pas que quelqu'un voie mes erreurs devant les autres participants."
+   ]
+  },
+  {
+   "num": 2,
+   "topic": "work",
+   "document": "FORMATION COURTE EN SOUDURE\nCollège Prairie-Nord, Saskatoon (Saskatchewan)\nLa région manque de soudeurs et les employeurs recrutent partout. Notre programme de huit semaines vous apprend les bases du métier : lecture de plans, sécurité en atelier et pratique avec des machines modernes. Les cours ont lieu du lundi au jeudi, de 18 h à 21 h, pour que vous puissiez garder votre emploi actuel. Le coût total est de 1 800 $, mais une bourse couvre la moitié des frais pour les nouveaux arrivants. Une séance d'information gratuite aura lieu le 15 février.",
+   "objections": [
+    "Tu sais bien que je finis le travail à 17 h et que je suis épuisé le soir. Je ne vois pas comment je pourrais suivre des cours quatre soirs par semaine pendant deux mois.",
+    "900 $, c'est encore beaucoup d'argent pour moi en ce moment. Et je ne suis même pas sûr que j'aimerais ce métier, alors j'ai peur de payer pour rien."
+   ]
+  },
+  {
+   "num": 3,
+   "topic": "housing",
+   "document": "ATELIER : ACHETER SA PREMIÈRE MAISON\nCoopérative d'habitation Fundy, Halifax (Nouvelle-Écosse)\nVous rêvez d'être propriétaire, mais le processus vous paraît compliqué ? Une courtière immobilière, une avocate et un conseiller en prêts hypothécaires répondront à toutes vos questions. Vous apprendrez à calculer votre budget, à comparer les taux d'intérêt et à éviter les mauvaises surprises lors d'une visite. L'atelier dure deux heures, le jeudi 6 avril à 19 h, à la bibliothèque centrale. L'entrée est gratuite, mais il faut s'inscrire en ligne sur le site de la coopérative.",
+   "objections": [
+    "Mais moi, je n'ai pas les moyens d'acheter une maison avant plusieurs années. Franchement, je ne vois pas pourquoi j'irais écouter des gens qui parlent de prêts.",
+    "Je me méfie aussi de ces ateliers gratuits. En général, les courtiers veulent seulement te vendre leurs services, et à la fin de la soirée tu te sens obligé de signer quelque chose."
+   ]
+  },
+  {
+   "num": 4,
+   "topic": "housing",
+   "document": "JOURNÉE DE CONSTRUCTION SOLIDAIRE\nHabitat communautaire du Manitoba, Winnipeg\nNous bâtissons des logements abordables pour les familles à faible revenu, et nous avons besoin de vous ! Le samedi 17 juin, de 8 h à 16 h, des bénévoles aideront nos charpentiers à poser des murs et à peindre l'intérieur d'une maison. Aucune expérience n'est nécessaire, car chaque équipe est dirigée par un professionnel. Nous fournissons les outils, les gants, un dîner chaud et des bottes de sécurité. Il suffit de venir avec des vêtements qui peuvent se salir et de la bonne humeur.",
+   "objections": [
+    "Tu me connais, je ne suis pas très habile de mes mains. J'ai peur de faire des erreurs et de ralentir tout le monde, ou même de me blesser avec un outil.",
+    "Une journée entière de travail physique, de 8 h à 16 h, c'est long. Et pourquoi je travaillerais gratuitement un samedi alors que j'ai déjà tant de choses à faire chez moi ?"
+   ]
+  },
+  {
+   "num": 5,
+   "topic": "health",
+   "document": "YOGA DOUX EN PLEIN AIR\nParc Beacon Hill, Victoria (Colombie-Britannique)\nBougez en douceur, respirez et laissez le stress de la semaine derrière vous. Notre professeure certifiée propose un cours de yoga adapté à tous les niveaux, chaque mercredi à 18 h 30, du 8 mai au 26 juin. Les tapis sont prêtés sur place. En cas de pluie, le cours se déroule dans la salle communautaire voisine. Le tarif est de 12 $ la séance, ou de 80 $ pour la série complète de huit cours. Apportez une bouteille d'eau et des vêtements confortables.",
+   "objections": [
+    "Le yoga, ce n'est pas pour moi. Je suis trop raide, et je vais avoir l'air ridicule à côté de gens qui font des postures impossibles.",
+    "Et franchement, 80 $ pour faire des étirements dans un parc, c'est cher. Je peux regarder des vidéos gratuites sur Internet et pratiquer chez moi, sans payer."
+   ]
+  },
+  {
+   "num": 6,
+   "topic": "health",
+   "document": "GRANDE COLLECTE DE SANG\nClinique mobile de Sang-Partage, Edmonton (Alberta)\nChaque don peut sauver jusqu'à trois vies. Les réserves de sang sont très basses cet hiver, et nous avons besoin de nouveaux donneurs. La clinique sera installée au centre commercial Westmount du 10 au 12 janvier, de 10 h à 19 h. Le don dure environ une heure et il est précédé d'un court questionnaire de santé. Après le don, vous recevez une collation, un jus et un autocollant. Prenez rendez-vous au 780 555 0117 ou en ligne.",
+   "objections": [
+    "Ben, moi, j'ai horreur des aiguilles. Rien que d'y penser, j'ai mal au cœur, et je risque de m'évanouir devant tout le monde.",
+    "Et si j'ai un problème après ? J'ai lu que certaines personnes se sentent faibles pendant des heures, et j'ai un examen important la semaine prochaine. Je ne veux pas être malade."
+   ]
+  },
+  {
+   "num": 7,
+   "topic": "school",
+   "document": "COURS DU SOIR : COMPTABILITÉ POUR LES PETITES ENTREPRISES\nCollège Foothills, Calgary (Alberta)\nVous voulez lancer votre propre commerce ou gérer les finances d'un petit atelier ? Ce cours de douze semaines vous enseigne la tenue de livres, les factures, les taxes et l'utilisation d'un logiciel comptable courant. Il a lieu le mardi et le jeudi, de 18 h 30 à 20 h 30, à partir du 9 septembre. Les frais d'inscription sont de 420 $, livre numérique inclus. Un certificat de réussite est remis aux participants qui obtiennent la note de passage.",
+   "objections": [
+    "Les chiffres, j'ai toujours détesté ça, même à l'école. Je suis sûr que je vais m'ennuyer et que je vais abandonner après trois semaines.",
+    "En plus, le mardi, j'ai déjà ma pratique de soccer, et j'arrive rarement du travail avant 18 h 30. Je ne pourrais jamais être à l'heure."
+   ]
+  },
+  {
+   "num": 8,
+   "topic": "school",
+   "document": "COURS DE LANGUE DES SIGNES QUÉBÉCOISE\nCégep du Vieux-Montréal, formation continue\nApprenez à communiquer avec les personnes sourdes de votre quartier, de votre lieu de travail ou de votre famille. Le cours de niveau débutant se concentre sur la conversation de tous les jours : se présenter, parler de la famille, demander son chemin, commander au restaurant. Les séances ont lieu le samedi matin, de 9 h 30 à 11 h 30, pendant dix semaines. Le professeur est lui-même sourd. Les frais sont de 195 $. Un petit examen oral termine la session.",
+   "objections": [
+    "Je sais bien que c'est utile, mais je ne connais aucune personne sourde. Est-ce que je vais vraiment pouvoir utiliser ça dans ma vie ? Je vais tout oublier après deux mois.",
+    "Et si le professeur signe trop vite ? Il est sourd, donc il ne peut pas répéter à voix haute, et je ne comprendrai rien."
+   ]
+  },
+  {
+   "num": 9,
+   "topic": "transport",
+   "document": "ATELIER DE RÉPARATION DE VÉLO\nCoopérative Vélo-Capitale, Ottawa (Ontario)\nL'été arrive, et votre vélo dort dans le garage ? Venez le remettre en forme avec nos mécaniciens bénévoles. Vous apprendrez à régler les freins, à changer une chambre à air, à graisser la chaîne et à ajuster les vitesses. Les outils et les pièces de base sont fournis. L'atelier a lieu le dimanche 21 avril, de 13 h à 16 h, derrière le marché By. La participation coûte 10 $, et chaque personne repart avec une petite trousse de dépannage.",
+   "objections": [
+    "Mon vélo est vieux et rouillé. Je pense qu'il vaut mieux l'envoyer dans un magasin, et dépenser 10 $ pour une petite trousse, ça ne vaut pas la peine.",
+    "Et puis, je préfère rester au chaud ce dimanche-là. En avril, il peut encore faire très froid à Ottawa, et je ne veux pas me salir les mains dehors."
+   ]
+  },
+  {
+   "num": 10,
+   "topic": "transport",
+   "document": "SEMAINE SANS AUTO\nVille de Québec, du 16 au 22 septembre\nLaissez la voiture à la maison et testez une autre façon de vous déplacer ! Pendant une semaine, les autobus du Réseau de transport sont gratuits pour toute personne qui s'inscrit sur le site de la Ville. Des pistes cyclables temporaires, des vélos en libre-service et des marches guidées sont aussi offerts chaque soir à 18 h. Un tirage aura lieu à la fin de la semaine, et le gagnant recevra une carte d'autobus valide pendant un an.",
+   "objections": [
+    "Moi, j'habite assez loin du centre-ville, et l'autobus met une heure pour m'y conduire. Je risque d'arriver en retard au travail toute la semaine.",
+    "Et puis, la voiture, c'est pratique, surtout quand il pleut ou quand je dois faire l'épicerie. Je ne vois pas comment je porterais mes sacs dans l'autobus."
+   ]
+  },
+  {
+   "num": 11,
+   "topic": "environment",
+   "document": "CORVÉE DE NETTOYAGE DE LA RIVIÈRE\nAssociation Saint-Jean, Fredericton (Nouveau-Brunswick)\nLa rivière Saint-Jean nous appartient à tous, alors prenons-en soin ! Le samedi 4 mai, nous ramasserons les déchets le long des berges, entre le pont Westmorland et le parc Wilmot. Des sacs, des gants et des pinces seront fournis, et les enfants sont les bienvenus avec un adulte. Rendez-vous à 9 h devant le kiosque de l'Association. Après le nettoyage, un repas offert par un traiteur local sera servi, avec de la musique. Il faut s'inscrire avant le 30 avril.",
+   "objections": [
+    "Ramasser les déchets des autres, ça ne me tente pas. C'est la responsabilité de la Ville, pas de nous, qui payons déjà des taxes pour ça.",
+    "Et si c'est très sale ? Je n'ai pas envie de toucher à des choses dégoûtantes, et la berge est certainement pleine de boue au printemps."
+   ]
+  },
+  {
+   "num": 12,
+   "topic": "environment",
+   "document": "ATELIER DE COMPOSTAGE ET JARDIN COMMUNAUTAIRE\nRegina (Saskatchewan), parc des Lilas\nTransformez vos restes de cuisine en terre riche pour vos plantes ! Notre atelier vous explique comment faire un compost simple, même dans un petit logement. Ensuite, vous pourrez réserver une parcelle du jardin communautaire pour la saison, au prix de 30 $. Les séances ont lieu le premier samedi du mois, de 10 h à midi, de mai à août. Les semences, les outils et les conseils d'un jardinier expérimenté sont fournis. Les légumes récoltés appartiennent à ceux qui les cultivent.",
+   "objections": [
+    "J'habite dans un appartement au quatrième étage, sans balcon. Je ne vois pas où je mettrais un compost, et j'ai peur des mauvaises odeurs et des insectes.",
+    "Je n'ai pas la main verte, tu le sais. La dernière fois, toutes mes plantes sont mortes en un mois. Je ne veux pas gaspiller 30 $ pour un jardin que je vais abandonner."
+   ]
+  },
+  {
+   "num": 13,
+   "topic": "technology",
+   "document": "ATELIER DE PROGRAMMATION POUR DÉBUTANTS\nCentre d'innovation de Waterloo (Ontario)\nVous avez toujours voulu comprendre comment fonctionnent les applications que vous utilisez chaque jour ? Pendant cet atelier de quatre soirées, vous apprendrez les bases du langage Python et vous créerez votre propre petit jeu. Aucune expérience n'est requise. Vous devez seulement apporter votre ordinateur portable. Les cours ont lieu le lundi, de 18 h à 20 h 30, à partir du 3 mars. Les frais d'inscription sont de 60 $, et un mentor est présent pour aider chaque petit groupe.",
+   "objections": [
+    "Franchement, je ne suis pas très doué avec les ordinateurs. Je vais me sentir perdu, et les autres, qui comprennent tout, vont aller trop vite pour moi.",
+    "Et puis, il existe des applications gratuites pour apprendre Python à son rythme. Pourquoi payer 60 $ et sortir quatre lundis soir ?"
+   ]
+  },
+  {
+   "num": 14,
+   "topic": "technology",
+   "document": "ATELIER : PROTÉGER SES DONNÉES EN LIGNE\nBibliothèque publique de Charlottetown (Île-du-Prince-Édouard)\nLes fraudes par courriel et par message texte sont de plus en plus fréquentes. Notre spécialiste en cybersécurité vous montrera comment reconnaître un faux message, créer des mots de passe solides et sécuriser votre téléphone et votre compte bancaire. Les participants pourront poser leurs questions et essayer les outils sur place. L'atelier d'une heure et demie est gratuit et il aura lieu le mercredi 12 mars à 14 h. Les places sont limitées, alors réservez au comptoir de la bibliothèque.",
+   "objections": [
+    "Je n'ai rien à cacher, et personne ne s'intéresse à mes données. Je pense que c'est une perte de temps, et que ces risques sont exagérés.",
+    "Mercredi à 14 h, je travaille. Je devrais prendre congé juste pour entendre des conseils que je peux sûrement trouver sur Internet, gratuitement et en cinq minutes."
+   ]
+  },
+  {
+   "num": 15,
+   "topic": "media",
+   "document": "ATELIER DE BALADODIFFUSION\nRadio communautaire CKSD, Sudbury (Ontario)\nVous avez une opinion, une passion ou une histoire à raconter ? Créez votre propre balado ! Pendant ce stage de deux fins de semaine, nos animateurs vous apprendront à écrire un scénario, à enregistrer votre voix, à faire le montage audio et à publier vos épisodes. Le studio et le matériel professionnel sont à votre disposition. Le stage a lieu les 7, 8, 14 et 15 octobre, de 10 h à 15 h. L'inscription est de 45 $. Les meilleurs balados seront diffusés à la radio.",
+   "objections": [
+    "Je déteste entendre ma propre voix, et je ne suis pas à l'aise de parler devant un micro. J'ai peur de bafouiller et d'avoir honte quand les gens vont m'écouter.",
+    "Quatre jours de fin de semaine, c'est beaucoup. Et il y a déjà des milliers de balados sur Internet. Personne n'écoutera le mien, alors à quoi bon ?"
+   ]
+  },
+  {
+   "num": 16,
+   "topic": "media",
+   "document": "ATELIER : RECONNAÎTRE LES FAUSSES NOUVELLES\nBibliothèque Whitehorse (Yukon)\nSur les réseaux sociaux, il est parfois difficile de distinguer une information fiable d'une rumeur. Une journaliste d'expérience vous expliquera comment vérifier une source, repérer une photo truquée et comparer plusieurs médias avant de partager un article. Des exercices pratiques en petits groupes complètent la présentation. La séance de deux heures est gratuite. Elle a lieu le mardi 14 novembre à 19 h, dans la salle Aurore. Pour vous inscrire, écrivez à info@bibliotheque-whitehorse.example.",
+   "objections": [
+    "Je lis toujours les mêmes sites, et je crois que je sais déjà faire la différence. Je n'ai pas besoin qu'une journaliste m'explique ce que je fais depuis des années.",
+    "Un mardi soir en novembre, il fait très froid et il fait nuit à 16 h. Je préfère rester à la maison et regarder une émission pour me détendre."
+   ]
+  },
+  {
+   "num": 17,
+   "topic": "government services",
+   "document": "CLINIQUE D'IMPÔTS GRATUITE\nCentre communautaire Square One, Mississauga (Ontario)\nVous avez un revenu modeste et la déclaration de revenus vous inquiète ? Des bénévoles formés pour le programme communautaire de déclaration de revenus vous aident à remplir vos formulaires et à demander tous les crédits auxquels vous avez droit. La clinique est ouverte du lundi au mercredi, de 9 h à 15 h, du 1er mars au 30 avril. Il faut apporter une pièce d'identité, vos feuillets de renseignements fiscaux et votre numéro d'assurance sociale. Prenez rendez-vous au 905 555 0188.",
+   "objections": [
+    "Je n'aime pas montrer mes documents financiers à des inconnus. Même s'ils sont bénévoles, je ne suis pas sûr que mes renseignements personnels soient bien protégés.",
+    "De toute façon, je peux faire ma déclaration moi-même avec un logiciel en ligne. Et la clinique ferme à 15 h et elle n'ouvre que du lundi au mercredi, alors je devrais quitter le travail pour y aller."
+   ]
+  },
+  {
+   "num": 18,
+   "topic": "government services",
+   "document": "PRÉPARATION À L'EXAMEN DE CITOYENNETÉ\nCentre d'accueil des nouveaux arrivants, Windsor (Ontario)\nVous pensez à demander la citoyenneté canadienne ? Notre cours de six semaines vous prépare à l'examen : histoire du pays, institutions, droits et responsabilités. Des animateurs expliquent chaque notion en termes simples, et des examens d'essai vous permettent de vous exercer. Les cours ont lieu le jeudi soir, de 18 h à 20 h, à partir du 20 février. Le service est gratuit pour les résidents permanents, et une garderie est offerte sur place. Pour vous inscrire, passez au bureau d'accueil.",
+   "objections": [
+    "Mais je ne suis pas encore prêt à demander la citoyenneté. Je dois attendre plusieurs mois avant d'avoir assez de jours de résidence, alors c'est trop tôt pour s'en occuper.",
+    "Honnêtement, je préfère réviser seul avec le guide officiel. En classe, je suis toujours stressé, et six jeudis soir, c'est long pour quelque chose que je peux apprendre à la maison."
+   ]
+  },
+  {
+   "num": 19,
+   "topic": "daily life",
+   "document": "SORTIE À LA CABANE À SUCRE\nÉrablière des Trois-Ruisseaux, Granby (Québec)\nVivez une vraie tradition québécoise ! Le dimanche 23 mars, notre autocar part de la gare de Montréal à 9 h et vous conduit à l'érablière. Au programme : visite de la sucrerie, dégustation de tire sur la neige, repas traditionnel avec soupe aux pois, jambon, fèves au lard et crêpes, puis musique et danses. Le retour est prévu vers 17 h. Le prix de 48 $ comprend le transport et le repas. Les enfants de moins de six ans voyagent gratuitement.",
+   "objections": [
+    "Je trouve que 48 $ pour un repas de campagne, c'est un peu cher. Je peux préparer des fèves au lard à la maison, et ce sera meilleur marché.",
+    "Et puis, je ne suis pas sûr d'aimer le sirop d'érable sur tout. En plus, au mois de mars, la neige fond et la route est pleine de boue. Je préfère rester en ville."
+   ]
+  },
+  {
+   "num": 20,
+   "topic": "daily life",
+   "document": "CUISINE COLLECTIVE DU QUARTIER\nCentre communautaire Saint-Boniface, Winnipeg\nCuisinez en groupe, mangez bien et dépensez moins ! Le deuxième samedi de chaque mois, une dizaine de voisins se réunissent pour préparer ensemble une soixantaine de portions. Les ingrédients sont achetés en gros, et chaque participant repart avec six portions prêtes à congeler. La participation coûte 15 $ par séance. Une cuisinière professionnelle dirige l'activité et propose des recettes simples. Vous rencontrerez des gens d'ici et d'ailleurs. Rendez-vous de 10 h à 14 h, à la cuisine du sous-sol.",
+   "objections": [
+    "Moi, j'aime cuisiner à ma façon et je mange assez peu. Six portions de recettes que je n'ai pas choisies, ça ne m'intéresse pas, et je risque de les jeter.",
+    "Je suis assez timide, tu le sais, et je n'ai pas envie de passer quatre heures avec des inconnus. Je préfère rencontrer des gens autrement."
+   ]
+  },
+  {
+   "num": 21,
+   "topic": "culture",
+   "document": "FESTIVAL DE MUSIQUE ACADIENNE\nCaraquet (Nouveau-Brunswick), du 8 au 10 août\nTrois jours de musique, de danse et de bonne humeur au bord de la baie des Chaleurs ! Des groupes de violoneux, des chanteurs traditionnels et de jeunes artistes de la relève se produiront sur quatre scènes. Des ateliers de gigue sont offerts aux débutants, et un marché d'artisans propose des produits de la région. Le laissez-passer de trois jours coûte 65 $, et l'entrée est gratuite pour les moins de douze ans. Le camping est disponible à deux kilomètres du site, à 22 $ la nuit.",
+   "objections": [
+    "Caraquet, c'est loin. Il faut conduire plus de six heures depuis ici, et je n'ai pas envie de dépenser autant d'essence pour un festival.",
+    "Je ne connais pas du tout la musique acadienne, alors je risque de m'ennuyer. En plus, il va y avoir beaucoup de monde, et je dormirais dans une tente au mois d'août, avec les moustiques."
+   ]
+  },
+  {
+   "num": 22,
+   "topic": "sport",
+   "document": "COURSE DE 5 KM POUR LA SANTÉ\nParc du lac Okanagan, Kelowna (Colombie-Britannique)\nCourez ou marchez au bord du lac pour soutenir la recherche sur les maladies du cœur ! Cette course conviviale s'adresse à tous, des débutants aux coureurs expérimentés. Le départ est fixé au dimanche 9 juin à 8 h 30. Chaque participant reçoit un chandail et une médaille, et des rafraîchissements l'attendent à l'arrivée. Les frais d'inscription sont de 35 $, et l'argent est remis à la Fondation de recherche sur les maladies du cœur. Les plans d'entraînement gratuits sont disponibles en ligne dès maintenant.",
+   "objections": [
+    "Cinq kilomètres, c'est beaucoup pour moi. Je n'ai pas couru depuis des années, et j'ai peur de ne pas finir la course et d'être le dernier devant tout le monde.",
+    "Un dimanche à 8 h 30, c'est trop tôt. Et 35 $ pour un chandail que je ne porterai jamais, ça m'embête. Je peux donner directement à la Fondation, sans courir."
+   ]
+  },
+  {
+   "num": 23,
+   "topic": "shopping",
+   "document": "GRANDE VENTE DE LA FRIPERIE SOLIDAIRE\nÉglise Saint-Paul, Hamilton (Ontario)\nVêtements, livres, jouets, vaisselle et petits meubles à très bas prix ! Notre vente annuelle aura lieu le samedi 11 octobre, de 8 h à 15 h, dans le sous-sol de l'église. Plus de mille articles ont été donnés par les gens du quartier. Tous les profits servent à acheter des manteaux d'hiver pour les familles dans le besoin. À partir de midi, tout ce qui reste est vendu à moitié prix. Les sacs sont fournis, et le paiement par carte est accepté.",
+   "objections": [
+    "Les vêtements usagés, ça ne m'intéresse pas. En général, il n'y a que des choses démodées ou abîmées, et il faut passer des heures à chercher quelque chose de bien.",
+    "Et puis, il y aura beaucoup de monde dès l'ouverture, avec des gens qui se bousculent pour les bonnes affaires. Je déteste ça. Je préfère acheter ce que je veux dans un magasin tranquille."
+   ]
+  },
+  {
+   "num": 24,
+   "topic": "community",
+   "document": "JOURNÉE D'ACCUEIL ET BANQUE ALIMENTAIRE\nCentre francophone de Yellowknife (Territoires du Nord-Ouest)\nAidez-nous à accueillir les nouveaux arrivants francophones ! Le samedi 12 octobre, de 10 h à 15 h, nos bénévoles trient et distribuent des denrées, puis servent un goûter et présentent la ville aux familles qui viennent d'arriver. Aucune formation n'est nécessaire, et vous pouvez venir pour une heure ou pour toute la journée. Un dîner de soupe et de pain sera servi à tous. Vous pouvez aussi apporter des aliments non périssables. Écrivez-nous à accueil@centre-francophone-yellowknife.example pour confirmer votre présence.",
+   "objections": [
+    "Je viens d'arriver moi-même, et je ne connais pas bien la ville. Comment pourrais-je aider les autres alors que je me sens un peu perdu ?",
+    "Mon français n'est pas encore assez bon. J'ai peur de ne pas comprendre les gens, et de dire des choses qui n'ont pas de sens devant les familles."
+   ]
+  },
+  {
+   "num": 25,
+   "topic": "family",
+   "document": "ATELIER DE GÉNÉALOGIE\nSociété historique de Saint-Boniface, Manitoba\nQui étaient vos ancêtres, et d'où venaient-ils ? Venez le découvrir avec notre généalogiste ! Vous apprendrez à utiliser les registres de paroisse, les recensements et les bases de données en ligne pour reconstituer votre arbre familial. Un coin café est prévu pour discuter avec les autres participants, et chaque personne reçoit un cahier de recherche. L'atelier a lieu le samedi 22 février, de 13 h à 16 h, au centre du patrimoine. Les frais sont de 20 $, et la société offre une année d'abonnement à ses archives.",
+   "objections": [
+    "Ma famille n'a rien de très intéressant, je pense. Et la plupart de mes ancêtres ne vivaient pas ici, alors les archives de Saint-Boniface ne me serviront pas.",
+    "Tu sais, je ne connais même pas les noms de mes arrière-grands-parents, et je ne veux pas déranger mes parents avec des questions. Ça me semble trop compliqué pour trois heures."
+   ]
+  }
+ ]
+}

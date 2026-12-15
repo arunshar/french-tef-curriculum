@@ -1,0 +1,84 @@
+# Mock 6: answer key
+
+Reading is questions 1 to 40. Listening is questions 41 to 80. Score with SCORING.md. Open this only after the whole sitting.
+
+1. D. Des ouvriers changent l'équipement qui réchauffe l'eau du bassin.. La coordonnatrice écrit "La ville remplace le système de chauffage de l'eau" et que les travaux ont lieu le mardi soir.
+2. B. Elle doit répondre vite, car les places du samedi sont presque toutes prises.. Il reste "seulement quatre places" le samedi et il faut répondre avant vendredi midi. The reader combines the two facts.
+3. D. Il veut choisir le bassin où chaque personne commencera à apprendre à nager.. Hugo veut savoir "qui peut commencer dans le grand bassin et qui doit d'abord s'habituer" au petit bassin, et "personne ne passe un examen".
+4. A. Elle recevra seulement l'argent des semaines qu'elle n'a pas encore suivies.. Mélodie écrit "Après cette date, je ne rembourserai que les semaines restantes."
+5. C. Annoncer un changement d'horaire et expliquer les choix des participants.. The message announces the move to Wednesday, offers Saturday or a refund, and adds reminders.
+6. C. Il sait qu'une mesure fausse fait perdre plus d'argent que ces minutes.. Au début il trouvait cela long, puis il écrit "une erreur de mesure coûte plus cher que dix minutes".
+7. B. Elle attend le moment de la pause, puis lui explique calmement ce qu'il peut améliorer.. "Elle ne me corrige jamais devant les clients. Elle attend la pause."
+8. C. Il la comprend en partie, même si elle ne le convainc pas tout à fait.. "Je ne suis pas d'accord à cent pour cent, mais je vois son point."
+9. A. Le frère est surpris qu'un employeur paie le temps passé en classe.. L'atelier paie les heures de cours et le frère "n'en revient pas". The reader links the two sentences.
+10. A. Vers le mois de mars, si son premier test officiel est réussi.. "La semaine prochaine, je passe enfin mon premier test officiel. Si tout se passe bien, je pourrai travailler sur de vraies commandes en mars."
+11. D. Indiquer chaque son perçu, même quand il est à peine audible.. The sheet says "Vous appuyez sur un bouton chaque fois que vous entendez quelque chose, même si le son est très léger."
+12. D. Ses résultats ne montreraient pas la vraie capacité d'écoute du patient.. The sheet says "Un test passé dans ces conditions donnerait une image fausse de votre audition." The reader must link "ces conditions" to a cold or blocked ears and infer that results would be unreliable.
+13. A. Aider les patients à comprendre le rendez-vous et à s'y préparer.. The sheet opens with "Cette fiche explique le déroulement du rendez-vous et ce que vous devez faire avant de venir," and then covers the test steps and the preparation.
+14. A. Une autre personne aide à retenir les explications données ensuite.. The sheet says results are explained right away and "il est plus facile de retenir les détails à deux." The reader combines this with the advice to come accompanied, and with the rule that a companion must stay quiet during the sounds.
+15. A. La province paie le test, mais pas tous les appareils en entier.. The sheet says "Le test est couvert par l'assurance maladie" and the devices "ne sont remboursés qu'en partie," which sets the two costs against each other.
+16. C. À 19 h 45, après une traversée plus longue que d'habitude.. Le départ est à 16 h 15 et la traversée dure maintenant trois heures et demie, donc 16 h 15 plus 3 h 30 donne 19 h 45.
+17. B. Le navire de remplacement n'est pas assez grand pour des véhicules aussi longs.. "Le Saint-Pierre est plus petit" et il prend quarante véhicules seulement, donc "les camions de plus de douze mètres ne peuvent donc pas monter à bord".
+18. A. Elle a manqué le seul départ prévu ce jour-là.. "Le samedi et le dimanche, il n'y a qu'un seul départ de chaque rive" : à 13 h 30 de Baie-Comeau, donc il est déjà parti.
+19. B. Il reçoit un courriel et peut changer de départ ou se faire rembourser.. "Si votre départ est supprimé, nous vous enverrons un courriel. Vous pourrez alors choisir un autre départ sans frais ou demander un remboursement complet."
+20. A. Les vacances scolaires font remplir vite un bateau moins grand.. The reader combines the smaller ship (forty vehicles) with school holidays starting on 7 March and "les places partent vite".
+21. B. Elle admet l'objectif de la Ville, mais elle critique les moyens choisis.. "Je ne conteste pas ces avantages. Je conteste la manière de les obtenir."
+22. D. Aucune règle ne la garantit, et une autre équipe pourrait l'abandonner.. "Aucun règlement ne l'y oblige" and "la suivante pourrait changer la règle sans consulter personne". Two sentences must be combined.
+23. D. Le propriétaire contrôle son téléphone, alors qu'il ne contrôle pas la caméra.. "Mon téléphone, je peux l'éteindre ou le laisser à la maison", mais on ne laisse pas sa voiture quand on va travailler.
+24. B. Un appareil de paiement par téléphone qui ne conserve aucune plaque.. "Une borne où l'on paie par téléphone coûterait moins cher et ne garderait aucune plaque."
+25. A. Un règlement écrit qui limite l'usage des données si les caméras sont posées.. She asks for a règlement on duration, police access and yearly audit, and she says an administration's promise is worth little.
+26. D. Répondre à une plainte en expliquant les faits et en proposant des solutions.. The letter apologizes, explains the three visits, announces changes and offers a way to renew.
+27. B. Son refus venait d'une facture trop vieille, une règle que le comptoir n'affichait pas.. La facture avait plus de quatre-vingt-dix jours, et la règle "n'est pas affichée au comptoir". The reader joins the two statements.
+28. A. Elle la garde telle quelle, mais elle veut mieux la faire connaître.. "Nous ne pouvons pas modifier la règle... Nous pouvons toutefois améliorer la façon de vous l'expliquer."
+29. B. La formation d'un deuxième employé au comptoir d'ici le mois de mars.. "Un second agent sera formé d'ici mars pour que le comptoir ne ferme plus quand le premier est absent."
+30. C. Son permis arrive à échéance et il a déjà fait trois déplacements inutiles.. "Il expire le 31 décembre, ce qui vous laisse peu de temps" and the three failed visits at the start of the letter.
+31. B. Elle est acceptable, pourvu qu'on lise le contrat et qu'on paie à temps.. "Si le plan est correct, acceptez-le", and the answer insists on reading the contract and paying each versement on time.
+32. D. Quand un paiement arrive en retard, car des frais s'ajoutent à la facture.. "Au premier retard, la plupart des contrats ajoutent des frais de vingt à quarante dollars."
+33. B. Son achat est obligatoire et il veut garder son épargne.. "Un réfrigérateur en panne est une dépense obligatoire, et le fractionnement vous permet de garder votre épargne." The loterie sentence is only hypothetical.
+34. C. Une remise accordée à qui règle tout de suite peut rendre les versements inutiles.. "Certains magasins accordent un rabais de cinq pour cent à ceux qui paient d'un coup, ce qui annule l'avantage de l'offre."
+35. A. Elle reconnaît que la prudence de la conjointe a quand même servi.. "Votre conjointe aura quand même eu raison de vous inciter à lire avant de signer." The reader links it to the opening sentence.
+36. B. Une soirée réussie dans l'ensemble, malgré des faiblesses dans la création.. "Le pari était risqué. Il est presque gagné." The critique praises the start of the création and Beethoven, and criticizes the long second half.
+37. C. Les sons enregistrés prennent trop de place et l'œuvre s'étire inutilement.. "L'enregistrement revient trop souvent, et les cordes finissent par disparaître" and the second half "aurait gagné à être coupée de moitié".
+38. B. Il admire leur résultat, vu leurs conditions de travail difficiles.. He praises the tendresse of the deuxième mouvement and notes that they work all day and rehearse at night in extreme cold.
+39. D. Les spectateurs n'applaudissaient pas tous pour la même raison que lui.. He writes that some thanked a local composer and others celebrated an orchestra they know through its musicians.
+40. A. Des bruits de glace et de vent, ainsi qu'un témoignage parlé.. Le texte nomme la glace qui craque, le vent dans les épinettes et la voix d'une aînée qui raconte une légende, donc des bruits de glace et de vent et un témoignage parlé.
+41. A. Présenter aux locataires les nouvelles règles d'usage de la buanderie. The whole message explains the new hours, the reservation sheet, the limit per tenant and the card reader, so it tells tenants how the laundry room will work.
+42. C. Le bruit des appareils dérange le sommeil des locataires du rez-de-chaussée. Nadine says "à cause du bruit des machines, parce que les gens du rez-de-chaussée n'arrivent plus à dormir".
+43. C. Passer au bureau pour s'entendre avec la gérante sur un horaire adapté. Each tenant gets only two slots a week, and for a lot of laundry Nadine says "passez au bureau, on va s'arranger". The learner combines the limit with the exception.
+44. C. Un autre locataire peut prendre la machine à sa place sans le prévenir. Nadine says anyone absent fifteen minutes after the start loses the slot to someone else, and twenty minutes is more than fifteen. The learner applies the rule to a new case.
+45. B. Un appareil à cartes remplacera l'argent comptant dans la buanderie. Nadine says "on va installer un lecteur de cartes d'ici le printemps, donc vous n'aurez plus besoin de monnaie".
+46. B. Elle annonce un nouveau jour de rencontre et rappelle un papier à rapporter. She changes the meeting from Thursday to Wednesday and says the signed form is still missing, so the call has two purposes.
+47. B. La salle de sport sera occupée jeudi soir par un tournoi sportif. She says "le gymnase sert au tournoi" on Thursday, then corrects basketball to volleyball. The reason is the gym.
+48. D. Elle veut apaiser un père déjà inquiet, tout en restant honnête sur un point faible. She says she saw the worry in his email, then "Y a rien de grave, vraiment", yet she still mentions that Émile rushes in math. The learner combines the reassurance with the honest reserve.
+49. D. Elle est satisfaite, avec une réserve sur sa rigueur en calcul. Émile reads very well and understands everything, but he rushes and makes attention errors in math, so she is pleased with one reservation.
+50. C. L'élève sera privé de la sortie avec sa classe. She says Émile "ne pourra pas monter dans l'autobus avec la classe" without the form, so he will miss the trip.
+51. C. D'un arbre malade et des solutions possibles pour son propriétaire. They discuss the notice on Rémi's ash tree, the insect, the cost of cutting it and the injection treatment.
+52. D. Il porte encore ses feuilles, mais une infestation ne se voit que tard. Rémi says "il a encore toutes ses feuilles" and Josée answers that the leaves fall only at the end, so he trusted a sign that comes late.
+53. D. Environ quatre cents dollars, s'il agit avant la fin de novembre. The cost is about 800 dollars on private land and the city refunds half before the end of November, so about 400 dollars.
+54. A. Il le trouve coûteux si on doit le répéter pendant des années. Rémi says "ça fait cher à la longue", which means the repeated cost bothers him.
+55. D. Demander à la ville de faire examiner son arbre malade. Josée says to call 311 for an appointment and Rémi answers "j'appelle demain matin".
+56. C. Elle veut mettre fin à son abonnement et se faire rembourser en partie. She says "J'appelle pour annuler mon abonnement", and the agent then discusses a refund of the unused part.
+57. A. La valeur des huit numéros qui restent, diminuée des frais de dossier. Eight issues remain, worth 56 dollars, and 5 dollars of fees are deducted. The learner combines the count of issues, the refund rule and the fee. The "rien du tout" option is the old rule, which the agent says no longer applies.
+58. C. Elle ne la retient pas, car le couple préfère les pages imprimées. She says "le numérique, c'est pas pour nous. Mon mari et moi, on aime tourner les pages." The learner sees that she rejects the offer for a reason of taste.
+59. B. Sur sa carte de crédit, environ dix jours ouvrables plus tard. Simon says the refund will arrive on her credit card in ten business days.
+60. B. Il pourra servir de preuve si le remboursement tarde ou pose un problème. Simon says to keep the email "au cas où il y aurait un problème". The learner infers that it serves as proof of the cancellation.
+61. C. Il redoutait l'hiver, mais c'est la fonte du printemps qui l'a dérouté. He says "je pensais que l'hiver serait la grosse épreuve" but he was ready for everything except the thaw, which turned the city into mud. The learner contrasts his expectation with his experience.
+62. C. Il a pris les craquements de la glace pour des coups de feu ou un séisme. He heard huge cracks at 3 a.m. and thought of gunshots or an earthquake, then learned it was the river ice breaking. The learner links the noise to his first guess.
+63. D. Ils vivent ce moment comme une fête commune, après avoir enduré l'hiver ensemble. He says everyone gathers on the bridge, nobody works, and "puisqu'on a traversé l'hiver ensemble, on a le droit de se réjouir ensemble".
+64. A. Sa date, choisie au hasard, était éloignée d'une semaine du départ réel. He picked 20 April at random and was off by six days, so the date was nearly a week from the real one.
+65. A. Y assister aide un nouveau venu à mieux saisir la mentalité des gens de la région. He advises going to see the breakup because "vous comprendrez beaucoup de choses sur les gens d'ici". The learner infers that the value lies in understanding the locals.
+66. C. Réduire l'encombrement de la route et améliorer la sécurité des usagers. The report says traffic is a problem and an ambulance was delayed twice, so the shuttle aims to ease congestion and improve safety.
+67. A. Les arrêts de photographes sur la route étroite gênent les ambulances. Cars stopped on the roadside to photograph the sea and an ambulance was delayed twice by more than ten minutes, so the ban on roadside parking protects emergency access. The learner combines the two facts.
+68. B. Le premier y trouve un avantage pour ses clients, la seconde redoute une baisse de ventes. Marcel Aucoin sees it as a good deal because of his guests' parking complaints, while Sylvie Landry fears fewer sales.
+69. A. Le parc veut d'abord laisser aux conducteurs le temps de s'informer. The park says the first weeks will serve "à informer le public" and that nobody will be fined before 1 August.
+70. D. Le nombre de personnes transportées durant le premier été. The report says that if more than 30 000 passengers used it, the service continues the next summer.
+71. D. Il vaut mieux préparer ses pneus avant l'hiver, et l'assureur peut y contribuer. Sophie waited too long and paid a fine, and the company offers a refund for the tire change and a discount on the premium, so the message is to prepare early with the insurer's help.
+72. A. Pour montrer qu'attendre la première neige peut coûter plus cher que prévu. Sophie waited for the first snow, got a 200 dollar fine and a tow. The story is a warning example of the cost of waiting.
+73. D. Une réduction sur sa prime d'auto valable pendant toute la saison froide. The advisor says "cinq pour cent de rabais sur votre prime d'automobile, pendant tout l'hiver".
+74. D. Les pneus d'été sont inclus, mais le conducteur doit payer lui-même ceux d'hiver. The announcer says the dealer supplies summer tires "mais pas ceux d'hiver. Cette dépense revient au conducteur."
+75. B. Le rabais ne vaut que pour une voiture, même si le contrat en couvre plusieurs. The fast line says "Un seul véhicule par contrat", so the discount applies to one car only. The learner infers the limit even if the contract covers several cars.
+76. D. Le choix entre deux projets pour dépenser un financement limité. The group must decide how to spend 3 000 dollars between the café-jeux and the kitchen.
+77. B. Le total de ses dépenses reste plus bas que la somme obtenue. Omar gives 800 dollars plus 200 dollars for ten months, which Hélène adds to 2 800 dollars, less than the 3 000 received.
+78. C. Elle valorise l'accueil de nouvelles familles, lui l'usage durable d'une cuisine commune. Valérie says the café brings new families to the suppers, while Gérard says the kitchen lasts thirty years and a café only one or two.
+79. C. Il l'accepte à une condition : que les familles du café soutiennent la cuisine ensuite. Gérard says "Ça se tient", but only "à condition que les parents du café nous aident", so he accepts with a condition.
+80. C. Un membre veut examiner une seconde fois les prix de la rénovation. Hélène says "Gérard veut d'abord regarder les devis une deuxième fois" and that they will vote next Tuesday.

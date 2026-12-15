@@ -1,0 +1,574 @@
+{
+ "chunk": "M7L",
+ "qpt": 5,
+ "texts": [
+  {
+   "num": 1,
+   "title": "Le Réveil change d'heure à Falher",
+   "level": "B1",
+   "kind": "announcement",
+   "topic": "media",
+   "note": "One speaker, Hélène Pelchat, director of a small community radio station in Alberta. Warm, slightly improvised radio voice, natural pace, a few hesitations and one self-correction.",
+   "body": "Bonjour à toutes et à tous, ici Hélène Pelchat, la directrice de Radio Rivière-Rose, à Falher. Je prends deux minutes avant les nouvelles pour vous parler de quelques changements, euh, qui commencent le lundi 11 janvier.\n\nD'abord, l'émission du matin, « Le Réveil », ne commence plus à six heures. Elle va commencer à sept heures et finir à dix heures. Ben, on a fait un sondage cet automne, plus de quatre cents personnes ont répondu, et la plupart nous écoutent dans l'auto, en allant travailler, entre sept heures et neuf heures. À six heures, pas beaucoup de monde. Les fermiers aimaient ça, c'est vrai, mais ils sont peu nombreux à nous écouter si tôt. Pour eux, on garde un bulletin météo à cinq heures quarante-cinq. Oups, pardon, à cinq heures trente. Je me trompe toujours.\n\nEnsuite, une nouveauté que j'aime beaucoup. Tous les jeudis, des élèves de l'école secondaire vont présenter une chronique de dix minutes. Ils choisissent le sujet eux-mêmes : le hockey, la musique, ou un problème de l'école. On veut que les jeunes parlent, qu'ils se sentent chez eux ici. Et franchement, ça nous rajeunit un peu !\n\nEnfin, une moins bonne nouvelle. Notre bulletin imprimé, celui qu'on met dans les épiceries, va disparaître. Ça coûte cher, et peu de gens le lisent maintenant. Ça me fait de la peine, je l'avoue, parce que je le faisais moi-même depuis douze ans. À la place, on va mettre le programme sur notre site, et dans une application. Mais attention, pour ceux qui n'ont pas Internet, il y aura une solution : un bénévole va lire le programme de la semaine au téléphone, tous les vendredis. Il suffira d'appeler le bureau.\n\nMerci de votre fidélité, et bonne écoute !",
+   "questions": [
+    {
+     "stem": "Pourquoi la station déplace-t-elle l'émission du matin ?",
+     "hint": "",
+     "key": "Parce que la majorité des gens l'écoutent en conduisant vers leur travail",
+     "distractors": [
+      "Parce que les fermiers de la région préfèrent maintenant écouter la radio plus tard le matin",
+      "Parce que les animateurs de la station ont du mal à se lever à cinq heures",
+      "Parce que le sondage montre que les élèves écoutent avant d'aller à l'école"
+     ],
+     "reason": "The survey shows \"la plupart nous écoutent dans l'auto, en allant travailler, entre sept heures et neuf heures.\" The learner links the survey result to the new start time.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "À quelle heure le bulletin météo destiné aux fermiers passera-t-il ?",
+     "hint": "",
+     "key": "À cinq heures et demie, donc avant l'ancienne heure de début",
+     "distractors": [
+      "À cinq heures quarante-cinq, juste avant le début des nouvelles",
+      "À six heures, au moment où l'émission du matin commence",
+      "À sept heures, quand la nouvelle émission prend l'antenne"
+     ],
+     "reason": "Hélène corrects herself: \"à cinq heures quarante-cinq. Oups, pardon, à cinq heures trente.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que ressent Hélène à propos de la fin du bulletin imprimé ?",
+     "hint": "",
+     "key": "Elle le regrette, parce qu'elle l'a préparé elle-même pendant des années",
+     "distractors": [
+      "Elle en est soulagée, parce qu'il lui prenait trop de temps chaque semaine",
+      "Elle s'en moque, parce que presque personne ne le lisait",
+      "Elle en est fâchée, parce que les épiceries ont refusé de le distribuer"
+     ],
+     "reason": "She says \"Ça me fait de la peine\" and that she made it herself for twelve years. The learner combines the feeling with the reason.",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Pourquoi la station donne-t-elle une chronique hebdomadaire aux élèves ?",
+     "hint": "",
+     "key": "Pour que les jeunes s'expriment et se sentent à l'aise à la station",
+     "distractors": [
+      "Pour remplacer les bénévoles qui lisent le programme de la semaine au téléphone",
+      "Pour attirer des annonceurs dans les épiceries qui distribuaient l'ancien bulletin",
+      "Pour offrir une émission plus longue aux auditeurs qui rentrent l'après-midi"
+     ],
+     "reason": "\"On veut que les jeunes parlent, qu'ils se sentent chez eux ici.\" The purpose is stated after the description of the weekly slot.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Comment un auditeur sans Internet pourra-t-il connaître le programme ?",
+     "hint": "",
+     "key": "En appelant le bureau pour qu'un bénévole le lui lise",
+     "distractors": [
+      "En demandant un exemplaire imprimé à l'épicerie du coin",
+      "En écoutant la chronique lue par les élèves le jeudi",
+      "En attendant un message enregistré diffusé le lundi matin"
+     ],
+     "reason": "\"un bénévole va lire le programme de la semaine au téléphone... Il suffira d'appeler le bureau.\"",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 2,
+   "title": "Une journée de pêche blanche à Alma",
+   "level": "B1",
+   "kind": "voicemail",
+   "topic": "daily life in Canada",
+   "note": "One speaker, Marc-André, a man in his forties from Québec, leaving a friendly message on a friend's phone. Quick, relaxed pace, informal Québécois French, one self-correction.",
+   "body": "Allô Nadia, c'est Marc-André. Je t'appelle, euh, pour samedi. T'as dit que tu voulais essayer la pêche blanche, ben, ça tombe bien, mon beau-frère Gilles a une cabane sur le lac, à Alma, et il a de la place pour nous deux. On part de chez moi à six heures. Non, attends, six heures et demie, parce que Gilles doit d'abord passer au dépanneur chercher les vers. Je pense qu'on va arriver vers huit heures.\n\nPour l'habillement, écoute, sois sérieuse. Il fait moins vingt-cinq, peut-être moins trente avec le vent. Tu mets deux paires de bas, des bottes chaudes, une tuque, des mitaines, pas des gants. Si t'as pas de bottes pour le froid, n'en achète pas juste pour ça, c'est cher, j'ai les vieilles de ma blonde, elles sont de ta pointure à peu près. La cabane, elle, est chauffée, donc tu vas avoir chaud en dedans, mais quand on sort, c'est autre chose.\n\nPour le permis de pêche, t'en as besoin, oui, même si tu ne pêches qu'une journée. Tu peux l'acheter en ligne, ça coûte dans les vingt dollars, je crois. Fais-le avant samedi, parce que Gilles dit que le garde-pêche passe souvent, et il ne rigole pas.\n\nApporte juste ton lunch et un thermos. Nous, on s'occupe du reste : les lignes, les trous dans la glace, tout ça. Gilles va cuisiner le poisson sur place s'il y en a, sinon on mange tes sandwichs ! Rappelle-moi ce soir ou demain matin pour confirmer. Ça va être bon, tu vas voir. À plus !",
+   "questions": [
+    {
+     "stem": "Pourquoi le départ est-il repoussé d'une demi-heure ?",
+     "hint": "",
+     "key": "Gilles doit d'abord faire un arrêt pour acheter les appâts",
+     "distractors": [
+      "Marc-André doit d'abord aller chercher les bottes de son amie",
+      "Nadia doit d'abord acheter son permis de pêche en ligne",
+      "Le garde-pêche doit d'abord inspecter la cabane de Gilles"
+     ],
+     "reason": "Marc-André corrects six o'clock to six thirty \"parce que Gilles doit d'abord passer au dépanneur chercher les vers.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi Marc-André conseille-t-il à Nadia de ne pas acheter de bottes ?",
+     "hint": "",
+     "key": "Il peut lui en prêter, et une seule sortie ne justifie pas la dépense",
+     "distractors": [
+      "La cabane est bien chauffée, donc des bottes ne lui serviraient presque pas dedans",
+      "Gilles fournit des bottes à tous les invités qui pêchent sur le lac",
+      "Le vent sera faible et il ne fera pas très froid samedi matin"
+     ],
+     "reason": "He says boots are expensive and offers his girlfriend's old pair. The learner links the cost, the single outing and the loan.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Quelle démarche Nadia doit-elle faire pour pêcher légalement ?",
+     "hint": "",
+     "key": "Acheter son permis de pêche sur Internet avant la sortie",
+     "distractors": [
+      "S'inscrire à la sortie de pêche auprès du garde-pêche local",
+      "Louer ses lignes et son équipement de pêche chez Gilles",
+      "Faire vérifier son matériel par le garde-pêche avant le départ"
+     ],
+     "reason": "\"t'en as besoin... Tu peux l'acheter en ligne.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quel ton Marc-André prend-il quand il parle de l'habillement ?",
+     "hint": "",
+     "key": "Il insiste, parce qu'il craint qu'elle sous-estime le froid",
+     "distractors": [
+      "Il se moque d'elle, parce qu'il pense qu'elle n'osera pas venir",
+      "Il s'inquiète, parce qu'il doute de la solidité de la cabane",
+      "Il reste détendu, parce qu'il croit que le froid sera supportable"
+     ],
+     "reason": "\"sois sérieuse\", then temperatures of minus twenty-five or thirty and a detailed list. The learner infers insistence from the tone and the details.",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Pourquoi Marc-André demande-t-il à Nadia de le rappeler ?",
+     "hint": "",
+     "key": "Pour qu'elle lui confirme sa participation à la sortie",
+     "distractors": [
+      "Pour décider avec lui de ce qu'ils mangeront à midi",
+      "Pour savoir quel permis de pêche acheter en ligne avant samedi",
+      "Pour lui dire si Gilles pourra les conduire jusqu'au lac"
+     ],
+     "reason": "\"Rappelle-moi ce soir ou demain matin pour confirmer.\" The purpose of the call back is the confirmation.",
+     "qtype": "purpose"
+    }
+   ]
+  },
+  {
+   "num": 3,
+   "title": "Baleines ou confort à Tofino",
+   "level": "B2",
+   "kind": "dialogue",
+   "topic": "tourism and leisure",
+   "note": "Two speakers, a woman (Camille) and a man (Étienne), friends from Québec on a trip in British Columbia. They use tu. Natural pace, overlaps, hesitations, informal Québécois French.",
+   "body": "A: Bon, Étienne, ici à Tofino, faut décider. La sortie des baleines, c'est le matin, à neuf heures, ou l'après-midi, à quinze heures ?\n\nB: Euh, Camille, moi, j'hésite. Le matin, on a plus de chances de voir des baleines grises, c'est ce que la dame de l'agence disait hier. Mais faut se lever à six heures, et j'ai ben mal dormi avec le décalage.\n\nA: Ben, le décalage, on s'en fout un peu, non ? On est venus pour ça, pas pour dormir. Et l'après-midi, le vent se lève, la mer est plus agitée, et tu sais comment je suis sur un bateau.\n\nB: Ah oui, c'est vrai. Tu as été malade sur le fleuve, l'an dernier, même quand c'était calme.\n\nA: Ne m'en parle pas ! Bon, ce sera le matin. Mais attends, je viens de regarder le site. La sortie coûte cent dix dollars par personne, pas quatre-vingt-dix, comme on pensait. Ah non, pardon, c'est le prix du zodiac, le petit bateau rapide.\n\nB: Hum. Et le gros bateau, celui avec la cabine ?\n\nA: Quatre-vingt-quinze. Il s'approche moins des baleines, mais on est à l'abri du vent, et c'est ça qui m'intéresse, moi.\n\nB: Oui, mais le zodiac, on voit mieux, non ? Mon collègue disait que c'était incroyable, même s'il est sorti tout mouillé.\n\nA: Justement ! Même si la vue est meilleure, je préfère être au sec. Et puis, avec notre budget, on ne peut pas tout faire. Il reste la plage Chesterman et le sentier dans la forêt, ça, c'est gratuit.\n\nB: D'accord, d'accord. Mais t'es certaine que tu ne le regretteras pas ?\n\nA: Honnêtement, je regretterais plus d'être malade. Bref, le gros bateau demain à neuf heures, la plage ensuite, et si on a encore des sous, le restaurant de poisson ce soir. T'es d'accord ?\n\nB: Marché conclu. Je réserve tout de suite, avant qu'il n'y ait plus de place.",
+   "questions": [
+    {
+     "stem": "Pourquoi choisissent-ils finalement la sortie du matin ?",
+     "hint": "",
+     "key": "Les baleines se voient plus facilement le matin, et la mer y est plus calme",
+     "distractors": [
+      "Le prix du billet baisse beaucoup quand on part avant neuf heures",
+      "Étienne dort mieux et préfère se lever tôt à cause du décalage",
+      "L'agence leur a promis une place dans le zodiac pour le matin"
+     ],
+     "reason": "Étienne says there are more chances to see gray whales in the morning, and Camille says the sea is rougher in the afternoon. The learner combines both remarks.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que découvre Camille en regardant le site de l'agence ?",
+     "hint": "",
+     "key": "Le zodiac coûte nettement plus cher que ce qu'ils avaient prévu",
+     "distractors": [
+      "Le gros bateau coûte vingt-cinq dollars de moins que le petit bateau rapide",
+      "Les deux bateaux ont exactement le même prix pour un groupe de deux personnes",
+      "La sortie du matin est complète et il n'y a plus de place"
+     ],
+     "reason": "She first says \"cent dix dollars... pas quatre-vingt-dix\" and then corrects herself: that price is for the zodiac. The big boat costs ninety-five.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi Camille préfère-t-elle le gros bateau, même si la vue y est moins bonne ?",
+     "hint": "",
+     "key": "Le confort et le budget comptent plus pour elle que la meilleure vue",
+     "distractors": [
+      "Elle craint que le zodiac s'approche trop près des baleines",
+      "Elle pense que le gros bateau est plus rapide pour arriver",
+      "Elle veut éviter la cohue des touristes sur le petit bateau"
+     ],
+     "reason": "She says \"on est à l'abri du vent\", \"je préfère être au sec\" and \"avec notre budget, on ne peut pas tout faire.\" The learner combines comfort and cost.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "À quoi renvoie « ça » dans la phrase « c'est ça qui m'intéresse, moi » ?",
+     "hint": "",
+     "key": "À la protection contre le vent à l'intérieur du bateau",
+     "distractors": [
+      "Au fait que le gros bateau s'approche moins des baleines",
+      "Au prix plus bas du billet pour le gros bateau",
+      "À la possibilité de voir les baleines de très près"
+     ],
+     "reason": "Just before, Camille says that on the big boat \"on est à l'abri du vent, et c'est ça qui m'intéresse.\"",
+     "qtype": "reference"
+    },
+    {
+     "stem": "Quel plan les deux amis arrêtent-ils pour la suite de leur séjour ?",
+     "hint": "",
+     "key": "Ils réservent la sortie confortable, puis font des activités gratuites",
+     "distractors": [
+      "Ils remettent la sortie à la semaine prochaine et passent la journée sur la plage",
+      "Ils prennent le zodiac le matin et le gros bateau l'après-midi",
+      "Ils annulent la sortie pour garder leur argent pour le restaurant"
+     ],
+     "reason": "Camille proposes \"le gros bateau demain à neuf heures, la plage ensuite\" and the restaurant only if there is money left. Étienne agrees and books.",
+     "qtype": "main idea"
+    }
+   ]
+  },
+  {
+   "num": 4,
+   "title": "Un achat inconnu à Charlottetown",
+   "level": "B2",
+   "kind": "phone conversation",
+   "topic": "banking and insurance",
+   "note": "Two speakers on the phone. A is Simon, a calm, polite bank agent. B is Mme Gallant, a woman in her sixties who is worried at first and relieved later. Natural pace, hesitations, a sudden realization in the middle.",
+   "body": "A: Banque des Rives, bonjour, Simon à l'appareil. Comment puis-je vous aider ?\n\nB: Oui, bonjour. Euh, j'appelle parce que je viens de regarder mon relevé dans l'application, et il y a un achat de quatre cent quatre-vingts dollars à Calgary. Moi, je n'ai pas bougé de Charlottetown depuis des mois ! Ça doit être de la fraude.\n\nA: Je comprends votre inquiétude, madame. Je vais d'abord vous poser deux ou trois questions pour confirmer votre identité. Votre date de naissance, s'il vous plaît, et le nom de jeune fille de votre mère.\n\nB: Le douze mars mille neuf cent soixante-six. Et, euh, Landry.\n\nA: Merci, madame Gallant. Je vois la transaction. Elle date de mardi dernier, dans une billetterie, en ligne. Je vais bloquer la carte tout de suite, par précaution. Ensuite, on pourra ouvrir un dossier de fraude. Dans ce cas, on vous rembourse les montants contestés, mais l'enquête dure en général dix jours ouvrables, et la nouvelle carte arrive en cinq à sept jours par la poste.\n\nB: Cinq à sept jours ! Mais j'ai mon épicerie à payer, moi. Attendez. Une billetterie, vous dites ? Mardi dernier ?\n\nA: C'est ça, madame. Un concert, d'après le nom du marchand.\n\nB: Oh, là, là. Mon fils, Théo ! Il étudie à Calgary, et la semaine passée, il m'a demandé, euh, si je pouvais lui acheter deux billets pour un spectacle. Je lui ai donné le numéro de ma carte au téléphone, et puis j'ai complètement oublié. Zut, quelle gaffe, j'ai dérangé tout le monde pour rien.\n\nA: Pas du tout, madame, vous avez bien fait de vérifier. Voici la situation. La carte est bloquée, mais je peux la débloquer maintenant, si vous le souhaitez, et il n'y aura pas de dossier de fraude. Par contre, comme le numéro a été donné par téléphone, je vous recommande quand même de la remplacer, ne serait-ce que par sécurité.\n\nB: Non, non, je préfère la garder, ça ira. Je ne la redonnerai plus à personne, voilà tout. Mais est-ce qu'on peut m'avertir si un achat dépasse deux cents dollars ?\n\nA: Bien sûr, je peux activer une alerte par message texte. C'est fait. Et si jamais vous changez d'avis, il suffit de rappeler.\n\nB: Parfait, merci beaucoup, Simon.",
+   "questions": [
+    {
+     "stem": "Pourquoi Simon bloque-t-il la carte dès le début de l'appel ?",
+     "hint": "",
+     "key": "Pour empêcher d'autres achats pendant que la banque vérifie la transaction",
+     "distractors": [
+      "Parce que Mme Gallant n'a pas réussi à confirmer toutes les informations demandées",
+      "Parce que la billetterie en ligne a elle-même signalé une fraude à la banque",
+      "Parce que le montant dépasse la limite permise sur cette carte de crédit"
+     ],
+     "reason": "He blocks it \"par précaution\" right after confirming her identity, before the file is even opened. The learner infers the protective purpose.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Qu'est-ce qui permet à Mme Gallant de comprendre l'origine de l'achat ?",
+     "hint": "",
+     "key": "Le marchand vend des billets de spectacle, ce qui lui rappelle son fils",
+     "distractors": [
+      "Le montant correspond à celui de son dernier loyer payé en ligne",
+      "La date de l'achat correspond à celle de son dernier voyage à Calgary",
+      "Le relevé indique que son fils a utilisé sa carte à Calgary"
+     ],
+     "reason": "Simon says the charge is from a ticket seller, a concert. She then remembers her son asked her to buy two tickets. The learner links both.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que pense Simon de la décision de Mme Gallant d'appeler la banque, d'après l'ensemble de son intervention ?",
+     "hint": "",
+     "key": "Il la rassure et trouve qu'elle a eu raison de vérifier",
+     "distractors": [
+      "Il lui reproche d'avoir donné le numéro de sa carte sans prévenir la banque",
+      "Il lui explique que la banque doit quand même ouvrir un dossier de fraude",
+      "Il lui conseille de ne plus jamais acheter de billets pour son fils"
+     ],
+     "reason": "\"Pas du tout, madame, vous avez bien fait de vérifier.\"",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Pourquoi Simon recommande-t-il de remplacer la carte même sans fraude ?",
+     "hint": "",
+     "key": "Le numéro de la carte a été donné au téléphone, ce qui le rend moins sûr",
+     "distractors": [
+      "La carte restera bloquée de façon permanente après l'enquête",
+      "La nouvelle carte arrive plus vite que le dossier de fraude",
+      "Le marchand en ligne a gardé les données de la carte en mémoire"
+     ],
+     "reason": "He says \"comme le numéro a été donné par téléphone, je vous recommande quand même de la remplacer.\" The learner links the phone call to the risk.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Quelle décision Mme Gallant prend-elle à la fin de l'appel ?",
+     "hint": "",
+     "key": "Elle garde sa carte et demande une alerte pour les achats importants",
+     "distractors": [
+      "Elle ouvre un dossier de fraude et attend patiemment la nouvelle carte par la poste",
+      "Elle remplace la carte et active une alerte pour les achats de son fils",
+      "Elle ferme son compte et change de banque dès cette semaine"
+     ],
+     "reason": "\"je préfère la garder\" and then she asks for a warning when a purchase goes over two hundred dollars. Simon sets up a text alert.",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 5,
+   "title": "Les soupers du jeudi à Iqaluit",
+   "level": "B2",
+   "kind": "interview",
+   "topic": "family and community",
+   "note": "Two speakers. A is Julien, a radio host in Nunavut. B is Nathalie Ouellet, a francophone mother who started a community supper. Conversational pace, some hesitations, one rephrasing.",
+   "body": "A: Nathalie Ouellet, bonjour. Vous êtes arrivée à Iqaluit il y a quatre ans, et aujourd'hui, tout le monde vous connaît grâce aux soupers du jeudi. Comment tout ça a commencé ?\n\nB: Ben, bonjour Julien. Au début, c'était surtout pour moi, je l'avoue. Je venais de Chicoutimi, mon mari travaillait beaucoup, et les enfants se plaignaient qu'ils n'avaient pas de copains parlant français en dehors de l'école. Moi, je me sentais, comment dire, un peu isolée. Alors j'ai affiché une petite annonce à l'école : un souper partagé, un jeudi par mois, dans le gymnase.\n\nA: Et il y avait du monde, la première fois ?\n\nB: Six familles. Six ! J'avais préparé de la nourriture pour trente personnes, vous imaginez. Mais, euh, le mois suivant, c'étaient quatorze familles, et maintenant on est près de quarante personnes, certains soirs.\n\nA: Ça demande beaucoup d'organisation, non ?\n\nB: Oui, surtout à cause des prix. Ici, un sac de pommes coûte une fortune, alors on ne demande pas à chacun d'apporter un plat complet. On partage la liste d'ingrédients, et on achète en groupe quand l'avion cargo arrive. Ça revient moins cher, et ça évite que quelqu'un se sente mal à l'aise de ne rien apporter.\n\nA: Et qu'est-ce qui vous a le plus surprise ?\n\nB: Alors là, c'est que ce ne sont plus seulement des francophones. Des voisins inuits sont venus par curiosité, une dame a même apporté du caribou séché, et maintenant la moitié des conversations se font en trois langues. Franchement, je n'avais jamais pensé que ça deviendrait ça. Je voulais retrouver ma culture, et j'ai découvert celle des autres.\n\nA: Et pour l'avenir ?\n\nB: On aimerait organiser un échange de gardiennage. Les parents qui ont besoin d'une sortie s'inscrivent, et d'autres surveillent leurs enfants, gratuitement. Mais ça, c'est un défi : il faut que tout le monde se fasse confiance, et ça prend du temps.",
+   "questions": [
+    {
+     "stem": "Pourquoi Nathalie a-t-elle lancé les soupers du jeudi ?",
+     "hint": "",
+     "key": "Pour sortir de son isolement et donner des amis francophones à ses enfants",
+     "distractors": [
+      "Pour aider les familles de la ville à acheter des aliments à meilleur prix",
+      "Pour réunir des voisins inuits et des francophones dans le gymnase de l'école",
+      "Pour remplacer un repas communautaire qui existait avant son arrivée à Iqaluit"
+     ],
+     "reason": "She says it was first \"pour moi\", that she felt isolated, and that her children had no French-speaking friends outside school. The learner combines both reasons.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pourquoi ne demande-t-on pas à chaque famille d'apporter un plat complet ?",
+     "hint": "",
+     "key": "Les aliments coûtent cher, et l'achat en groupe fait économiser",
+     "distractors": [
+      "Le gymnase n'a pas de cuisine pour réchauffer les plats des familles",
+      "Les familles préfèrent cuisiner ensemble sur place avant de manger",
+      "L'avion cargo apporte surtout des plats déjà préparés pour la communauté"
+     ],
+     "reason": "\"un sac de pommes coûte une fortune... on achète en groupe... Ça revient moins cher.\" The learner links the high prices to the group buying.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "En quoi les soupers ont-ils changé par rapport à l'idée de départ de Nathalie ?",
+     "hint": "",
+     "key": "Ils attirent aussi des voisins d'autres cultures, ce qu'elle n'attendait pas",
+     "distractors": [
+      "Ils se tiennent maintenant chaque semaine au lieu d'une fois par mois",
+      "Ils sont devenus réservés aux familles qui ont des enfants à l'école",
+      "Ils sont maintenant organisés par les élèves du secondaire et leurs parents"
+     ],
+     "reason": "She expected francophones, but Inuit neighbors came out of curiosity and half the conversations are now in three languages. \"je n'avais jamais pensé que ça deviendrait ça.\"",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Comment Nathalie parle-t-elle du projet d'échange de gardiennage ?",
+     "hint": "",
+     "key": "Avec prudence, car il exige que les familles se fassent confiance",
+     "distractors": [
+      "Avec enthousiasme, car les parents le réclament depuis longtemps",
+      "Avec hésitation, car il coûterait trop cher aux familles participantes",
+      "Avec impatience, car il devrait commencer dès le mois prochain"
+     ],
+     "reason": "\"ça, c'est un défi : il faut que tout le monde se fasse confiance, et ça prend du temps.\"",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Combien de familles sont venues au tout premier souper ?",
+     "hint": "",
+     "key": "Six familles seulement, bien moins que ce qu'elle avait préparé",
+     "distractors": [
+      "Quatorze familles, ce qui a surpris les organisateurs",
+      "Quarante personnes, comme dans les soupers d'aujourd'hui",
+      "Trente familles, comme la quantité de nourriture préparée"
+     ],
+     "reason": "\"Six familles. Six ! J'avais préparé de la nourriture pour trente personnes.\"",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 6,
+   "title": "Des logements au-dessus des commerces à Thunder Bay",
+   "level": "B2",
+   "kind": "short news",
+   "topic": "housing",
+   "note": "One speaker, a news reader on a regional radio station in northern Ontario. Clear, steady news-bulletin pace, formal register.",
+   "body": "Le conseil municipal de Thunder Bay, en Ontario, a adopté hier soir, par sept voix contre quatre, un règlement qui permettra d'aménager des logements au-dessus des commerces du centre-ville. La mesure, présentée il y a un an par la conseillère Amélie Fortin, vise à répondre à la pénurie de logements locatifs, alors que le taux d'inoccupation est tombé à moins d'un pour cent.\n\nConcrètement, les propriétaires de bâtiments de deux ou trois étages pourront transformer les étages vides en appartements sans passer par une longue procédure de changement de zonage. La Ville prévoit environ cent vingt logements en trois ans. Elle n'exige pas de nouveaux stationnements, puisque, selon elle, une partie des locataires n'auront pas d'auto, le centre-ville étant bien desservi par les autobus.\n\nCet argument ne convainc pas tout le monde. Plusieurs commerçants ont exprimé leurs inquiétudes durant la séance. Le propriétaire d'une quincaillerie, Gérard Tremblay, craint que les clients ne trouvent plus de place pour se garer le samedi, ce qui, selon lui, ferait baisser ses ventes. Il a aussi évoqué le bruit, la nuit, que pourraient dénoncer les nouveaux résidents à cause des restaurants voisins.\n\nDe son côté, un représentant d'une association de locataires, Paul Nguyen, a salué la décision, tout en rappelant que de petits logements ne coûtent pas forcément moins cher. Selon lui, la Ville devrait aussi fixer un loyer maximal, faute de quoi les propriétaires pourraient louer au plus offrant.\n\nPour calmer les inquiétudes, les élus ont adopté le règlement à titre d'essai. Dans deux ans, un rapport devra montrer si les stationnements manquent vraiment, et si les loyers restent abordables. Le conseil pourra alors modifier la mesure, ou même l'abandonner. Les premières demandes de permis seront acceptées à compter du premier mars.",
+   "questions": [
+    {
+     "stem": "Pourquoi la Ville n'exige-t-elle pas de nouveaux stationnements ?",
+     "hint": "",
+     "key": "Elle pense que des locataires se déplaceront en autobus sans posséder d'auto",
+     "distractors": [
+      "Elle compte sur les commerçants pour agrandir leurs terrains de stationnement",
+      "Elle pense que les logements seront trop petits pour avoir des autos",
+      "Elle a déjà prévu des places en bordure des rues du centre-ville"
+     ],
+     "reason": "\"une partie des locataires n'auront pas d'auto, le centre-ville étant bien desservi par les autobus.\" The learner links the absence of parking to the bus service.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Quelle est la position de Gérard Tremblay sur le règlement ?",
+     "hint": "",
+     "key": "Il redoute que le règlement nuise à ses ventes à cause du stationnement",
+     "distractors": [
+      "Il s'y oppose parce que les loyers des nouveaux logements seront trop élevés",
+      "Il l'approuve, mais voudrait qu'on construise plus de logements en banlieue",
+      "Il réclame que les restaurants voisins ferment plus tôt le soir"
+     ],
+     "reason": "He fears clients will not find parking on Saturdays, which would hurt sales. He also raises noise. The learner infers his overall opposition.",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Quelle réserve Paul Nguyen exprime-t-il malgré son accueil favorable ?",
+     "hint": "",
+     "key": "De petits logements risquent de rester chers sans plafond sur les loyers",
+     "distractors": [
+      "Les travaux de transformation risquent de durer beaucoup plus de trois ans",
+      "Les commerçants pourraient perdre leurs locaux au profit des locataires",
+      "Les nouveaux résidents manqueront de places dans les autobus"
+     ],
+     "reason": "He welcomed the decision but \"de petits logements ne coûtent pas forcément moins cher\" and he wants a maximum rent.",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Pourquoi le règlement est-il adopté à titre d'essai ?",
+     "hint": "",
+     "key": "Pour vérifier dans deux ans si les craintes se confirment",
+     "distractors": [
+      "Pour laisser aux commerçants le temps de déménager leurs stocks",
+      "Pour attendre l'arrivée de nouveaux fonds du gouvernement provincial",
+      "Pour tester les logements avec un petit groupe de locataires"
+     ],
+     "reason": "\"Pour calmer les inquiétudes... Dans deux ans, un rapport devra montrer si les stationnements manquent vraiment.\" The council may change or drop the measure.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Quelle phrase résume le mieux cette nouvelle ?",
+     "hint": "",
+     "key": "Des logements seront permis au centre-ville, avec des réserves et un suivi",
+     "distractors": [
+      "Les commerçants obtiennent l'abandon du projet après une année d'essai",
+      "Un projet de stationnements est repoussé faute de budget municipal",
+      "La Ville impose un loyer maximal pour tous les nouveaux logements"
+     ],
+     "reason": "The item combines the vote, the planned 120 units, the concerns of a merchant and a tenants' representative, and the two-year review.",
+     "qtype": "main idea"
+    }
+   ]
+  },
+  {
+   "num": 7,
+   "title": "Une garderie du matin à Brandon",
+   "level": "B2",
+   "kind": "meeting excerpt",
+   "topic": "school",
+   "note": "Four speakers at a parents' council meeting: Chantal (chair, a woman), Omar (a father), M. Arseneault (the principal, a man) and Mme Roy (a teacher). Distinct voices, natural pace, some interruptions.",
+   "body": "Chantal : Bon, on passe au point cinq, le service de garde du matin. Omar, c'est toi qui as soulevé la question, alors je te laisse commencer.\n\nOmar : Merci, Chantal. Euh, en gros, plusieurs parents, dont moi, doivent être au travail à sept heures et demie. Or l'école ouvre à huit heures dix. Résultat, mes enfants attendent chez une voisine, et elle commence à être fatiguée de ça, avec raison.\n\nM. Arseneault : Je comprends, Omar. J'ai reçu trois courriels là-dessus cette semaine. Mais je dois être franc, je n'ai personne pour surveiller les élèves avant huit heures dix. Pas de budget non plus. Ça prendrait au moins une éducatrice, dix heures par semaine avec la préparation de la salle, enfin, vingt, parce qu'il faut aussi deux adultes par groupe.\n\nMme Roy : Si je peux me permettre, j'ai ouvert ma classe à sept heures quinze, en décembre, pour une élève dont la mère travaille de nuit. Ça marchait bien, mais c'est sur mon temps, et ça ne peut pas durer. On ne peut pas compter sur la bonne volonté des enseignants.\n\nChantal : Et si les parents payaient ? Disons, six dollars par enfant, par jour ?\n\nOmar : Moi, je suis prêt à payer. Par contre, pour une autre famille de mon quartier, qui a trois enfants, ça fait dix-huit dollars par jour. Ça risque d'exclure les familles qui en ont le plus besoin.\n\nM. Arseneault : C'est justement ça, mon problème. Si le service coûte trop cher, seulement une dizaine d'enfants s'inscrivent, et le conseil scolaire va dire que ça ne vaut pas la peine. Mais, euh, il y a une piste. Le centre communautaire, à côté, a une salle libre le matin. Ils pourraient peut-être nous la prêter.\n\nMme Roy : Ah, ça change tout ! Parce qu'alors on n'aurait pas besoin de surveiller le bâtiment de l'école, et les assurances ne seraient pas un problème.\n\nChantal : Bon. Je propose qu'on ne vote rien ce soir. Omar, tu appelles le centre communautaire cette semaine, et monsieur Arseneault, vous demandez au conseil scolaire si une éducatrice peut être payée en partie par eux. On reprend ça le mois prochain. D'accord ?",
+   "questions": [
+    {
+     "stem": "Pourquoi Omar soulève-t-il la question du service de garde ?",
+     "hint": "",
+     "key": "Son travail commence avant l'ouverture, et ses enfants attendent ailleurs",
+     "distractors": [
+      "Ses enfants arrivent en retard parce que l'autobus passe très tard le matin",
+      "Sa voisine lui a demandé de payer pour garder ses enfants chaque matin",
+      "Le directeur a refusé d'ouvrir l'école avant huit heures dix cette année"
+     ],
+     "reason": "He must be at work at seven thirty, the school opens at eight ten, so his children wait at a neighbor's. The learner links both schedules.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Combien d'heures de surveillance par semaine le directeur juge-t-il finalement nécessaires ?",
+     "hint": "",
+     "key": "Vingt heures, parce qu'il faut un adulte de plus par groupe",
+     "distractors": [
+      "Dix heures, ce qui correspond à une seule éducatrice",
+      "Quinze heures, ce qui correspond déjà au budget actuel de l'école",
+      "Trente heures, parce que le service dure presque toute la journée"
+     ],
+     "reason": "He starts with one educator and \"dix heures par semaine avec la préparation de la salle, enfin, vingt, parce qu'il faut aussi deux adultes par groupe.\" The learner keeps the corrected figure, not the first one.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi Mme Roy raconte-t-elle son expérience de décembre ?",
+     "hint": "",
+     "key": "Pour montrer le besoin, mais aussi que les enseignants ne peuvent pas l'assumer",
+     "distractors": [
+      "Pour proposer que les enseignants ouvrent leur classe à tour de rôle dès sept heures",
+      "Pour prouver que la garde du matin attire très peu de familles dans l'école",
+      "Pour demander une augmentation de son temps de travail à l'école"
+     ],
+     "reason": "She opened her class early for one pupil, but \"c'est sur mon temps, et ça ne peut pas durer.\" The learner infers the purpose of the anecdote.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Quel risque Omar voit-il dans un tarif de six dollars par enfant et par jour ?",
+     "hint": "",
+     "key": "Les familles nombreuses pourraient renoncer à un service dont elles ont besoin",
+     "distractors": [
+      "Les enseignants refuseraient de surveiller les élèves sans salaire supplémentaire",
+      "Le conseil scolaire annulerait aussitôt le projet de garde du matin",
+      "Le centre communautaire augmenterait beaucoup le prix de sa salle le matin"
+     ],
+     "reason": "He computes eighteen dollars a day for three children: \"Ça risque d'exclure les familles qui en ont le plus besoin.\"",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pourquoi Mme Roy dit-elle « Ah, ça change tout » ?",
+     "hint": "",
+     "key": "Le centre éviterait à l'école des soucis de surveillance et d'assurance",
+     "distractors": [
+      "Le conseil scolaire accepte maintenant de payer l'éducatrice à temps plein",
+      "Le centre communautaire ouvre déjà ses portes tous les matins à sept heures",
+      "Les parents ont enfin voté pour le tarif de six dollars par jour"
+     ],
+     "reason": "She reacts to the idea of borrowing the community center room: \"on n'aurait pas besoin de surveiller le bâtiment de l'école, et les assurances ne seraient pas un problème.\"",
+     "qtype": "reference"
+    }
+   ]
+  },
+  {
+   "num": 8,
+   "title": "Le Café-réparation de Fredericton",
+   "level": "B2",
+   "kind": "radio ad",
+   "topic": "environment",
+   "note": "Two voices. Voix 1 is a lively radio announcer. Voix 2 is Lucie, a woman who gives a spontaneous, friendly testimonial. Radio ad pace, upbeat, a few hesitations in the testimonial.",
+   "body": "Voix 1 : Votre grille-pain est mort ? Votre manteau d'hiver a une fermeture éclair brisée ? Avant de les jeter, attendez une minute !\n\nVoix 2 : Ben oui, c'est ce que je pensais, moi aussi. Je m'appelle Lucie, j'habite à Fredericton, et l'an dernier j'ai failli jeter ma lampe de salon. Une amie m'a dit, euh, « Va donc au Café-réparation ». J'y suis allée un peu à reculons, je te l'avoue. Eh bien, Roger, un électricien à la retraite, a regardé la lampe pendant dix minutes. Il m'a montré le fil qui était débranché, et il m'a laissée le rebrancher moi-même. J'ai payé zéro dollar. Maintenant, ma lampe marche, et je sais changer un fil.\n\nVoix 1 : Voilà l'idée du Café-réparation de Fredericton : le premier samedi de chaque mois, de neuf heures à midi, des bénévoles vous aident à réparer vos objets, au centre communautaire Sainte-Anne. On ne répare pas à votre place, on répare avec vous. Il y a de la couture, de l'électricité, un peu de menuiserie, et même des vélos.\n\nVoix 2 : Et ça ne coûte rien. Si vous voulez donner un petit quelque chose, il y a une boîte pour le café, mais c'est tout.\n\nVoix 1 : Attention : on ne touche pas aux appareils au gaz, ni aux gros électroménagers. Et pour limiter l'attente, il est préférable de s'inscrire avant le jeudi, au 506 555 0147, ou sur le site du café. Chaque année, plus de quatre cents objets échappent ainsi au dépotoir. Imaginez ce que ça représente en dix ans !\n\nVoix 2 : Alors, le premier samedi, vous venez avec votre grille-pain, et vous repartez avec une compétence !\n\nVoix 1 : Café-réparation de Fredericton. Réparer, c'est mieux que jeter.",
+   "questions": [
+    {
+     "stem": "Quel est le but principal de cette annonce ?",
+     "hint": "",
+     "key": "Inciter à réparer ses objets avec des bénévoles plutôt qu'à les jeter",
+     "distractors": [
+      "Offrir gratuitement des objets réparés à ceux qui viennent le premier samedi",
+      "Recruter des électriciens à la retraite pour réparer les objets des voisins",
+      "Inviter les gens à donner leurs vieux objets à des familles dans le besoin"
+     ],
+     "reason": "The announcer and Lucie present a monthly repair session with volunteers and end with \"Réparer, c'est mieux que jeter.\"",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Que montre l'expérience de Lucie sur le fonctionnement du café ?",
+     "hint": "",
+     "key": "Les bénévoles guident les visiteurs, qui apprennent à réparer eux-mêmes",
+     "distractors": [
+      "Les bénévoles gardent les objets et les rendent réparés la semaine suivante",
+      "Les visiteurs doivent apporter les pièces de rechange à leurs propres frais",
+      "Les réparations se font surtout pour les personnes qui sont à la retraite"
+     ],
+     "reason": "Roger showed her the unplugged wire and let her plug it back in herself, and the announcer adds \"on répare avec vous.\" The learner combines both.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Quelle était l'attitude de Lucie avant sa première visite ?",
+     "hint": "",
+     "key": "Elle y allait sans grande conviction, malgré l'invitation de son amie",
+     "distractors": [
+      "Elle était enthousiaste et avait invité plusieurs amis à l'accompagner",
+      "Elle était pressée de retrouver sa lampe pour s'en servir le soir même",
+      "Elle craignait de devoir payer une somme élevée pour la réparation"
+     ],
+     "reason": "\"J'y suis allée un peu à reculons, je te l'avoue.\" The learner infers reluctance.",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Quel objet les bénévoles refusent-ils de réparer ?",
+     "hint": "",
+     "key": "Une laveuse dont la pompe est brisée",
+     "distractors": [
+      "Un vélo dont la chaîne est cassée",
+      "Un manteau dont la fermeture est brisée",
+      "Une lampe dont le fil est débranché"
+     ],
+     "reason": "\"on ne touche pas aux appareils au gaz, ni aux gros électroménagers.\" A large washing machine is a large appliance.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que veut suggérer l'annonceur avec « Imaginez ce que ça représente en dix ans » ?",
+     "hint": "",
+     "key": "Que l'effet du café sur les déchets devient important avec les années",
+     "distractors": [
+      "Que le café existera encore dans dix ans, même sans l'aide de bénévoles",
+      "Que le prix des réparations va baisser pendant les dix prochaines années",
+      "Que le nombre de visiteurs va doubler chaque année pendant dix ans"
+     ],
+     "reason": "More than four hundred objects are saved each year. Ten years would mean about four thousand. The learner multiplies.",
+     "qtype": "inference"
+    }
+   ]
+  }
+ ]
+}

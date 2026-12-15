@@ -1,0 +1,156 @@
+{
+ "chunk": "SA_prompts",
+ "task": "SA",
+ "prompts": [
+  {
+   "num": 1,
+   "topic": "work",
+   "title": "Atelier emploi à Winnipeg",
+   "ad": "Vous cherchez du travail à Winnipeg ? Le Centre Horizon organise un atelier pour préparer votre curriculum vitæ et vos entrevues. Un conseiller en emploi vous aidera à mieux présenter votre expérience. Des places sont encore disponibles pour la prochaine séance. Les employeurs de la région s'intéressent beaucoup aux candidats bilingues. Inscrivez-vous dès maintenant en appelant le 204 555 0188."
+  },
+  {
+   "num": 2,
+   "topic": "work",
+   "title": "Employé de boulangerie à Trois-Rivières",
+   "ad": "La Boulangerie Le Fournil, à Trois-Rivières, cherche un employé pour travailler au comptoir et aider en cuisine. Une première expérience en service à la clientèle serait un atout. L'équipe est jeune et sympathique, et le poste commence bientôt. Nous offrons un horaire stable et une belle ambiance de travail. Les personnes intéressées peuvent téléphoner au 819 555 0127 et demander Mme Roy."
+  },
+  {
+   "num": 3,
+   "topic": "housing",
+   "title": "Appartement à louer à Halifax",
+   "ad": "À louer à Halifax : grand appartement lumineux de deux chambres, près du port et des commerces. La cuisine a été rénovée récemment, et l'immeuble est calme et bien entretenu. Le logement sera disponible le mois prochain. Les visites se font sur rendez-vous seulement. Pour en savoir plus, appelez M. Landry au 902 555 0163."
+  },
+  {
+   "num": 4,
+   "topic": "housing",
+   "title": "Chambre en colocation à Edmonton",
+   "ad": "Chambre à louer dans une maison partagée à Edmonton. Nous sommes trois colocataires et nous cherchons une quatrième personne sérieuse et respectueuse. La maison se trouve dans un quartier tranquille, avec une grande cour et un garage. La chambre est meublée. Si la colocation vous intéresse, téléphonez à Sophie au 780 555 0145 pour discuter des conditions."
+  },
+  {
+   "num": 5,
+   "topic": "health",
+   "title": "Nouvelle clinique à Moncton",
+   "ad": "La Clinique Santé Plus de Moncton accepte maintenant de nouveaux patients. Notre équipe comprend des médecins de famille, des infirmières et une nutritionniste. Nous offrons des consultations de jour et de soir, avec ou sans rendez-vous selon les cas. La clinique est facile d'accès pour toute la famille. Pour devenir patient, appelez la réception au 506 555 0172."
+  },
+  {
+   "num": 6,
+   "topic": "health",
+   "title": "Formation en secourisme à Saskatoon",
+   "ad": "Apprenez les gestes qui sauvent ! Le Centre communautaire de Saskatoon propose une formation en secourisme pour les adultes et les adolescents. Vous apprendrez à réagir en cas de blessure, de brûlure ou de malaise. Un certificat sera remis à la fin de la formation. Le nombre de places est limité. Renseignements et inscriptions au 306 555 0119."
+  },
+  {
+   "num": 7,
+   "topic": "school",
+   "title": "Cours du soir en comptabilité à Ottawa",
+   "ad": "Le Collège Rideau lance une nouvelle session de cours du soir en comptabilité, à Ottawa. Ce programme s'adresse aux personnes qui travaillent déjà et qui souhaitent changer de carrière ou obtenir une promotion. Les cours se donnent principalement le soir pendant plusieurs mois. Des conseillers répondent à vos questions au 613 555 0134. Les inscriptions sont ouvertes jusqu'à la fin du mois."
+  },
+  {
+   "num": 8,
+   "topic": "school",
+   "title": "Camp de mathématiques à Victoria",
+   "ad": "Votre adolescent aime les mathématiques ? Le camp d'été Géométrix, à Victoria, accueille les jeunes de douze à quinze ans pour une semaine de jeux, de défis et de projets en équipe. Des étudiants de l'université encadrent les groupes. Plusieurs semaines sont proposées pendant l'été. Écrivez-nous à info@geometrix.example ou téléphonez au 250 555 0156."
+  },
+  {
+   "num": 9,
+   "topic": "transport",
+   "title": "Covoiturage entre Calgary et Edmonton",
+   "ad": "Vous voyagez souvent entre Calgary et Edmonton ? L'application Route Partagée met en contact des conducteurs et des passagers qui font le même trajet. Partagez les frais d'essence, voyagez plus sereinement et rencontrez de nouvelles personnes. Les départs ont lieu tous les jours de la semaine. Pour créer un compte ou poser une question, appelez le 403 555 0191."
+  },
+  {
+   "num": 10,
+   "topic": "transport",
+   "title": "Vélos électriques à Montréal",
+   "ad": "La coopérative Vélo Urbain, à Montréal, offre un abonnement de location de vélos électriques pour vos déplacements quotidiens. Les vélos sont disponibles dans plusieurs stations du centre-ville et des quartiers voisins. Roulez sans vous soucier du stationnement ni de la circulation ! Un casque est proposé avec chaque vélo. Pour connaître notre offre, téléphonez au 514 555 0108."
+  },
+  {
+   "num": 11,
+   "topic": "environment",
+   "title": "Jardin communautaire à Regina",
+   "ad": "Le jardin communautaire des Prairies, à Regina, offre des parcelles aux résidents du quartier. Vous pouvez y cultiver des légumes, des fines herbes et des fleurs, et participer aux journées d'entraide du printemps. Les outils sont partagés par tous les jardiniers. Les parcelles se remplissent vite. Contactez Mme Tremblay au 306 555 0147 pour réserver la vôtre."
+  },
+  {
+   "num": 12,
+   "topic": "environment",
+   "title": "Aide pour l'énergie solaire à Whitehorse",
+   "ad": "La Ville de Whitehorse lance un programme pour encourager les propriétaires à installer des panneaux solaires et à mieux isoler leur maison. Une aide financière peut être accordée aux familles admissibles. Un conseiller en énergie visitera votre domicile et vous remettra un rapport. Le nombre de dossiers acceptés est limité cette année. Appelez le bureau de l'environnement au 867 555 0123."
+  },
+  {
+   "num": 13,
+   "topic": "technology",
+   "title": "Ateliers d'informatique à Fredericton",
+   "ad": "La Bibliothèque publique de Fredericton propose des ateliers d'informatique pour les adultes. Vous apprendrez à utiliser un ordinateur, à écrire un courriel, à faire des recherches sur Internet et à protéger vos renseignements personnels. Les groupes sont petits, et une bénévole vous accompagnera. Plusieurs niveaux sont offerts. Pour vous inscrire, appelez le 506 555 0138."
+  },
+  {
+   "num": 14,
+   "topic": "technology",
+   "title": "Réparation d'appareils à St. John's",
+   "ad": "Le magasin Réparo, à St. John's, répare les téléphones intelligents, les tablettes et les ordinateurs portables. Votre écran est fissuré ? Votre batterie ne tient plus ? Nos techniciens font un diagnostic rapide. Nous achetons aussi les appareils usagés. Passez nous voir, ou téléphonez au 709 555 0182 pour obtenir une estimation."
+  },
+  {
+   "num": 15,
+   "topic": "media",
+   "title": "Bénévoles pour une radio à Sudbury",
+   "ad": "Radio Nickel, la radio communautaire de Sudbury, cherche des bénévoles pour animer des émissions, faire des reportages et aider à la technique. Aucune expérience n'est nécessaire, mais il faut aimer parler au micro et s'intéresser à la vie locale. Une formation sera offerte aux nouveaux membres de l'équipe. Pour proposer votre candidature, appelez le 705 555 0165."
+  },
+  {
+   "num": 16,
+   "topic": "media",
+   "title": "Abonnement numérique à un journal de Québec",
+   "ad": "Le Journal de la Capitale lance un abonnement numérique pour suivre l'actualité de Québec sur votre téléphone, votre tablette ou votre ordinateur. Vous recevrez chaque matin les nouvelles locales, un bulletin météo et des chroniques. Une offre de lancement est proposée aux nouveaux abonnés. Les lecteurs peuvent aussi commenter les articles. Pour plus de détails, téléphonez au 418 555 0149."
+  },
+  {
+   "num": 17,
+   "topic": "government services",
+   "title": "Renouvellement de documents à Gatineau",
+   "ad": "Le Centre Accès Gatineau offre maintenant un service de renouvellement du permis de conduire et de la carte d'assurance maladie. Vous pouvez éviter la file d'attente en prenant rendez-vous par téléphone. Certains documents doivent être présentés au comptoir. Le personnel parle français et anglais. Pour réserver une plage horaire, appelez le 819 555 0177."
+  },
+  {
+   "num": 18,
+   "topic": "government services",
+   "title": "Clinique d'impôt à Charlottetown",
+   "ad": "Vous avez des questions sur votre déclaration de revenus ? La clinique d'impôt de Charlottetown aide gratuitement les personnes à faible revenu, les étudiants et les nouveaux arrivants à remplir leur déclaration. Des bénévoles formés vous accueilleront dans une salle du centre communautaire. Pensez à vous préparer avant votre visite. Pour prendre rendez-vous, appelez le 902 555 0114."
+  },
+  {
+   "num": 19,
+   "topic": "daily life",
+   "title": "Conversation pour nouveaux arrivants à Brandon",
+   "ad": "Vous venez d'arriver au Manitoba ? Le Cercle d'accueil de Brandon organise des rencontres de conversation pour les nouveaux arrivants. Vous pratiquerez le français, vous découvrirez la vie dans la région et vous rencontrerez d'autres familles. Du café et des collations seront servis. Les rencontres reprennent bientôt. Pour avoir plus d'informations, appelez Karim au 204 555 0152."
+  },
+  {
+   "num": 20,
+   "topic": "daily life",
+   "title": "Atelier bancaire à Surrey",
+   "ad": "La Banque Pacifique, succursale de Surrey, présente un atelier pour les nouveaux résidents du Canada. Vous saurez comment ouvrir un compte bancaire, utiliser une carte de débit et établir votre dossier de crédit. Un employé répondra à toutes vos questions. L'atelier est offert en plusieurs langues. Réservez votre place au 604 555 0136."
+  },
+  {
+   "num": 21,
+   "topic": "shopping",
+   "title": "Meubles usagés à Laval",
+   "ad": "Le Grenier solidaire de Laval vend des meubles, des vêtements et des appareils ménagers usagés à petit prix. Tous les articles sont triés et nettoyés par des bénévoles. Nous acceptons aussi les dons, et nous pouvons aller les chercher chez vous. Une grande vente d'hiver aura lieu bientôt. Pour obtenir plus de renseignements, téléphonez au 450 555 0121."
+  },
+  {
+   "num": 22,
+   "topic": "sport",
+   "title": "Hockey récréatif à Thunder Bay",
+   "ad": "La Ligue du Lac, à Thunder Bay, forme de nouvelles équipes de hockey récréatif pour adultes. Que vous soyez débutant ou joueur expérimenté, vous êtes le bienvenu. Les matchs se jouent dans une aréna de la ville pendant tout l'hiver. L'esprit de la ligue est amical et sans pression. Pour vous inscrire, appelez le 807 555 0143."
+  },
+  {
+   "num": 23,
+   "topic": "culture",
+   "title": "Exposition sur les phares à Rimouski",
+   "ad": "Le Musée du Fleuve de Rimouski présente une nouvelle exposition sur les phares et les marins du Saint-Laurent. Des visites guidées sont organisées pour les groupes, les familles et les écoles. Une activité spéciale pour les enfants est aussi prévue. Venez découvrir l'histoire de notre région ! Réservez votre visite au 418 555 0185."
+  },
+  {
+   "num": 24,
+   "topic": "family",
+   "title": "Places en garderie à Kelowna",
+   "ad": "La garderie Les Petits Explorateurs, à Kelowna, a ouvert quelques places pour les enfants de deux à cinq ans. Nos éducatrices proposent des activités en français : jeux, chansons, bricolage et sorties au parc. La garderie se trouve près d'une école primaire. Les parents sont invités à visiter les lieux avant de décider. Téléphonez au 250 555 0129."
+  },
+  {
+   "num": 25,
+   "topic": "community",
+   "title": "Bénévoles pour un refuge à Yellowknife",
+   "ad": "Le refuge Patte Blanche, à Yellowknife, cherche des bénévoles pour s'occuper des chiens et des chats. Vous pourriez promener les animaux, nettoyer les cages ou aider lors des journées d'adoption. Les adolescents peuvent participer avec l'accord de leurs parents. Une rencontre préalable est nécessaire. Appelez le 867 555 0101."
+  }
+ ]
+}

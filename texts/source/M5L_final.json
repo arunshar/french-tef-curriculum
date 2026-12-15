@@ -1,0 +1,574 @@
+{
+ "chunk": "M5L",
+ "qpt": 5,
+ "texts": [
+  {
+   "num": 1,
+   "title": "Tide walk at Pointe-aux-Falaises",
+   "level": "B1",
+   "kind": "announcement",
+   "topic": "tourism and leisure",
+   "note": "One guide, Odile, speaking to a group of visitors at the start of a tour in New Brunswick. Friendly, fairly quick pace, with a short self-correction. Use one voice.",
+   "body": "Bonjour tout le monde, et bienvenue à la Pointe-aux-Falaises. Moi, c'est Odile, je serai votre guide ce matin. Bon, j'ai quelques informations avant de commencer, donc écoutez bien, s'il vous plaît.\n\nD'abord, un changement d'horaire. La sortie sur le fond de la baie devait commencer à dix heures quarante-cinq, euh, non, pardon, dix heures et quart, mais on ne peut pas encore y aller, la marée est trop haute. Le départ est donc repoussé à onze heures trente. On sera sur le sable jusqu'à une heure moins le quart environ, et il faut que vous soyez de retour à l'escalier avant une heure, parce que l'eau remonte vite, très vite, même quand le ciel est beau.\n\nEn attendant, vous pouvez visiter le petit musée, c'est gratuit avec votre billet, ou prendre un café au dépanneur du stationnement, qui ouvre à dix heures. Je vous conseille le musée. Il y a une maquette qui montre bien comment la mer monte de plus de douze mètres en six heures, c'est vraiment impressionnant.\n\nEnsuite, l'équipement. Le sable est mou, et il y a de la boue partout. Mettez des bottes ou de vieilles chaussures fermées. Si vous n'en avez pas, on loue des bottes à cinq dollars, au kiosque, à côté de la navette. Les sandales, ben, c'est pas une bonne idée. Les poussettes ne passent pas non plus, désolée pour les familles. Les enfants de moins de six ans doivent porter la petite veste jaune, on la prête gratuitement.\n\nDernière chose, la navette. Elle monte depuis le stationnement du haut toutes les vingt minutes, et pas toutes les dix minutes comme sur le dépliant, c'est une erreur d'impression. Et si vous avez réservé la sortie en kayak de cet après-midi, gardez votre billet : il donne dix pour cent de rabais à la boutique. Voilà, merci, et à tout à l'heure !",
+   "questions": [
+    {
+     "stem": "Pourquoi la sortie sur le sable commence-t-elle plus tard que prévu ?",
+     "hint": "",
+     "key": "La mer n'a pas encore assez baissé pour qu'on puisse aller sur le sable.",
+     "distractors": [
+      "La navette du stationnement du haut arrive avec une heure de retard ce matin.",
+      "Le musée n'ouvre pas avant onze heures et il faut le visiter avant.",
+      "Le ciel est trop couvert pour que le groupe parte en toute sécurité."
+     ],
+     "reason": "Odile says \"on ne peut pas encore y aller, la marée est trop haute\" and the start moves to 11:30.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi Odile insiste-t-elle sur l'heure du retour à l'escalier ?",
+     "hint": "",
+     "key": "La mer revient vite, même par beau temps, et surprend les marcheurs.",
+     "distractors": [
+      "Le musée ferme à une heure et les visiteurs doivent y passer avant.",
+      "Les bottes louées au kiosque doivent être rendues avant cette heure.",
+      "La navette cesse de monter vers le stationnement du haut à ce moment-là."
+     ],
+     "reason": "She ties the 1:00 deadline to \"l'eau remonte vite, très vite, même quand le ciel est beau\"; the listener infers the danger of being caught on the sand.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Quelle erreur le dépliant contient-il, selon Odile ?",
+     "hint": "",
+     "key": "Il montre une navette deux fois plus fréquente qu'en réalité.",
+     "distractors": [
+      "Il annonce un prix de location des bottes plus bas que le prix réel.",
+      "Il indique que le musée est ouvert à tous sans acheter de billet.",
+      "Il donne une heure de départ qui ne tient pas compte de la marée."
+     ],
+     "reason": "The shuttle runs every twenty minutes, \"pas toutes les dix minutes comme sur le dépliant\"; the leaflet promises twice the frequency.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Une famille arrive en sandales avec un bébé en poussette. Que doit-elle faire avant la sortie ?",
+     "hint": "",
+     "key": "Laisser la poussette au départ et se procurer des bottes au kiosque.",
+     "distractors": [
+      "Garder la poussette et faire porter au bébé la petite veste jaune du site.",
+      "Attendre la navette et laisser les sandales dans le musée.",
+      "Montrer son billet de kayak pour obtenir un rabais sur les bottes."
+     ],
+     "reason": "Sandals are \"pas une bonne idée\", strollers \"ne passent pas\", and boots can be rented at the kiosk; the listener combines the three.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Qu'est-ce que le billet de la sortie en kayak donne aux visiteurs ?",
+     "hint": "",
+     "key": "Une réduction sur les achats faits dans la boutique du site.",
+     "distractors": [
+      "Une entrée gratuite pour visiter le petit musée de la baie.",
+      "Un prêt de bottes sans aucun frais au kiosque de la navette.",
+      "Une place réservée dans la navette qui monte au stationnement."
+     ],
+     "reason": "Odile says the kayak ticket \"donne dix pour cent de rabais à la boutique\".",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 2,
+   "title": "A claim after the basement flooded",
+   "level": "B1",
+   "kind": "voicemail",
+   "topic": "banking and insurance",
+   "note": "A voicemail left by Karine Boudreau, an insurance agent in Nova Scotia, for a client. Polite, brisk, with one self-correction. Use one voice.",
+   "body": "Bonjour, monsieur Landry, c'est Karine Boudreau, des Assurances Phare-de-l'Est, à Dartmouth. Je vous appelle au sujet de votre réclamation pour le dégât d'eau dans le sous-sol. J'ai trois choses à vous dire, donc je vous demande un peu de patience.\n\nPremièrement, l'expert devait passer jeudi matin, euh, non, pardon, il passera vendredi, vendredi après-midi, entre une heure et quatre heures. Son horaire a changé de son côté. Si ça ne vous convient pas, rappelez-moi avant jeudi midi, parce que sa tournée se prépare jeudi après-midi.\n\nDeuxièmement, ne jetez pas le tapis, même s'il sent mauvais. Je comprends que c'est désagréable, mais il doit le voir tel quel. Prenez aussi des photos des murs, de la chaudière et des boîtes qui étaient par terre. Et gardez la facture du plombier, celle de lundi, deux cent quatre-vingts dollars. Elle est déjà comprise dans votre estimation.\n\nTroisièmement, le montant. Si l'expert confirme les trois mille quatre cents dollars que vous avez estimés, vous payez la franchise de mille dollars, et nous réglons le reste. Le virement se fait dans les dix jours ouvrables après que votre dossier est complet. Pas après la visite de l'expert, j'insiste, après que le dossier est complet. Donc, plus vite vous avez tous les papiers, plus vite on vous paie.\n\nMon numéro direct, c'est le 902-555-0147. Je suis au bureau jusqu'à quatre heures et demie. Bonne journée, monsieur Landry, et courage avec le sous-sol.",
+   "questions": [
+    {
+     "stem": "Pourquoi Karine Boudreau laisse-t-elle ce message à monsieur Landry ?",
+     "hint": "",
+     "key": "Elle change l'heure de la visite et indique ce qu'il faut conserver.",
+     "distractors": [
+      "Elle annonce que sa réclamation est refusée à cause d'un document manquant.",
+      "Elle lui demande de passer au bureau pour signer son dossier.",
+      "Elle lui propose de remplacer le plombier par un autre technicien."
+     ],
+     "reason": "She gives three points: the new visit time, what to keep and photograph, and how the payment works.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Pourquoi monsieur Landry doit-il garder le tapis abîmé ?",
+     "hint": "",
+     "key": "L'expert doit voir le tapis dans son état actuel pour estimer les dégâts.",
+     "distractors": [
+      "Le plombier doit le voir pour vérifier que sa réparation de lundi a tenu.",
+      "La franchise de mille dollars est réduite si le tapis est conservé.",
+      "L'assureur le fera nettoyer gratuitement avant la visite de vendredi."
+     ],
+     "reason": "She says \"ne jetez pas le tapis\" because \"il doit le voir tel quel\"; the listener infers the expert needs it to assess the damage.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Si l'expert confirme l'estimation de monsieur Landry, combien l'assurance paiera-t-elle environ ?",
+     "hint": "",
+     "key": "Environ 2 400 dollars, soit l'estimation moins la franchise",
+     "distractors": [
+      "3 400 dollars, soit le montant total estimé par le client",
+      "1 000 dollars, soit seulement le montant de la franchise",
+      "4 400 dollars, soit la franchise et l'estimation ensemble"
+     ],
+     "reason": "The estimate is 3 400 dollars and the client pays a 1 000 dollar deductible, so the insurer covers 2 400. The 280 dollar plumber invoice is already included in the estimate, so it does not change the base.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "À quel moment le virement est-il fait ?",
+     "hint": "",
+     "key": "Dix jours de travail après le dépôt de tous les papiers.",
+     "distractors": [
+      "Dès que l'expert quitte le sous-sol de monsieur Landry vendredi.",
+      "Le jour même où le plombier remet sa facture à l'assurance.",
+      "Au plus tard jeudi, avant que l'expert prépare sa tournée."
+     ],
+     "reason": "She says \"dans les dix jours ouvrables après que votre dossier est complet. Pas après la visite de l'expert\"; ten working days is about two weeks.",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Que doit faire monsieur Landry si la nouvelle date ne lui convient pas ?",
+     "hint": "",
+     "key": "La rappeler avant midi jeudi pour changer le rendez-vous.",
+     "distractors": [
+      "Lui écrire un courriel avant la fin de la journée de vendredi.",
+      "Laisser un message au plombier avant jeudi matin.",
+      "Appeler l'expert directement après sa tournée de jeudi."
+     ],
+     "reason": "She says \"rappelez-moi avant jeudi midi\" if the time does not suit him.",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 3,
+   "title": "A surprise party in the community hall",
+   "level": "B1",
+   "kind": "dialogue",
+   "topic": "family and community",
+   "note": "A phone conversation between two adult siblings in Rimouski, Quebec. A is Mireille, B is Étienne. They use tu, speak fast and informally, and interrupt each other a little. Use two voices.",
+   "body": "A: Allô, Étienne ? C'est Mireille. Ben, j'ai appelé la ville pour la salle communautaire. Elle est libre le samedi quatorze, mais pas le samedi vingt et un.\n\nB: Le quatorze, ça marche. Papa pense qu'on soupe juste chez toi, non ?\n\nA: Oui, il se doute de rien. Mais y a un petit problème. La chorale de papa répète dans cette salle le vendredi soir. Si on installe les tables la veille, il va nous voir, c'est sûr.\n\nB: Ah, zut. Bon, on installe le samedi matin, d'abord. À neuf heures, on sera quatre ou cinq, ça va vite.\n\nA: Oui, mais il faut que quelqu'un l'occupe jusqu'au soir. Maman peut l'amener magasiner, euh, non, plutôt à la pêche, il adore ça. Elle le ramène vers six heures.\n\nB: Parfait. Et pour le prix ?\n\nA: La salle coûte cent vingt dollars, mais la dame au comptoir m'a dit que c'est moitié prix pour les familles de bénévoles. Comme maman donne des heures à la bibliothèque, on paie soixante dollars.\n\nB: Super. Moi, je prends la nourriture. Pis madame Pelletier, la voisine, elle veut faire ses tourtières. Elle a insisté, elle refuse qu'on les paie.\n\nA: Gentil de sa part. Mais on va l'inviter, hein, sinon j'aurais honte.\n\nB: Évidemment. Et je voulais inviter les anciens de son équipe de hockey. Ils sont une quinzaine.\n\nA: Une quinzaine ? Étienne, la salle tient quarante personnes. Avec la famille, on est déjà vingt-deux, plus madame Pelletier et son mari, ça fait vingt-quatre. Avec les joueurs, trente-neuf. Ça passe, mais c'est serré, et y a pas assez de chaises.\n\nB: La ville en prête, non ?\n\nA: Dix, oui. Mais faut les réserver avant jeudi.\n\nB: Ok, je m'en occupe. Dis donc, j'ai pensé à un diaporama avec des photos de papa quand il était jeune.\n\nA: Bonne idée, mais pas trop long, hein, sinon tout le monde va s'endormir. Dix minutes, pas plus.",
+   "questions": [
+    {
+     "stem": "Pourquoi Mireille et Étienne n'installeront-ils pas les tables vendredi ?",
+     "hint": "",
+     "key": "Leur père risquerait de découvrir la surprise en passant.",
+     "distractors": [
+      "La ville n'autorise pas l'accès à la salle avant le samedi matin.",
+      "Madame Pelletier ne peut pas apporter ses plats avant samedi.",
+      "Leur mère veut décorer la salle elle-même la veille de la fête."
+     ],
+     "reason": "The choir rehearses in the hall on Friday evening and \"il va nous voir\"; the father must not see the setup.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Combien la famille paiera-t-elle pour louer la salle ?",
+     "hint": "",
+     "key": "Soixante dollars",
+     "distractors": [
+      "Cent vingt dollars",
+      "Quarante dollars",
+      "Vingt-quatre dollars"
+     ],
+     "reason": "The hall costs 120 dollars but is half price for volunteer families, \"on paie soixante dollars\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quel problème l'invitation des anciens joueurs de hockey crée-t-elle ?",
+     "hint": "",
+     "key": "Les places suffiraient, mais il manquerait des chaises sans la ville.",
+     "distractors": [
+      "La salle ne peut pas accueillir plus de vingt-quatre personnes en même temps.",
+      "Les anciens joueurs ne voudront pas venir sans leur ancien entraîneur de hockey.",
+      "Madame Pelletier refusera de cuisiner pour un groupe aussi grand."
+     ],
+     "reason": "The hall holds forty and the total would be 39, but \"y a pas assez de chaises\"; the city lends ten, so they must reserve them.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que pense Mireille de l'idée du diaporama ?",
+     "hint": "",
+     "key": "Elle l'approuve, mais elle souhaite en limiter la durée.",
+     "distractors": [
+      "Elle le refuse parce que leur père déteste les vieilles photos.",
+      "Elle craint qu'il révèle la surprise aux membres de la chorale.",
+      "Elle voudrait qu'il occupe toute la soirée de la fête."
+     ],
+     "reason": "She says \"Bonne idée, mais pas trop long\" and limits it to ten minutes.",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Qu'est-ce qu'Étienne doit faire avant jeudi ?",
+     "hint": "",
+     "key": "Demander à la ville de lui prêter dix chaises de plus.",
+     "distractors": [
+      "Appeler madame Pelletier pour confirmer ses tourtières.",
+      "Payer la salle au comptoir de la bibliothèque.",
+      "Préparer les tables avec quatre ou cinq amis samedi matin."
+     ],
+     "reason": "Mireille says the city lends ten chairs \"mais faut les réserver avant jeudi\" and Étienne replies \"je m'en occupe\".",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 4,
+   "title": "Giving up a lease in Trois-Rivières",
+   "level": "B1",
+   "kind": "phone conversation",
+   "topic": "housing",
+   "note": "A phone call between Julie Tremblay, a tenant, and Mr. Gagnon, her landlord in Trois-Rivières, Quebec. A is Julie and B is Mr. Gagnon. Polite, natural pace, a few hesitations. Use two voices.",
+   "body": "A: Allô, monsieur Gagnon ? C'est Julie Tremblay, du 4 de la rue des Forges. Je vous dérange ?\n\nB: Non, non, allez-y, je finissais mon café.\n\nA: Bon, voilà. Je déménage à Calgary à la fin de février, pour un nouveau poste. Mais mon bail finit seulement au mois de juin, euh, le trente juin. Donc je voudrais céder mon bail à quelqu'un.\n\nB: Ah, c'est dommage, vous étiez une bonne locataire. Bon. Vous avez quelqu'un en tête ?\n\nA: Oui, une collègue, Sandra. Elle cherche un logement depuis un mois. Elle a un emploi stable, à l'hôpital.\n\nB: Parfait. Vous savez que je dois recevoir l'avis par courrier recommandé, hein ? Un courriel, ça suffit pas.\n\nA: Oui, je l'ai lu sur le site du gouvernement. Et vous avez quinze jours pour répondre, c'est bien ça ?\n\nB: Quinze jours, exact, à partir de la réception. Et je peux refuser seulement pour une raison sérieuse, je suis pas un monstre. Mais j'aurais des questions. Elle a des animaux ?\n\nA: Euh... un chat. Un petit, il est vieux, il dort toute la journée.\n\nB: Ah, ça, c'est un problème. Dans le bail, c'est écrit « pas d'animaux ». C'est à cause de l'allergie du voisin d'en bas, monsieur Roy.\n\nA: Je comprends. Et si elle versait un dépôt, ou je sais pas, si elle prenait une assurance pour les dégâts ?\n\nB: Un dépôt, c'est interdit au Québec, vous le savez. Non, c'est l'allergie, le vrai problème. Écoutez, je vais en parler à monsieur Roy. Je promets rien.\n\nA: D'accord, merci. Et le loyer, il reste à sept cent quatre-vingts dollars ?\n\nB: Oui, sept cent quatre-vingts, plus le stationnement derrière l'immeuble, quarante dollars, comme chez vous.\n\nA: Ben oui. Bon, je poste la lettre cette semaine.",
+   "questions": [
+    {
+     "stem": "Pourquoi Julie téléphone-t-elle à son propriétaire ?",
+     "hint": "",
+     "key": "Elle veut qu'une collègue prenne son logement jusqu'à la fin du bail.",
+     "distractors": [
+      "Elle veut renouveler son bail pour une année complète.",
+      "Elle veut se plaindre du bruit venant de l'appartement du dessous.",
+      "Elle veut obtenir une baisse de loyer avant son départ en février."
+     ],
+     "reason": "She says she is moving to Calgary and wants \"céder mon bail\" to her colleague Sandra.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Comment Julie doit-elle donner l'avis à son propriétaire ?",
+     "hint": "",
+     "key": "Par une lettre postale avec suivi, car un courriel ne suffit pas.",
+     "distractors": [
+      "Par un message laissé à monsieur Roy, le voisin qui habite en dessous.",
+      "Par un courriel envoyé depuis le site officiel du gouvernement.",
+      "Par un appel fait quinze jours avant la fin du bail."
+     ],
+     "reason": "Mr. Gagnon says he must receive the notice \"par courrier recommandé\" and that \"un courriel, ça suffit pas\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi le chat de Sandra pose-t-il un problème ?",
+     "hint": "",
+     "key": "Le bail interdit les animaux à cause d'un voisin allergique.",
+     "distractors": [
+      "Le chat est trop vieux pour que le propriétaire l'accepte sans dépôt.",
+      "Le propriétaire veut un dépôt supplémentaire pour les dégâts.",
+      "Sandra n'a pas d'assurance couvrant les dommages causés par un animal."
+     ],
+     "reason": "The lease says no animals, and Mr. Gagnon explains \"c'est à cause de l'allergie du voisin d'en bas\"; the listener links the clause and the reason.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Quelle est l'attitude de monsieur Gagnon à la fin de la conversation ?",
+     "hint": "",
+     "key": "Il reste aimable, mais il ne s'engage pas sur sa réponse.",
+     "distractors": [
+      "Il refuse nettement parce qu'il est fâché du départ de Julie.",
+      "Il accepte tout de suite et renonce à poser des questions.",
+      "Il exige un dépôt et une assurance avant de réfléchir."
+     ],
+     "reason": "He is kind (\"vous étiez une bonne locataire\") but says \"je vais en parler à monsieur Roy. Je promets rien.\" The deposit is illegal in Quebec.",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Combien Sandra paierait-elle chaque mois avec le stationnement ?",
+     "hint": "",
+     "key": "Huit cent vingt dollars",
+     "distractors": [
+      "Sept cent quatre-vingts dollars",
+      "Sept cent quarante dollars",
+      "Huit cent soixante dollars"
+     ],
+     "reason": "Rent is 780 dollars and the parking costs 40 dollars more, so 820 dollars.",
+     "qtype": "inference"
+    }
+   ]
+  },
+  {
+   "num": 5,
+   "title": "A later start for high school",
+   "level": "B1",
+   "kind": "interview",
+   "topic": "school",
+   "note": "A radio interview in Whitehorse, Yukon. A is the host, Marc-Antoine. B is Hélène Gauthier, a high school principal. Calm, conversational, with a few hesitations from the principal. Use two voices.",
+   "body": "A: Bonjour, Hélène Gauthier. Vous dirigez l'école secondaire Les Aurores, à Whitehorse. Depuis septembre, les cours commencent à neuf heures quinze au lieu de huit heures quinze. Pourquoi ce changement ?\n\nB: Bonjour. Ben, d'abord, l'idée vient des élèves, euh, d'un comité d'élèves, qui nous a présenté des études sur le sommeil. Les adolescents se couchent tard, c'est biologique, et on les oblige à se lever à six heures et demie en hiver, dans le noir, par moins trente. Ça ne fait pas de bons élèves.\n\nA: Et les parents ? J'imagine qu'ils n'étaient pas tous d'accord.\n\nB: Non, vraiment pas. Certains commencent à travailler à huit heures et devaient laisser leur enfant seul le matin. Donc on a ouvert la bibliothèque dès sept heures et demie, avec une surveillante, gratuitement. Une trentaine d'élèves y vont chaque jour.\n\nA: Et les entraîneurs sportifs ?\n\nB: Ah, ça, c'est le plus dur. Les classes finissent à quatre heures dix maintenant, pas à trois heures dix. Donc les pratiques de hockey ont été déplacées à la fin de l'après-midi. Or plusieurs entraîneurs sont bénévoles, et ils travaillent jusqu'à cinq heures. Deux sur neuf ont démissionné.\n\nA: Et les résultats, après trois mois ?\n\nB: Bon, il faut rester prudent. Les retards ont baissé de moitié, ça, c'est clair. Pour les notes, c'est trop tôt, on verra en juin. Les élèves semblent moins fatigués. Les enseignants, ben, je suis honnête, ils trouvent la journée longue.\n\nA: Donc vous garderiez ce nouvel horaire l'an prochain ?\n\nB: On décide en mars, après un sondage auprès des parents. Si la majorité dit non, on revient à l'ancien horaire.",
+   "questions": [
+    {
+     "stem": "Pourquoi l'école a-t-elle repoussé le début des cours ?",
+     "hint": "",
+     "key": "Des élèves ont montré, études à l'appui, que les adolescents ont besoin de plus de sommeil.",
+     "distractors": [
+      "Les parents ont demandé plus de temps pour conduire leurs enfants.",
+      "Les enseignants voulaient mieux préparer leurs classes le matin.",
+      "Le gouvernement a imposé un nouvel horaire à toutes les écoles."
+     ],
+     "reason": "The principal says the idea comes from a student committee that presented studies on sleep; teenagers go to bed late.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Qu'est-ce que l'école offre aux parents qui commencent tôt le travail ?",
+     "hint": "",
+     "key": "Un local surveillé et gratuit pour attendre le début des cours.",
+     "distractors": [
+      "Un service d'autobus qui passe prendre les élèves à sept heures.",
+      "Une réduction des frais pour les élèves qui arrivent en retard.",
+      "Des cours de rattrapage organisés avant l'ouverture des classes."
+     ],
+     "reason": "She says \"on a ouvert la bibliothèque dès sept heures et demie, avec une surveillante, gratuitement\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi deux entraîneurs ont-ils quitté leur poste ?",
+     "hint": "",
+     "key": "Les pratiques ont lieu maintenant à une heure où ils travaillent encore.",
+     "distractors": [
+      "Les pratiques du matin ont été supprimées sans être remplacées par d'autres.",
+      "Les élèves trop fatigués ne venaient plus aux pratiques de hockey du soir.",
+      "L'école ne peut plus payer les entraîneurs bénévoles."
+     ],
+     "reason": "Classes end at 4:10, practices moved to late afternoon, and coaches \"travaillent jusqu'à cinq heures\"; the listener combines both facts.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Comment la directrice présente-t-elle les résultats après trois mois ?",
+     "hint": "",
+     "key": "Elle reste prudente, car seul l'effet sur les retards est clair.",
+     "distractors": [
+      "Elle est certaine que les notes ont déjà beaucoup monté.",
+      "Elle regrette le changement parce que les élèves sont plus fatigués.",
+      "Elle pense que le comité d'élèves a obtenu trop de pouvoir."
+     ],
+     "reason": "She says \"il faut rester prudent\", lateness fell by half, and grades are \"trop tôt\".",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Quand l'école décidera-t-elle de garder ou non le nouvel horaire ?",
+     "hint": "",
+     "key": "En mars, après avoir consulté les familles de l'école.",
+     "distractors": [
+      "En juin, quand les notes de l'année seront connues.",
+      "Dès décembre, après le retour des vacances d'hiver.",
+      "En septembre, après un vote de tous les enseignants."
+     ],
+     "reason": "She says \"On décide en mars, après un sondage auprès des parents\".",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 6,
+   "title": "Salmon return to the Grand-Pont River",
+   "level": "B1",
+   "kind": "short news",
+   "topic": "environment",
+   "note": "A short radio news item read by one newsreader, with two quoted voices (a biologist and an angler) read in the same voice with a slightly different tone. Newfoundland. Clear news pace.",
+   "body": "Voici les nouvelles de midi. Bonne nouvelle pour la rivière Grand-Pont, sur la côte ouest de Terre-Neuve. Le vieux barrage de la scierie, qui bloquait le passage des poissons depuis soixante ans, a été démonté en octobre dernier. Résultat : cet été, les biologistes ont compté quatre cent douze saumons en amont, contre douze l'an dernier.\n\n« On n'osait pas y croire, euh, franchement », dit la biologiste Aimée Rideout. « Mais attention, le plus dur reste à faire. Quand l'eau dépasse vingt degrés, comme la semaine dernière, les poissons s'épuisent. Il faut que les berges soient replantées pour donner de l'ombre. Sans ça, on risque de perdre ce qu'on vient de gagner. »\n\nPour cette raison, la pêche reste interdite pendant trois ans encore, même quand le poisson est remis à l'eau. Gilles Penney pêche dans cette rivière depuis quarante ans. Il accepte l'interdiction, mais pas sans soupirer : « Trois ans, c'est long quand on en a soixante-huit. Mais je préfère voir les poissons revenir que pêcher dans une rivière vide, ça, c'est sûr. »\n\nDu côté de la municipalité, on annonce la construction d'une plateforme d'observation de quatre-vingt-dix mille dollars, dont la moitié sera payée par la province. Elle ouvrira en août prochain, selon le maire, si les travaux commencent à temps. Plusieurs écoles de la région ont déjà réservé des visites. Et maintenant, la météo.",
+   "questions": [
+    {
+     "stem": "Quelle est la bonne nouvelle annoncée au début de ce bulletin ?",
+     "hint": "",
+     "key": "Beaucoup de saumons sont revenus depuis la disparition du barrage.",
+     "distractors": [
+      "La pêche sportive reprend enfin après soixante ans d'interdiction.",
+      "Une scierie ouvre près de la rivière et crée de nouveaux emplois.",
+      "La température de l'eau a baissé pendant tout l'été."
+     ],
+     "reason": "The newsreader says the dam was removed and 412 salmon were counted, against twelve last year.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi la biologiste reste-t-elle prudente malgré ces chiffres ?",
+     "hint": "",
+     "key": "L'eau chaude fatigue les poissons et les berges manquent d'ombre.",
+     "distractors": [
+      "Les saumons comptés viennent d'une autre rivière de la région.",
+      "Le barrage pourrait être reconstruit par la scierie l'an prochain.",
+      "Les écoles risquent de déranger les poissons pendant leurs visites."
+     ],
+     "reason": "She says water above twenty degrees exhausts the fish and the banks must be replanted \"pour donner de l'ombre\".",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que pense Gilles Penney de l'interdiction de pêche ?",
+     "hint": "",
+     "key": "Il la trouve longue, mais il aime mieux voir la rivière se repeupler.",
+     "distractors": [
+      "Il la juge injuste et il demande qu'on y mette fin rapidement.",
+      "Il doute que les biologistes aient bien compté les saumons.",
+      "Il se réjouit de pouvoir pêcher de nouveau très bientôt."
+     ],
+     "reason": "He says \"Trois ans, c'est long\" but \"je préfère voir les poissons revenir que pêcher dans une rivière vide\".",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Combien la province paiera-t-elle pour la plateforme d'observation ?",
+     "hint": "",
+     "key": "Quarante-cinq mille dollars",
+     "distractors": [
+      "Quatre-vingt-dix mille dollars",
+      "Trente mille dollars",
+      "Neuf mille dollars"
+     ],
+     "reason": "The platform costs 90 000 dollars and the province pays half, so 45 000.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Dans quel cas la plateforme n'ouvrira-t-elle pas en août ?",
+     "hint": "",
+     "key": "Si les ouvriers prennent trop de retard au début du chantier.",
+     "distractors": [
+      "Si la province refuse de payer la moitié du coût total prévu.",
+      "Si les écoles de la région annulent toutes leurs visites réservées.",
+      "Si le nombre de saumons passe sous quatre cents cet automne."
+     ],
+     "reason": "The mayor says it opens in August \"si les travaux commencent à temps\".",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 7,
+   "title": "Radiothon on Radio Fundy-Sud",
+   "level": "B1",
+   "kind": "radio ad",
+   "topic": "media",
+   "note": "A radio advertisement with two upbeat voices (A and B) for a community station in Saint John, New Brunswick. Energetic pace, friendly and slightly teasing. Use two voices.",
+   "body": "A: Vous l'avez entendue toute l'année. Elle vous a réveillés le matin, accompagnés sur la route, consolés un mardi de pluie. Elle, c'est Radio Fundy-Sud, quatre-vingt-seize virgule trois, à Saint-Jean.\n\nB: Et cette fin de semaine, c'est à nous de lui rendre la pareille ! Le radiothon commence samedi à six heures du matin et finit dimanche à minuit. Notre objectif : soixante mille dollars.\n\nA: Pourquoi ? Ben, une radio communautaire, ça ne vit pas seulement de publicité. L'an dernier, les annonceurs ont payé à peine la moitié de nos dépenses.\n\nB: Le reste, ça vient de vous. Dès vingt dollars, vous recevez un reçu pour vos impôts. Avec cinquante dollars, vous choisissez une chanson, et vous la dédiez à qui vous voulez : mamie, un voisin, ou votre ex.\n\nA: Ha ! Et à cent dollars, on tire au sort un repas pour deux au restaurant Le Quai.\n\nB: Autre bonne nouvelle : la quincaillerie Doiron double tous les dons faits samedi avant midi, jusqu'à cinq mille dollars. Donc, euh, ne traînez pas. Plus vous donnez tôt, plus ça compte.\n\nA: Pour donner, c'est facile. Vous téléphonez au 506-555-0123 pendant l'émission, ou vous allez sur le site de la station. Pas besoin de sortir de la maison.\n\nB: Et si une tempête de neige nous tombe dessus, le radiothon est reporté d'une semaine. Restez à l'écoute !\n\nA: Radio Fundy-Sud. Vous nous écoutez, et samedi, on compte sur vous.",
+   "questions": [
+    {
+     "stem": "Quel est le but principal de cette annonce ?",
+     "hint": "",
+     "key": "Inciter les auditeurs à financer leur station pendant un week-end.",
+     "distractors": [
+      "Annoncer l'arrivée de nouveaux animateurs dans l'équipe du matin.",
+      "Faire connaître un restaurant qui offre un repas pour deux.",
+      "Recruter des bénévoles pour réparer le studio de la station."
+     ],
+     "reason": "The ads describe a weekend radiothon with a 60 000 dollar goal and ways to donate.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Pourquoi la station demande-t-elle de l'argent à ses auditeurs ?",
+     "hint": "",
+     "key": "La publicité ne couvre qu'une partie de ses dépenses annuelles.",
+     "distractors": [
+      "Les auditeurs demandent des émissions plus longues le soir.",
+      "La ville a supprimé l'aide qu'elle versait à la station.",
+      "Un commanditaire a retiré son soutien au dernier moment."
+     ],
+     "reason": "A says \"les annonceurs ont payé à peine la moitié de nos dépenses\" and B says \"Le reste, ça vient de vous\".",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Un auditeur donne cinquante dollars samedi à onze heures. Que se passe-t-il ?",
+     "hint": "",
+     "key": "Il peut dédier une chanson, et son don est doublé par un commanditaire.",
+     "distractors": [
+      "Il peut dédier une chanson et il gagne un repas pour deux au restaurant.",
+      "Il obtient un document pour ses impôts, mais son don n'est pas doublé.",
+      "Il peut dédier une chanson, mais son don compte seulement après midi."
+     ],
+     "reason": "At 50 dollars you choose a song, and gifts made Saturday before noon are doubled by the hardware store. The meal draw starts at 100 dollars, so it does not apply.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que se passe-t-il si une tempête de neige frappe la région ce week-end ?",
+     "hint": "",
+     "key": "Le radiothon n'a pas lieu ce week-end et se tient une semaine plus tard.",
+     "distractors": [
+      "La station continue d'émettre, mais sans prendre aucun don par téléphone.",
+      "Le radiothon est annulé, et les dons déjà faits sont rendus aux auditeurs.",
+      "L'objectif de soixante mille dollars est réduit de moitié."
+     ],
+     "reason": "B says \"le radiothon est reporté d'une semaine\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quel ton les deux voix adoptent-elles dans l'annonce ?",
+     "hint": "",
+     "key": "Un ton chaleureux et amusant, qui reste proche de l'auditeur.",
+     "distractors": [
+      "Un ton grave et inquiet, qui annonce la fermeture de la station.",
+      "Un ton sec et pressé, qui énumère des règlements.",
+      "Un ton neutre et technique, qui explique le budget en détail."
+     ],
+     "reason": "The voices tease (\"ou votre ex\", \"Ha !\") and speak warmly (\"c'est à nous de lui rendre la pareille\"); the listener judges the tone.",
+     "qtype": "attitude"
+    }
+   ]
+  },
+  {
+   "num": 8,
+   "title": "Community garden plots in Sudbury",
+   "level": "B1",
+   "kind": "meeting excerpt",
+   "topic": "daily life in Canada",
+   "note": "An excerpt from a residents' meeting in Sudbury, Ontario. A is Simon, the chair. B is Ghislaine. C is Mohamed. Relaxed pace, some interruptions and hesitations. Use three voices.",
+   "body": "A: Bon, on passe au point trois, le jardin communautaire. On a vingt-quatre parcelles et trente-deux demandes cette année. Selon le sondage de l'automne, dix-huit anciens veulent garder leur parcelle. Pour les autres, le comité propose un tirage au sort. Le tarif, c'est trente dollars pour la saison.\n\nB: Oui, mais moi, je voudrais qu'on réserve deux parcelles pour les gens qui habitent en appartement. Nous, on a une cour, mais eux, ils n'ont rien du tout, et c'est justement pour eux que le jardin existe.\n\nA: Bonne idée, mais je dois vérifier le règlement de la ville, parce que le terrain est municipal. Je pensais que c'était permis, euh, en fait, je suis pas sûr. J'appelle la ville demain.\n\nC: Moi, j'ai un autre problème. Le jardin n'a pas de cabane, alors chacun traîne ses outils dans l'autobus. L'école d'à côté a une grande remise presque vide. Si on s'entendait avec la directrice...\n\nA: Ça me semble bien, mais faut que ce soit écrit, à cause de l'assurance. Mohamed, tu peux t'en occuper ?\n\nC: Oui, je lui en parle cette semaine.\n\nA: Parfait. Dernière chose : les anciens doivent s'inscrire de nouveau sur le site de la ville avant le quinze mars. Ghislaine, tu pourrais le dire aux anciens de la rue ?\n\nB: Je peux essayer. Mais pas toute seule, hein, y en a une vingtaine.",
+   "questions": [
+    {
+     "stem": "De quoi les participants discutent-ils surtout dans cet extrait ?",
+     "hint": "",
+     "key": "De la façon de partager équitablement les parcelles et le matériel du jardin.",
+     "distractors": [
+      "Du prix à fixer pour la vente des légumes aux voisins du quartier.",
+      "D'un projet pour agrandir le jardin avec un terrain de l'école voisine.",
+      "Des raisons pour lesquelles la ville a fermé l'ancien jardin du quartier."
+     ],
+     "reason": "The chair presents the plot shortage and the draw, Ghislaine asks for reserved plots, and Mohamed asks for tool storage; the topic is sharing limited space and equipment fairly.",
+     "qtype": "main idea"
+    },
+    {
+     "stem": "Combien de parcelles restent pour les nouveaux jardiniers, d'après les chiffres du président ?",
+     "hint": "",
+     "key": "Six parcelles, soit les vingt-quatre moins celles des anciens",
+     "distractors": [
+      "Huit parcelles, soit les demandes moins les parcelles du jardin",
+      "Quatorze parcelles, soit les demandes moins celles des anciens",
+      "Dix-huit parcelles, soit celles que gardent les anciens jardiniers"
+     ],
+     "reason": "There are 24 plots and 18 returning gardeners, so six plots remain for the 14 other requests.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Comment le président réagit-il à la proposition de Ghislaine ?",
+     "hint": "",
+     "key": "Il la trouve bonne, mais il admet qu'il doit d'abord vérifier le règlement.",
+     "distractors": [
+      "Il la refuse, parce que le règlement interdit déjà les réservations.",
+      "Il l'accepte tout de suite et inscrit deux familles au tirage.",
+      "Il propose de demander d'abord l'avis de la directrice de l'école."
+     ],
+     "reason": "He says \"Bonne idée\", then \"je suis pas sûr\" and \"J'appelle la ville demain\".",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Pourquoi l'entente avec la directrice de l'école doit-elle être écrite ?",
+     "hint": "",
+     "key": "Pour que l'assurance couvre le matériel rangé dans la remise.",
+     "distractors": [
+      "Pour que la ville accepte de prêter le terrain au jardin.",
+      "Pour que la directrice puisse choisir quels outils ranger.",
+      "Pour que les élèves aient le droit de visiter le jardin."
+     ],
+     "reason": "The chair says \"faut que ce soit écrit, à cause de l'assurance\"; the listener links it to tools stored in the school shed.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que doivent faire les anciens jardiniers avant le quinze mars ?",
+     "hint": "",
+     "key": "Refaire leur inscription sur internet pour conserver leur place.",
+     "distractors": [
+      "Participer au tirage au sort organisé par le comité du jardin.",
+      "Prévenir la directrice qu'ils veulent ranger leurs outils chez elle.",
+      "Remettre au comité les résultats du sondage de l'automne dernier."
+     ],
+     "reason": "The chair says returning gardeners must register again on the city website before 15 March.",
+     "qtype": "fact"
+    }
+   ]
+  }
+ ]
+}

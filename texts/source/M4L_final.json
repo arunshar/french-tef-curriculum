@@ -1,0 +1,574 @@
+{
+ "chunk": "M4L",
+ "qpt": 5,
+ "texts": [
+  {
+   "num": 1,
+   "title": "Des arbres gratuits pour les cours de Sudbury",
+   "level": "B1",
+   "kind": "announcement",
+   "topic": "environment",
+   "note": "One speaker, a city employee on a recorded message. Friendly, fairly quick pace, with a few hesitations and one self-correction.",
+   "body": "Bonjour, ici la Ville du Grand Sudbury, service des parcs. Euh, c'est un message pour toutes les personnes qui ont un terrain ou une cour. Cette année, on distribue des arbres aux résidents, et c'est gratuit. Chaque adresse peut en avoir deux, pas plus. Y a trois choix : un érable à sucre, un chêne rouge ou, euh, un pin blanc. Si vous voulez un arbre qui pousse vite, prenez plutôt le chêne rouge. L'érable est plus lent, mais il donne beaucoup d'ombre quand il est grand.\n\nLa distribution aura lieu samedi, le 9 mai, de neuf heures à midi, dans le stationnement de l'aréna Bellevue. Euh, non, pardon, pas à midi. Je me corrige : la distribution dure jusqu'à une heure de l'après-midi. Il faut réserver en ligne avant vendredi soir, parce qu'on n'a que huit cents arbres. Le jour même, apportez une preuve d'adresse, comme une facture d'électricité. Les arbres sont gros, alors venez en camionnette ou avec une grande voiture.\n\nUn dernier conseil avant de planter. Regardez en haut : il ne faut pas mettre un arbre sous les fils électriques, même si la place est belle. Gardez aussi trois mètres entre l'arbre et la maison. Pendant le premier été, arrosez environ vingt litres d'eau par semaine, surtout s'il fait chaud. Si vous avez des questions, appelez le 705 555 0142. Merci, et bonne plantation !",
+   "questions": [
+    {
+     "stem": "Qu'est-ce que la Ville offre aux résidents cette année ?",
+     "hint": "",
+     "key": "Des arbres sans frais, avec une limite par adresse",
+     "distractors": [
+      "Des arbres à moitié prix pour chaque famille qui s'inscrit",
+      "Du compost gratuit, avec une limite par adresse",
+      "Des arbres à planter dans les parcs de la ville"
+     ],
+     "reason": "The speaker says \"on distribue des arbres aux résidents, et c'est gratuit. Chaque adresse peut en avoir deux, pas plus.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Jusqu'à quelle heure la distribution dure-t-elle, finalement ?",
+     "hint": "",
+     "key": "Elle finit en début d'après-midi, à une heure",
+     "distractors": [
+      "Elle finit à midi, comme prévu d'abord",
+      "Elle finit à quinze heures, trois heures plus tard que prévu",
+      "Elle finit à onze heures, une heure plus tôt que prévu"
+     ],
+     "reason": "After the self-correction: \"la distribution dure jusqu'à une heure de l'après-midi.\" The learner must follow the correction away from \"midi\".",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Pourquoi faut-il réserver avant vendredi soir ?",
+     "hint": "",
+     "key": "Le nombre d'arbres disponibles est limité",
+     "distractors": [
+      "Le stationnement de l'aréna est très petit",
+      "Les arbres coûtent plus cher le jour même",
+      "Chaque résident doit choisir son espèce d'avance"
+     ],
+     "reason": "\"Il faut réserver en ligne avant vendredi soir, parce qu'on n'a que huit cents arbres.\" The learner infers a limited stock.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quel arbre le message conseille-t-il à une personne pressée de voir grandir son arbre ?",
+     "hint": "",
+     "key": "Le chêne rouge, parce qu'il pousse plus vite",
+     "distractors": [
+      "L'érable à sucre, parce qu'il donne plus d'ombre",
+      "Le pin blanc, parce qu'il demande moins d'eau",
+      "L'érable à sucre, parce qu'il pousse plus vite que le chêne"
+     ],
+     "reason": "\"Si vous voulez un arbre qui pousse vite, prenez plutôt le chêne rouge.\" The learner links the wish for fast growth to the red oak and not to the maple, which gives more shade later.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi la personne dit-elle de regarder en haut avant de planter ?",
+     "hint": "",
+     "key": "Pour éviter que l'arbre touche les fils en grandissant",
+     "distractors": [
+      "Pour vérifier que l'arbre aura assez de soleil",
+      "Pour choisir un endroit loin de la maison",
+      "Pour voir si des oiseaux feront un nid dedans"
+     ],
+     "reason": "\"Regardez en haut : il ne faut pas mettre un arbre sous les fils électriques.\" The learner infers the reason from the instruction.",
+     "qtype": "purpose"
+    }
+   ]
+  },
+  {
+   "num": 2,
+   "title": "Un enregistrement déplacé à Moncton",
+   "level": "B1",
+   "kind": "voicemail",
+   "topic": "media",
+   "note": "One speaker, a radio producer leaving a voicemail for a guest. Warm, quick, informal Acadian-style speech with one self-correction.",
+   "body": "Allô Julien, c'est Chantal, de Radio du Havre, à Moncton. Euh, je te laisse un message parce que j'ai essayé de t'appeler deux fois cet après-midi, mais ça sonne occupé. Bon, c'est au sujet de l'enregistrement de jeudi. On devait se voir à dix heures au studio, mais, ben, y a un petit changement. Le technicien est malade, alors on doit reculer l'émission. On l'enregistre plutôt vendredi matin, à neuf heures trente. Non, attends, pas neuf heures trente, excuse-moi, c'est neuf heures. Je mélange les horaires depuis ce matin !\n\nÇa change quelque chose pour toi ? Si t'es pris vendredi, dis-le-moi avant ce soir, parce que je dois confirmer avec l'équipe. Sinon, je te vois au studio, rue Main, au deuxième étage. L'entrée est à l'arrière, derrière le dépanneur, parce que la porte d'en avant est fermée pour des travaux. Tu vas voir une porte bleue.\n\nUn dernier point. L'animateur veut parler de ton livre sur les pêcheurs de homard, mais il aimerait aussi qu'on entende une histoire personnelle, par exemple ton premier été sur un bateau. Prépare deux ou trois minutes, pas plus, parce que l'émission dure juste vingt minutes. Tu peux me rappeler au 506 555 0187. Merci, Julien, et à vendredi, j'espère !",
+   "questions": [
+    {
+     "stem": "Pourquoi l'enregistrement est-il déplacé ?",
+     "hint": "",
+     "key": "Le technicien du studio n'est pas en état de travailler",
+     "distractors": [
+      "Le studio est fermé à cause de travaux dans tout l'immeuble",
+      "L'animateur n'est pas libre jeudi matin",
+      "Julien a demandé de changer de jour"
+     ],
+     "reason": "\"Le technicien est malade, alors on doit reculer l'émission.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "À quelle heure le nouvel enregistrement est-il prévu ?",
+     "hint": "",
+     "key": "Vendredi à neuf heures",
+     "distractors": [
+      "Jeudi à dix heures",
+      "Vendredi à neuf heures trente",
+      "Jeudi à neuf heures"
+     ],
+     "reason": "After the self-correction: \"pas neuf heures trente, excuse-moi, c'est neuf heures\", and the day is vendredi.",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Comment Julien doit-il entrer dans l'immeuble ?",
+     "hint": "",
+     "key": "Par derrière, puisque l'entrée de devant est condamnée",
+     "distractors": [
+      "Par la porte de devant, puis par l'escalier jusqu'au deuxième étage",
+      "Par l'avant, après avoir sonné au deuxième étage",
+      "Par le dépanneur, puisque le studio est fermé"
+     ],
+     "reason": "\"L'entrée est à l'arrière, derrière le dépanneur, parce que la porte d'en avant est fermée pour des travaux.\" The learner combines the rear door and the reason.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi Chantal veut-elle la réponse de Julien avant ce soir, alors que l'enregistrement a lieu vendredi ?",
+     "hint": "",
+     "key": "Elle doit confirmer la nouvelle date avec toute l'équipe",
+     "distractors": [
+      "Le technicien doit savoir s'il revient travailler vendredi matin",
+      "Le studio doit annuler la salle réservée pour jeudi",
+      "L'animateur doit relire le livre de Julien avant vendredi"
+     ],
+     "reason": "\"Si t'es pris vendredi, dis-le-moi avant ce soir, parce que je dois confirmer avec l'équipe.\"",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pourquoi Chantal parle-t-elle du premier été de Julien sur un bateau ?",
+     "hint": "",
+     "key": "Elle veut un souvenir personnel en plus de parler du livre",
+     "distractors": [
+      "Elle veut qu'il remplace son livre par une histoire inventée",
+      "Elle veut qu'il raconte vingt minutes de souvenirs de pêche",
+      "Elle veut qu'il écrive un nouveau chapitre avant vendredi"
+     ],
+     "reason": "The host wants the book but \"aimerait aussi qu'on entende une histoire personnelle, par exemple ton premier été sur un bateau\", in two or three minutes.",
+     "qtype": "purpose"
+    }
+   ]
+  },
+  {
+   "num": 3,
+   "title": "Brancher l'auto à Winnipeg",
+   "level": "B1",
+   "kind": "dialogue",
+   "topic": "daily life in Canada",
+   "note": "Two speakers, neighbors who use tu. A is Amina, a woman new to Winnipeg. B is Denis, who has lived there for years. Use two different voices, natural pace, with a few hesitations.",
+   "body": "A: Bonjour Denis ! Dis donc, j'ai vu un fil qui sort devant ton auto, avec une prise au bout. C'est pour quoi, ça ?\n\nB: Ah, ça, c'est la chaufferette de moteur, ben, le « block heater ». Ici, à Winnipeg, quand il fait moins vingt, le moteur démarre, euh, difficilement. Alors on branche l'auto.\n\nA: Dans mon pays, on n'a jamais ça. Est-ce que mon auto a ça aussi ?\n\nB: Ça dépend. Regarde sous le capot, ou dans le manuel. Si t'as le fil, c'est bon. Sinon, un garagiste peut l'installer. Ça coûte, je dirais, cent cinquante dollars. Non, attends, c'est plutôt deux cents avec la main-d'œuvre.\n\nA: D'accord. Et on branche l'auto toute la nuit ?\n\nB: Surtout pas ! Ça gaspille de l'électricité pour rien. Trois heures avant de partir, ça suffit. Moi, j'ai une minuterie à vingt dollars. Elle allume la prise à cinq heures, et je pars à huit heures.\n\nA: Et où est-ce qu'on branche ? Je n'ai pas de garage, juste une place dans la cour.\n\nB: Y a des prises extérieures sur le côté de l'immeuble, tu vois ? Demande à ton propriétaire si la tienne marche, et si elle est pour ton logement. Souvent, c'est compris dans le loyer, mais pas toujours. Dans certains immeubles, tu paies dix dollars de plus par mois.\n\nA: Et la rallonge ? Je peux prendre n'importe laquelle ?\n\nB: Non, il faut une rallonge pour l'extérieur, plus épaisse, sinon elle peut surchauffer. Tu en trouves à la quincaillerie. Et rappelle-toi de débrancher le fil avant de partir, sinon, bon, tu arraches la prise. Ça arrive souvent, je te jure !\n\nA: Ah ! Je vais vérifier ça demain. Merci, Denis, t'es gentil.\n\nB: Pas de quoi. Tu verras, après le premier hiver, ça devient un réflexe.",
+   "questions": [
+    {
+     "stem": "À quoi sert le fil que remarque Amina ?",
+     "hint": "",
+     "key": "À aider le moteur à démarrer par grand froid",
+     "distractors": [
+      "À garder la batterie chargée pendant les longs trajets",
+      "À chauffer l'intérieur de l'auto avant d'y entrer",
+      "À empêcher les portes de geler pendant la nuit"
+     ],
+     "reason": "\"c'est la chaufferette de moteur... quand il fait moins vingt, le moteur démarre difficilement. Alors on branche l'auto.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi Denis utilise-t-il une minuterie ?",
+     "hint": "",
+     "key": "Pour chauffer le moteur juste avant le départ, sans gaspillage",
+     "distractors": [
+      "Pour garder la prise allumée pendant toute la nuit sans surveillance",
+      "Pour remplacer la chaufferette quand elle tombe en panne",
+      "Pour éviter de payer dix dollars de plus par mois"
+     ],
+     "reason": "Denis says an all-night plug-in wastes electricity, three hours is enough, and the timer starts the outlet at five. The learner links the timer to the purpose.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Quel prix Denis donne-t-il finalement pour installer la chaufferette ?",
+     "hint": "",
+     "key": "Environ deux cents dollars, travail du garagiste compris",
+     "distractors": [
+      "Cent cinquante dollars, minuterie comprise",
+      "Vingt dollars pour l'installation et la minuterie",
+      "Dix dollars de plus par mois, ajoutés au loyer de l'immeuble"
+     ],
+     "reason": "After the self-correction: \"c'est plutôt deux cents avec la main-d'œuvre.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Qu'est-ce qu'Amina doit vérifier auprès de son propriétaire au sujet de la prise extérieure ?",
+     "hint": "",
+     "key": "Qu'elle marche bien et qu'elle est réservée à son usage",
+     "distractors": [
+      "Que la rallonge est assez longue pour atteindre l'auto",
+      "Que la minuterie est compatible avec le système de l'immeuble",
+      "Que l'auto a un fil de chaufferette sous le capot"
+     ],
+     "reason": "\"Demande à ton propriétaire si la tienne marche, et si elle est pour ton logement.\"",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que risque Amina si elle oublie de débrancher le fil avant de partir ?",
+     "hint": "",
+     "key": "Abîmer la prise en démarrant",
+     "distractors": [
+      "Vider la batterie pendant la nuit",
+      "Griller la minuterie de l'immeuble",
+      "Faire surchauffer la rallonge"
+     ],
+     "reason": "\"Rappelle-toi de débrancher le fil avant de partir, sinon... tu arraches la prise.\" The learner infers the damage.",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 4,
+   "title": "Une réservation à Percé",
+   "level": "B1",
+   "kind": "phone conversation",
+   "topic": "tourism and leisure",
+   "note": "Two speakers on the phone. A is Sylvie, who runs a small guesthouse in Percé. B is Paul Tessier, a customer. Use two different voices, polite but natural, with a few self-corrections.",
+   "body": "A: Gîte de la Pointe, bonjour, Sylvie à l'appareil.\n\nB: Bonjour madame. Je vous appelle pour une réservation. On voudrait venir à Percé, ma femme et moi, avec notre fille de huit ans, du vendredi 19 au dimanche 21 juin.\n\nA: Du dix-neuf au vingt et un, d'accord. Attendez que je regarde... Ah, ben, le vendredi, j'ai plus de chambre familiale. Mais le samedi, c'est possible. Vous pourriez venir juste le samedi ?\n\nB: Euh, c'est que, on fait six heures de route depuis Rimouski... non, depuis Rivière-du-Loup, pardon. Si on arrive le samedi, on perd une journée. Y a pas une autre chambre ?\n\nA: Y a une chambre double au deuxième avec un lit d'appoint pour l'enfant. C'est petit, mais ça se fait. Soixante-quinze dollars... non, excusez, quatre-vingt-quinze dollars la nuit, déjeuner compris.\n\nB: Quatre-vingt-quinze, d'accord. Et le lit d'appoint, c'est en plus ?\n\nA: Oui, dix dollars de plus par nuit. Ah, et je vous préviens : y a pas d'ascenseur, et l'escalier est un peu étroit.\n\nB: Pas de problème. Autre question : on aimerait faire la sortie en bateau vers l'île Bonaventure. Vous pouvez réserver ça pour nous ?\n\nA: Je ne m'occupe pas de ça, mais je peux vous donner le numéro de la compagnie. Ce que je peux vous dire, c'est qu'en juin, les fous de Bassan sont déjà revenus. Allez-y le matin, ils sont plus actifs. Et prenez un coton ouaté, parce que sur l'eau, il fait frais, même s'il fait chaud en ville.\n\nB: Parfait. Alors, je vous donne mon nom : Paul Tessier. Et je paie comment ?\n\nA: Je vais vous envoyer un courriel avec un lien. Il faut payer un dépôt de trente pour cent dans les quarante-huit heures, sinon la chambre retourne dans la liste.\n\nB: D'accord, j'attends votre courriel. Merci beaucoup, madame.",
+   "questions": [
+    {
+     "stem": "Pourquoi M. Tessier ne veut-il pas arriver seulement le samedi ?",
+     "hint": "",
+     "key": "Il perdrait une journée complète après un long trajet",
+     "distractors": [
+      "Il craint que le prix augmente pendant la fin de semaine",
+      "La sortie en bateau n'a pas lieu le dimanche",
+      "Sa fille ne peut pas dormir dans un lit d'appoint"
+     ],
+     "reason": "\"Si on arrive le samedi, on perd une journée\", after \"on fait six heures de route\".",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Combien la famille paiera-t-elle pour une nuit dans la chambre proposée ?",
+     "hint": "",
+     "key": "Cent cinq dollars pour la chambre avec le lit pour l'enfant",
+     "distractors": [
+      "Quatre-vingt-quinze dollars, lit d'appoint et déjeuner compris",
+      "Soixante-quinze dollars, avec le déjeuner",
+      "Cent vingt dollars, avec le déjeuner"
+     ],
+     "reason": "The room costs \"quatre-vingt-quinze dollars\" after the correction, and the cot is \"dix dollars de plus par nuit\". The learner adds the two.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que dit Sylvie à propos de la sortie en bateau ?",
+     "hint": "",
+     "key": "Elle ne s'en charge pas, mais elle indique qui appeler",
+     "distractors": [
+      "Elle la réserve au gîte, avec un rabais",
+      "Elle dit que les billets sont vendus au quai seulement",
+      "Elle conseille de réserver le bateau avant la chambre"
+     ],
+     "reason": "\"Je ne m'occupe pas de ça, mais je peux vous donner le numéro de la compagnie.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quel conseil Sylvie donne-t-elle pour la sortie vers l'île ?",
+     "hint": "",
+     "key": "Partir tôt et apporter un vêtement chaud",
+     "distractors": [
+      "Partir en soirée et apporter de l'eau",
+      "Éviter juin, parce que les oiseaux ne sont pas là",
+      "Partir à midi et apporter un chapeau"
+     ],
+     "reason": "\"Allez-y le matin... prenez un coton ouaté, parce que sur l'eau, il fait frais.\" The learner combines the two pieces of advice.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que se passera-t-il si M. Tessier ne verse pas le dépôt à temps ?",
+     "hint": "",
+     "key": "Sa chambre sera offerte à d'autres clients",
+     "distractors": [
+      "On lui téléphonera pour avancer la date",
+      "Le prix de la nuit passera à cent cinq dollars",
+      "Il devra tout payer en arrivant au gîte"
+     ],
+     "reason": "\"Il faut payer un dépôt de trente pour cent dans les quarante-huit heures, sinon la chambre retourne dans la liste.\" The learner infers that the room goes back on the market.",
+     "qtype": "inference"
+    }
+   ]
+  },
+  {
+   "num": 5,
+   "title": "L'assurance du locataire, à Sherbrooke",
+   "level": "B1",
+   "kind": "interview",
+   "topic": "banking and insurance",
+   "note": "Two speakers on a radio program. A is Hélène, the host. B is Étienne Gagnon, an insurance broker. Use two different voices, relaxed pace, with a few hesitations.",
+   "body": "A: Aujourd'hui, on parle d'assurance locataire avec Étienne Gagnon, courtier à Sherbrooke. Bonjour, Étienne.\n\nB: Bonjour Hélène.\n\nA: Alors, j'entends souvent des gens dire : « Moi, je suis locataire, le propriétaire a une assurance, donc je suis couvert. » C'est vrai ?\n\nB: Ah, c'est la grande erreur ! Non, l'assurance du propriétaire protège l'immeuble, euh, les murs, la toiture. Mais pas vos meubles, ni vos vêtements, ni votre ordinateur. S'il y a un incendie, vous perdez tout, et personne vous rembourse.\n\nA: Et ça coûte cher, une assurance de locataire ?\n\nB: En général, comptez entre quinze et vingt-cinq dollars par mois, ça dépend du logement et de la valeur de vos biens. Pour un petit appartement, c'est souvent, bon, autour de dix-huit dollars. C'est moins qu'un abonnement de cinéma en ligne, si on y pense.\n\nA: Et qu'est-ce qu'elle couvre, en plus des meubles ?\n\nB: Deux choses importantes. D'abord, la responsabilité civile. Imaginons que vous oubliez de fermer le robinet et que l'eau coule chez le voisin du dessous. C'est vous qui payez les dégâts, parfois plusieurs milliers de dollars. Avec l'assurance, c'est elle qui paie. Ensuite, si le logement est inhabitable après un sinistre, elle paie l'hôtel pendant les réparations.\n\nA: Y a des pièges ?\n\nB: Oui. Premier piège : la franchise. C'est la somme que vous payez vous-même avant que l'assureur paie. Si elle est à mille dollars, une petite perte de trois cents dollars n'est pas remboursée. Deuxième piège : les objets de valeur. Un bijou, un vélo électrique, ben, souvent y a une limite, et il faut les déclarer à part.\n\nA: Un conseil pour nos auditeurs ?\n\nB: Faites un inventaire. Prenez votre téléphone, filmez chaque pièce en ouvrant les tiroirs, et gardez la vidéo. Quand on doit faire une réclamation, ça rend tout beaucoup plus simple. Et avant de signer, comparez au moins trois offres.",
+   "questions": [
+    {
+     "stem": "Que pense Étienne de l'idée que le propriétaire protège aussi le locataire ?",
+     "hint": "",
+     "key": "Il la juge fausse, parce que seul l'immeuble est protégé",
+     "distractors": [
+      "Il la juge exacte, sauf après un incendie causé par le locataire",
+      "Il la juge vraie pour les meubles, mais pas pour l'immeuble",
+      "Il la juge fausse, parce que l'assurance du propriétaire est trop chère"
+     ],
+     "reason": "\"C'est la grande erreur ! ... l'assurance du propriétaire protège l'immeuble... Mais pas vos meubles.\"",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Pourquoi Étienne compare-t-il le prix à un abonnement de cinéma en ligne ?",
+     "hint": "",
+     "key": "Pour montrer que le coût mensuel est assez bas",
+     "distractors": [
+      "Pour dire que les locataires dépensent trop en loisirs",
+      "Pour expliquer que l'assurance coûte plus cher que des films",
+      "Pour conseiller de résilier l'abonnement avant de signer"
+     ],
+     "reason": "He gives about eighteen dollars a month and adds \"C'est moins qu'un abonnement de cinéma en ligne\". The learner infers the purpose of the comparison.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Quel exemple Étienne donne-t-il pour la responsabilité civile ?",
+     "hint": "",
+     "key": "Un robinet laissé ouvert qui abîme l'appartement du dessous",
+     "distractors": [
+      "Un vélo électrique volé dans le local à vélos de l'immeuble",
+      "Un téléphone brisé pendant un déménagement",
+      "Une toiture abîmée par une tempête de verglas"
+     ],
+     "reason": "\"Vous oubliez de fermer le robinet et l'eau coule chez le voisin du dessous. C'est vous qui payez les dégâts.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi une franchise de mille dollars peut-elle poser problème ?",
+     "hint": "",
+     "key": "Les petits dégâts restent entièrement à la charge du locataire",
+     "distractors": [
+      "L'assureur refuse de payer l'hôtel après un sinistre dans l'immeuble",
+      "Le locataire doit verser mille dollars chaque mois",
+      "Les objets de valeur sont exclus de tout remboursement"
+     ],
+     "reason": "The deductible is what you pay first, and \"une petite perte de trois cents dollars n'est pas remboursée.\" The learner combines the definition and the example.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pourquoi Étienne conseille-t-il de filmer chaque pièce ?",
+     "hint": "",
+     "key": "Pour prouver ce qu'on possède au moment d'une réclamation",
+     "distractors": [
+      "Pour obtenir un meilleur prix auprès de trois courtiers",
+      "Pour montrer au propriétaire que le logement est propre",
+      "Pour déclarer les objets de valeur à l'assureur à l'avance"
+     ],
+     "reason": "\"Filmez chaque pièce... Quand on doit faire une réclamation, ça rend tout beaucoup plus simple.\" The learner infers that the video serves as proof.",
+     "qtype": "purpose"
+    }
+   ]
+  },
+  {
+   "num": 6,
+   "title": "Des grands-parents lecteurs à Edmonton",
+   "level": "B1",
+   "kind": "short news",
+   "topic": "family and community",
+   "note": "One speaker, a radio reporter in a short news item, with two short quotes read in other voices (a woman, then an older man). Clear, steady pace.",
+   "body": "Et maintenant une nouvelle qui vient d'Edmonton. Depuis septembre, des grands-parents du quartier Bonnie Doon lisent des histoires en français à des enfants du primaire, chaque mardi après l'école, au centre communautaire La Source. L'idée vient d'une enseignante à la retraite, Mme Odette Fournier, qui a remarqué que beaucoup d'enfants parlent anglais à la maison et entendent peu de français en dehors de la classe.\n\nAu début, ils étaient quatre grands-parents et sept enfants. Aujourd'hui, le groupe compte vingt-deux enfants, et il y a une liste d'attente. Mme Fournier explique : « On ne s'attendait pas à ça, honnêtement. On pensait faire ça pour un mois, euh, pour voir. Maintenant, on cherche une deuxième salle. »\n\nLes enfants aiment surtout les histoires que les grands-parents inventent eux-mêmes. Un grand-père, Raymond Dubé, originaire de Saint-Boniface, raconte souvent des légendes de son enfance au Manitoba. Il dit en souriant : « Les enfants me corrigent quand je prononce mal un mot anglais, alors on s'aide les uns les autres. »\n\nLe programme est gratuit. Le centre cherche aussi d'autres grands-parents bénévoles. Les organisateurs voudraient également offrir un goûter après chaque séance. Pour cela, ils attendent la réponse de la Ville, qui doit décider en février si elle accorde une subvention.",
+   "questions": [
+    {
+     "stem": "Quel est le but principal de ce programme ?",
+     "hint": "",
+     "key": "Faire entendre plus de français à des jeunes qui parlent anglais chez eux",
+     "distractors": [
+      "Aider les grands-parents à apprendre l'anglais avec leurs petits-enfants",
+      "Remplacer les cours de français donnés dans les écoles primaires du quartier",
+      "Préparer les enfants à un concours de lecture"
+     ],
+     "reason": "The idea comes from a teacher who saw that many children \"parlent anglais à la maison et entendent peu de français\".",
+     "qtype": "main idea"
+    },
+    {
+     "stem": "Qui a lancé l'idée du programme ?",
+     "hint": "",
+     "key": "Une ancienne enseignante qui avait vu un manque",
+     "distractors": [
+      "Un grand-père venu de Saint-Boniface, au Manitoba",
+      "La directrice du centre communautaire",
+      "Une bibliothécaire de la Ville"
+     ],
+     "reason": "\"L'idée vient d'une enseignante à la retraite, Mme Odette Fournier.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que montre la remarque de Mme Fournier sur la deuxième salle ?",
+     "hint": "",
+     "key": "Le succès a dépassé ce que les organisateurs prévoyaient",
+     "distractors": [
+      "La salle actuelle a des problèmes de chauffage",
+      "Le programme doit déménager à cause d'un conflit avec le centre",
+      "Les enfants veulent lire des livres plus longs"
+     ],
+     "reason": "She says \"On ne s'attendait pas à ça... On pensait faire ça pour un mois\", and the group grew from seven to twenty-two children with a waiting list.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que veut dire Raymond Dubé quand il parle des corrections des enfants ?",
+     "hint": "",
+     "key": "Que les échanges aident autant les enfants que les grands-parents",
+     "distractors": [
+      "Qu'il parle mal le français, selon les enfants qu'il corrige",
+      "Qu'il préfère raconter ses légendes en anglais",
+      "Que les enfants sont trop sûrs d'eux en lecture"
+     ],
+     "reason": "\"Les enfants me corrigent quand je prononce mal un mot anglais, alors on s'aide les uns les autres.\" He says it smiling, so the tone is positive.",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Qu'est-ce que la Ville décidera en février ?",
+     "hint": "",
+     "key": "Si elle verse une aide financière au programme",
+     "distractors": [
+      "Si le programme restera gratuit l'an prochain",
+      "Quels grands-parents liront le mardi",
+      "Si le centre pourra garder la salle du mardi"
+     ],
+     "reason": "The organizers would like a snack and wait for the city, which \"doit décider en février si elle accorde une subvention.\" The subsidy is a financial aid to the program.",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 7,
+   "title": "Un jardin communautaire à Gatineau",
+   "level": "B1",
+   "kind": "radio ad",
+   "topic": "community and leisure",
+   "note": "Three voices. A is Josée, a woman looking for an apartment. B is Karim, her friend. C is the announcer, who speaks more slowly and clearly. Lively radio-ad pace, with some hesitations in the friends' lines.",
+   "body": "A: Salut Karim ! Je suis contente de te voir. Je cherche encore un jardin, tu sais.\n\nB: Ben oui, Josée. T'en as visité combien ?\n\nA: Sept, ce mois-ci ! Soit c'est trop loin de chez moi, soit le terrain est à l'ombre toute la journée. Je suis fatiguée, là.\n\nB: Écoute, j'ai entendu parler du jardin communautaire Les Quatre Saisons, à Gatineau. Ils ont des parcelles de dix et de vingt mètres carrés, près de la rivière des Outaouais.\n\nA: Un jardin communautaire ? C'est pas, euh, compliqué ?\n\nB: Pas du tout. Tu paies une cotisation, un peu plus basse que dans les jardins privés, mais tu es aussi membre. Ça veut dire que tu participes aux décisions et que tu donnes quelques heures par mois, pour le compost ou pour les allées, par exemple.\n\nA: Et on ne peut pas me retirer ma parcelle du jour au lendemain ?\n\nB: Non, parce que le terrain appartient à tous les membres, ensemble. La cotisation reste stable, et personne ne vend le terrain.\n\nC: Le jardin communautaire Les Quatre Saisons vous invite à une soirée portes ouvertes, jeudi le 14 mai, de dix-huit heures à vingt et une heures, au 215, rue des Forges. Deux parcelles seront libres à la fin de juin. Les familles et les personnes seules peuvent déposer une demande ce soir-là. Apportez une pièce d'identité. Attention : il faut aussi verser une part de cinq cents dollars, qui vous est rendue quand vous quittez le jardin. Pour information, composez le 819 555 0123. Les Quatre Saisons : une parcelle stable, et une communauté en plus.",
+   "questions": [
+    {
+     "stem": "Pourquoi Josée se sent-elle fatiguée ?",
+     "hint": "",
+     "key": "Elle a visité plusieurs jardins sans en trouver un qui convienne",
+     "distractors": [
+      "Elle travaille beaucoup depuis son dernier déménagement à Gatineau",
+      "Le terrain de son jardin actuel doit être vendu cet été",
+      "Elle a visité sept jardins en une seule journée"
+     ],
+     "reason": "\"Sept, ce mois-ci ! Soit c'est trop loin de chez moi, soit le terrain est à l'ombre toute la journée. Je suis fatiguée.\" She has seen seven gardens in a month and none suits her.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Quelle différence y a-t-il entre un membre du jardin communautaire et un jardinier qui loue une parcelle privée ?",
+     "hint": "",
+     "key": "Le membre participe aux décisions et donne du temps au jardin",
+     "distractors": [
+      "Le membre choisit lui-même la date de fin de son entente avec le jardin",
+      "Le membre paie une cotisation plus élevée pour avoir plus d'espace",
+      "Le membre est le seul propriétaire de sa parcelle"
+     ],
+     "reason": "Karim says \"tu es aussi membre... tu participes aux décisions et tu donnes quelques heures par mois\".",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Pourquoi un membre n'a-t-il pas à craindre de perdre sa parcelle ?",
+     "hint": "",
+     "key": "Parce que les membres possèdent le terrain en commun",
+     "distractors": [
+      "Parce que la Ville garantit chaque parcelle pour dix ans",
+      "Parce que le jardin est ouvert seulement aux familles",
+      "Parce que les membres paient une part chaque mois"
+     ],
+     "reason": "\"Le terrain appartient à tous les membres, ensemble. La cotisation reste stable, et personne ne vend le terrain.\"",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Quelle somme faut-il verser, et que devient-elle ?",
+     "hint": "",
+     "key": "Cinq cents dollars, rendus au départ du membre",
+     "distractors": [
+      "Cinq cents dollars de cotisation, perdus au départ",
+      "Deux cents dollars par mois pour entretenir les allées",
+      "Vingt-cinq dollars, payés à la soirée portes ouvertes"
+     ],
+     "reason": "\"Il faut aussi verser une part de cinq cents dollars, qui vous est rendue quand vous quittez le jardin.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi l'annonceur dit-il que deux parcelles seront libres à la fin de juin ?",
+     "hint": "",
+     "key": "Pour inciter les auditeurs à venir vite présenter une demande",
+     "distractors": [
+      "Pour avertir que les parcelles sont réservées aux familles",
+      "Pour expliquer pourquoi la cotisation est plus basse",
+      "Pour dire que le jardin sera agrandi en juin"
+     ],
+     "reason": "The announcer invites listeners to the open house, mentions two plots available, and says applications can be filed that evening. The learner infers the purpose.",
+     "qtype": "purpose"
+    }
+   ]
+  },
+  {
+   "num": 8,
+   "title": "Le voyage de sixième année à Dawson",
+   "level": "B1",
+   "kind": "meeting excerpt",
+   "topic": "school",
+   "note": "Three speakers at a school parents' committee in Whitehorse. A is Mme Lavoie, the chair. B is Marc-Antoine, the treasurer. C is Awa, a parent. Use three different voices, with interruptions and a few self-corrections.",
+   "body": "A: Bon, on passe au point trois : le voyage des élèves de sixième année à Dawson, au mois de mai. Alors, euh, Marc-Antoine, tu nous as préparé le budget ?\n\nB: Oui. Donc, le voyage dure trois jours, en autobus nolisé. Ça fait, tout compris, trois cent quatre-vingts dollars par élève. Hébergement, repas et visites. Pour vingt-quatre élèves, ça fait, euh, neuf mille... neuf mille cent vingt dollars.\n\nC: Attends, attends. Trois cent quatre-vingts, c'est beaucoup pour certaines familles. Moi, je trouve qu'on ne peut pas demander ça à tout le monde.\n\nA: C'est vrai, Awa. Mais la direction de l'école nous donne quatre mille dollars, et le conseil scolaire peut en ajouter deux mille si on fait une demande avant le quinze mars.\n\nB: Donc il resterait trois mille cent vingt dollars à trouver. Divisé par vingt-quatre, ça fait cent trente dollars par famille, environ.\n\nC: Cent trente, c'est mieux. Mais est-ce qu'on pourrait aussi organiser une collecte de bouteilles ? Le dépanneur de la rue Front a dit oui pour nous laisser un bac.\n\nA: Bonne idée. Et une vente de tartes, comme l'an passé ? On avait ramassé mille deux cents dollars, ben, presque.\n\nB: Oui, mais attention, ça demande beaucoup de bénévoles. L'an dernier, c'étaient toujours les mêmes six personnes. Moi, je préférerais quelque chose de plus simple.\n\nC: Pourtant, sans ça, on n'y arrivera pas.\n\nA: Bon. Alors, voilà ce que je propose : on fait la demande au conseil scolaire cette semaine, on organise la collecte de bouteilles dès avril, et on décide de la vente de tartes à la prochaine réunion. Si on réunit assez d'argent, personne ne paiera plus de cent dollars. Ça vous va ?",
+   "questions": [
+    {
+     "stem": "Combien d'argent faudrait-il trouver si le conseil scolaire refusait de donner son aide ?",
+     "hint": "",
+     "key": "Un peu plus de cinq mille dollars",
+     "distractors": [
+      "Un peu plus de trois mille dollars",
+      "Un peu plus de neuf mille dollars",
+      "Un peu plus de six mille dollars"
+     ],
+     "reason": "Total 9 120 dollars (\"neuf mille cent vingt dollars\") minus the 4 000 from the school gives 5 120. The learner must leave out the board's 2 000, which is only possible after an application.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pourquoi Awa hésite-t-elle au début ?",
+     "hint": "",
+     "key": "Elle craint que le prix soit trop lourd pour certains foyers",
+     "distractors": [
+      "Elle pense que le voyage dure trop longtemps pour des enfants",
+      "Elle voudrait aller dans un autre endroit que Dawson",
+      "Elle trouve que le budget est mal calculé"
+     ],
+     "reason": "\"Trois cent quatre-vingts, c'est beaucoup pour certaines familles. On ne peut pas demander ça à tout le monde.\"",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Que pense Marc-Antoine de la vente de tartes ?",
+     "hint": "",
+     "key": "Il la juge trop exigeante, car peu de gens s'en occupent",
+     "distractors": [
+      "Il la juge trop chère à organiser, pour un profit trop faible",
+      "Il veut la remettre à l'an prochain, faute de temps",
+      "Il pense que les familles n'achèteront pas assez de tartes"
+     ],
+     "reason": "\"Ça demande beaucoup de bénévoles. L'an dernier, c'étaient toujours les mêmes six personnes.\" He prefers something simpler.",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Qu'est-ce que le comité doit faire avant le quinze mars ?",
+     "hint": "",
+     "key": "Envoyer une demande d'aide au conseil scolaire",
+     "distractors": [
+      "Acheter les places d'autobus pour tous les élèves",
+      "Voter sur la vente de tartes",
+      "Rendre l'argent aux familles"
+     ],
+     "reason": "\"Le conseil scolaire peut en ajouter deux mille si on fait une demande avant le quinze mars.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que propose finalement la personne qui préside la réunion ?",
+     "hint": "",
+     "key": "Lancer la demande et la collecte, puis décider des tartes plus tard",
+     "distractors": [
+      "Faire la vente de tartes tout de suite et laisser les bouteilles",
+      "Réduire le voyage à deux jours pour baisser le prix par famille",
+      "Demander cent dollars à chaque famille dès maintenant"
+     ],
+     "reason": "The chair proposes the application this week, the bottle drive from April, and a decision on the pie sale at the next meeting. The learner combines the three steps.",
+     "qtype": "main idea"
+    }
+   ]
+  }
+ ]
+}

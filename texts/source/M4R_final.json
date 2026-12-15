@@ -1,0 +1,574 @@
+{
+ "chunk": "M4R",
+ "qpt": 5,
+ "texts": [
+  {
+   "num": 1,
+   "title": "Je dors mal depuis mon déménagement",
+   "level": "B1",
+   "kind": "Advice column",
+   "topic": "Health",
+   "note": "",
+   "body": "Chronique « Mieux vivre » : la pharmacienne vous répond\n\nChère madame Lavoie,\n\nDepuis mon déménagement à Sudbury il y a trois mois, je dors très mal. Je me couche vers 23 h, mais je regarde mon téléphone jusqu'à minuit, et je me réveille souvent vers 3 h. Le matin, je suis épuisé et je prends trois cafés avant midi. Mon médecin de famille m'a parlé de somnifères, mais je voudrais éviter ça. Que me conseillez-vous ?\n\nMarc, Sudbury\n\nCher Marc,\n\nMerci de votre lettre. Les troubles du sommeil après un déménagement sont très fréquents, car le corps a besoin de temps pour retrouver ses repères. Avant de parler de médicaments, je vous suggère d'essayer quelques changements simples pendant deux semaines.\n\nD'abord, il faut que vous gardiez les mêmes heures de coucher et de lever, même la fin de semaine. Ensuite, laissez votre téléphone dans une autre pièce : la lumière de l'écran dit au cerveau qu'il fait encore jour. Enfin, arrêtez le café après 14 h, parce que la caféine reste dans le sang pendant plusieurs heures.\n\nSi vous vous réveillez à 3 h, ne regardez pas l'heure et ne restez pas au lit à tourner en rond. Levez-vous, lisez dix minutes dans une pièce peu éclairée, puis retournez vous coucher dès que vous avez sommeil. Vous apprendrez ainsi à votre corps que le lit sert à dormir.\n\nSi rien ne change après deux semaines, parlez-en de nouveau à votre médecin. Il pourra ensuite vous proposer une thérapie de groupe offerte par la santé publique, qui aide souvent mieux que les somnifères.\n\nHélène Lavoie, pharmacienne",
+   "questions": [
+    {
+     "stem": "Pourquoi Marc écrit-il à la pharmacienne ?",
+     "hint": "",
+     "key": "Il cherche à mieux dormir sans avoir recours à des médicaments",
+     "distractors": [
+      "Il veut changer de médecin de famille après son déménagement",
+      "Il demande si les somnifères sont dangereux pour son travail",
+      "Il voudrait savoir combien de cafés il peut prendre par jour"
+     ],
+     "reason": "Marc describes his bad sleep and says \"je voudrais éviter ça\" about sleeping pills, then asks \"Que me conseillez-vous ?\" The learner must combine the problem with his wish to avoid pills.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Selon la pharmacienne, pourquoi le téléphone nuit-il au sommeil ?",
+     "hint": "",
+     "key": "Sa lumière donne au cerveau l'impression que la journée continue",
+     "distractors": [
+      "Ses notifications interrompent souvent le sommeil au milieu de la nuit",
+      "Il garde l'esprit occupé avec les mauvaises nouvelles du jour",
+      "Il fait monter la caféine dans le sang pendant la nuit"
+     ],
+     "reason": "She writes \"la lumière de l'écran dit au cerveau qu'il fait encore jour.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que doit faire Marc quand il se réveille à 3 h ?",
+     "hint": "",
+     "key": "Quitter son lit un moment et faire une activité calme avant de revenir",
+     "distractors": [
+      "Rester allongé dans le noir, sans regarder l'heure, jusqu'au retour du sommeil",
+      "Regarder l'heure pour savoir combien de temps il lui reste",
+      "Prendre un café léger et attendre dans la cuisine"
+     ],
+     "reason": "She writes \"Levez-vous, lisez dix minutes dans une pièce peu éclairée, puis retournez vous coucher.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que pense la pharmacienne des somnifères dans le cas de Marc ?",
+     "hint": "",
+     "key": "Elle pense qu'il vaut mieux essayer d'autres moyens avant d'y recourir",
+     "distractors": [
+      "Elle les juge dangereux pour toutes les personnes qui déménagent",
+      "Elle les juge inutiles, car le sommeil revient toujours sans aide",
+      "Elle exige que Marc les prenne avant d'essayer autre chose"
+     ],
+     "reason": "She says \"Avant de parler de médicaments\" and ends with group therapy that \"aide souvent mieux que les somnifères.\" The learner infers her attitude from both places.",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Pourquoi la pharmacienne parle-t-elle d'une thérapie de groupe à la fin de sa réponse ?",
+     "hint": "",
+     "key": "Pour proposer une solution si les changements simples ne donnent rien",
+     "distractors": [
+      "Pour inviter Marc à rencontrer d'autres personnes de son nouveau quartier",
+      "Pour remplacer les conseils qu'elle vient de donner",
+      "Pour suggérer à Marc d'arrêter ses essais après deux semaines"
+     ],
+     "reason": "The sentence \"Si rien ne change après deux semaines\" introduces the therapy as a next step after the simple changes.",
+     "qtype": "purpose"
+    }
+   ]
+  },
+  {
+   "num": 2,
+   "title": "Le traversier de la Baie-des-Pins",
+   "level": "B1",
+   "kind": "Notice",
+   "topic": "Transport",
+   "note": "",
+   "body": "AVIS AUX PASSAGERS\n\nTraversier Baie-des-Pins – île du Bout\nChangements d'horaire du 3 au 24 mai\n\nÀ cause de travaux au quai de l'île du Bout, le traversier ne suivra pas son horaire habituel pendant trois semaines. Nous vous remercions de votre patience.\n\nDu lundi au vendredi, le premier départ de la Baie-des-Pins aura lieu à 6 h 30, et non à 6 h comme d'habitude. Le dernier départ sera à 20 h 30 au lieu de 21 h 30. Entre ces deux heures, le bateau partira toutes les heures et non toutes les 45 minutes. Le samedi et le dimanche, l'horaire ne change pas.\n\nPendant les travaux, le quai de l'île du Bout sera fermé aux voitures. Les automobilistes devront laisser leur véhicule dans le stationnement de la Baie-des-Pins et monter à bord comme piétons. Une navette gratuite attendra les passagers à l'arrivée et les conduira jusqu'au village, à 2 km. Les camions de livraison, eux, passeront par le traversier de nuit, entre 22 h et 4 h seulement, sur réservation.\n\nLes résidents de l'île qui commencent à travailler tôt peuvent demander un laissez-passer spécial au bureau de la municipalité avant le 28 avril. Ce laissez-passer leur donnera droit à un départ supplémentaire de l'île à 5 h 45, les jours de semaine. Il faut présenter une pièce d'identité et une preuve d'emploi.\n\nPour tout renseignement, téléphonez au 555-0142 ou consultez notre site, traversier-baiedespins.example.",
+   "questions": [
+    {
+     "stem": "Comment le premier départ de la Baie-des-Pins change-t-il en semaine pendant les travaux ?",
+     "hint": "",
+     "key": "Il est repoussé de trente minutes par rapport à l'ordinaire",
+     "distractors": [
+      "Il est avancé de trente minutes par rapport à l'ordinaire",
+      "Il est repoussé de quinze minutes par rapport à l'ordinaire",
+      "Il est repoussé d'une heure par rapport à l'ordinaire"
+     ],
+     "reason": "The notice says \"6 h 30, et non à 6 h comme d'habitude,\" so the first departure is thirty minutes later.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que doit faire une personne qui veut aller en voiture jusqu'au village de l'île ?",
+     "hint": "",
+     "key": "Garer son auto à la Baie-des-Pins et finir le trajet par la navette",
+     "distractors": [
+      "Réserver une place de nuit pour son auto avant le 28 avril",
+      "Demander un laissez-passer spécial pour faire monter son véhicule à bord",
+      "Voyager avec un camion de livraison qui traverse la nuit"
+     ],
+     "reason": "Cars cannot use the island dock (\"fermé aux voitures\"), so drivers leave the car on the mainland and take the free shuttle. The learner combines two sentences.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Quel jour un passager peut-il compter sur les heures habituelles du traversier ?",
+     "hint": "",
+     "key": "Pendant la fin de semaine",
+     "distractors": [
+      "Le lundi et le mardi",
+      "Le vendredi soir seulement",
+      "Les jours de livraison de nuit"
+     ],
+     "reason": "The notice says \"Le samedi et le dimanche, l'horaire ne change pas,\" while Monday to Friday times and intervals change.",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Pour quelles personnes le laissez-passer spécial a-t-il été prévu ?",
+     "hint": "",
+     "key": "Des habitants de l'île qui doivent partir avant le premier départ habituel",
+     "distractors": [
+      "Des chauffeurs de camion qui livrent des marchandises la nuit",
+      "Des touristes qui visitent l'île seulement le dimanche",
+      "Des automobilistes qui ne trouvent pas de place dans le stationnement du quai"
+     ],
+     "reason": "The pass gives a 5 h 45 departure from the island to residents who start work early, before the usual 6 h 30 departure. The learner links the pass to the schedule change.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Quel est le but principal de cet avis ?",
+     "hint": "",
+     "key": "Prévenir les usagers de changements temporaires et leur dire comment s'adapter",
+     "distractors": [
+      "Annoncer la fermeture définitive du quai de l'île du Bout",
+      "Demander aux résidents de quitter le village pendant les travaux",
+      "Présenter un nouveau service de navette pour les touristes"
+     ],
+     "reason": "The whole notice lists temporary schedule, car and truck changes and the pass for residents, with a phone number for questions.",
+     "qtype": "main idea"
+    }
+   ]
+  },
+  {
+   "num": 3,
+   "title": "Un thermostat pour le chalet",
+   "level": "B1",
+   "kind": "Review",
+   "topic": "Technology",
+   "note": "",
+   "body": "★★★☆☆ Pratique, mais pas pour tout le monde\n\nPublié par Julie, Whitehorse (Yukon), après trois mois d'utilisation\n\nJ'ai installé le thermostat Nordia dans mon petit chalet en novembre, juste avant les grands froids. Je l'ai choisi parce que je voulais chauffer la maison avant d'arriver le vendredi soir, sans laisser le chauffage à 20 degrés toute la semaine. Sur ce point, il tient sa promesse. Je règle le chauffage depuis l'application, et ma facture d'électricité a baissé d'environ 18 pour cent par rapport à l'an dernier.\n\nL'installation était plus compliquée que prévu. Le guide dit qu'il suffit de dix minutes, mais mon ancien thermostat n'avait pas le fil dont le nouvel appareil a besoin. Mon voisin, qui est électricien, a dû m'aider pendant une heure. Si vous n'êtes pas à l'aise avec les fils, demandez à quelqu'un de le faire à votre place.\n\nL'application, elle, est facile à utiliser, mais elle perd parfois la connexion quand la température tombe sous -30. Deux fois cet hiver, je suis arrivée dans un chalet glacial parce que le réglage n'avait pas été transmis. Le service à la clientèle m'a répondu en deux jours et m'a proposé une mise à jour, qui a réglé une partie du problème.\n\nJe le recommande à ceux qui ont une connexion Internet stable et qui s'absentent souvent. Pour les gens qui sont toujours à la maison, l'économie ne vaut pas le prix de 189 dollars. Je lui donne trois étoiles, mais je pourrais monter à quatre si la connexion devenait plus fiable.",
+   "questions": [
+    {
+     "stem": "Quelle est l'opinion générale de Julie sur le thermostat ?",
+     "hint": "",
+     "key": "Elle le trouve utile pour elle, même s'il a quelques défauts",
+     "distractors": [
+      "Elle le juge trop cher pour ce qu'il fait et veut le rendre",
+      "Elle regrette de l'avoir installé juste avant les grands froids",
+      "Elle est déçue parce qu'il n'a pas fait baisser sa facture"
+     ],
+     "reason": "She praises the savings (\"il tient sa promesse\"), lists problems, and gives three stars. The learner weighs both sides.",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Pourquoi Julie a-t-elle eu besoin de l'aide de son voisin ?",
+     "hint": "",
+     "key": "Son vieux thermostat manquait d'un fil que le nouveau exige",
+     "distractors": [
+      "L'application ne fonctionnait pas à la température du chalet",
+      "Le guide d'installation était écrit dans une autre langue",
+      "Le service à la clientèle avait refusé de l'aider"
+     ],
+     "reason": "Her old thermostat lacked the wire the new one needs, so the electrician neighbor helped for an hour. The learner links the two sentences.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Quel problème est arrivé deux fois cet hiver ?",
+     "hint": "",
+     "key": "Le chalet n'était pas chauffé quand elle y est arrivée",
+     "distractors": [
+      "Sa facture d'électricité a augmenté de façon inattendue",
+      "Le thermostat s'est éteint pendant une mise à jour",
+      "Son voisin a dû refaire toute l'installation"
+     ],
+     "reason": "She writes \"je suis arrivée dans un chalet glacial parce que le réglage n'avait pas été transmis.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "À qui Julie recommande-t-elle surtout cet appareil ?",
+     "hint": "",
+     "key": "À des gens souvent absents de chez eux, avec une bonne connexion Internet",
+     "distractors": [
+      "À des familles qui vivent toute l'année dans un grand appartement en ville",
+      "À des gens qui cherchent un appareil facile à installer seuls",
+      "À des gens qui habitent une région où il fait doux"
+     ],
+     "reason": "She recommends it to people with stable Internet who are often away, and says it is not worth it for people who are always home.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Dans quel cas Julie donnerait-elle quatre étoiles au thermostat ?",
+     "hint": "",
+     "key": "Si l'application gardait mieux le contact par grand froid",
+     "distractors": [
+      "Si le prix de l'appareil baissait de manière importante",
+      "Si le guide d'installation expliquait mieux chaque étape",
+      "Si l'entreprise répondait plus vite aux clients"
+     ],
+     "reason": "She says she could go to four stars \"si la connexion devenait plus fiable,\" and earlier ties the connection loss to extreme cold.",
+     "qtype": "inference"
+    }
+   ]
+  },
+  {
+   "num": 4,
+   "title": "Un plan pour la taxe foncière",
+   "level": "B1",
+   "kind": "Email",
+   "topic": "Government services",
+   "note": "",
+   "body": "Objet : Votre plan de paiement pour la taxe foncière\n\nBonjour madame Tremblay,\n\nNous avons bien reçu votre demande du 3 octobre. Votre compte de taxe foncière affiche un solde de 2 400 $, et vous nous écrivez que vous ne pouvez pas régler cette somme en une seule fois. La Ville de Gatineau accepte donc de vous proposer un plan de paiement.\n\nVoici l'entente. Vous verserez 200 $ le premier jour de chaque mois, pendant douze mois, à partir du 1er novembre. Le paiement se fera par prélèvement automatique sur votre compte bancaire, et vous n'aurez rien d'autre à faire. Aucun intérêt ne sera ajouté tant que vous respecterez le calendrier.\n\nCependant, une condition est importante. Si un seul versement n'arrive pas à la date prévue, l'entente prend fin tout de suite. Les intérêts normaux, qui sont de 9 % par année, s'appliquent alors sur tout le solde restant. Nous vous conseillons donc de vérifier que votre compte contiendra assez d'argent chaque début de mois.\n\nD'abord, vous devez signer le formulaire joint et nous le retourner par courriel avant le 20 octobre. Ensuite, vous recevrez une confirmation écrite. Enfin, le premier prélèvement aura lieu comme prévu. Sans votre signature, nous devrons garder la facture initiale, et la date limite de paiement du 31 octobre restera en vigueur.\n\nSi votre situation change, par exemple si vous perdez votre emploi, écrivez-nous avant la date d'un versement. Nous pourrons alors revoir le montant avec vous. En effet, il est plus facile de modifier une entente que de réparer un retard.\n\nCordialement,\n\nNadia Roy\nService des finances, Ville de Gatineau",
+   "questions": [
+    {
+     "stem": "Pourquoi la Ville de Gatineau écrit-elle ce courriel à madame Tremblay ?",
+     "hint": "",
+     "key": "Pour lui présenter un arrangement qui répartit sa dette sur l'année",
+     "distractors": [
+      "Pour lui annoncer que le montant de sa taxe a baissé depuis octobre",
+      "Pour lui demander de venir signer un nouveau contrat au bureau",
+      "Pour lui rappeler qu'elle a manqué un premier versement mensuel"
+     ],
+     "reason": "Elle a demandé de payer en plusieurs fois: \"vous ne pouvez pas régler cette somme en une seule fois\" et la Ville propose douze versements de 200 $.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Que se passera-t-il si madame Tremblay manque un seul versement ?",
+     "hint": "",
+     "key": "Elle devra des intérêts sur toute la somme qui reste à payer",
+     "distractors": [
+      "Elle devra payer les intérêts seulement sur le versement manqué",
+      "Elle pourra reprendre l'entente le mois suivant sans frais",
+      "Elle devra rembourser les mois déjà payés avec des intérêts"
+     ],
+     "reason": "\"l'entente prend fin tout de suite\" and interest of 9 % applies to \"tout le solde restant\"; the learner must combine both sentences.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Selon le courriel, que doit faire madame Tremblay avant le 20 octobre ?",
+     "hint": "",
+     "key": "Retourner le document signé pour que l'entente soit valide",
+     "distractors": [
+      "Verser un premier montant de 200 $ pour confirmer sa demande",
+      "Fournir une preuve de son emploi et de son revenu actuel",
+      "Appeler le service des finances pour fixer la date du prélèvement"
+     ],
+     "reason": "\"vous devez signer le formulaire joint et nous le retourner par courriel avant le 20 octobre.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que signifie la phrase « Vous n'aurez rien d'autre à faire » ?",
+     "hint": "",
+     "key": "Les paiements seront retirés du compte sans geste de sa part",
+     "distractors": [
+      "Elle devra quand même remettre elle-même chaque paiement à la Ville",
+      "La Ville enverra elle-même un employé chercher le chèque",
+      "Elle sera dispensée de payer les derniers mois de l'année"
+     ],
+     "reason": "It refers to \"Le paiement se fera par prélèvement automatique\", so each payment leaves the account by itself.",
+     "qtype": "reference"
+    },
+    {
+     "stem": "Quelle est l'attitude de l'auteure du courriel envers madame Tremblay ?",
+     "hint": "",
+     "key": "Elle se montre arrangeante tout en rappelant une règle stricte",
+     "distractors": [
+      "Elle se montre fâchée parce que la facture est en retard",
+      "Elle se montre indifférente à la situation financière de la cliente",
+      "Elle se montre très sévère et refuse toute modification future"
+     ],
+     "reason": "She offers help (\"nous pourrons alors revoir le montant\") but also states the harsh condition about a missed payment and 9 % interest.",
+     "qtype": "attitude"
+    }
+   ]
+  },
+  {
+   "num": 5,
+   "title": "Un mois sans magasiner sur mon téléphone",
+   "level": "B1",
+   "kind": "Blog post",
+   "topic": "Shopping and money",
+   "note": "",
+   "body": "Mon défi de novembre : zéro achat sur mon téléphone\n\nJe vis à Regina depuis deux ans, et chaque fin de mois, je regardais mon relevé de carte de crédit avec la même surprise. Je n'avais pas fait de gros achats, seulement de petites dépenses : une application de livraison, des frais d'abonnement oubliés, un jeu, une paire de bottes en solde. Au total, ça montait à 340 dollars de plus que prévu.\n\nDonc en novembre, j'ai décidé de faire un test. J'ai supprimé les applications de magasinage de mon téléphone, j'ai retiré ma carte du navigateur et j'ai écrit sur un papier ce que je voulais vraiment acheter. J'ai ajouté une règle : tout achat qui n'est pas sur la liste doit attendre 48 heures.\n\nLa première semaine a été difficile. Je prenais souvent mon téléphone sans savoir pourquoi, juste par habitude. Mais la règle des 48 heures a fait des miracles : sur douze envies, il m'en restait seulement trois le surlendemain. Les autres avaient disparu, et je n'y pensais plus.\n\nLe bilan de novembre : j'ai dépensé 210 dollars de moins que d'habitude et j'ai annulé deux abonnements que j'utilisais à peine. Par contre, j'ai manqué une vente de manteaux à moitié prix, et j'ai dû payer le prix complet deux semaines plus tard. Ça m'a un peu fâchée, mais pas assez pour abandonner mon test.\n\nPour décembre, je garde la règle, avec une seule exception : les cadeaux, que j'achèterai en magasin, un samedi, avec un budget fixe de 150 dollars. Et vous, quelle est votre pire dépense inutile ?",
+   "questions": [
+    {
+     "stem": "De quoi parle surtout ce billet de blogue ?",
+     "hint": "",
+     "key": "Des résultats d'une règle qui limite les achats faits sur un coup de tête",
+     "distractors": [
+      "Des meilleures applications mobiles pour comparer les prix des produits en ligne",
+      "D'une méthode pour trouver des soldes intéressants à Regina",
+      "Des raisons pour lesquelles l'auteure a changé de banque"
+     ],
+     "reason": "The author describes her test, its rule, its results and her plan for December. The learner sums up the whole post.",
+     "qtype": "main idea"
+    },
+    {
+     "stem": "Pourquoi l'auteure était-elle surprise à la fin de chaque mois ?",
+     "hint": "",
+     "key": "De petites dépenses s'additionnaient et dépassaient ce qu'elle avait prévu",
+     "distractors": [
+      "Un gros achat inconnu apparaissait sur son relevé sans qu'elle l'ait vraiment fait",
+      "Sa banque lui facturait de nouveaux frais chaque mois",
+      "Ses abonnements augmentaient de prix sans l'avertir"
+     ],
+     "reason": "She lists small expenses and says the total was \"340 dollars de plus que prévu,\" after stating she made no big purchases.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que montre le fait qu'il restait trois envies sur douze après 48 heures ?",
+     "hint": "",
+     "key": "Que la plupart des envies passent d'elles-mêmes avec un peu de temps",
+     "distractors": [
+      "Que l'auteure avait du mal à respecter sa liste écrite",
+      "Que les magasins avaient retiré de la vente les articles qu'elle voulait",
+      "Que trois achats seulement étaient assez bon marché"
+     ],
+     "reason": "Nine of twelve wishes \"avaient disparu\" within two days, so the learner concludes that most urges fade.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Quel inconvénient de sa règle l'auteure mentionne-t-elle ?",
+     "hint": "",
+     "key": "Elle a payé un manteau plein prix en laissant passer une promotion",
+     "distractors": [
+      "Elle a dû annuler deux abonnements qu'elle aimait beaucoup",
+      "Elle a perdu une semaine entière à chercher son téléphone",
+      "Elle a payé ses cadeaux plus cher que prévu en novembre"
+     ],
+     "reason": "She missed a half-price coat sale and later paid the full price.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que pense l'auteure de son test à la fin du billet ?",
+     "hint": "",
+     "key": "Elle compte le poursuivre en l'adaptant un peu pour la période des fêtes",
+     "distractors": [
+      "Elle veut l'abandonner à cause de l'histoire du manteau",
+      "Elle le trouve trop strict et le remplace par un budget mensuel plus souple",
+      "Elle recommande à ses lecteurs de ne plus acheter de cadeaux"
+     ],
+     "reason": "She says \"je garde la règle, avec une seule exception\" for gifts, and earlier the coat did not make her quit.",
+     "qtype": "attitude"
+    }
+   ]
+  },
+  {
+   "num": 6,
+   "title": "Parole de glace : le programme",
+   "level": "B1",
+   "kind": "Schedule",
+   "topic": "Culture and arts",
+   "note": "",
+   "body": "Festival Parole de glace, Yellowknife : le programme de la fin de semaine du 14 au 16 février\n\nLe vendredi soir, la fête commence au Centre culturel francophone, de 19 h à 21 h, avec la conteuse Aurélie Tessier. Elle racontera des histoires du Nord que sa grand-mère lui répétait quand elle était enfant. L'entrée coûte 12 dollars. Une soupe chaude sera offerte à tous les spectateurs après le spectacle.\n\nLe samedi matin, à 10 h, les enfants de 6 à 10 ans peuvent participer à l'atelier « Invente ton histoire ». L'activité est gratuite, mais il faut inscrire son enfant à l'avance. À 14 h, trois artistes de la région discuteront dans la salle B de l'art de raconter en français et en anglais. Le billet pour cette table ronde coûte 8 dollars. Le samedi soir, de 20 h à 22 h 30, le conteur Karim Benali présentera un spectacle accompagné d'un musicien. Ce spectacle coûte 18 dollars.\n\nLe dimanche, un brunch avec des contes de 11 h à 13 h coûte 22 dollars. Il faut réserver sa place avant jeudi. À 15 h, des aînés de la communauté monteront sur scène pour la clôture du festival, qui se termine à 16 h. Cette dernière activité est gratuite.\n\nUn passeport de fin de semaine à 30 dollars donne accès à tous les spectacles, à la table ronde et à l'atelier, mais il ne comprend pas le brunch. On peut l'acheter à la porte ou en ligne jusqu'à jeudi. Le stationnement est gratuit, mais il reste peu de places. L'équipe conseille donc de venir à pied ou en covoiturage.",
+   "questions": [
+    {
+     "stem": "Que doivent faire les parents qui veulent envoyer leur enfant à l'atelier du samedi ?",
+     "hint": "",
+     "key": "L'inscrire d'avance, même si l'activité ne coûte rien",
+     "distractors": [
+      "Payer 8 dollars à la porte avant le début de l'atelier",
+      "L'accompagner dans la salle B pour toute la durée",
+      "Réserver un brunch le dimanche pour toute la famille"
+     ],
+     "reason": "The text says the workshop is free \"mais il faut inscrire son enfant à l'avance.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Combien une personne économise-t-elle avec le passeport si elle assiste aux trois activités payantes autres que le brunch ?",
+     "hint": "",
+     "key": "Huit dollars, par rapport à l'achat de chaque billet séparément",
+     "distractors": [
+      "Douze dollars, soit le prix du billet pour le spectacle de vendredi",
+      "Dix-huit dollars, le prix du spectacle de samedi",
+      "Vingt dollars, soit la moitié du total des billets"
+     ],
+     "reason": "The three paid events cost 12 + 8 + 18 = 38 dollars, and the pass costs 30, so the saving is 8 dollars. The learner must add and subtract across paragraphs.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "En quoi la soirée de vendredi diffère-t-elle de celle de samedi ?",
+     "hint": "",
+     "key": "Elle coûte moins cher et finit plus tôt, avec un repas offert ensuite",
+     "distractors": [
+      "Elle est réservée aux enfants tandis que celle de samedi s'adresse aux adultes",
+      "Elle coûte plus cher parce qu'un musicien accompagne la conteuse",
+      "Elle a lieu dans une salle plus petite et sans aucun repas"
+     ],
+     "reason": "Friday: 12 dollars, 19 h to 21 h, free soup. Saturday: 18 dollars, 20 h to 22 h 30, with a musician.",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Quelle activité n'est pas comprise dans le passeport de fin de semaine ?",
+     "hint": "",
+     "key": "Le repas avec contes du dimanche midi",
+     "distractors": [
+      "La rencontre entre artistes du samedi après-midi",
+      "Le spectacle d'ouverture du vendredi soir",
+      "La séance pour enfants du samedi matin"
+     ],
+     "reason": "The pass \"ne comprend pas le brunch,\" which is the Sunday meal with stories.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quel est le but de ce texte ?",
+     "hint": "",
+     "key": "Présenter l'horaire, les lieux et les prix des activités d'une fin de semaine",
+     "distractors": [
+      "Raconter l'histoire du festival depuis sa création",
+      "Convaincre les lecteurs de devenir conteurs à leur tour",
+      "Comparer les horaires et les prix des festivals de contes de la région"
+     ],
+     "reason": "The text lists times, places, prices and passes for each day of the festival.",
+     "qtype": "main idea"
+    }
+   ]
+  },
+  {
+   "num": 7,
+   "title": "Apprendre à nager à l'âge adulte",
+   "level": "B1",
+   "kind": "Short article",
+   "topic": "Sports and fitness",
+   "note": "",
+   "body": "Depuis janvier, une vingtaine d'adultes se retrouvent tous les mardis soir à la piscine municipale de Charlottetown pour apprendre à nager. Ils ont entre 24 et 67 ans, et la plupart ont un point commun : ils ont grandi loin de l'eau ou ils ont eu peur pendant leur enfance.\n\nLe cours, qui dure dix semaines, est donné par Maude Gallant, ancienne nageuse de compétition. « Au début, certains n'osent même pas mettre la tête sous l'eau », raconte-t-elle. « Je ne leur demande pas de nager un kilomètre. Je veux d'abord qu'ils se sentent à l'aise. » Les premières séances se déroulent donc dans la partie peu profonde, avec des planches et des ceintures de flottaison.\n\nPour Denis Arsenault, 52 ans, s'inscrire n'a pas été facile. Sa fille, qui fait de la planche à pagaie, lui répétait depuis deux étés qu'il devrait venir avec elle sur le lac. « J'ai toujours dit que j'étais trop vieux. Mais elle a insisté, et un jour j'ai compris que c'était moi qui avais peur de l'admettre. » Après six semaines, il parcourt maintenant une longueur de bassin sans s'arrêter.\n\nLe cours est plein cette session, mais la municipalité prévoit d'en ouvrir un deuxième à l'automne si la demande reste forte. Une trentaine de personnes se sont déjà inscrites sur la liste d'attente. Le coût est de 85 dollars pour dix semaines, et le tarif est réduit de moitié pour les personnes à faible revenu. Les lunettes de natation sont prêtées sur place.\n\nMme Gallant espère que le programme encouragera aussi les gens à nager toute l'année : « Une longueur par semaine, c'est un début. L'important, c'est de ne pas lâcher. »",
+   "questions": [
+    {
+     "stem": "Que montre surtout cet article ?",
+     "hint": "",
+     "key": "Des adultes surmontent leur peur de l'eau grâce à un cours adapté",
+     "distractors": [
+      "Des athlètes de compétition préparent leur retour dans les bassins",
+      "Des enfants apprennent à nager avec l'aide de leurs parents",
+      "Des familles se disputent l'accès à la piscine municipale"
+     ],
+     "reason": "The article follows adult beginners who feared water and a teacher who starts gently.",
+     "qtype": "main idea"
+    },
+    {
+     "stem": "Pourquoi les premières séances ont-elles lieu dans la partie peu profonde ?",
+     "hint": "",
+     "key": "L'objectif des premiers cours est le confort des élèves dans l'eau",
+     "distractors": [
+      "Les élèves doivent apprendre à nager un kilomètre avant l'été",
+      "La monitrice veut éviter que les débutants voient les autres nager",
+      "Le grand bassin est réservé aux nageurs de compétition"
+     ],
+     "reason": "Gallant says she does not ask for a kilometer and wants them \"d'abord\" comfortable. The learner links the quote to the sentence on shallow water.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que veut dire Denis quand il affirme que c'était lui qui avait peur de l'admettre ?",
+     "hint": "",
+     "key": "Son refus cachait une crainte qu'il n'osait pas reconnaître",
+     "distractors": [
+      "Sa fille avait peur du lac et ne voulait pas le dire",
+      "Il craignait que le cours coûte trop cher pour lui",
+      "Il pensait que la monitrice était trop sévère"
+     ],
+     "reason": "He first said he was too old, then understood that fear was the real reason, which he had not wanted to admit.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que fera la municipalité si la demande reste forte ?",
+     "hint": "",
+     "key": "Elle ajoutera un autre groupe à l'automne",
+     "distractors": [
+      "Elle réduira le prix du cours pour tous les inscrits",
+      "Elle prolongera le cours actuel de plusieurs semaines",
+      "Elle fermera la liste d'attente pour la prochaine session"
+     ],
+     "reason": "The article says the city plans a second course in the fall if demand stays strong.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Combien paiera une personne à faible revenu pour le cours ?",
+     "hint": "",
+     "key": "Un peu plus de quarante dollars pour les dix semaines",
+     "distractors": [
+      "Quatre-vingt-cinq dollars, comme tous les autres inscrits",
+      "Environ vingt dollars pour les dix semaines",
+      "Rien, car la municipalité offre le cours à ces personnes"
+     ],
+     "reason": "The price is 85 dollars and the reduced rate is half, which is 42.50 dollars. The learner must compute.",
+     "qtype": "inference"
+    }
+   ]
+  },
+  {
+   "num": 8,
+   "title": "Une lettre d'embauche à la cidrerie",
+   "level": "B1",
+   "kind": "Letter",
+   "topic": "Work",
+   "note": "",
+   "body": "Cidrerie des Trois-Ruisseaux\nKentville (Nouvelle-Écosse)\nLe 12 mars\n\nMadame Sofia Nguyen\nObjet : Confirmation de votre embauche saisonnière\n\nMadame,\n\nNous avons le plaisir de vous confirmer que nous retenons votre candidature pour le poste d'assistante en production, du 1er septembre au 30 novembre. Vous travaillerez avec notre équipe pendant la récolte des pommes et la fabrication du cidre.\n\nVotre semaine de travail comptera 40 heures, du lundi au vendredi, de 7 h à 16 h, avec une pause d'une heure pour le dîner. Pendant les trois premiers jours, vous suivrez une formation sur la sécurité et sur l'utilisation des machines. Ensuite, vous serez jumelée à un employé d'expérience, M. Étienne Landry, qui vous guidera pendant le reste de l'automne.\n\nVotre salaire sera de 19,50 dollars de l'heure, payé aux deux semaines. Si vous restez jusqu'à la fin de la saison, vous toucherez une prime de 400 dollars. Nous offrons aussi un logement partagé près de la cidrerie, au coût de 250 dollars par mois, déduit de votre paie. Si vous préférez trouver votre propre logement, il faut que vous nous préveniez avant le 15 avril.\n\nPour confirmer votre acceptation, veuillez nous retourner la lettre ci-jointe, signée, avant le 31 mars. Sans réponse de votre part à cette date, nous devrons offrir le poste à une autre personne. Vous devrez apporter vos bottes de sécurité, car nous fournissons seulement les gants et le casque.\n\nSi vous avez des questions, écrivez à Carole Boudreau, responsable des ressources humaines, à l'adresse rh@troisruisseaux.example. Nous nous réjouissons de vous accueillir dans notre équipe.\n\nVeuillez agréer, Madame, nos salutations distinguées.\n\nCarole Boudreau\nResponsable des ressources humaines",
+   "questions": [
+    {
+     "stem": "Pourquoi la cidrerie écrit-elle à Mme Nguyen ?",
+     "hint": "",
+     "key": "Pour lui confirmer un emploi saisonnier et lui en présenter les conditions",
+     "distractors": [
+      "Pour lui demander de poser sa candidature avant le 31 mars",
+      "Pour l'inviter à une visite de la cidrerie avant le début de la saison",
+      "Pour lui proposer un poste permanent à partir de l'automne"
+     ],
+     "reason": "The letter opens \"Nous avons le plaisir de vous confirmer\" and then lists hours, pay, housing and deadlines.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Que se passera-t-il si Mme Nguyen ne répond pas avant le 31 mars ?",
+     "hint": "",
+     "key": "Le poste sera proposé à quelqu'un d'autre",
+     "distractors": [
+      "Elle devra payer un loyer plus élevé pour le logement",
+      "Elle commencera son travail deux semaines plus tard",
+      "Elle perdra seulement la prime de fin de saison"
+     ],
+     "reason": "The letter says \"nous devrons offrir le poste à une autre personne\" if there is no answer by that date.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi M. Landry est-il mentionné dans la lettre ?",
+     "hint": "",
+     "key": "Il aidera Mme Nguyen à apprendre son travail après la formation",
+     "distractors": [
+      "Il donnera la formation sur la sécurité pendant trois jours",
+      "Il s'occupera du logement partagé près de la cidrerie",
+      "Il répondra aux questions sur le salaire et la prime"
+     ],
+     "reason": "After the three-day training, she will be paired with him \"qui vous guidera.\" The learner places him after the training period.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Quelle est la conséquence financière du logement offert ?",
+     "hint": "",
+     "key": "Le loyer sera retiré directement de ce qu'elle gagne chaque mois",
+     "distractors": [
+      "Elle devra rendre une partie de sa prime à la fin de la saison de travail",
+      "Elle perdra ses heures de travail du vendredi après-midi",
+      "Elle devra acheter ses gants et son casque pour la formation"
+     ],
+     "reason": "Housing costs 250 dollars a month, \"déduit de votre paie.\" The learner links the two facts.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que doit faire Mme Nguyen avant le 15 avril si elle ne veut pas du logement offert ?",
+     "hint": "",
+     "key": "Informer l'entreprise qu'elle se logera elle-même",
+     "distractors": [
+      "Retourner la lettre signée avec un chèque de 250 dollars",
+      "Écrire à la responsable pour demander une autre date de début",
+      "Prévenir M. Landry qu'elle ne participera pas à la formation"
+     ],
+     "reason": "The letter asks her to warn them before 15 April if she prefers her own housing.",
+     "qtype": "fact"
+    }
+   ]
+  }
+ ]
+}

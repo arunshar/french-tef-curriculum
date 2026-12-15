@@ -1,0 +1,131 @@
+{
+ "chunk": "WB_prompts",
+ "task": "WB",
+ "prompts": [
+  {
+   "num": 1,
+   "topic": "work",
+   "statement": "« Au Canada, tous les employés qui travaillent sur ordinateur devraient avoir le droit de faire du télétravail. »"
+  },
+  {
+   "num": 2,
+   "topic": "work",
+   "statement": "« Une semaine de travail de quatre jours rendrait les entreprises plus productives et les employés plus heureux. »"
+  },
+  {
+   "num": 3,
+   "topic": "housing",
+   "statement": "« À Vancouver, la location de logements à court terme aux touristes devrait être interdite. »"
+  },
+  {
+   "num": 4,
+   "topic": "housing",
+   "statement": "« Il vaut toujours mieux acheter une maison que de louer un appartement toute sa vie. »"
+  },
+  {
+   "num": 5,
+   "topic": "health",
+   "statement": "« En Ontario, les médicaments sur ordonnance devraient être gratuits pour tous les résidents. »"
+  },
+  {
+   "num": 6,
+   "topic": "health",
+   "statement": "« Les cliniques sans rendez-vous devraient faire payer les patients qui s'y présentent pour un simple rhume. »"
+  },
+  {
+   "num": 7,
+   "topic": "school",
+   "statement": "« En Nouvelle-Écosse, les élèves du primaire ne devraient plus recevoir de devoirs à la maison. »"
+  },
+  {
+   "num": 8,
+   "topic": "school",
+   "statement": "« Les universités devraient offrir la plupart de leurs cours en ligne. »"
+  },
+  {
+   "num": 9,
+   "topic": "transport",
+   "statement": "« À Montréal, le transport en commun devrait être gratuit pour tous les habitants. »"
+  },
+  {
+   "num": 10,
+   "topic": "transport",
+   "statement": "« Les voitures personnelles devraient être interdites dans le centre-ville de Québec. »"
+  },
+  {
+   "num": 11,
+   "topic": "environment",
+   "statement": "« Les magasins devraient cesser complètement de distribuer des sacs en plastique. »"
+  },
+  {
+   "num": 12,
+   "topic": "environment",
+   "statement": "« En Saskatchewan, chaque famille devrait être obligée de trier ses déchets, sous peine d'amende. »"
+  },
+  {
+   "num": 13,
+   "topic": "technology",
+   "statement": "« Les réseaux sociaux font plus de mal que de bien aux jeunes. »"
+  },
+  {
+   "num": 14,
+   "topic": "technology",
+   "statement": "« L'intelligence artificielle détruira plus d'emplois qu'elle n'en créera. »"
+  },
+  {
+   "num": 15,
+   "topic": "media",
+   "statement": "« Au Manitoba comme ailleurs, les journaux papier n'ont plus aucun avenir. »"
+  },
+  {
+   "num": 16,
+   "topic": "media",
+   "statement": "« Les nouvelles qui circulent sur Internet sont moins fiables que celles de la télévision. »"
+  },
+  {
+   "num": 17,
+   "topic": "government services",
+   "statement": "« Au Nouveau-Brunswick, toutes les démarches avec le gouvernement devraient se faire en ligne, sans aucun guichet. »"
+  },
+  {
+   "num": 18,
+   "topic": "government services",
+   "statement": "« Tous les fonctionnaires fédéraux devraient être obligés de parler couramment les deux langues officielles. »"
+  },
+  {
+   "num": 19,
+   "topic": "daily life",
+   "statement": "« Il est préférable de vivre dans une petite ville que dans une grande métropole. »"
+  },
+  {
+   "num": 20,
+   "topic": "daily life",
+   "statement": "« Les nouveaux arrivants s'intègrent mieux quand ils habitent dans un quartier où l'on parle leur langue d'origine. »"
+  },
+  {
+   "num": 21,
+   "topic": "shopping",
+   "statement": "« Les caisses libre-service dans les magasins nuisent aux clients comme aux travailleurs. »"
+  },
+  {
+   "num": 22,
+   "topic": "sport",
+   "statement": "« À l'école, tous les enfants devraient être obligés de pratiquer un sport. »"
+  },
+  {
+   "num": 23,
+   "topic": "culture",
+   "statement": "« Les artistes qui vivent de leur art devraient recevoir un revenu garanti de l'État. »"
+  },
+  {
+   "num": 24,
+   "topic": "family",
+   "statement": "« Au Canada, le congé parental est trop court pour les familles d'aujourd'hui. »"
+  },
+  {
+   "num": 25,
+   "topic": "community",
+   "statement": "« Les grandes entreprises devraient accorder à leurs employés une journée payée par an pour aider leur communauté. »"
+  }
+ ]
+}

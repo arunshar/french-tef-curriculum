@@ -16,10 +16,10 @@ d=json.load(open(sys.argv[1],encoding="utf-8")); T=d["texts"]
 bad=[]; UL=US=V4=N=0
 for t in T:
     lv=t["level"]; q=t["questions"]; n=len(q)
-    want={"A1":6,"A2":6,"B1":7,"B2":7}[lv]
+    want=d.get("qpt") or {"A1":6,"A2":6,"B1":7,"B2":7}[lv]
     if n!=want: bad.append(f"text {t['num']}: {n} questions, need {want}")
     nonfact=sum(1 for x in q if x["qtype"]!="fact")
-    need={"A1":0,"A2":1,"B1":3,"B2":4}[lv]
+    need=({"A1":0,"A2":1,"B1":2,"B2":3} if d.get("qpt")==5 else {"A1":0,"A2":1,"B1":3,"B2":4})[lv]
     if nonfact<need: bad.append(f"text {t['num']}: {nonfact} non-fact questions, need {need} at {lv}")
     if lv=="B2" and sum(1 for x in q if x["qtype"]=="fact")>2: bad.append(f"text {t['num']}: more than 2 fact questions at B2")
     stems=collections.Counter(" ".join(norm(x["stem"])) for x in q)

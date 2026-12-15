@@ -1,0 +1,320 @@
+{
+ "chunk": "SB_s1",
+ "task": "SB",
+ "samples": [
+  {
+   "num": 1,
+   "level": "B1",
+   "text": "Candidat : Salut ! Je voudrais te montrer quelque chose. C'est une affiche pour un atelier au Centre d'emploi Rive-Sud, à Sherbrooke. L'atelier s'appelle « Réussir son entretien d'embauche ». C'est pour les personnes qui cherchent du travail et qui sont nerveuses avant un entretien. Je pense que c'est une bonne idée pour toi.\nAmi : Ah bon ? Qu'est-ce qu'on y fait, exactement ?\nCandidat : Il y a une simulation d'entretien avec une caméra, des conseils sur tes qualités et la correction de ton curriculum vitæ. L'atelier a lieu trois samedis, le matin, en mars. Ça coûte 25 dollars pour les trois séances. Le café et les collations sont inclus. Il y a seulement douze places, alors il faut s'inscrire vite.\nAmi : Franchement, je suis déjà fatigué de chercher du travail, et passer trois samedis matin dans une salle, ça ne m'enchante pas. Mes fins de semaine sont les seuls moments où je me repose.\nCandidat : Je comprends, tu es fatigué. Mais ce sont seulement trois matinées et ça finit à midi. Tu peux te reposer l'après-midi. Après l'atelier, tu vas être plus confiant pour tes entretiens. Moi aussi, j'étais fatigué quand j'ai cherché un emploi, mais un conseiller m'a aidé et c'était utile. Trouver un travail, c'est plus important qu'un samedi matin.\nAmi : D'accord... Mais être filmé pendant une simulation, ça me gêne beaucoup. Je ne veux pas que quelqu'un voie mes erreurs devant les autres.\nCandidat : Je comprends que ça te gêne. Mais tous les participants sont dans la même situation. Les autres sont aussi nerveux. Les conseillers ne sont pas méchants, ils veulent t'aider. Tu peux regarder la vidéo après et tu vois ce que tu peux améliorer. Si ça te gêne trop, tu peux regarder les autres passer la première fois.\nAmi : Hum, peut-être.\nCandidat : Si tu veux, je peux t'aider à pratiquer chez moi avant. Je te pose des questions et tu réponds. On peut aussi regarder ton curriculum vitæ ensemble dimanche. Alors, tu veux t'inscrire ? Le numéro de téléphone est sur l'affiche. Je peux venir avec toi pour la première séance.\nAmi : Bon, d'accord. Je vais y réfléchir.\nCandidat : Super ! Appelle vite, parce qu'il y a seulement douze places.",
+   "moves": [
+    {
+     "move": "Presents the document and its purpose",
+     "quote": "C'est une affiche pour un atelier au Centre d'emploi Rive-Sud, à Sherbrooke."
+    },
+    {
+     "move": "Gives the key practical facts",
+     "quote": "Ça coûte 25 dollars pour les trois séances."
+    },
+    {
+     "move": "Answers objection 1 (tiredness) with a simple argument",
+     "quote": "Mais ce sont seulement trois matinées et ça finit à midi."
+    },
+    {
+     "move": "Answers objection 2 (being filmed) by saying everyone is nervous",
+     "quote": "Mais tous les participants sont dans la même situation."
+    },
+    {
+     "move": "Offers a simple alternative (practice at home)",
+     "quote": "Si tu veux, je peux t'aider à pratiquer chez moi avant."
+    },
+    {
+     "move": "Closes by pushing for a decision",
+     "quote": "Alors, tu veux t'inscrire ?"
+    }
+   ]
+  },
+  {
+   "num": 1,
+   "level": "B2",
+   "text": "Candidat : Écoute, j'ai vu une annonce hier en passant devant le Centre d'emploi Rive-Sud et j'ai tout de suite pensé à toi. C'est un atelier qui s'appelle « Réussir son entretien d'embauche ». Les conseillers proposent une simulation d'entretien filmée, des trucs pour bien présenter tes points forts et une correction personnalisée de ton curriculum vitæ. Ça se passe trois samedis de suite en mars, de neuf heures à midi, et le tout coûte 25 dollars, café et collations compris.\nAmi : Je ne sais pas... Franchement, je suis déjà fatigué de chercher du travail, et passer trois samedis matin dans une salle, ça ne m'enchante pas. Mes fins de semaine sont les seuls moments où je me repose.\nCandidat : Je te comprends, vraiment, et je ne dis pas que c'est drôle de chercher depuis des mois. Mais regarde : ce n'est pas un samedi entier, c'est une matinée. À midi, tu es libre, donc ton après-midi de repos reste intact. Et puis, je me demande si ta fatigue ne vient pas surtout du fait que tu envoies des candidatures sans jamais avoir de réponse. Mon cousin Karim était dans le même cas. Il envoyait vingt curriculum vitæ par semaine et personne ne l'appelait. Un conseiller lui a expliqué que son document ne montrait pas ses vrais atouts, et deux semaines après, il avait trois entrevues. Par conséquent, ce que tu perds en repos, tu le regagnes en efficacité.\nAmi : Peut-être, mais être filmé pendant une simulation, ça me gêne beaucoup. Je ne veux pas que quelqu'un voie mes erreurs devant les autres participants.\nCandidat : Ça, je le comprends encore mieux, parce que moi non plus, je n'aime pas me voir à l'écran. Pourtant, c'est justement ce qui rend l'exercice utile. Quand on se regarde une seule fois, on remarque aussitôt ses petits défauts : on dit « euh » dix fois, on fixe le plancher. Ensuite, on les corrige. De plus, puisque tout le monde vient là parce qu'il est nerveux, personne n'est en position de juger les autres. Et s'il te gênait trop, tu pourrais demander aux conseillers de visionner ta vidéo avec toi seulement. Je suis sûr qu'ils seraient d'accord.\nAmi : Hum, ce n'est pas faux. Mais trois samedis de suite, ça reste long.\nCandidat : Si tu veux, on pourrait aussi commencer par un coup de fil : on appelle ensemble le 819 555 0142 avant de s'inscrire, et on pose toutes nos questions. Si tu préfères prendre ton temps, on fait un essai : tu viens à la première séance, et si ça ne te convient pas, tu auras perdu une seule matinée. En attendant, je peux jouer le recruteur chez moi jeudi soir, avec un café et sans caméra. Comme ça, tu arriverais déjà plus détendu le 8 mars.\nAmi : Tu es sérieux ? Tu ferais ça pour moi ?\nCandidat : Bien sûr ! Pense qu'il n'y a que douze places. En réservant tôt, tu évites de tout rater, et en t'entraînant dès maintenant, tu mets toutes les chances de ton côté. Je peux aussi t'accompagner jusqu'à la porte le premier samedi et t'attendre au café d'en face. Et pour le curriculum vitæ, on le relira ensemble dimanche, ce qui te laissera du temps pour poser tes questions aux conseillers. Alors, ça te tente ?\nAmi : D'accord, appelons-les demain. Mais tu viens vraiment jusqu'à la porte avec moi, le premier samedi ?",
+   "moves": [
+    {
+     "move": "Hooks the friend and presents the document in a natural way",
+     "quote": "j'ai tout de suite pensé à toi"
+    },
+    {
+     "move": "Reframes the time cost with a concession and a concrete example",
+     "quote": "Mon cousin Karim était dans le même cas."
+    },
+    {
+     "move": "Draws a consequence from the argument",
+     "quote": "Par conséquent, ce que tu perds en repos, tu le regagnes en efficacité."
+    },
+    {
+     "move": "Turns the camera objection into a benefit",
+     "quote": "c'est justement ce qui rend l'exercice utile"
+    },
+    {
+     "move": "Proposes a softer arrangement for the video",
+     "quote": "tu pourrais demander aux conseillers de visionner ta vidéo avec toi seulement"
+    },
+    {
+     "move": "Offers an alternative plan (call first, trial session, practice at home)",
+     "quote": "Si tu veux, on pourrait aussi commencer par un coup de fil"
+    },
+    {
+     "move": "Closes with urgency and personal support",
+     "quote": "Pense qu'il n'y a que douze places."
+    }
+   ]
+  },
+  {
+   "num": 2,
+   "level": "B1",
+   "text": "Candidat : Salut ! Regarde ce que j'ai trouvé. C'est une formation courte en soudure au Collège Prairie-Nord, à Saskatoon. Elle dure huit semaines. On apprend à lire des plans, on apprend la sécurité et on travaille avec des machines modernes. Dans la région, il manque de soudeurs, alors les employeurs cherchent du monde partout. Je pense que c'est une belle occasion pour toi.\nAmi : Ah oui ? Et c'est quand, les cours ?\nCandidat : Les cours sont du lundi au jeudi, en soirée. Tu peux garder ton travail actuel. Ça coûte 1 800 dollars en tout, mais il y a une bourse pour les nouveaux arrivants. Elle paie la moitié des frais.\nAmi : Tu sais bien que je finis le travail à 17 h et que je suis épuisé le soir. Je ne vois pas comment je pourrais suivre des cours quatre soirs par semaine pendant deux mois.\nCandidat : Oui, je sais que tu es fatigué. C'est vrai, quatre soirs, c'est beaucoup. Mais ce n'est pas pour toujours. C'est seulement huit semaines. Après, tu peux trouver un meilleur emploi avec un meilleur salaire. Tu peux manger quelque chose avant le cours. Et le vendredi, tu es libre, comme le week-end. Je pense que tu peux le faire.\nAmi : 900 $, c'est encore beaucoup d'argent pour moi en ce moment. Et je ne suis même pas sûr que j'aimerais ce métier, alors j'ai peur de payer pour rien.\nCandidat : Je comprends, 900 dollars, c'est de l'argent. Mais un soudeur gagne bien sa vie, et les employeurs ont besoin de soudeurs. Tu vas récupérer cet argent vite. De plus, il y a une séance gratuite pour s'informer, le 15 février. Tu peux y aller pour voir si tu aimes le métier. Si tu n'aimes pas, tu ne paies rien.\nAmi : Oui, peut-être.\nCandidat : Je peux aller avec toi à la séance. On pose des questions ensemble. Ensuite, tu décides. Tu en penses quoi ?\nAmi : D'accord, on y va.\nCandidat : Parfait ! Je note la date dans mon téléphone.",
+   "moves": [
+    {
+     "move": "Presents the document and the opportunity",
+     "quote": "C'est une formation courte en soudure au Collège Prairie-Nord, à Saskatoon."
+    },
+    {
+     "move": "Gives the first argument (jobs are available)",
+     "quote": "il manque de soudeurs"
+    },
+    {
+     "move": "Answers objection 1 (tiredness) with a short time limit",
+     "quote": "Mais ce n'est pas pour toujours."
+    },
+    {
+     "move": "Answers objection 2 (cost, doubt) with the free session",
+     "quote": "une séance gratuite pour s'informer, le 15 février"
+    },
+    {
+     "move": "Offers to go together",
+     "quote": "Je peux aller avec toi à la séance."
+    }
+   ]
+  },
+  {
+   "num": 2,
+   "level": "B2",
+   "text": "Candidat : Dis, tu as cinq minutes ? Je suis tombé sur une annonce du Collège Prairie-Nord, ici à Saskatoon, et je te la montre parce qu'elle parle exactement de ta situation. Ils offrent une formation en soudure de huit semaines, avec de la lecture de plans, de la sécurité en atelier et de la pratique sur des machines modernes. L'annonce dit que la région manque de soudeurs et que les entreprises embauchent un peu partout.\nAmi : Tu sais bien que je finis le travail à 17 h et que je suis épuisé le soir. Je ne vois pas comment je pourrais suivre des cours quatre soirs par semaine pendant deux mois.\nCandidat : Oui, je sais, et je ne vais pas prétendre que ce sera facile. Mais pense à ce que tu m'as dit en décembre : tu en as assez de ton emploi actuel, qui ne mène nulle part. Si tu avais un métier recherché, tu pourrais choisir ton employeur et négocier ton salaire. Moi, quand j'ai changé de domaine, j'ai suivi des cours du soir pendant six mois. Je disais chaque semaine que je n'en pouvais plus, et pourtant, j'ai trouvé un meilleur poste dès la fin. Huit semaines, ça passe vite, et ça ne dure pas toute la vie. Ensuite, tu pourras te présenter chez les employeurs avec une vraie compétence. Tu peux aussi apporter un repas et le manger entre ton travail et le cours, car c'est souvent la faim qui te vide de ton énergie.\nAmi : Peut-être, mais 900 $, c'est encore beaucoup d'argent pour moi en ce moment. Et je ne suis même pas sûr que j'aimerais ce métier, alors j'ai peur de payer pour rien.\nCandidat : Je trouve ta prudence normale. Cela dit, regarde les chiffres : le coût total est de 1 800 dollars, mais la bourse en couvre la moitié pour les nouveaux arrivants, et tu en es un. Donc tu paierais 900 dollars pour un métier où les employeurs se battent pour trouver du monde. Un seul mois de salaire supplémentaire rembourserait déjà une grande partie de cette somme. Et pour la peur de ne pas aimer ça, il y a justement une séance d'information gratuite le 15 février. On irait voir les ateliers, on verrait les machines et on pourrait parler aux formateurs avant de dépenser un seul dollar.\nAmi : Hum. Et si je m'inscris et que je n'arrive pas à suivre ?\nCandidat : Dans ce cas, qu'est-ce que tu dirais si on allait d'abord à la séance d'information avec trois questions en poche : est-ce qu'on peut payer en plusieurs fois, est-ce qu'on rattrape un cours manqué, et est-ce que quelqu'un peut parler de son expérience ? Ensuite, tu choisirais selon les réponses. Et si les soirs semblent vraiment impossibles, rien ne t'empêche de te renseigner sur une prochaine session, quand ton horaire sera meilleur. L'important, c'est d'aller voir, au lieu de décider à l'avance que ce n'est pas pour toi.\nAmi : Bon... Dit comme ça, ça ne me coûte rien d'aller écouter.\nCandidat : Exactement ! Ça ne t'engage à rien, et le soir même tu sauras si ce métier te plaît ou non. Je viendrai avec toi, en sortant du travail, et on pourra même manger un morceau avant. Je mets déjà le 15 février dans mon agenda. Qu'est-ce que tu en dis ?\nAmi : D'accord, on se retrouve là-bas le 15.",
+   "moves": [
+    {
+     "move": "Introduces the document and ties it to the friend's situation",
+     "quote": "elle parle exactement de ta situation"
+    },
+    {
+     "move": "Supports the first argument with a personal fact of the candidate",
+     "quote": "Moi, quand j'ai changé de domaine, j'ai suivi des cours du soir pendant six mois."
+    },
+    {
+     "move": "Gives a practical tip about tiredness",
+     "quote": "Tu peux aussi apporter un repas et le manger entre ton travail et le cours"
+    },
+    {
+     "move": "Answers the money objection with figures from the ad",
+     "quote": "la bourse en couvre la moitié pour les nouveaux arrivants"
+    },
+    {
+     "move": "Answers the fear of wasting money with the free session",
+     "quote": "on pourrait parler aux formateurs avant de dépenser un seul dollar"
+    },
+    {
+     "move": "Suggests concrete questions to ask and a later session as an alternative",
+     "quote": "est-ce qu'on peut payer en plusieurs fois"
+    },
+    {
+     "move": "Closes briefly with company and a practical step",
+     "quote": "Je viendrai avec toi, en sortant du travail"
+    }
+   ]
+  },
+  {
+   "num": 3,
+   "level": "B1",
+   "text": "Candidat : Bonjour ! J'ai une idée pour toi. Voilà une annonce de la Coopérative d'habitation Fundy, à Halifax. C'est un atelier pour acheter sa première maison. Il y a une courtière, un conseiller en prêts et une avocate. Ils répondent à toutes les questions. On apprend à faire un budget et à comparer les taux d'intérêt.\nAmi : Ah bon ? Et c'est quand ?\nCandidat : C'est le jeudi 6 avril, à 19 h, à la bibliothèque centrale. Ça dure deux heures. C'est gratuit, mais il faut s'inscrire sur leur site Internet.\nAmi : Mais moi, je n'ai pas les moyens d'acheter une maison avant plusieurs années. Franchement, je ne vois pas pourquoi j'irais écouter des gens qui parlent de prêts.\nCandidat : Je comprends. Mais c'est justement bien de commencer tôt. Si tu apprends à faire un budget maintenant, tu peux économiser mieux. Moi, j'ai appris des choses utiles dans un atelier comme ça. Tu n'achètes rien ce soir-là. Tu écoutes et tu poses des questions. C'est une soirée seulement.\nAmi : Je me méfie aussi de ces ateliers gratuits. En général, les courtiers veulent seulement te vendre leurs services, et à la fin de la soirée tu te sens obligé de signer quelque chose.\nCandidat : Je comprends ta peur. Mais une avocate participe aussi à l'atelier, et le lieu est la bibliothèque. Ce n'est pas un bureau de vente. Tu n'as rien à signer. Tu peux dire non, c'est simple. Et je viens avec toi, si tu veux. On écoute ensemble.\nAmi : Hum, avec toi, ça va mieux.\nCandidat : On peut aussi partir quand on veut. Si on n'aime pas, on rentre à la maison. Et après, on prend un café et on parle de ce qu'on a appris. Je pense que c'est une soirée utile. Tu peux apporter un cahier et noter les chiffres importants. Ensuite, tu sais mieux combien tu dois économiser chaque mois. Tu viens avec moi ? On peut aussi s'inscrire ensemble ce soir.\nAmi : D'accord, je vais m'inscrire.\nCandidat : Génial ! On le fait ce soir sur le site.",
+   "moves": [
+    {
+     "move": "Presents the document and its speakers",
+     "quote": "C'est un atelier pour acheter sa première maison."
+    },
+    {
+     "move": "Gives the practical facts (date, place, free, registration)",
+     "quote": "C'est gratuit, mais il faut s'inscrire sur leur site Internet."
+    },
+    {
+     "move": "Answers objection 1 (cannot afford a house) by saying to start early",
+     "quote": "c'est justement bien de commencer tôt"
+    },
+    {
+     "move": "Answers objection 2 (distrust) with the lawyer and the library",
+     "quote": "une avocate participe aussi à l'atelier"
+    },
+    {
+     "move": "Offers company and a way out",
+     "quote": "Et je viens avec toi, si tu veux."
+    }
+   ]
+  },
+  {
+   "num": 3,
+   "level": "B2",
+   "text": "Candidat : Tu te souviens que tu me parlais de loyers qui n'arrêtent pas de monter ? Eh bien, j'ai trouvé quelque chose qui pourrait t'intéresser. La Coopérative d'habitation Fundy organise un atelier sur l'achat d'une première maison. Trois spécialistes sont là : une courtière immobilière, une avocate et un conseiller en prêts hypothécaires. On y apprend à calculer son budget, à comparer les taux d'intérêt et à repérer les mauvaises surprises pendant une visite. Ça se passe le jeudi 6 avril à 19 h, à la bibliothèque centrale, et l'entrée ne coûte rien, mais il faut s'inscrire en ligne.\nAmi : Mais moi, je n'ai pas les moyens d'acheter une maison avant plusieurs années. Franchement, je ne vois pas pourquoi j'irais écouter des gens qui parlent de prêts.\nCandidat : Justement, c'est parce que tu as plusieurs années devant toi que c'est le bon moment. Imagine : si tu savais déjà combien une banque te prêterait et quel taux tu pourrais obtenir, tu saurais aussi combien mettre de côté chaque mois. Compare deux personnes : l'une arrive à la banque sans rien savoir, l'autre y arrive avec un budget déjà fait. La deuxième négocie mieux, et elle repère plus vite les mauvaises surprises quand elle visite une maison. Toi, tu ne t'engages à rien. Tu repars simplement avec des chiffres au lieu d'un rêve flou.\nAmi : Je me méfie aussi de ces ateliers gratuits. En général, les courtiers veulent seulement te vendre leurs services, et à la fin de la soirée tu te sens obligé de signer quelque chose.\nCandidat : Tu as raison de te méfier, et je ne te dis pas de faire confiance les yeux fermés. Mais regarde la composition du panel : il n'y a pas seulement la courtière, on y trouve également une avocate, dont le travail consiste à protéger les acheteurs, et un conseiller de prêts qui compare les taux. Ils ne vendent pas tous la même chose, donc tu entends plusieurs avis. Et un petit écart de taux peut changer des milliers de dollars sur la durée d'un prêt, donc mieux vaut comprendre tout cela longtemps avant de signer quoi que ce soit. De plus, ça se tient dans une bibliothèque, pas dans une agence. Si quelqu'un insistait, tu dirais simplement que tu réfléchis. Pour ma part, je n'ai jamais signé quoi que ce soit lors d'une séance d'information.\nAmi : Peut-être. Mais je me sentirais mal à l'aise tout seul.\nCandidat : Alors on y va ensemble, et on se donne une règle du jeu. On s'assoit près de la porte, on note les questions qu'on veut poser, et on ne donne aucun renseignement personnel. Si l'ambiance devient pesante, on se lève et on part, sans explication. Et après, on discute autour d'un café pour comparer ce qu'on a compris. Avant d'y aller, on prépare même trois questions, par exemple sur la mise de fonds minimale et sur les frais cachés, pour ne pas rester muets devant les spécialistes. La soirée devient ainsi un entraînement plutôt qu'un risque. Si tu n'es toujours pas convaincu, tu auras perdu deux heures un jeudi soir, et c'est tout.\nAmi : D'accord pour y aller ensemble, mais je ne veux pas préparer des questions à l'avance. Ça fait trop sérieux pour une première fois.\nCandidat : Comme tu veux, je préparerai les miennes et tu écouteras. Inscrivons-nous tout de suite sur le site de la coopérative, avant que la salle soit pleine. Je m'occupe du café.",
+   "moves": [
+    {
+     "move": "Hooks the friend with something he already said and presents the document",
+     "quote": "Tu te souviens que tu me parlais de loyers qui n'arrêtent pas de monter ?"
+    },
+    {
+     "move": "Turns the 'too early' objection into an argument",
+     "quote": "c'est parce que tu as plusieurs années devant toi que c'est le bon moment"
+    },
+    {
+     "move": "Supports the argument with a hypothetical comparison",
+     "quote": "Compare deux personnes"
+    },
+    {
+     "move": "Concedes the distrust, then answers with the panel and the place",
+     "quote": "Tu as raison de te méfier"
+    },
+    {
+     "move": "Proposes ground rules as an alternative",
+     "quote": "on se donne une règle du jeu"
+    },
+    {
+     "move": "Minimizes the risk and closes",
+     "quote": "tu auras perdu deux heures un jeudi soir, et c'est tout"
+    }
+   ]
+  },
+  {
+   "num": 4,
+   "level": "B1",
+   "text": "Candidat : Salut ! J'ai une idée pour le samedi 17 juin. Regarde cette annonce de Habitat communautaire du Manitoba, à Winnipeg. Ils construisent des logements abordables pour des familles qui ont un petit revenu. Ils cherchent des bénévoles pour poser des murs et peindre une maison. Je voudrais y aller avec toi.\nAmi : Ah oui ? Il faut des compétences ?\nCandidat : Non, il ne faut pas d'expérience. Chaque équipe a un professionnel comme chef. Ils donnent les outils, des gants et des bottes pour la sécurité. Ils offrent aussi un dîner chaud.\nAmi : Tu me connais, je ne suis pas très habile de mes mains. J'ai peur de faire des erreurs et de ralentir tout le monde, ou même de me blesser avec un outil.\nCandidat : Je comprends. Moi non plus, je ne suis pas un expert. Mais le professionnel nous montre quoi faire. Tu peux commencer avec la peinture, c'est facile. Les gants et les bottes te protègent. Si tu as un doute, tu demandes au chef. Personne ne va rire de toi.\nAmi : Une journée entière de travail physique, de 8 h à 16 h, c'est long. Et pourquoi je travaillerais gratuitement un samedi alors que j'ai déjà tant de choses à faire chez moi ?\nCandidat : C'est vrai, c'est une longue journée. Mais tu fais quelque chose d'utile. Une famille va habiter dans cette maison. Ce n'est pas du travail à la maison, c'est une bonne action. Tu rencontres aussi des gens sympathiques. Et tu peux voir le résultat de ton travail le soir.\nAmi : Hum. C'est vrai que c'est pour une bonne cause.\nCandidat : Si tu es trop fatigué, on peut faire des pauses. Et dimanche, je vais t'aider chez toi, si tu veux. On fait ta liste ensemble. Le midi, on mange avec les autres bénévoles. Je pense que ce sera une journée amusante. Tu peux apporter de la bonne humeur, comme dit l'annonce. Je suis sûr que tu vas être content le soir. Alors, tu viens avec moi ?\nAmi : D'accord, je viens.\nCandidat : Merci ! Je m'inscris pour nous deux.",
+   "moves": [
+    {
+     "move": "Presents the document and the cause",
+     "quote": "Ils construisent des logements abordables pour des familles qui ont un petit revenu."
+    },
+    {
+     "move": "States the key reassurance (no experience, equipment provided)",
+     "quote": "Non, il ne faut pas d'expérience."
+    },
+    {
+     "move": "Answers objection 1 (clumsiness) with the professional lead and an easy task",
+     "quote": "Tu peux commencer avec la peinture, c'est facile."
+    },
+    {
+     "move": "Answers objection 2 (long free day) with the meaning of the work",
+     "quote": "Une famille va habiter dans cette maison."
+    },
+    {
+     "move": "Offers an alternative (help at home on Sunday)",
+     "quote": "dimanche, je vais t'aider chez toi"
+    }
+   ]
+  },
+  {
+   "num": 4,
+   "level": "B2",
+   "text": "Candidat : Tiens, regarde ce que j'ai reçu dans ma boîte aux lettres ! C'est l'organisme Habitat communautaire du Manitoba, ici à Winnipeg, qui lance une journée de construction solidaire le 17 juin. Des bénévoles aident des charpentiers à monter des murs et à peindre l'intérieur d'une maison destinée à une famille à faible revenu. Je voulais t'en parler avant de m'inscrire, parce que j'aimerais y aller avec quelqu'un.\nAmi : Tu me connais, je ne suis pas très habile de mes mains. J'ai peur de faire des erreurs et de ralentir tout le monde, ou même de me blesser avec un outil.\nCandidat : Ah, mais c'est justement la bonne nouvelle : ils n'exigent aucune expérience. Chaque équipe est dirigée par un professionnel, et l'organisme fournit tout le matériel, y compris les gants et les bottes de sécurité. Pense à ma première fois sur un chantier, l'an dernier chez mon oncle. Je tenais le marteau à l'envers, et il a ri, puis il m'a montré le bon geste en deux minutes. Au bout d'une heure, je clouais presque droit. Si tu préfères, tu peux demander à commencer par la peinture : tu n'auras aucun outil dangereux dans les mains, et tu verras ton travail avancer tout de suite.\nAmi : Une journée entière de travail physique, de 8 h à 16 h, c'est long. Et pourquoi je travaillerais gratuitement un samedi alors que j'ai déjà tant de choses à faire chez moi ?\nCandidat : Je ne vais pas te mentir, c'est une grosse journée. Cependant, regarde ce qu'on obtient en échange. D'abord, une famille aura un logement qu'elle peut vraiment payer, et c'est concret : le soir, tu pourras montrer du doigt un mur que tu as peint. Ensuite, tu apprends des gestes que tu pourras réutiliser chez toi. Quand tu auras vu comment on prépare un mur, tu perdras beaucoup moins de temps sur tes propres travaux. Et puis, je suis sûr que tu as besoin de changer d'air : les gens que tu rencontres sur ce genre de projet sont presque toujours curieux et gentils, donc c'est aussi une journée de sortie. Tu m'as dit le mois dernier que tu te sentais un peu isolé depuis ton déménagement : une journée en équipe te donnerait quelques visages à saluer dans le quartier.\nAmi : D'accord, mais mes affaires à la maison ne vont pas se faire toutes seules.\nCandidat : Une autre option serait de s'organiser autrement : on y va ensemble le samedi, et le lendemain, dimanche, j'apporte mes outils chez toi et on fait ta liste ensemble. Comme ça, on avance sur tes tâches sans gaspiller ton week-end entier. Et si, vers midi, tu te rends compte que tu es trop fatigué, tu peux ralentir pendant le dîner chaud et reprendre doucement l'après-midi. Si tu te sentais vraiment mal, personne ne t'obligerait à continuer.\nAmi : Hum, dimanche avec toi, ça me convient mieux. Mais je ne suis pas sûr pour le samedi. Je vais y réfléchir.\nCandidat : D'accord, prends ta soirée. De mon côté, je me charge du transport, et j'apporte du café pour la route, puisque le départ est tôt. Au pire, si le menuisier en toi ne se réveille pas, tu auras au moins une bonne histoire à raconter au prochain souper. Je t'envoie un message demain matin, et on s'inscrit si tu es partant. Il faudra des vêtements qui peuvent se salir.\nAmi : Ça marche, je te réponds demain.",
+   "moves": [
+    {
+     "move": "Opens by presenting the document and stating the wish to go together",
+     "quote": "j'aimerais y aller avec quelqu'un"
+    },
+    {
+     "move": "Reassures about skills using the document facts",
+     "quote": "ils n'exigent aucune expérience"
+    },
+    {
+     "move": "Supports reassurance with a personal anecdote",
+     "quote": "Je tenais le marteau à l'envers"
+    },
+    {
+     "move": "Proposes a safer task",
+     "quote": "tu peux demander à commencer par la peinture"
+    },
+    {
+     "move": "Answers the 'work for free' objection with several benefits",
+     "quote": "D'abord, une famille aura un logement qu'elle peut vraiment payer"
+    },
+    {
+     "move": "Offers an alternative arrangement for the friend's own tasks",
+     "quote": "Une autre option serait de s'organiser autrement"
+    },
+    {
+     "move": "Closes warmly with a practical step",
+     "quote": "on s'inscrit si tu es partant"
+    }
+   ]
+  },
+  {
+   "num": 5,
+   "level": "B1",
+   "text": "Candidat : Salut ! Je voudrais te parler d'un cours. C'est du yoga doux en plein air au parc Beacon Hill, à Victoria. Le cours est chaque mercredi à 18 h 30, pendant huit semaines. La professeure est certifiée. Le cours est pour tous les niveaux. Je pense que c'est parfait pour toi, parce que tu as beaucoup de stress en ce moment.\nAmi : Du yoga ? Hmm.\nCandidat : Oui ! Les tapis sont prêtés sur place. S'il pleut, le cours est dans une salle communautaire à côté. Tu apportes de l'eau et des vêtements confortables.\nAmi : Le yoga, ce n'est pas pour moi. Je suis trop raide, et je vais avoir l'air ridicule à côté de gens qui font des postures impossibles.\nCandidat : Mais le cours est pour tous les niveaux. Il y a des débutants, comme toi et moi. La professeure montre des postures faciles. Tu fais seulement les postures qui sont possibles pour toi. Moi aussi, je suis raide, et ça va. Personne ne regarde les autres. Tout le monde pense à sa respiration.\nAmi : Et franchement, 80 $ pour faire des étirements dans un parc, c'est cher. Je peux regarder des vidéos gratuites sur Internet et pratiquer chez moi, sans payer.\nCandidat : C'est vrai que les vidéos sont gratuites. Mais avec une vraie professeure, tu apprends les bonnes postures. Elle peut corriger ton dos. Et c'est agréable d'être dehors dans un parc. En plus, tu peux payer seulement 12 dollars pour essayer une séance.\nAmi : Ah, 12 dollars, c'est mieux.\nCandidat : Oui ! Si tu aimes, tu continues. Si tu n'aimes pas, tu arrêtes. Je viens avec toi, et après le cours, on mange une glace. Le yoga est bon pour le dos et pour le stress. Après une longue semaine, c'est très relaxant. Le parc est beau au printemps. J'aime bien faire du sport avec un ami. Alors, tu viens mercredi ?\nAmi : D'accord, j'essaie une fois.\nCandidat : Super ! Je t'envoie l'adresse du parc.",
+   "moves": [
+    {
+     "move": "Presents the document and ties it to the friend's stress",
+     "quote": "C'est du yoga doux en plein air au parc Beacon Hill, à Victoria."
+    },
+    {
+     "move": "Gives practical details to reassure",
+     "quote": "Les tapis sont prêtés sur place."
+    },
+    {
+     "move": "Answers objection 1 (stiffness) with beginners and a personal admission",
+     "quote": "Moi aussi, je suis raide, et ça va."
+    },
+    {
+     "move": "Answers objection 2 (price) by comparing with a teacher",
+     "quote": "avec une vraie professeure, tu apprends les bonnes postures"
+    },
+    {
+     "move": "Offers a cheaper trial as an alternative",
+     "quote": "tu peux payer seulement 12 dollars pour essayer une séance"
+    },
+    {
+     "move": "Closes with a concrete invitation",
+     "quote": "Alors, tu viens mercredi ?"
+    }
+   ]
+  },
+  {
+   "num": 5,
+   "level": "B2",
+   "text": "Candidat : Dis donc, tu dors mieux depuis que tu as changé de poste ? Non ? Alors écoute ça. Il y a un cours de yoga doux dans le parc Beacon Hill, tous les mercredis à 18 h 30, de début mai à la fin de juin. C'est une professeure certifiée qui l'anime, et le cours s'adresse à tous les niveaux. Ils prêtent même les tapis, et s'il pleut, tout le monde se replie dans la salle communautaire d'à côté. J'ai pensé que ça te ferait du bien de décompresser après ta semaine.\nAmi : Le yoga, ce n'est pas pour moi. Je suis trop raide, et je vais avoir l'air ridicule à côté de gens qui font des postures impossibles.\nCandidat : Je te le dis franchement : si c'était un cours pour des gens souples, je ne t'en parlerais pas. Mais l'annonce précise que c'est adapté à tous les niveaux, ce qui veut dire que la professeure prévoit des versions faciles de chaque posture. Pense à la salle : chacun est concentré sur son propre souffle, donc personne ne regarde les autres, et personne ne remarque que tu n'arrives pas à toucher tes genoux. Le cadre compte aussi : respirer en plein air, avec les arbres autour, ce n'est pas la même chose que de s'étirer entre le canapé et la télé. Et puis, c'est justement parce qu'on est raide qu'on a besoin de ce genre de cours. On n'attend pas d'être souple pour commencer : on devient souple en pratiquant.\nAmi : Et franchement, 80 $ pour faire des étirements dans un parc, c'est cher. Je peux regarder des vidéos gratuites sur Internet et pratiquer chez moi, sans payer.\nCandidat : Tu as raison, les vidéos existent, et je ne prétends pas que le cours soit indispensable. Mais je te demande une chose : combien de fois as-tu fini une vidéo jusqu'au bout ? Moi, quand je suis seul sur mon canapé, j'arrête au bout de dix minutes. Avec un rendez-vous fixe et un groupe, je me présente chaque semaine. De plus, une vidéo ne voit pas ton dos : la professeure, elle, peut corriger ta posture avant que tu te fasses mal. Si on divise les 80 dollars par huit séances, ça revient à dix dollars chacune, ce qui est moins cher qu'une séance à la pièce.\nAmi : Hmm, le calcul est juste. Mais si je n'aime pas, j'aurai payé pour rien.\nCandidat : Et si tu n'achetais pas la série complète tout de suite ? Une séance coûte 12 dollars, donc tu essaies un mercredi, et tu décides ensuite. Si tu aimes, tu prends la série. Sinon, tu auras payé le prix d'un repas, rien de plus. En attendant, tu peux continuer les vidéos le week-end, si tu y tiens. Je viendrai avec toi, on arrivera dix minutes avant l'heure, et après, on ira marcher un peu dans le parc.\nAmi : Bon, ça me paraît raisonnable. Je viendrai essayer une fois.\nCandidat : Parfait ! Tu verras, la première séance est souvent la plus difficile, et ensuite ça devient un petit rituel agréable, surtout au printemps. Apporte une bouteille d'eau et des vêtements confortables, et laisse-moi m'occuper du reste. Je te retrouve à l'entrée du parc mercredi prochain, et je te rappelle l'heure la veille.",
+   "moves": [
+    {
+     "move": "Hooks the friend with a personal concern and presents the course",
+     "quote": "tu dors mieux depuis que tu as changé de poste"
+    },
+    {
+     "move": "Uses the document to answer the 'too stiff' objection",
+     "quote": "l'annonce précise que c'est adapté à tous les niveaux"
+    },
+    {
+     "move": "Reassures that nobody watches the others",
+     "quote": "chacun est concentré sur son propre souffle"
+    },
+    {
+     "move": "Turns the weakness into a reason to attend",
+     "quote": "on devient souple en pratiquant"
+    },
+    {
+     "move": "Answers the 'free videos' objection with motivation and correction",
+     "quote": "une vidéo ne voit pas ton dos"
+    },
+    {
+     "move": "Does the price calculation",
+     "quote": "ça revient à dix dollars chacune"
+    },
+    {
+     "move": "Offers a one-session trial as an alternative",
+     "quote": "Et si tu n'achetais pas la série complète tout de suite ?"
+    }
+   ]
+  }
+ ]
+}

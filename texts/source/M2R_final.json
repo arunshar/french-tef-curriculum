@@ -1,0 +1,574 @@
+{
+ "chunk": "M2R",
+ "qpt": 5,
+ "texts": [
+  {
+   "num": 1,
+   "title": "Réparer un téléphone à Fredericton",
+   "level": "A2",
+   "kind": "Ad",
+   "topic": "Technology",
+   "note": "",
+   "body": "Répar-Tech : on répare vos téléphones et vos tablettes\n\nVotre téléphone est tombé ? L'écran est cassé ? Venez chez Répar-Tech, au 48, rue Westmorland, à Fredericton. Nous réparons les téléphones et les tablettes depuis huit ans.\n\nVoici nos prix. Un nouvel écran coûte 89 $. Une nouvelle batterie coûte 59 $. Si votre téléphone est mouillé, le nettoyage coûte 39 $. Le prix comprend le travail et la pièce.\n\nLa plupart des réparations prennent une heure. Vous pouvez attendre dans notre salon ou aller prendre un café. Nous vous appelons quand le téléphone est prêt. Pour une réparation plus longue, vous laissez votre appareil et nous le gardons un ou deux jours.\n\nCe mois-ci, nous avons une offre. Si vous apportez un vieux téléphone qui ne marche plus, nous vous donnons 10 $ de réduction. Nous recyclons les vieux appareils.\n\nImportant : sauvegardez vos photos avant de venir, parce que nous pouvons effacer des données pendant une réparation. Le magasin est ouvert du mardi au samedi, de 10 h à 18 h. Il est fermé le dimanche et le lundi. Téléphone : 506-555-0142.",
+   "questions": [
+    {
+     "stem": "Un client veut un nouvel écran, une nouvelle batterie et un nettoyage. Combien paie-t-il ?",
+     "hint": "",
+     "key": "Cent quatre-vingt-sept dollars",
+     "distractors": [
+      "Cent vingt-huit dollars",
+      "Cent quatre-vingt-dix-sept dollars",
+      "Cent quarante-huit dollars"
+     ],
+     "reason": "The learner adds the three prices: 89 + 59 + 39 = 187 dollars.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que doit faire le client avant de venir au magasin ?",
+     "hint": "",
+     "key": "Copier ses photos ailleurs, pour ne pas les perdre",
+     "distractors": [
+      "Prendre rendez-vous par téléphone avant sa visite au magasin",
+      "Payer la pièce à l'avance sur le site du magasin",
+      "Retirer la batterie de l'appareil à la maison"
+     ],
+     "reason": "The ad says \"sauvegardez vos photos avant de venir\" because data can be erased.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi Répar-Tech donne-t-il 10 $ de réduction pour un vieux téléphone ?",
+     "hint": "",
+     "key": "Il veut récupérer les vieux appareils pour les recycler",
+     "distractors": [
+      "Il veut vendre plus de téléphones neufs ce mois-ci",
+      "Il veut remercier les clients des huit dernières années",
+      "Il veut que les clients reviennent après la réparation"
+     ],
+     "reason": "The ad links the offer for an old phone to \"Nous recyclons les vieux appareils.\"",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Un client arrive lundi à 11 h avec une tablette cassée. Que se passe-t-il ?",
+     "hint": "",
+     "key": "Le magasin est fermé et il doit revenir un autre jour",
+     "distractors": [
+      "Un employé répare la tablette pendant qu'il prend un café",
+      "Le magasin ferme dans une heure, mais il laisse l'appareil",
+      "Le magasin est ouvert, mais il doit payer d'abord"
+     ],
+     "reason": "The shop is open Tuesday to Saturday: \"Il est fermé le dimanche et le lundi.\" The learner combines the day with the hours.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Combien de temps dure la plupart des réparations ?",
+     "hint": "",
+     "key": "Environ soixante minutes",
+     "distractors": [
+      "Entre une demi-journée et un jour",
+      "Un jour ou deux, selon la pièce",
+      "Une quinzaine de minutes seulement"
+     ],
+     "reason": "The ad says \"La plupart des réparations prennent une heure.\"",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 2,
+   "title": "Renouveler son permis à Regina",
+   "level": "A2",
+   "kind": "Notice",
+   "topic": "Government services",
+   "note": "",
+   "body": "Avis : renouvellement du permis de conduire\n\nVotre permis de conduire arrive bientôt à échéance ? Voici ce que vous devez savoir.\n\nVous pouvez renouveler votre permis cinq semaines avant la date de fin. N'attendez pas le dernier jour. Pour renouveler, apportez votre ancien permis et une preuve d'adresse, comme une facture d'électricité de moins de trois mois. Apportez aussi une carte de crédit ou de l'argent. Le renouvellement coûte 75 $ pour cinq ans.\n\nLe bureau du boulevard Albert, à Regina, est ouvert du lundi au vendredi, de 8 h 30 à 16 h 30. Le samedi, il est ouvert de 9 h à 12 h, mais seulement avec un rendez-vous. Pour prendre rendez-vous, téléphonez au 306-555-0177 ou allez sur le site www.bureaupermis-regina.example.\n\nSi vous avez 70 ans ou plus, vous passez un petit test de vue. Le test dure dix minutes. Si vous portez des lunettes, apportez-les.\n\nAprès la visite, vous recevez un permis temporaire en papier. Le nouveau permis arrive par la poste en deux semaines. En cas de problème, appelez-nous.",
+   "questions": [
+    {
+     "stem": "Quand peut-on commencer à renouveler son permis ?",
+     "hint": "",
+     "key": "Cinq semaines avant son expiration",
+     "distractors": [
+      "Le jour de la date de fin seulement",
+      "Deux semaines avant la date de fin",
+      "Trois mois avant la date de fin"
+     ],
+     "reason": "The notice says \"Vous pouvez renouveler votre permis cinq semaines avant la date de fin.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Une femme de 72 ans qui porte des lunettes vient renouveler son permis. Que doit-elle apporter ?",
+     "hint": "",
+     "key": "Son ancien permis, une preuve d'adresse et ses lunettes",
+     "distractors": [
+      "Son ancien permis et un certificat signé par son médecin",
+      "Sa carte d'assurance maladie et ses lunettes",
+      "Une preuve d'adresse et un permis temporaire"
+     ],
+     "reason": "The learner combines the general list (old license, proof of address) with the over-70 vision test: \"Si vous portez des lunettes, apportez-les.\"",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que doit faire une personne qui veut venir un samedi ?",
+     "hint": "",
+     "key": "Prendre rendez-vous avant de venir au bureau",
+     "distractors": [
+      "Arriver avant 9 h pour avoir une place",
+      "Payer le renouvellement à l'avance en ligne",
+      "Passer d'abord le test de vue à la maison"
+     ],
+     "reason": "The notice says Saturday is open \"seulement avec un rendez-vous.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que reçoit le client le jour de sa visite ?",
+     "hint": "",
+     "key": "Un permis provisoire en attendant le nouveau",
+     "distractors": [
+      "Le nouveau permis, qu'il garde tout de suite",
+      "Une carte valable pour dix ans de plus",
+      "Un reçu à montrer au bureau de poste"
+     ],
+     "reason": "The notice says \"vous recevez un permis temporaire en papier\" and the new license comes by mail.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quel est le but principal de cet avis ?",
+     "hint": "",
+     "key": "Expliquer comment renouveler son permis de conduire",
+     "distractors": [
+      "Annoncer que le prix du permis a augmenté",
+      "Dire que le bureau a changé d'adresse",
+      "Demander à tous les conducteurs de passer un test de vue"
+     ],
+     "reason": "The whole notice lists when, what to bring, the hours and what happens after the visit, so its aim is to explain the renewal steps.",
+     "qtype": "main idea"
+    }
+   ]
+  },
+  {
+   "num": 3,
+   "title": "Un réfrigérateur remis à neuf à Sherbrooke",
+   "level": "B1",
+   "kind": "Review",
+   "topic": "Shopping and money",
+   "note": "",
+   "body": "Avis client : Électro-Seconde, à Sherbrooke. Quatre étoiles sur cinq.\n\nMon vieux réfrigérateur est tombé en panne en octobre. Un appareil neuf coûtait plus de 1 400 $, et je n'avais pas cette somme. Une amie m'a parlé d'Électro-Seconde, un magasin qui vend des appareils usagés et des appareils remis à neuf. J'y suis allée un samedi matin.\n\nLe vendeur, Hugo, a pris le temps de m'expliquer la différence. Un appareil usagé est vendu tel quel. Un appareil remis à neuf a été vérifié par un technicien, et il a une garantie d'un an. L'équivalent usagé coûtait 440 $, et le modèle remis à neuf, 590 $. J'ai choisi le deuxième, parce que le vendeur m'a dit que les pannes sont plus rares.\n\nLa livraison coûte 40 $, mais elle est gratuite si l'achat dépasse 500 $. Le camion est arrivé à l'heure, et les livreurs ont retiré mon vieil appareil sans frais. Le magasin est ouvert du mardi au samedi.\n\nUn seul point m'a déçue : le service après-vente répond seulement par téléphone. Quand j'ai eu une question sur le filtre, j'ai attendu vingt minutes avant de parler à quelqu'un.\n\nMon conseil : si vous achetez un gros appareil, demandez la garantie par écrit. Il faudrait aussi que le magasin ajoute une adresse courriel pour les questions simples. Je recommande tout de même cette adresse.",
+   "questions": [
+    {
+     "stem": "Pourquoi l'auteure n'a-t-elle pas acheté un réfrigérateur neuf ?",
+     "hint": "",
+     "key": "Elle n'avait pas assez d'argent pour une telle dépense",
+     "distractors": [
+      "Elle voulait d'abord essayer un appareil de son amie",
+      "Elle trouvait les modèles neufs trop gros pour sa cuisine",
+      "Elle attendait une réduction de prix après l'hiver"
+     ],
+     "reason": "She writes \"un appareil neuf coûtait plus de 1 400 $, et je n'avais pas cette somme.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi l'auteure choisit-elle l'appareil remis à neuf, même s'il coûte plus cher ?",
+     "hint": "",
+     "key": "Elle pense qu'il tombera moins souvent en panne grâce au contrôle et à la garantie",
+     "distractors": [
+      "Elle veut profiter de la livraison gratuite sous 500 $",
+      "Elle préfère un appareil qui a déjà servi à un client",
+      "Elle ne trouve pas de modèle usagé dans ce magasin"
+     ],
+     "reason": "The learner infers the choice from two places: the technician check and one-year warranty, and the seller's remark that breakdowns are rarer.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Combien l'auteure paie-t-elle pour son réfrigérateur, livraison comprise ?",
+     "hint": "",
+     "key": "590 $, parce que la livraison est gratuite pour cet achat",
+     "distractors": [
+      "630 $, parce qu'elle doit ajouter la livraison au prix de l'appareil",
+      "440 $, parce qu'elle a finalement pris l'appareil usagé",
+      "590 $ plus un supplément pour retirer l'ancien appareil"
+     ],
+     "reason": "The price is 590 $, which is over 500 $, so delivery is free, and the old fridge was removed \"sans frais\". The learner combines these facts.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que pense l'auteure du magasin dans l'ensemble ?",
+     "hint": "",
+     "key": "Elle est satisfaite, mais elle regrette le service après-vente",
+     "distractors": [
+      "Elle est enthousiaste et ne voit aucun problème dans ce magasin",
+      "Elle est déçue, mais elle aime les prix des appareils",
+      "Elle hésite à conseiller ce magasin à ses amis"
+     ],
+     "reason": "She gives four stars, praises Hugo and the delivery, names one disappointment and ends with \"Je recommande tout de même cette adresse.\"",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Quelle amélioration l'auteure propose-t-elle au magasin ?",
+     "hint": "",
+     "key": "Permettre de poser les questions simples par écrit",
+     "distractors": [
+      "Mieux expliquer la différence entre les deux types d'appareils",
+      "Baisser le prix de la livraison sous 500 $",
+      "Embaucher un deuxième technicien pour le samedi"
+     ],
+     "reason": "She writes \"il faudrait aussi que le magasin ajoute une adresse courriel pour les questions simples.\"",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 4,
+   "title": "Une murale rue Gottingen",
+   "level": "B1",
+   "kind": "Short article",
+   "topic": "Culture and arts",
+   "note": "",
+   "body": "Une murale pour le mur de la boulangerie\n\nDepuis lundi, un grand mur gris de la rue Gottingen, à Halifax, change de visage. L'artiste Léa Doucet y peint une murale de douze mètres de long avec huit jeunes du quartier. Le mur appartient à la boulangerie Pain d'Acadie, dont le propriétaire, Marc Cormier, a lancé l'idée.\n\nLe projet a commencé par une réunion publique en mai. Les voisins ont choisi le thème : l'histoire des familles qui ont habité le quartier. « Je voulais que chacun se reconnaisse dans le dessin », explique Léa Doucet. Elle a donc demandé aux habitants d'apporter de vieilles photos, et elle en a copié plusieurs sur le mur.\n\nLe budget est de 9 000 $. La Ville en paie la moitié. Le reste vient de trois commerces du quartier et d'une collecte en ligne. Certains voisins se demandent toutefois si la peinture va rester belle après les hivers de la région. Léa Doucet répond que sa peinture spéciale dure au moins quinze ans, et que l'équipe nettoiera le mur chaque printemps.\n\nLes jeunes, eux, apprennent beaucoup. Ils apprennent à préparer un mur et à travailler en équipe. Une des participantes, Aïcha, 16 ans, dit qu'elle veut maintenant étudier les arts visuels.\n\nLa murale sera terminée à la fin d'août. L'équipe organisera une petite fête le premier samedi de septembre, avec de la musique et du pain gratuit.",
+   "questions": [
+    {
+     "stem": "Qui a lancé l'idée de cette murale ?",
+     "hint": "",
+     "key": "Le patron du commerce dont le mur sert de support",
+     "distractors": [
+      "L'artiste, après une réunion avec la Ville",
+      "Les jeunes du quartier, pendant un cours d'art",
+      "Un groupe de voisins, lors d'une collecte en ligne"
+     ],
+     "reason": "The article says the bakery owner \"Marc Cormier, a lancé l'idée\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Comment les habitants ont-ils participé au projet ?",
+     "hint": "",
+     "key": "Ils ont décidé du thème et fourni des images d'autrefois",
+     "distractors": [
+      "Ils ont peint le mur avec l'artiste pendant les fins de semaine",
+      "Ils ont payé la moitié du budget par une collecte",
+      "Ils ont choisi l'artiste lors de la réunion de mai"
+     ],
+     "reason": "The learner combines the May meeting where neighbors chose the theme with the request to bring old photos that the artist copied.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pourquoi Léa Doucet parle-t-elle de sa peinture spéciale et du nettoyage au printemps ?",
+     "hint": "",
+     "key": "Pour rassurer les voisins qui craignent que le mur vieillisse mal",
+     "distractors": [
+      "Pour expliquer pourquoi le budget du projet est aussi élevé cette année",
+      "Pour montrer aux jeunes comment préparer un mur",
+      "Pour demander de l'aide aux commerces du quartier"
+     ],
+     "reason": "She answers the neighbors' worry about winters with \"sa peinture spéciale dure au moins quinze ans\" and yearly cleaning.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Combien d'argent les commerces et la collecte en ligne donnent-ils ensemble ?",
+     "hint": "",
+     "key": "4 500 $, soit la moitié du budget",
+     "distractors": [
+      "3 000 $, soit le tiers du budget total",
+      "9 000 $, soit le budget complet",
+      "2 250 $, soit le quart du budget"
+     ],
+     "reason": "The budget is 9 000 $ and the city pays half, so the rest, 4 500 $, comes from shops and the online fundraiser.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Quel effet le projet a-t-il sur les jeunes ?",
+     "hint": "",
+     "key": "Ils acquièrent des savoir-faire et l'un d'eux découvre une vocation",
+     "distractors": [
+      "Ils reçoivent un diplôme de la Ville à la fin du projet",
+      "Ils obtiennent un emploi à la boulangerie à la fin du projet",
+      "Ils apprennent à peindre sans l'aide de l'artiste"
+     ],
+     "reason": "The teens learn to prepare a wall and to work as a team, and Aïcha says she now wants to study visual arts.",
+     "qtype": "inference"
+    }
+   ]
+  },
+  {
+   "num": 5,
+   "title": "Le groupe de course du mardi à Kelowna",
+   "level": "B1",
+   "kind": "Email",
+   "topic": "Sports and fitness",
+   "note": "",
+   "body": "Objet : Début du groupe de course du mardi\n\nBonjour à toutes et à tous,\n\nMerci d'avoir répondu si nombreux : nous serons vingt-quatre personnes mardi soir ! Voici les détails pour la première séance.\n\nRendez-vous à 18 h 30, mais pas au stationnement habituel. Des travaux bloquent l'entrée du parc. Retrouvons-nous devant le café Okanagan, près du pont. Il faudrait que vous arriviez dix minutes plus tôt, pour que nous puissions faire l'échauffement ensemble.\n\nCe groupe est pour les débutants. Nous allons courir une minute, puis marcher deux minutes, et ainsi de suite pendant trente minutes. Chaque semaine, nous allons courir un peu plus longtemps. Ne vous inquiétez pas : personne ne sera laissé derrière. Si vous courez déjà régulièrement, vous pourriez rejoindre le groupe du jeudi, où le rythme est plus rapide.\n\nQuelques conseils. Il est important que vous portiez de bonnes chaussures. Ce n'est pas la peine d'acheter un modèle cher, mais les vieilles chaussures de tennis ne suffisent pas. Apportez de l'eau. S'il pleut, nous courons quand même, sauf en cas d'orage. Dans ce cas, j'écrirai à tout le monde avant 16 h.\n\nDernière chose : la saison coûte 60 $ pour dix semaines. Vous pouvez payer en personne mardi, en argent comptant ou par carte. Si c'est trop cher, parlez-m'en : nous trouverons une solution.\n\nÀ mardi !\n\nSamira Haddad\nCoordonnatrice, Course Kelowna",
+   "questions": [
+    {
+     "stem": "Pourquoi le rendez-vous n'a-t-il pas lieu au stationnement habituel ?",
+     "hint": "",
+     "key": "Des travaux empêchent d'entrer dans le parc",
+     "distractors": [
+      "Le café Okanagan offre un rabais aux coureurs",
+      "Le groupe est devenu trop grand pour cet endroit",
+      "Les coureurs doivent traverser le pont avant 18 h"
+     ],
+     "reason": "The email says \"Des travaux bloquent l'entrée du parc.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "À quelle personne le groupe du jeudi conviendrait-il ?",
+     "hint": "",
+     "key": "À quelqu'un qui court déjà souvent et veut aller plus vite",
+     "distractors": [
+      "À quelqu'un qui préfère marcher beaucoup plus longtemps que courir",
+      "À quelqu'un qui veut courir moins longtemps que les débutants",
+      "À quelqu'un qui n'a pas encore de bonnes chaussures"
+     ],
+     "reason": "The Thursday group is for people who \"courez déjà régulièrement\", with \"le rythme plus rapide\", while the Tuesday group is for beginners.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pourquoi la coordonnatrice écrit-elle « ne vous inquiétez pas » ?",
+     "hint": "",
+     "key": "Elle veut calmer les débutants qui doutent de leur forme",
+     "distractors": [
+      "Elle veut annoncer que la saison a un prix réduit",
+      "Elle veut expliquer que les travaux seront bientôt finis",
+      "Elle veut dire que la pluie ne change rien à la séance"
+     ],
+     "reason": "The phrase follows the description of the run-walk plan and is followed by \"personne ne sera laissé derrière\", which reassures beginners.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Dans quel cas les participants recevront-ils un message avant la séance ?",
+     "hint": "",
+     "key": "Quand un orage risque d'empêcher la course",
+     "distractors": [
+      "Quand il pleut et qu'il faut changer d'endroit",
+      "Quand quelqu'un oublie de payer la saison",
+      "Quand le groupe du jeudi manque de coureurs"
+     ],
+     "reason": "The organizer says they run in the rain \"sauf en cas d'orage. Dans ce cas, j'écrirai à tout le monde avant 16 h.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Combien coûte chaque semaine d'entraînement ?",
+     "hint": "",
+     "key": "Six dollars par semaine de course",
+     "distractors": [
+      "Dix dollars par semaine de course",
+      "Quinze dollars par semaine de course",
+      "Soixante dollars par semaine de course"
+     ],
+     "reason": "The season costs 60 $ for ten weeks, so each week costs 6 $.",
+     "qtype": "inference"
+    }
+   ]
+  },
+  {
+   "num": 6,
+   "title": "Le samedi de trop à Thunder Bay",
+   "level": "B1",
+   "kind": "Advice column",
+   "topic": "Work",
+   "note": "",
+   "body": "Courrier du travail\n\nQuestion : « Je travaille depuis trois ans dans un entrepôt de matériaux de construction à Thunder Bay. Depuis janvier, mon patron me demande de venir un samedi sur deux, parce qu'un collègue est parti et qu'on n'a pas encore trouvé de remplaçant. Au début, j'ai accepté, car on m'a promis que ce serait temporaire. Mais nous sommes en juin, et rien n'a changé. Je suis fatigué, et mes enfants me voient moins. J'ai peur de dire non et de perdre la confiance de mon patron. Que dois-je faire ? » Étienne\n\nRéponse : Étienne, votre situation est plus courante que vous ne le pensez. Je comprends votre peur, mais votre patron a une responsabilité : c'est à lui d'embaucher quelqu'un.\n\nD'abord, il vaudrait mieux ne pas parler quand vous êtes fâché. Demandez un rendez-vous de quinze minutes et préparez trois faits : depuis quand vous travaillez les samedis, combien d'heures cela représente, et ce qu'on vous avait promis. Ensuite, proposez une solution plutôt qu'un reproche. Par exemple, vous pourriez accepter un samedi par mois jusqu'à l'arrivée d'un nouvel employé, à condition d'avoir une date précise. Enfin, écrivez un courriel après la rencontre pour résumer la réponse : une promesse écrite est plus difficile à oublier.\n\nUn dernier point. Vérifiez les règles de votre province sur les heures supplémentaires, car elles sont souvent mieux payées. Il se peut que votre patron ne le sache même pas.\n\nLa conversation sera peut-être difficile. Mais un bon patron préfère un employé honnête à un employé épuisé qui finit par partir.",
+   "questions": [
+    {
+     "stem": "Pourquoi Étienne a-t-il accepté de travailler le samedi au début ?",
+     "hint": "",
+     "key": "Son patron lui a dit que la situation était provisoire",
+     "distractors": [
+      "Un collègue lui a demandé de l'aider en janvier",
+      "Son patron lui offrait un meilleur salaire",
+      "Il voulait montrer qu'il méritait une promotion"
+     ],
+     "reason": "Étienne writes \"on m'a promis que ce serait temporaire.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que veut dire l'auteur de la réponse par « votre patron a une responsabilité » ?",
+     "hint": "",
+     "key": "C'est au patron de régler le manque de personnel",
+     "distractors": [
+      "Le patron doit expliquer pourquoi un collègue est parti",
+      "Le patron doit décider quels samedis Étienne travaille",
+      "Le patron doit recevoir un rapport sur les heures"
+     ],
+     "reason": "She completes the sentence herself: \"c'est à lui d'embaucher quelqu'un\", which answers the staff shortage.",
+     "qtype": "reference"
+    },
+    {
+     "stem": "Pourquoi la personne qui répond conseille-t-elle d'écrire un courriel après la rencontre ?",
+     "hint": "",
+     "key": "Pour garder une preuve des promesses du patron",
+     "distractors": [
+      "Pour s'excuser d'avoir parlé avec colère",
+      "Pour demander un deuxième rendez-vous avec le patron",
+      "Pour remercier le patron de sa confiance"
+     ],
+     "reason": "She says \"une promesse écrite est plus difficile à oublier.\"",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Quelle solution Étienne peut-il proposer à son patron ?",
+     "hint": "",
+     "key": "Réduire ses samedis pendant une période limitée et connue",
+     "distractors": [
+      "Arrêter complètement de venir le samedi dès le mois de juillet",
+      "Prendre un congé jusqu'à l'arrivée du remplaçant",
+      "Chercher lui-même un remplaçant parmi ses amis"
+     ],
+     "reason": "The learner combines \"un samedi par mois\" with \"jusqu'à l'arrivée d'un nouvel employé\" and \"une date précise\": fewer Saturdays for a limited time.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Quelle est l'attitude de la personne qui répond envers Étienne ?",
+     "hint": "",
+     "key": "Elle le comprend et l'encourage à agir calmement",
+     "distractors": [
+      "Elle trouve qu'il exagère et qu'il doit accepter",
+      "Elle pense qu'il doit quitter son emploi rapidement",
+      "Elle lui reproche son manque de courage"
+     ],
+     "reason": "She starts with \"Je comprends votre peur\", gives a calm step-by-step plan and ends by saying an honest employee is better than an exhausted one.",
+     "qtype": "attitude"
+    }
+   ]
+  },
+  {
+   "num": 7,
+   "title": "Après l'extraction d'une dent à Moncton",
+   "level": "B1",
+   "kind": "Instructions",
+   "topic": "Health",
+   "note": "",
+   "body": "Après l'extraction d'une dent : instructions pour les 48 prochaines heures\nClinique dentaire du Plateau, à Moncton\n\nVous venez de faire retirer une dent. Voici ce qu'il faut faire pour que la guérison se passe bien.\n\nAujourd'hui, mordez doucement sur la gaze pendant une heure, puis changez-la si elle est rouge. Un peu de sang est normal pendant la première journée. Ne crachez pas et ne rincez pas votre bouche aujourd'hui, parce que cela peut déplacer le caillot qui protège la plaie. Pour la douleur, prenez le médicament que nous vous avons recommandé. Il vaut mieux le prendre avant que la douleur devienne forte, car il agit alors plus vite.\n\nMangez des aliments froids ou tièdes : yogourt, compote, soupe pas trop chaude. N'utilisez pas de paille. Évitez le café, l'alcool et la cigarette pendant deux jours. Dormez la tête un peu haute, avec deux oreillers.\n\nDemain, vous pourrez rincer votre bouche avec de l'eau salée : une demi-cuillère à thé de sel dans un verre d'eau tiède. Brossez-vous les dents comme d'habitude, mais évitez la zone de l'extraction.\n\nAppelez-nous au 506-555-0119 si le saignement continue après quatre heures, si vous avez de la fièvre, ou si la douleur augmente après le troisième jour. En cas d'urgence le soir ou la fin de semaine, rendez-vous à l'urgence de l'hôpital le plus proche.",
+   "questions": [
+    {
+     "stem": "Pourquoi ne faut-il pas cracher aujourd'hui ?",
+     "hint": "",
+     "key": "Ce geste peut faire bouger la protection naturelle de la plaie",
+     "distractors": [
+      "Il faut laisser la gaze dans la bouche pendant toute la journée",
+      "Le sang risque de tacher les vêtements du patient",
+      "Le médicament ne marche pas si on crache souvent"
+     ],
+     "reason": "The text says rinsing or spitting \"peut déplacer le caillot qui protège la plaie.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Un patient a très mal parce qu'il a attendu pour prendre son médicament. Que devrait-il faire la prochaine fois ?",
+     "hint": "",
+     "key": "Prendre son médicament dès les premiers signes de gêne",
+     "distractors": [
+      "Rincer sa bouche avec de l'eau salée dès le soir de l'extraction",
+      "Appeler la clinique avant de prendre quoi que ce soit",
+      "Mordre plus longtemps sur la gaze avant de dormir"
+     ],
+     "reason": "The text advises taking the medicine \"avant que la douleur devienne forte\" because it then works faster. The learner applies this to the patient's situation.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Dans quel cas faut-il téléphoner à la clinique ?",
+     "hint": "",
+     "key": "Si le saignement dure plus de quatre heures",
+     "distractors": [
+      "Si la gaze devient rouge après une heure",
+      "Si la douleur est forte le premier soir",
+      "Si l'on ne peut pas se rincer la bouche demain"
+     ],
+     "reason": "The text says to call \"si le saignement continue après quatre heures\", while a red gauze only needs changing.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quel est le but principal de ce document ?",
+     "hint": "",
+     "key": "Aider le patient à bien guérir pendant les deux premiers jours",
+     "distractors": [
+      "Expliquer comment se brosser les dents tous les jours",
+      "Décrire les différentes façons de retirer une dent à la clinique",
+      "Présenter les prix des soins à la clinique"
+     ],
+     "reason": "The title and the opening sentence say the document gives instructions for the next 48 hours so that healing goes well.",
+     "qtype": "main idea"
+    },
+    {
+     "stem": "Quelle différence y a-t-il entre aujourd'hui et demain pour la bouche ?",
+     "hint": "",
+     "key": "Aujourd'hui on ne rince pas, et demain l'eau salée est permise",
+     "distractors": [
+      "Aujourd'hui on rince avec du sel, et demain avec de l'eau seulement",
+      "Aujourd'hui on brosse la zone, et demain on l'évite",
+      "Aujourd'hui on boit froid, et demain on boit très chaud"
+     ],
+     "reason": "Today: \"ne rincez pas votre bouche aujourd'hui\". Tomorrow: \"vous pourrez rincer votre bouche avec de l'eau salée.\"",
+     "qtype": "contrast"
+    }
+   ]
+  },
+  {
+   "num": 8,
+   "title": "Un an sans voiture à Charlottetown",
+   "level": "B1",
+   "kind": "Blog post",
+   "topic": "Transport",
+   "note": "",
+   "body": "Un an sans voiture : mon bilan à Charlottetown\n\nIl y a un an, j'ai vendu ma voiture. Elle avait douze ans, et chaque mois, entre l'assurance, l'essence et les réparations, elle me coûtait environ 520 $. Je l'utilisais pourtant seulement trois ou quatre fois par semaine, presque toujours pour aller au travail et faire l'épicerie.\n\nAujourd'hui, j'habite à quinze minutes à pied de mon bureau. Pour les grosses courses, j'utilise une coopérative d'autopartage : on réserve une voiture sur une application, on la prend dans un stationnement près de chez soi, puis on la rapporte. En moyenne, je paie 70 $ par mois pour l'autopartage, abonnement compris, et 40 $ pour l'autobus et les taxis.\n\nTout n'a pas été facile. L'hiver, la marche demande de la patience. Un matin de février, j'ai attendu quarante minutes un autobus qui n'est jamais arrivé, et j'ai pensé à racheter une voiture. De plus, il faut planifier : on ne peut pas partir à la dernière minute pour visiter ses parents à Summerside. Je dois réserver la voiture deux ou trois jours à l'avance, surtout en fin de semaine.\n\nPourtant, je ne regrette rien. Mon budget est plus simple, je marche davantage et je connais mieux mon quartier. Mon seul conseil : si vous hésitez, essayez avant de vendre. Abonnez-vous à l'autopartage pendant trois mois, gardez votre voiture, et comptez ce que vous dépensez vraiment. Vous serez peut-être surpris.",
+   "questions": [
+    {
+     "stem": "Pourquoi l'auteur a-t-il vendu sa voiture ?",
+     "hint": "",
+     "key": "Elle coûtait cher pour un usage assez limité",
+     "distractors": [
+      "Elle était trop vieille pour passer l'inspection",
+      "Il déménageait dans une autre ville",
+      "Son travail lui payait déjà un abonnement d'autobus"
+     ],
+     "reason": "The author says the car cost about 520 $ a month but he used it only three or four times a week, mostly for work and groceries.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Combien l'auteur économise-t-il chaque mois ?",
+     "hint": "",
+     "key": "Environ 410 $",
+     "distractors": [
+      "Environ 450 $",
+      "Environ 520 $",
+      "Environ 340 $"
+     ],
+     "reason": "Before: 520 $. Now: 70 $ + 40 $ = 110 $. So he saves 410 $.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Quel inconvénient de l'autopartage l'auteur mentionne-t-il ?",
+     "hint": "",
+     "key": "Une sortie improvisée est impossible",
+     "distractors": [
+      "Le trajet coûte plus cher en fin de semaine",
+      "L'application ne marche pas à Summerside",
+      "Les voitures sont loin de chez lui"
+     ],
+     "reason": "He writes \"on ne peut pas partir à la dernière minute\" and must book \"deux ou trois jours à l'avance.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que pense l'auteur de sa décision après un an ?",
+     "hint": "",
+     "key": "Il est content de son choix, mais certaines situations restent difficiles",
+     "distractors": [
+      "Il regrette son choix, mais il manque d'argent pour racheter une voiture neuve",
+      "Il va probablement racheter une voiture avant l'hiver prochain",
+      "Il hésite encore et conseille de ne pas l'imiter"
+     ],
+     "reason": "He lists winter waiting and planning as hard, but states \"je ne regrette rien\" and praises his budget and his walking.",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Pourquoi conseille-t-il d'essayer l'autopartage avant de vendre sa voiture ?",
+     "hint": "",
+     "key": "Pour que le lecteur compte ses vraies dépenses sans prendre de risque",
+     "distractors": [
+      "Pour que le lecteur obtienne un meilleur prix quand il vendra sa voiture",
+      "Pour que le lecteur évite de payer l'abonnement d'un an",
+      "Pour que le lecteur choisisse la meilleure application"
+     ],
+     "reason": "He says to subscribe for three months while keeping the car, and to \"comptez ce que vous dépensez vraiment.\"",
+     "qtype": "purpose"
+    }
+   ]
+  }
+ ]
+}
