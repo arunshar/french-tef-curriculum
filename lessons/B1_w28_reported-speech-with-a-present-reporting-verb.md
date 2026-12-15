@@ -40,10 +40,9 @@
 
 1. Do not move the tense backward when the reporting verb is present. Il dit qu'il était prêt changes a present into the imparfait, and il dit qu'il est prêt keeps it.
 2. A passé composé also stays. If he says "j'ai signé," il dit qu'il a signé is right, and il dit qu'il signait is a different tense.
-3. Change the pronoun with the speaker. Paul dit que je suis prêt reports you, not Paul, and Paul dit qu'il est prêt reports Paul.
-4. Change the possessive with the speaker. If Paul says "mon frère," the report is Paul dit que son frère, not Paul dit que mon frère.
-5. Do not drop que. Il dit il est prêt is missing it.
-6. Do not keep est-ce que in a reported question. Il demande est-ce que le bureau est ouvert is wrong, and il demande si le bureau est ouvert is right.
+3. Change the pronoun and the possessive with the speaker. Paul dit que je suis prêt reports you, not Paul, and Paul dit qu'il est prêt reports Paul. If Paul says "mon frère," the report is Paul dit que son frère, not Paul dit que mon frère.
+4. Do not drop que. Il dit il est prêt is missing it.
+5. Do not keep est-ce que in a reported question. Il demande est-ce que le bureau est ouvert is wrong, and il demande si le bureau est ouvert is right.
 
 **Practice:**
 

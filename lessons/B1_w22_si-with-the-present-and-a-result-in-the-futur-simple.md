@@ -32,6 +32,7 @@
 2. Si tu étudiais belongs to the unreal pattern in week 31, so this week keeps a present after si.
 3. Do not drop the futur simple in the result. Si tu arrives tôt, tu attends is a general habit, not this pattern.
 4. Si il is missing the required elision, so write s'il and s'ils. Si elle and si on do not elide.
+5. The order of the two clauses does not change the tenses. Nous resterons s'il neige keeps the present after si and the futur simple in the result, just as S'il neige, nous resterons does.
 
 **Practice:**
 

@@ -35,9 +35,8 @@ Other triggers use these same forms. Week 24 adds emotion and doubt, and week 35
 1. Do not keep the indicative after il faut que. Il faut que tu es is wrong, and il faut que tu sois is the subjunctive.
 2. English says I want you to go, with an infinitive. French needs que, a new subject, and the subjunctive, so je veux que tu ailles is the form, and je te veux aller is wrong.
 3. When both verbs share one subject, use an infinitive. Je veux réserver is right, and je veux que je réserve is wrong.
-4. Nous faisions is the imparfait. After il faut que, the nous form of faire is fassions.
+4. Do not build a subjunctive from the wrong stem. Nous faisions is the imparfait, and after il faut que the nous form of faire is fassions. In the same way, do not build pouvoir, savoir, or vouloir from ils peuvent, ils savent, or ils veulent. Use puisse, sache, and veuille.
 5. Do not add a circumflex to aie, ait, ayons, or ayez.
-6. Do not build the subjunctive of pouvoir, savoir, or vouloir from ils peuvent, ils savent, or ils veulent. Use puisse, sache, and veuille.
 
 **Practice:**
 
