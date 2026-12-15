@@ -30,7 +30,7 @@
 **Practice:**
 
 1. Fill in c'est or ce sont. ____ une chaise.
-2. Fill in c'est or ce sont. ____ des chats.
+2. Fill in c'est or ce sont. ____ des chats noirs.
 3. Fill in c'est or ce sont. ____ les livres.
 4. Fill in c'est or il est. ____ un médecin.
 5. Fill in c'est or il est. The sentence describes Marc. ____ canadien.
@@ -43,7 +43,7 @@
 **Answers:**
 
 1. C'est une chaise.
-2. Ce sont des chats.
+2. Ce sont des chats noirs.
 3. Ce sont les livres.
 4. C'est un médecin.
 5. Il est canadien.

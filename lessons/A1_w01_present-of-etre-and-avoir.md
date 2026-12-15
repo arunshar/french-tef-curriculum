@@ -30,7 +30,7 @@
 
 **Practice:**
 
-1. Fill in être. Je ____ à Ottawa.
+1. Fill in être. Je ____ ici.
 2. Fill in avoir. Nous ____ soif.
 3. Fill in être. Marc ____ étudiant.
 4. Fill in avoir. Ils ____ faim.
@@ -43,7 +43,7 @@
 
 **Answers:**
 
-1. Je suis à Ottawa.
+1. Je suis ici.
 2. Nous avons soif.
 3. Marc est étudiant.
 4. Ils ont faim.

@@ -28,26 +28,26 @@
 
 **Practice:**
 
-1. Fill in un or une. Il y a ____ table ici.
-2. Fill in un or une. Il y a ____ parc ici.
-3. Fill in the plural. Il y a ____ chats ici.
+1. Fill in un or une. Il y a ____ table à la maison.
+2. Fill in un or une. Il y a ____ parc à Toronto.
+3. Fill in the plural. Il y a ____ chats à Québec.
 4. Translate. There is a key.
-5. Translate. There is a brother here.
-6. Fill in the missing word. ____ y a une gare ici.
+5. Translate. There is a brother in Lyon.
+6. Fill in the missing word. ____ y a une gare à Montréal.
 7. Translate. There is a dog.
-8. Translate. There is a mother here.
-9. Fill in un or une. Il y a ____ école ici.
-10. Translate. There are keys here.
+8. Translate. There is a mother and a father here.
+9. Fill in un or une. Il y a ____ école à Paris.
+10. Translate. There are keys and a book here.
 
 **Answers:**
 
-1. Il y a une table ici.
-2. Il y a un parc ici.
-3. Il y a des chats ici.
+1. Il y a une table à la maison.
+2. Il y a un parc à Toronto.
+3. Il y a des chats à Québec.
 4. Il y a une clé.
-5. Il y a un frère ici.
-6. Il y a une gare ici.
+5. Il y a un frère à Lyon.
+6. Il y a une gare à Montréal.
 7. Il y a un chien.
-8. Il y a une mère ici.
-9. Il y a une école ici.
-10. Il y a des clés ici.
+8. Il y a une mère et un père ici.
+9. Il y a une école à Paris.
+10. Il y a des clés et un livre ici.
