@@ -1,0 +1,65 @@
+A1.md | week  1 | Tu and vous, and s'appeler | ex 8, practice 10, answers 10, mistakes paragraph | 1 FLAG(S)
+      - answer found in Rule, Table or Mistakes: Vous êtes en retard.
+A1.md | week  1 | Present of être and avoir | ex 8, practice 10, answers 10, mistakes paragraph | OK
+A1.md | week  2 | Gender and the definite articles | ex 8, practice 10, answers 10, mistakes paragraph | OK
+A1.md | week  2 | Un, une, and il y a | ex 8, practice 10, answers 10, mistakes paragraph | OK
+A1.md | week  3 | Regular -er verbs in the present | ex 8, practice 10, answers 10, mistakes paragraph | OK
+A1.md | week  3 | Negation with ne...pas | ex 8, practice 10, answers 10, mistakes paragraph | OK
+A1.md | week  3 | Yes-no questions with est-ce que | ex 8, practice 10, answers 10, mistakes paragraph | OK
+A1.md | week  4 | Aller, faire, and prendre | ex 8, practice 10, answers 10, mistakes paragraph | OK
+A1.md | week  5 | Possessive adjectives mon, ma, mes, ton, ta, tes, son, sa, ses | ex 8, practice 10, answers 10, mistakes paragraph | 1 FLAG(S)
+      - duplicate answers
+A1.md | week  5 | Possessive adjectives notre, nos, votre, vos, leur, leurs | ex 8, practice 10, answers 10, mistakes paragraph | OK
+A1.md | week  6 | À versus en for transport, and three prepositions of place | ex 8, practice 10, answers 10, mistakes paragraph | OK
+A1.md | week  7 | Near future and the partitive | ex 8, practice 10, answers 10, mistakes paragraph | OK
+A1.md | week  8 | Reflexive verbs in the present | ex 8, practice 10, answers 10, mistakes paragraph | OK
+A1.md | week  2 | Adjective agreement and position | ex 8, practice 10, answers 10, mistakes paragraph | 2 FLAG(S)
+      - answer found in Rule, Table or Mistakes: La soupe est bonne.
+      - answer found in Rule, Table or Mistakes: Les filles sont sportives.
+A1.md | week  2 | C'est and ce sont | ex 8, practice 10, answers 10, mistakes paragraph | OK
+A1.md | week  9 | Demonstratives and question words | ex 8, practice 10, answers 10, mistakes paragraph | OK
+A1.md | week  9 | Ten more irregular verbs in the present | ex 8, practice 10, answers 10, mistakes paragraph | OK
+A1.md | week  4 | Present of finir and vendre | ex 8, practice 10, answers 10, mistakes paragraph | OK
+A1.md | week  4 | Aimer plus an infinitive | ex 8, practice 10, answers 10, mistakes paragraph | 2 FLAG(S)
+      - answer found in Rule, Table or Mistakes: Nous aimons voyager.
+      - answer found in Rule, Table or Mistakes: Elle aime chanter.
+A1.md | week  5 | Plural nouns | ex 8, practice 10, answers 10, mistakes paragraph | 4 FLAG(S)
+      - answer found in Rule, Table or Mistakes: Un fils, des fils.
+      - answer found in Rule, Table or Mistakes: Un gâteau, des gâteaux.
+      - answer found in Rule, Table or Mistakes: Un journal, des journaux.
+      - answer repeats a sentence from 'Gender and the definite articles' (week 2): Les enfants sont ici.
+A1.md | week  6 | Time and dates | ex 8, practice 10, answers 10, mistakes paragraph | 1 FLAG(S)
+      - answer found in Rule, Table or Mistakes: Je travaille le lundi.
+A1.md | week  8 | The weather | ex 8, practice 10, answers 10, mistakes paragraph | 1 FLAG(S)
+      - answer found in Rule, Table or Mistakes: Il y a du vent.
+A2.md | week 11 | Passé composé with avoir | ex 8, practice 10, answers 10, mistakes paragraph | OK
+A2.md | week 12 | Passé composé with être, and agreement | ex 8, practice 10, answers 10, mistakes paragraph | OK
+A2.md | week 13 | The imparfait, and when to use it | ex 8, practice 10, answers 10, mistakes paragraph | OK
+A2.md | week 14 | Futur simple | ex 8, practice 10, answers 10, mistakes paragraph | OK
+A2.md | week 15 | Direct and indirect object pronouns | ex 8, practice 10, answers 10, mistakes paragraph | OK
+A2.md | week 16 | Y and en | ex 8, practice 10, answers 10, mistakes paragraph | OK
+A2.md | week 17 | Relative qui and que | ex 8, practice 10, answers 10, mistakes paragraph | OK
+A2.md | week 18 | Comparatives and a short superlative | ex 8, practice 10, answers 10, mistakes paragraph | OK
+A2.md | week 19 | The imperative | ex 8, practice 10, answers 10, mistakes paragraph | OK
+B1.md | week 21 | Present conditional for advice and polite requests | ex 8, practice 10, answers 10, mistakes list of 5 | OK
+B1.md | week 22 | Si with the present, and a result in the futur simple | ex 8, practice 10, answers 10, mistakes list of 4 | OK
+B1.md | week 23 | Subjunctive after il faut que and vouloir que | ex 8, practice 10, answers 10, mistakes list of 6 | OK
+B1.md | week 24 | Subjunctive after emotion and after doubt | ex 8, practice 10, answers 10, mistakes list of 5 | OK
+B1.md | week 26 | Relative dont and où | ex 8, practice 10, answers 10, mistakes list of 5 | OK
+B1.md | week 27 | Passive with être and a past participle | ex 8, practice 10, answers 10, mistakes list of 5 | OK
+B1.md | week 28 | Reported speech with a present reporting verb | ex 8, practice 10, answers 10, mistakes list of 6 | OK
+B1.md | week 29 | Connectors in a TEF section B answer | ex 8, practice 10, answers 10, mistakes list of 5 | OK
+B1.md | week 25 | Double object pronouns and donne-le-moi | ex 8, practice 10, answers 10, mistakes list of 5 | OK
+B2.md | week 31 | Si with the imparfait, and a result in the present conditional | ex 8, practice 10, answers 10, mistakes list of 4 | OK
+B2.md | week 32 | Plus-que-parfait for an earlier past event | ex 8, practice 10, answers 10, mistakes list of 5 | OK
+B2.md | week 33 | Past conditional, a controlled set | ex 8, practice 10, answers 10, mistakes list of 5 | OK
+B2.md | week 34 | Gérondif and après avoir | ex 8, practice 10, answers 10, mistakes list of 5 | OK
+B2.md | week 35 | Concession with bien que, même si, and malgré | ex 8, practice 10, answers 10, mistakes list of 5 | OK
+B2.md | week 36 | Cause and consequence | ex 8, practice 10, answers 10, mistakes list of 5 | OK
+B2.md | week 37 | Nominalization with le manque de and la hausse de | ex 8, practice 10, answers 10, mistakes list of 5 | OK
+B2.md | week 38 | Reported speech with a past reporting verb | ex 8, practice 10, answers 10, mistakes list of 5 | OK
+B2.md | week 39 | Register for TEF writing | ex 8, practice 10, answers 10, mistakes list of 5 | OK
+B2.md | week 33 | The third si pattern | ex 8, practice 10, answers 10, mistakes list of 5 | OK
+B2.md | week 29 | Connectors by function | ex 8, practice 10, answers 10, mistakes list of 5 | OK
+
+Total flags: 12

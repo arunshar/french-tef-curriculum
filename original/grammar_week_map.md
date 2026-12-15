@@ -1,0 +1,50 @@
+# Week to grammar map (extracted from the master schedule)
+
+Each line: the week, then the grammar point taught that week. A form may appear in answer keys only in or after the week that teaches it.
+
+- Week 1. Monday 4 January 2027 to Sunday 10 January 2027. Phase 1.: Greetings, tu and vous, s'appeler, and the present of être and avoir.
+- Week 2. Monday 11 January 2027 to Sunday 17 January 2027. Phase 1.: Gender, le, la, les, un, une, and il y a.
+- Week 3. Monday 18 January 2027 to Sunday 24 January 2027. Phase 1.: Regular -er verbs in the present, ne...pas, and est-ce que.
+- Week 4. Monday 25 January 2027 to Sunday 31 January 2027. Phase 1.: Aller, faire, prendre, vouloir, pouvoir, and aimer plus an infinitive.
+- Week 5. Monday 1 February 2027 to Sunday 7 February 2027. Phase 1.: Possessive adjectives, family words, and plural nouns.
+- Week 6. Monday 8 February 2027 to Sunday 14 February 2027. Phase 1.: Telling the time, days and dates, à versus en for transport, and prepositions of place.
+- Week 7. Monday 15 February 2027 to Sunday 21 February 2027. Phase 1.: The near future with aller plus an infinitive, and the partitive for food.
+- Week 8. Monday 22 February 2027 to Sunday 28 February 2027. Phase 1.: Reflexive verbs in the present, and the weather. This is the A1 skill checkpoint.
+- Week 9. Monday 1 March 2027 to Sunday 7 March 2027. Phase 2.: Demonstratives ce, cette, ces, and the question words qui, que, où, quand, comment, pourquoi.
+- Week 10. Monday 8 March 2027 to Sunday 14 March 2027. Phase 2.: Deload. Repair articles, the present tense, and negation. No new grammar point.
+- Week 11. Monday 15 March 2027 to Sunday 21 March 2027. Phase 2.: Passé composé with avoir, and regular past participles.
+- Week 12. Monday 22 March 2027 to Sunday 28 March 2027. Phase 2.: Passé composé with être, and agreement of the participle.
+- Week 13. Monday 29 March 2027 to Sunday 4 April 2027. Phase 2.: The imparfait, and your first stories that use both past tenses.
+- Week 14. Monday 5 April 2027 to Sunday 11 April 2027. Phase 2.: The futur simple, regular verbs and the common irregular stems.
+- Week 15. Monday 12 April 2027 to Sunday 18 April 2027. Phase 2.: Direct object pronouns le, la, les and indirect lui, leur.
+- Week 16. Monday 19 April 2027 to Sunday 25 April 2027. Phase 2.: The pronouns y and en. This week also holds the A2 skill checkpoint.
+- Week 17. Monday 26 April 2027 to Sunday 2 May 2027. Phase 3.: Relative qui and que.
+- Week 18. Monday 3 May 2027 to Sunday 9 May 2027. Phase 3.: Comparatives and superlatives.
+- Week 19. Monday 10 May 2027 to Sunday 16 May 2027. Phase 3.: The imperative, including affirmative commands with pronouns.
+- Week 20. Monday 17 May 2027 to Sunday 23 May 2027. Phase 3.: Deload. Repair both past tenses and object pronouns.
+- Week 21. Monday 24 May 2027 to Sunday 30 May 2027. Phase 3.: The present conditional for advice and for polite requests.
+- Week 22. Monday 31 May 2027 to Sunday 6 June 2027. Phase 3.: Hypothesis with si plus the present, and a result in the futur simple.
+- Week 23. Monday 7 June 2027 to Sunday 13 June 2027. Phase 3.: The subjunctive after il faut que and after vouloir que.
+- Week 24. Monday 14 June 2027 to Sunday 20 June 2027. Phase 3.: The subjunctive after emotion and after doubt.
+- Week 25. Monday 21 June 2027 to Sunday 27 June 2027. Phase 3.: Two object pronouns in one sentence.
+- Week 26. Monday 28 June 2027 to Sunday 4 July 2027. Phase 3.: Relative dont and où.
+- Week 27. Monday 5 July 2027 to Sunday 11 July 2027. Phase 3.: The passive with être plus a past participle.
+- Week 28. Monday 12 July 2027 to Sunday 18 July 2027. Phase 3.: Reported speech in the present.
+- Week 29. Monday 19 July 2027 to Sunday 25 July 2027. Phase 4.: Connectors for a short opinion: mais, cependant, donc, parce que.
+- Week 30. Monday 26 July 2027 to Sunday 1 August 2027. Phase 4.: Deload. Repair the subjunctive and the conditional.
+- Week 31. Monday 2 August 2027 to Sunday 8 August 2027. Phase 4.: Hypothesis with si plus the imparfait, and a result in the conditional.
+- Week 32. Monday 9 August 2027 to Sunday 15 August 2027. Phase 4.: The plus-que-parfait.
+- Week 33. Monday 16 August 2027 to Sunday 22 August 2027. Phase 4.: A light pass on the past conditional. Do not chase rare forms.
+- Week 34. Monday 23 August 2027 to Sunday 29 August 2027. Phase 4.: The gérondif, en plus the present participle, and après avoir plus a participle.
+- Week 35. Monday 30 August 2027 to Sunday 5 September 2027. Phase 4.: Concession with bien que, même si, and malgré.
+- Week 36. Monday 6 September 2027 to Sunday 12 September 2027. Phase 4.: Cause and consequence: puisque, car, donc, par conséquent.
+- Week 37. Monday 13 September 2027 to Sunday 19 September 2027. Phase 4.: Nominalization, so a verb or an adjective can become the subject of a formal sentence.
+- Week 38. Monday 20 September 2027 to Sunday 26 September 2027. Phase 4.: Reported speech with a past reporting verb.
+- Week 39. Monday 27 September 2027 to Sunday 3 October 2027. Phase 4.: Register. Cut stock introductions. Answer the exact situation.
+- Week 40. Monday 4 October 2027 to Sunday 10 October 2027. Phase 4.: Deload and the B2 skill checkpoint. A 200-word argument and a 10-minute role play.
+- Week 41. Monday 11 October 2027 to Sunday 17 October 2027. Phase 5.: No new grammar. Mock 6. Repair only what the score sheet names.
+- Week 42. Monday 18 October 2027 to Sunday 24 October 2027. Phase 5.: Repair the weakest tense from mock 6. One point only.
+- Week 43. Monday 25 October 2027 to Sunday 31 October 2027. Phase 5.: Repair pronouns and agreement, using your error log.
+- Week 44. Monday 1 November 2027 to Sunday 7 November 2027. Phase 5.: Mock 7. Writing section A and section B at the full times.
+- Week 45. Monday 8 November 2027 to Sunday 14 November 2027. Phase 5.: Speaking section A and section B at the full times.
+- Week 46. Monday 15 November 2027 to Sunday 21 November 2027. Phase 5.: Mock 8, the final. Same four targets as week 45.

@@ -1,0 +1,3180 @@
+--- original/A1.md	2026-12-15 04:29:55.717798400 +0000
++++ curriculum/A1.md	2026-12-15 04:29:55.737798400 +0000
+@@ -10,9 +10,9 @@
+ 
+ | Use | Pronoun | Example |
+ |---|---|---|
+-| one friend, one child, one peer | tu | Tu es mon ami. |
++| one friend, one child, one peer | tu | Hugo, tu es en retard. |
+ | a stranger, a teacher, a person you show respect | vous | Madame, vous êtes en retard. |
+-| two or more people | vous | Les enfants, vous êtes prêts. |
++| two or more people | vous | Léa et Hugo, vous êtes en retard. |
+ 
+ | Subject | s'appeler |
+ |---|---|
+@@ -25,9 +25,9 @@
+ 
+ **Examples:**
+ 
+-1. Salut, tu es mon voisin.
++1. Salut, tu es à Lyon.
+ 2. Madame, vous êtes en retard.
+-3. Les enfants, vous êtes prêts.
++3. Léa et Hugo, vous êtes à Montréal.
+ 4. Je m'appelle Léa.
+ 5. Tu t'appelles Hugo.
+ 6. Elle s'appelle Nina.
+@@ -38,12 +38,12 @@
+ 
+ **Practice:**
+ 
+-1. Fill in tu or vous for one friend. ____ es mon ami.
++1. Fill in tu or vous for one friend. ____ es à Ottawa.
+ 2. Fill in tu or vous for one teacher. ____ êtes en retard, madame.
+-3. Fill in tu or vous for the children. Les enfants, ____ êtes ici.
++3. Fill in tu or vous for two children. Luc et Julie, ____ êtes ici.
+ 4. Fill in the form of s'appeler. Je ____ André.
+ 5. Fill in the form of s'appeler. Tu ____ Julie.
+-6. Translate to one male friend. You are my neighbor.
++6. Translate to one male friend. You are a student. Use étudiant with no article.
+ 7. Translate to a group. You are late.
+ 8. Translate. His name is Paul. Use il.
+ 9. Translate. My name is Luc.
+@@ -51,12 +51,12 @@
+ 
+ **Answers:**
+ 
+-1. Tu es mon ami.
++1. Tu es à Ottawa.
+ 2. Vous êtes en retard, madame.
+-3. Les enfants, vous êtes ici.
++3. Luc et Julie, vous êtes ici.
+ 4. Je m'appelle André.
+ 5. Tu t'appelles Julie.
+-6. Tu es mon voisin.
++6. Tu es étudiant.
+ 7. Vous êtes en retard.
+ 8. Il s'appelle Paul.
+ 9. Je m'appelle Luc.
+@@ -66,7 +66,7 @@
+ 
+ **Week:** 1
+ 
+-**Rule:** Être means to be and avoir means to have. Both are irregular, so learn each form rather than an ending pattern. Use avoir for age and for feeling cold, hot, hungry, or thirsty.
++**Rule:** Être means to be and avoir means to have. Both are irregular, so learn each form rather than an ending pattern. Use avoir for age and for feeling cold, hot, hungry, or thirsty: avoir froid, avoir chaud, avoir faim, avoir soif.
+ 
+ **Table:**
+ 
+@@ -83,39 +83,39 @@
+ 
+ 1. Je suis à Montréal.
+ 2. Tu es en retard.
+-3. Elle est étudiante.
++3. Elle est ici.
+ 4. Nous sommes à Ottawa.
+ 5. J'ai faim.
+-6. Tu as un frère.
++6. Tu as vingt ans.
+ 7. Il a froid.
+-8. Elles ont un chat.
++8. Elles ont chaud.
+ 
+ **Mistakes:** English speakers say je suis froid when they mean they feel cold. Feeling cold, hot, hungry, or thirsty uses avoir, and so does age, so write j'ai froid and j'ai faim. Il a has no accent, and à with an accent is only the preposition. Elle and on use est and a, the same forms as il, and avoir for ils is ont, while être for ils is sont.
+ 
+ **Practice:**
+ 
+ 1. Fill in être. Je ____ à Ottawa.
+-2. Fill in avoir. Nous ____ un chien.
++2. Fill in avoir. Nous ____ soif.
+ 3. Fill in être. Marc ____ étudiant.
+ 4. Fill in avoir. Ils ____ faim.
+-5. Translate how you feel. I am cold.
+-6. Translate. Marie is a doctor.
++5. Translate how you feel. I am hot.
++6. Translate. Marie is a doctor. Use médecin with no article.
+ 7. Translate. We are late.
+-8. Translate to one friend. You have a cat.
+-9. Translate to a group. You are doctors.
++8. Translate to one friend. You are thirsty.
++9. Translate to a group. You are in Montréal.
+ 10. Translate. He is hungry.
+ 
+ **Answers:**
+ 
+ 1. Je suis à Ottawa.
+-2. Nous avons un chien.
++2. Nous avons soif.
+ 3. Marc est étudiant.
+ 4. Ils ont faim.
+-5. J'ai froid.
++5. J'ai chaud.
+ 6. Marie est médecin.
+ 7. Nous sommes en retard.
+-8. Tu as un chat.
+-9. Vous êtes médecins.
++8. Tu as soif.
++9. Vous êtes à Montréal.
+ 10. Il a faim.
+ 
+ ## Gender and the definite articles
+@@ -194,9 +194,9 @@
+ 3. Il y a un ami ici.
+ 4. Il y a une amie ici.
+ 5. Il y a des pommes ici.
+-6. Il y a un hôtel dans la rue.
++6. Il y a un hôtel à Ottawa.
+ 7. Il y a une banque ici.
+-8. Il y a des enfants dans le parc.
++8. Il y a des enfants et un chien ici.
+ 
+ **Mistakes:** English speakers use un for every noun because a has no gender in English. Une is required before a feminine noun, and un does not shrink before a vowel, so un ami and une école stay written in full. They translate there is with être and write il est un livre. There is and there are are both il y a, and a plural sentence uses des after it.
+ 
+@@ -246,13 +246,13 @@
+ **Examples:**
+ 
+ 1. J'habite à Montréal.
+-2. Tu travailles le lundi.
++2. Tu travailles à Toronto.
+ 3. Elle écoute la radio.
+ 4. Nous regardons un film.
+ 5. Vous aimez le thé.
+ 6. Ils parlent français à la maison.
+ 7. On étudie le français.
+-8. Elles jouent dans le parc.
++8. Elles jouent ici.
+ 
+ **Mistakes:** The -ent on ils and elles is silent, and English speakers tend to pronounce it. Je takes the ending -e only, so je parle is the present form. An infinitive right after the subject does not make a present tense, so je parler is only the dictionary form plus a subject. Parler takes a language with no article, as in je parle français, while aimer and étudier take le, as in j'aime le français.
+ 
+@@ -261,11 +261,11 @@
+ 1. Fill in habiter for je. ____ à Ottawa.
+ 2. Fill in parler. Nous ____ français.
+ 3. Fill in écouter. Elles ____ la radio.
+-4. Fill in travailler. Elle ____ le mardi.
++4. Fill in travailler. Elle ____ à Québec.
+ 5. Fill in étudier. Nous ____ le français.
+ 6. Translate. I like tea. Use aimer.
+ 7. Translate. She watches a film.
+-8. Translate. We play in the park. Use jouer.
++8. Translate. We play at home. Use jouer and à la maison.
+ 9. Translate to a group. You look for the key. Use chercher.
+ 10. Translate for a masculine group. They speak English.
+ 
+@@ -274,11 +274,11 @@
+ 1. J'habite à Ottawa.
+ 2. Nous parlons français.
+ 3. Elles écoutent la radio.
+-4. Elle travaille le mardi.
++4. Elle travaille à Québec.
+ 5. Nous étudions le français.
+ 6. J'aime le thé.
+ 7. Elle regarde un film.
+-8. Nous jouons dans le parc.
++8. Nous jouons à la maison.
+ 9. Vous cherchez la clé.
+ 10. Ils parlent anglais.
+ 
+@@ -286,7 +286,7 @@
+ 
+ **Week:** 3
+ 
+-**Rule:** Put ne before the conjugated verb and pas after it. Ne becomes n' before a vowel or a mute h. French does not add a helper verb the way English uses do.
++**Rule:** Put ne before the conjugated verb and pas after it. Ne becomes n' before a vowel or a mute h. French does not add a helper verb the way English uses do. After pas, un, une, and des become de, or d' before a vowel or a mute h.
+ 
+ **Table:**
+ 
+@@ -306,7 +306,7 @@
+ 3. Elle n'aime pas le café.
+ 4. Nous ne regardons pas le film.
+ 5. Vous n'êtes pas en retard.
+-6. Ils ne travaillent pas le dimanche.
++6. Ils ne travaillent pas à Toronto.
+ 7. Je n'habite pas à Lyon.
+ 8. Je n'ai pas de vélo.
+ 
+@@ -316,26 +316,26 @@
+ 
+ 1. Fill in the negation. Je ____ parle ____ français.
+ 2. Fill in the negation. Elle ____ aime ____ le thé.
+-3. Fill in the negation. Nous ____ sommes ____ en retard.
+-4. Translate. I do not have a brother.
++3. Fill in the negation. Nous ____ sommes ____ à Montréal.
++4. Translate. I do not have a dog.
+ 5. Translate for a masculine group. They do not listen to the radio.
+ 6. Translate for a mixed group. We are not students.
+ 7. Fill in the negation. Tu ____ habites ____ à Lyon.
+ 8. Translate. He is not hungry.
+-9. Translate. I do not work on Sundays.
++9. Translate. I do not work here.
+ 10. Fill in the negation. Vous ____ êtes ____ médecins.
+ 
+ **Answers:**
+ 
+ 1. Je ne parle pas français.
+ 2. Elle n'aime pas le thé.
+-3. Nous ne sommes pas en retard.
+-4. Je n'ai pas de frère.
++3. Nous ne sommes pas à Montréal.
++4. Je n'ai pas de chien.
+ 5. Ils n'écoutent pas la radio.
+ 6. Nous ne sommes pas étudiants.
+ 7. Tu n'habites pas à Lyon.
+ 8. Il n'a pas faim.
+-9. Je ne travaille pas le dimanche.
++9. Je ne travaille pas ici.
+ 10. Vous n'êtes pas médecins.
+ 
+ ## Yes-no questions with est-ce que
+@@ -359,13 +359,13 @@
+ 1. Est-ce que tu habites à Montréal ?
+ 2. Est-ce qu'elle aime le café ?
+ 3. Est-ce que vous parlez français ?
+-4. Est-ce qu'il travaille le lundi ?
++4. Est-ce qu'il travaille à Québec ?
+ 5. Est-ce que nous sommes en retard ?
+ 6. Est-ce qu'ils ont un chat ?
+ 7. Est-ce qu'il y a une banque ici ?
+ 8. Est-ce que tu étudies le français ?
+ 
+-**Mistakes:** English speakers invert the verb after est-ce que and write est-ce que parles-tu. The words after est-ce que stay in statement order. They also write est-ce que il with no apostrophe. Before a vowel the form is est-ce qu'il, and est-ce que is only for yes-no questions.
++**Mistakes:** English speakers invert the verb after est-ce que and write est-ce que parles-tu. The words after est-ce que stay in statement order. They also write est-ce que il with no apostrophe. Before a vowel the form is est-ce qu'il, and est-ce que on its own makes a yes-no question.
+ 
+ **Practice:**
+ 
+@@ -373,11 +373,11 @@
+ 2. Fill in the question opener. ____ il habite à Ottawa ?
+ 3. Fill in avoir. Est-ce que vous ____ un chien ?
+ 4. Fill in the missing letters. Est-ce ____ il y a un parc ici ?
+-5. Translate to a friend. Do you work on Monday?
++5. Translate to a friend. Do you work here?
+ 6. Translate. Does she speak French?
+ 7. Translate. Is she a student?
+ 8. Translate for a feminine group. Do they have a dog?
+-9. Translate. Is there a park here?
++9. Translate. Is there a hotel here?
+ 10. Translate to a group. Do you like tea?
+ 
+ **Answers:**
+@@ -386,11 +386,11 @@
+ 2. Est-ce qu'il habite à Ottawa ?
+ 3. Est-ce que vous avez un chien ?
+ 4. Est-ce qu'il y a un parc ici ?
+-5. Est-ce que tu travailles le lundi ?
++5. Est-ce que tu travailles ici ?
+ 6. Est-ce qu'elle parle français ?
+ 7. Est-ce qu'elle est étudiante ?
+ 8. Est-ce qu'elles ont un chien ?
+-9. Est-ce qu'il y a un parc ici ?
++9. Est-ce qu'il y a un hôtel ici ?
+ 10. Est-ce que vous aimez le thé ?
+ 
+ ## Aller, faire, and prendre
+@@ -502,6 +502,59 @@
+ 9. Mes livres sont ici.
+ 10. Ton vélo est ici.
+ 
++## Possessive adjectives notre, nos, votre, vos, leur, leurs
++
++**Week:** 5
++
++**Rule:** Notre, votre, and leur stand before one thing. Nos, vos, and leurs stand before more than one. These six forms are the same for a masculine noun and a feminine noun, and they do not change before a vowel. Votre and vos go with vous, so they serve for one person you address formally and for a group. Leur and leurs mean their. Leur takes an s only when the noun after it is plural.
++
++**Table:**
++
++| Owner | One thing | More than one |
++|---|---|---|
++| our | notre | nos |
++| your, vous | votre | vos |
++| their | leur | leurs |
++
++**Examples:**
++
++1. Notre chien est petit.
++2. Nos amis sont canadiens.
++3. Votre fille parle français.
++4. Est-ce que vos parents habitent à Lyon ?
++5. Leur fils travaille à Ottawa.
++6. Leurs amis prennent le train.
++7. Notre amie Léa habite ici.
++8. Les enfants cherchent leur chat.
++
++**Mistakes:** English speakers add an s to leur because there are several owners, and they write leurs mère for one mother. The s follows the noun, so one mother is leur mère and two parents are leurs parents. They add an s to notre and votre and write notres enfants. The plural forms are nos and vos. They use son for their because son can mean his or her. One owner takes son, sa, or ses, and several owners take leur or leurs. They also mix tu and vous in one sentence. With vous, the possessive is votre or vos, not ton or tes.
++
++**Practice:**
++
++1. Fill in our. ____ appartement est petit.
++2. Fill in our. ____ cousins habitent à Québec.
++3. Fill in your for vous. ____ sœur travaille ici.
++4. Fill in your for vous. ____ enfants sont à l'école.
++5. Fill in their. Paul et Léa aiment ____ grand-mère.
++6. Fill in their. Les étudiants prennent ____ livres.
++7. Translate. Our parents are in Montréal.
++8. Translate to a teacher with est-ce que. Is your car new?
++9. Translate. Their daughter does not speak English.
++10. Translate. Their children want to eat.
++
++**Answers:**
++
++1. Notre appartement est petit.
++2. Nos cousins habitent à Québec.
++3. Votre sœur travaille ici.
++4. Vos enfants sont à l'école.
++5. Paul et Léa aiment leur grand-mère.
++6. Les étudiants prennent leurs livres.
++7. Nos parents sont à Montréal.
++8. Est-ce que votre voiture est nouvelle ?
++9. Leur fille ne parle pas anglais.
++10. Leurs enfants veulent manger.
++
+ ## À versus en for transport, and three prepositions of place
+ 
+ **Week:** 6
+@@ -692,63 +745,132 @@
+ 
+ **Week:** 2
+ 
+-**Rule:** A regular adjective agrees with the noun in gender and number. Add e for the feminine when the masculine does not already end in e, and s for the plural. That pattern is not the whole story. Bon becomes bonne, nouveau becomes nouvelle, and canadien becomes canadienne, with the consonant doubled or the ending changed before the e. Most adjectives follow the noun. A short set usually comes before it: petit, grand, bon, mauvais, jeune, vieux, beau, nouveau. Des becomes de when a plural adjective is placed before the noun: des chaises, but de nouvelles chaises.
++**Rule:** An adjective agrees with its noun in gender and number. For most adjectives, add e for the feminine and s for the plural. An adjective that already ends in e does not change in the feminine, and one that ends in s or x does not change in the masculine plural. Some endings change before the feminine e: -on becomes -onne, -ien becomes -ienne, -eux becomes -euse, -if becomes -ive, and -er becomes -ère. Nouveau, beau, and vieux have the feminine forms nouvelle, belle, and vieille, and they become nouvel, bel, and vieil before a masculine singular noun that starts with a vowel or a mute h. Most adjectives follow the noun, and a short set comes before it: petit, grand, bon, mauvais, jeune, vieux, beau, nouveau, joli, autre. When a plural adjective comes before the noun, des becomes de, or d' before a vowel or a mute h.
+ 
+ **Table:**
+ 
+-| Masculine singular | Feminine singular | Masculine plural | Feminine plural |
+-| --- | --- | --- | --- |
+-| petit | petite | petits | petites |
+-| grand | grande | grands | grandes |
+-| cher | chère | chers | chères |
+-| bon | bonne | bons | bonnes |
+-| nouveau | nouvelle | nouveaux | nouvelles |
+-| canadien | canadienne | canadiens | canadiennes |
++| Pattern | Masculine singular | Feminine singular | Masculine plural | Feminine plural |
++|---|---|---|---|---|
++| regular, add e | petit | petite | petits | petites |
++| already ends in e | jeune | jeune | jeunes | jeunes |
++| ends in s | français | française | français | françaises |
++| -on to -onne | bon | bonne | bons | bonnes |
++| -ien to -ienne | canadien | canadienne | canadiens | canadiennes |
++| -eux to -euse | heureux | heureuse | heureux | heureuses |
++| -if to -ive | sportif | sportive | sportifs | sportives |
++| -er to -ère | cher | chère | chers | chères |
++| nouveau | nouveau, nouvel | nouvelle | nouveaux | nouvelles |
++| beau | beau, bel | belle | beaux | belles |
++| vieux | vieux, vieil | vieille | vieux | vieilles |
++
++| Case | What happens | Example |
++|---|---|---|
++| most adjectives, such as color and nationality | after the noun | une voiture rouge, un ami canadien |
++| petit, grand, bon, mauvais, jeune, vieux, beau, nouveau, joli, autre | before the noun | un petit sac, une bonne idée |
++| masculine singular noun, vowel or mute h | nouvel, bel, vieil | un nouvel ami, un bel hôtel |
++| des, adjective after the noun | des stays | des chaises vertes |
++| des, plural adjective before the noun | des becomes de | de nouvelles chaises |
++| de before a vowel or mute h | de becomes d' | d'autres chaises |
+ 
+ **Examples:**
+ 
+-1. Le livre est petit.
+-2. La table est petite.
+-3. Les livres sont petits.
+-4. Les tables sont petites.
+-5. J'ai un petit appartement.
+-6. Elle a une grande voiture.
+-7. C'est un bon café.
+-8. Ce sont de nouvelles chaises.
+-
+-**Mistakes:** English speakers leave the adjective unchanged and write la table est petit. They also put every adjective before the noun. Content, vert, and canadien follow the noun: une table verte, un café canadien.
++1. Le sac est petit et la chaise est petite.
++2. Marc est canadien et Julie est canadienne.
++3. Le café est bon et la soupe est bonne.
++4. Paul est heureux et Nina est heureuse.
++5. Hugo est sportif et Léa est sportive.
++6. J'ai une nouvelle voiture rouge.
++7. Il y a un nouvel hôtel ici.
++8. Il y a de bons restaurants et des cafés italiens ici.
++
++**Mistakes:** English speakers leave the adjective unchanged and write la soupe est bon. The adjective takes the gender and number of its noun, so la soupe est bonne and les filles sont sportives are the forms. They add only an e and write bone, canadiene, heureuxe, or sportife. The forms are bonne, canadienne, heureuse, and sportive, and heureux takes no extra s in the masculine plural. They put every adjective before the noun, as in English, and write une rouge voiture. Colors and nationalities follow the noun, so write une voiture rouge and un ami canadien, with no capital letter on canadien. They write un nouveau ami. Before a vowel or a mute h the masculine singular form is nouvel, so write un nouvel ami and un nouvel hôtel. They keep des before a plural adjective that comes first and write des nouvelles chaises. The form is de nouvelles chaises, and des stays when the adjective follows the noun, as in des chaises vertes.
+ 
+ **Practice:**
+ 
+-1. Agree the adjective. La chaise est ____ (petit).
+-2. Agree the adjective. Les sacs sont ____ (grand).
+-3. Agree the adjective. Les portes sont ____ (petit).
+-4. Translate. A small book.
+-5. Translate. A big house.
+-6. Translate. The cars are green.
+-7. Translate. A good idea.
+-8. Translate. New shoes, feminine plural.
+-9. Translate. An expensive apartment.
+-10. Translate. The Canadian city.
++1. Agree the adjective. La soupe est ____ (bon).
++2. Agree the adjective. Julie est ____ (canadien).
++3. Agree the adjective. Les filles sont ____ (sportif).
++4. Agree the adjective. Les garçons sont ____ (heureux).
++5. Agree the adjective. J'ai une ____ (nouveau) amie.
++6. Fill in des or de. Il y a ____ petites tables ici.
++7. Fill in des or de. Tu as ____ livres français.
++8. Translate. I have a new apartment.
++9. Translate. There is a green car here.
++10. Translate. We have good friends. Choose des or de before the adjective.
+ 
+ **Answers:**
+ 
+-1. La chaise est petite.
+-2. Les sacs sont grands.
+-3. Les portes sont petites.
+-4. Un petit livre.
+-5. Une grande maison.
+-6. Les voitures sont vertes.
+-7. Une bonne idée.
+-8. De nouvelles chaussures.
+-9. Un appartement cher.
+-10. La ville canadienne.
++1. La soupe est bonne.
++2. Julie est canadienne.
++3. Les filles sont sportives.
++4. Les garçons sont heureux.
++5. J'ai une nouvelle amie.
++6. Il y a de petites tables ici.
++7. Tu as des livres français.
++8. J'ai un nouvel appartement.
++9. Il y a une voiture verte ici.
++10. Nous avons de bons amis.
++
++## C'est and ce sont
++
++**Week:** 2
++
++**Rule:** C'est identifies one person or thing, and ce sont identifies more than one. A noun after c'est or ce sont keeps its article: c'est un livre, ce sont des livres, c'est la gare. C'est also stands before a name. With a masculine singular adjective and no noun, c'est comments on a situation. To describe a person or thing you already named, use il est or elle est plus an adjective, not c'est. Ce becomes c' before est, and ce sont does not elide. The negative comes with week 3.
++
++**Table:**
++
++| Use | Pattern | Example |
++|---|---|---|
++| one person or thing | c'est + article + noun | C'est un sac. |
++| more than one | ce sont + article + noun | Ce sont des sacs. |
++| a name | c'est + name | C'est Léa. |
++| a comment on a situation | c'est + masculine singular adjective | C'est nouveau. |
++| a description of someone or something already named | il est or elle est + adjective | Elle est grande. |
++
++**Examples:**
++
++1. C'est un livre.
++2. C'est une banque.
++3. C'est la gare.
++4. Ce sont des pommes.
++5. Ce sont de petits hôtels.
++6. C'est Paul. Il est grand.
++7. C'est une nouvelle voiture. Elle est rouge.
++8. C'est grand.
++
++**Mistakes:** English speakers translate it is a book word for word and write il est un livre. Before an article and a noun, the form is c'est, so write c'est un livre. They make the same mistake with people and write il est un professeur. Write c'est un professeur, or il est professeur with no article. They keep c'est before a plural noun and write c'est des livres. In writing, the plural is ce sont des livres. They also describe a person with c'est and write c'est grande. A named person or thing takes il est or elle est, so the form is elle est grande.
++
++**Practice:**
++
++1. Fill in c'est or ce sont. ____ une chaise.
++2. Fill in c'est or ce sont. ____ des chats.
++3. Fill in c'est or ce sont. ____ les livres.
++4. Fill in c'est or il est. ____ un médecin.
++5. Fill in c'est or il est. The sentence describes Marc. ____ canadien.
++6. Fill in c'est or elle est. The sentence describes the table. ____ petite.
++7. Translate. It is a new school.
++8. Translate. They are good friends. Start with ce sont, and choose des or de before the adjective.
++9. Translate. It is Marie.
++10. Translate. It is good. You are commenting on a meal.
++
++**Answers:**
++
++1. C'est une chaise.
++2. Ce sont des chats.
++3. Ce sont les livres.
++4. C'est un médecin.
++5. Il est canadien.
++6. Elle est petite.
++7. C'est une nouvelle école.
++8. Ce sont de bons amis.
++9. C'est Marie.
++10. C'est bon.
+ 
+ ## Demonstratives and question words
+ 
+ **Week:** 9
+ 
+-**Rule:** Ce, cet, cette, and ces point to a noun. Use cet before a masculine noun that starts with a vowel or a mute h. Question words: qui for a person, que or qu'est-ce que for a thing as object, où for a place, quand for a time, comment for a manner, pourquoi for a reason, combien for a quantity, and quel, quelle, quels, quelles for "which" with a noun. Quel agrees with that noun. Tu lis is the tu form of lire. A spoken question can also invert the verb and the pronoun, as in Où habites-tu. The -es of habites stays, and the pronoun follows a hyphen.
++**Rule:** Ce, cet, cette, and ces point to a noun and agree with it. Use ce before a masculine singular noun, cet before a masculine singular noun that starts with a vowel or a mute h, cette before every feminine singular noun, and ces for every plural. A question word goes at the start of the question. Use qui for a person, que for a thing, où for a place, quand for a time, comment for a manner, pourquoi for a reason, and combien for a price or a quantity. After the question word, use est-ce que and statement order, or invert the verb and the subject pronoun with a hyphen, which is more formal: Où est-ce que tu travailles ? or Où travailles-tu ? Que plus est-ce que is written qu'est-ce que. Qui as the subject goes straight before the verb. Quel means which or what before a noun, and it agrees with that noun.
+ 
+ **Table:**
+ 
+@@ -756,47 +878,123 @@
+ | --- | --- | --- |
+ | ce | masculine, consonant | ce livre |
+ | cet | masculine, vowel or mute h | cet ami, cet hôtel |
+-| cette | feminine | cette table |
++| cette | feminine | cette table, cette école |
+ | ces | plural | ces livres |
+ 
++| Question word | Asks about | Example |
++| --- | --- | --- |
++| qui | a person | Qui parle français ? |
++| que, qu'est-ce que | a thing | Qu'est-ce que vous prenez ? |
++| où | a place | Où est la gare ? |
++| quand | a time | Quand est-ce que tu travailles ? |
++| comment | a manner | Comment vas-tu ? |
++| pourquoi | a reason | Pourquoi est-ce que tu étudies le français ? |
++| combien | a price or a quantity | Combien coûte le billet ? |
++| quel, quelle, quels, quelles | which, with a noun | Quel bus ? Quelle rue ? Quels livres ? Quelles clés ? |
++
+ **Examples:**
+ 
+-1. Ce livre est à moi.
++1. Ce livre est cher.
+ 2. Cet hôtel est complet.
+ 3. Cette chaise est libre.
+-4. Ces clés sont à Paul.
++4. Ces clés sont dans mon sac.
+ 5. Qui est à la porte ?
+-6. Qu'est-ce que tu lis ?
+-7. Où habites-tu ?
++6. Qu'est-ce que tu fais aujourd'hui ?
++7. Comment allez-vous ?
+ 8. Quel bus prends-tu ?
+ 
+-**Mistakes:** English speakers write ce hôtel. Before a vowel or a mute h, the masculine form is cet. They also leave quel unchanged and write quel maison. Maison is feminine, so quelle maison.
++**Mistakes:** English speakers write ce hôtel. Before a vowel or a mute h, the masculine form is cet, so write cet hôtel and cet ami. They also use cet before a feminine noun that starts with a vowel and write cet amie. Every feminine noun takes cette, so the form is cette amie. They leave quel unchanged and write quel voiture. Voiture is feminine, so the form is quelle voiture. They invert after est-ce que and write où est-ce que travailles-tu. Use est-ce que with statement order, or use inversion alone, and keep the hyphen in travailles-tu.
+ 
+ **Practice:**
+ 
+ 1. Choose ce or cet. ____ hôtel est ouvert.
+ 2. Choose cette or ces. ____ tables sont libres.
+-3. Translate. Who is here?
+-4. Translate. What are you reading? Use tu and qu'est-ce que.
+-5. Translate. Where do you live? Use tu.
+-6. Translate. When does the class start?
+-7. Translate. Why are you late? Use tu.
+-8. Translate. How much does it cost?
+-9. Translate. Which book? Masculine singular.
+-10. Translate. Which houses? Feminine plural.
++3. Fill in the demonstrative. ____ école est grande.
++4. Translate. Who is here?
++5. Translate. What do you want? Use tu and qu'est-ce que.
++6. Translate. Where do you live? Use tu and inversion.
++7. Translate. When does the class start? Use est-ce que.
++8. Translate. Why are you late? Use tu and inversion.
++9. Translate to a friend. How do you go to the office? Use est-ce que.
++10. Fill in the form of quel. ____ maison est-ce que tu veux ?
+ 
+ **Answers:**
+ 
+ 1. Cet hôtel est ouvert.
+ 2. Ces tables sont libres.
+-3. Qui est ici ?
+-4. Qu'est-ce que tu lis ?
+-5. Où habites-tu ?
+-6. Quand est-ce que le cours commence ?
+-7. Pourquoi es-tu en retard ?
+-8. Combien ça coûte ?
+-9. Quel livre ?
+-10. Quelles maisons ?
++3. Cette école est grande.
++4. Qui est ici ?
++5. Qu'est-ce que tu veux ?
++6. Où habites-tu ?
++7. Quand est-ce que le cours commence ?
++8. Pourquoi es-tu en retard ?
++9. Comment est-ce que tu vas au bureau ?
++10. Quelle maison est-ce que tu veux ?
++
++## Ten more irregular verbs in the present
++
++**Week:** 9
++
++**Rule:** These ten verbs do not follow the regular endings, so memorize each present form. In all ten, the je form and the tu form are the same and end in s. The il form ends in t, and met keeps the single t of its stem. The nous and vous forms often use a different stem from the singular: je viens but nous venons, je dois but nous devons, je sais but nous savons, je vois but nous voyons. Vous dites has no -ez, like vous êtes and vous faites. Je becomes j' before écris. Devoir, which means must or to have to, and savoir, which means to know or to know how to, take a bare infinitive. Venir de plus a city says where a person comes from. Partir means to leave, and sortir means to go out.
++
++**Table:**
++
++| Subject | venir | voir | devoir | savoir | dire |
++|---|---|---|---|---|---|
++| je | viens | vois | dois | sais | dis |
++| tu | viens | vois | dois | sais | dis |
++| il/elle/on | vient | voit | doit | sait | dit |
++| nous | venons | voyons | devons | savons | disons |
++| vous | venez | voyez | devez | savez | dites |
++| ils/elles | viennent | voient | doivent | savent | disent |
++
++| Subject | lire | écrire | mettre | partir | sortir |
++|---|---|---|---|---|---|
++| je | lis | écris | mets | pars | sors |
++| tu | lis | écris | mets | pars | sors |
++| il/elle/on | lit | écrit | met | part | sort |
++| nous | lisons | écrivons | mettons | partons | sortons |
++| vous | lisez | écrivez | mettez | partez | sortez |
++| ils/elles | lisent | écrivent | mettent | partent | sortent |
++
++**Examples:**
++
++1. Je viens de Chicago.
++2. Nous voyons la gare.
++3. Elle doit travailler samedi.
++4. Ils savent parler français.
++5. Tu dis bonjour au professeur.
++6. Elle lit le journal et elle écrit une lettre.
++7. Je mets mon manteau et je sors.
++8. Nous partons à sept heures.
++
++**Mistakes:** English speakers build regular forms and write vous disez, ils voyent, and ils venent. The forms are vous dites, ils voient, and ils viennent. They keep the t of the stem and write je parts and je sorts, as in English parts and sorts. The forms are je pars and je sors, and the t comes back in il part and il sort. They add à after devoir and savoir and write je dois à partir. Both verbs take a bare infinitive, so write je dois partir and je sais nager. They also translate know how word for word and write je sais comment nager. French drops comment, so the form is je sais nager.
++
++**Practice:**
++
++1. Fill in venir. Ils ____ de Montréal.
++2. Fill in voir. Je ____ le bus.
++3. Fill in devoir. Nous ____ étudier ce soir.
++4. Fill in savoir. Tu ____ faire la cuisine.
++5. Fill in dire. Vous ____ merci.
++6. Translate. We read a book in the evening.
++7. Translate for a feminine group. They write to the director.
++8. Translate. She puts the keys on the table.
++9. Translate to a friend with est-ce que. Are you leaving tomorrow?
++10. Translate. I go out on Saturday evenings.
++
++**Answers:**
++
++1. Ils viennent de Montréal.
++2. Je vois le bus.
++3. Nous devons étudier ce soir.
++4. Tu sais faire la cuisine.
++5. Vous dites merci.
++6. Nous lisons un livre le soir.
++7. Elles écrivent au directeur.
++8. Elle met les clés sur la table.
++9. Est-ce que tu pars demain ?
++10. Je sors le samedi soir.
+ 
+ ## Present of finir and vendre
+ 
+@@ -818,26 +1016,26 @@
+ **Examples:**
+ 
+ 1. Je finis le livre.
+-2. Tu finis tes devoirs.
++2. Tu finis le travail.
+ 3. Elle finit le rapport.
+-4. Nous finissons à midi.
+-5. Vous finissez le café.
++4. Nous finissons le repas.
++5. Vous finissez le gâteau.
+ 6. Ils finissent le projet.
+-7. Je vends ma voiture.
+-8. Elle vend son vélo.
++7. Je vends des pommes.
++8. Elle vend un vélo.
+ 
+-**Mistakes:** English speakers add an English ending and write je finir. They also write il vendes. The il form of vendre is vend, with no extra s.
++**Mistakes:** English speakers leave the verb in the infinitive and write je finir. The je form is je finis. They drop the -iss- in the plural and write nous finons. The plural forms of finir are finissons, finissez, and finissent. They also add an ending to the il form of vendre and write il vendes or il vendt. The il form is vend, with nothing after the d.
+ 
+ **Practice:**
+ 
+ 1. Fill in finir for je. ____ le devoir.
+ 2. Fill in finir for nous. ____ le film.
+ 3. Fill in finir for elle. ____ le livre.
+-4. Fill in vendre for je. ____ mon vélo.
++4. Fill in vendre for je. ____ le vélo.
+ 5. Fill in vendre for ils. ____ la maison.
+-6. Translate. We finish at noon.
++6. Translate. We finish today.
+ 7. Translate. You (vous) finish the coffee.
+-8. Translate. She sells her car.
++8. Translate. She sells the car.
+ 9. Translate. They (masculine) sell the books.
+ 10. Translate. I finish the letter.
+ 
+@@ -846,11 +1044,11 @@
+ 1. Je finis le devoir.
+ 2. Nous finissons le film.
+ 3. Elle finit le livre.
+-4. Je vends mon vélo.
++4. Je vends le vélo.
+ 5. Ils vendent la maison.
+-6. Nous finissons à midi.
++6. Nous finissons aujourd'hui.
+ 7. Vous finissez le café.
+-8. Elle vend sa voiture.
++8. Elle vend la voiture.
+ 9. Ils vendent les livres.
+ 10. Je finis la lettre.
+ 
+@@ -858,78 +1056,258 @@
+ 
+ **Week:** 4
+ 
+-**Rule:** Aimer, vouloir, and pouvoir are followed by an infinitive with no extra preposition. J'aime lire, je veux partir, and je peux venir are the patterns. Do not write j'aime à lire or je veux de partir.
++**Rule:** When aimer is followed by a second verb, that verb stays in the infinitive, and no word comes between the two verbs. J'aime lire means both I like to read and I like reading. Conjugate only aimer. Adorer, which means to love, and détester, which means to hate, follow the same pattern, and so do vouloir and pouvoir from this week. In a negation, ne and pas go around the conjugated verb, and the infinitive comes after pas. Je becomes j' and ne becomes n' before aimer and adorer.
++
++**Table:**
++
++| Subject | aimer plus an infinitive | Negation |
++|---|---|---|
++| je | j'aime lire | je n'aime pas lire |
++| tu | tu aimes danser | tu n'aimes pas danser |
++| il/elle/on | elle aime chanter | elle n'aime pas chanter |
++| nous | nous aimons voyager | nous n'aimons pas voyager |
++| vous | vous aimez marcher | vous n'aimez pas marcher |
++| ils/elles | ils aiment cuisiner | ils n'aiment pas cuisiner |
++
++| Verb | Meaning | Example |
++|---|---|---|
++| aimer plus an infinitive | to like to do | J'aime nager. |
++| adorer plus an infinitive | to love to do | Elle adore danser. |
++| détester plus an infinitive | to hate to do | Nous détestons attendre. |
++| aimer plus le, la, l', or les and a noun | to like a thing | J'aime le thé. |
+ 
+ **Examples:**
+ 
+-1. J'aime lire le soir.
+-2. Tu aimes marcher au parc.
+-3. Elle veut prendre le bus.
+-4. Nous pouvons finir aujourd'hui.
++1. J'aime nager le matin.
++2. Tu aimes écouter la radio.
++3. Elle adore chanter à la maison.
++4. Nous aimons regarder la télévision.
++5. Vous détestez prendre le bus.
++6. Ils aiment parler français.
++7. Je n'aime pas travailler le soir.
++8. Est-ce que vous aimez voyager ?
++
++**Mistakes:** English speakers look for a French -ing form, or they conjugate both verbs and write j'aime lis. The second verb is always the infinitive, so j'aime lire covers I like to read and I like reading. They add a preposition and write j'aime à lire or j'aime de lire. Aimer, adorer, and détester take the infinitive directly. They put pas after the infinitive and write je n'aime danser pas. Pas follows the conjugated verb, so the form is je n'aime pas danser. They also forget the elision and write je aime or je ne aime pas. The forms are j'aime and je n'aime pas.
++
++**Practice:**
++
++1. Fill in je and aimer. ____ lire le matin.
++2. Fill in aimer. Nous ____ voyager.
++3. Fill in the right form of chanter. Elle aime ____.
++4. Fill in détester. Ils ____ attendre.
++5. Make the sentence negative. Tu aimes travailler le soir.
++6. Translate. I like to swim.
++7. Translate. She loves cooking. Use adorer and faire la cuisine.
++8. Translate. We do not like to take the bus.
++9. Translate to a friend with est-ce que. Do you like to dance?
++10. Translate for a feminine group. They like to speak French.
+ 
+ **Answers:**
+ 
+-1. J'aime lire le soir.
+-2. Tu aimes marcher au parc.
+-3. Elle veut prendre le bus.
+-4. Nous pouvons finir aujourd'hui.
++1. J'aime lire le matin.
++2. Nous aimons voyager.
++3. Elle aime chanter.
++4. Ils détestent attendre.
++5. Tu n'aimes pas travailler le soir.
++6. J'aime nager.
++7. Elle adore faire la cuisine.
++8. Nous n'aimons pas prendre le bus.
++9. Est-ce que tu aimes danser ?
++10. Elles aiment parler français.
+ 
+ ## Plural nouns
+ 
+ **Week:** 5
+ 
+-**Rule:** Most nouns add s in the plural. A noun that already ends in s, x, or z does not add another s. Un bus, des bus. Un fils, des fils. Nouns in -eau and -au usually take x: un bureau, des bureaux. Nouns in -al usually become -aux: un journal, des journaux. The article changes with the noun: le livre, les livres, un livre, des livres.
++**Rule:** Most nouns add s in the plural. That s is silent, so in speech the word in front of the noun tells you it is plural: le, la, and l' become les, un and une become des, and the possessives become mes, tes, and ses. A noun that ends in s, x, or z does not change. Nouns in -eau, -au, and -eu usually add x, and nouns in -al usually change to -aux. A few plurals are irregular, and you memorize them: un œil becomes des yeux, monsieur becomes messieurs, and madame becomes mesdames. The verb and any adjective go in the plural with the noun.
++
++**Table:**
++
++| Singular ending | Plural | Examples |
++|---|---|---|
++| most nouns | add s | un frère, des frères, and la tante, les tantes |
++| -s, -x, -z | no change | un fils, des fils, and un prix, des prix |
++| -eau, -au, -eu | add x | un gâteau, des gâteaux, and un neveu, des neveux |
++| -al | -aux | un journal, des journaux, and un animal, des animaux |
++| irregular | memorize | un œil, des yeux, and monsieur, messieurs |
++
++| Singular | Plural | Example |
++|---|---|---|
++| le, la, l' | les | l'enfant, les enfants |
++| un, une | des | une cousine, des cousines |
++| mon, ma | mes | ma sœur, mes sœurs |
++| ton, ta | tes | ton oncle, tes oncles |
++| son, sa | ses | son fils, ses fils |
+ 
+ **Examples:**
+ 
+-1. Les livres sont sur la table.
+-2. Des bus passent ici.
+-3. Les bureaux ferment à dix-huit heures.
+-4. Les journaux sont en français.
++1. Mes frères habitent à Lyon.
++2. Tes sœurs sont étudiantes.
++3. Ses fils sont à Ottawa.
++4. Mes neveux aiment les gâteaux.
++5. Il y a des journaux ici.
++6. Ma tante aime les animaux.
++7. Il a les yeux bleus.
++8. Mes grands-parents ont des chevaux.
++
++**Mistakes:** English speakers pronounce the plural s. That s is silent, so le livre and les livres differ in speech only in the article. They add s to every noun and write des filss, des gâteaus, or des journals. A noun in s, x, or z does not change, so des fils is the form, and the plurals of gâteau and journal are gâteaux and journaux. They leave the article or the possessive in the singular and write le livres or mon parents. The forms are les livres and mes parents. They also leave the verb and the adjective in the singular. With a plural noun, both change, so write les enfants sont petits.
++
++**Practice:**
++
++1. Write the plural. Un cousin, des ____.
++2. Write the plural. Un fils, des ____.
++3. Write the plural. Un gâteau, des ____.
++4. Write the plural. Un journal, des ____.
++5. Put the noun in the plural with its article. ____ ____ (l'enfant) sont ici.
++6. Fill in my and the plural noun. ____ ____ (sœur) habitent à Montréal.
++7. Translate. His nephews are here.
++8. Translate. There are animals here.
++9. Translate to a friend. Your cousins have horses. Use cousin.
++10. Translate. She has green eyes. Use les before the noun.
+ 
+ **Answers:**
+ 
+-1. Les livres sont sur la table.
+-2. Des bus passent ici.
+-3. Les bureaux ferment à dix-huit heures.
+-4. Les journaux sont en français.
++1. Un cousin, des cousins.
++2. Un fils, des fils.
++3. Un gâteau, des gâteaux.
++4. Un journal, des journaux.
++5. Les enfants sont ici.
++6. Mes sœurs habitent à Montréal.
++7. Ses neveux sont ici.
++8. Il y a des animaux ici.
++9. Tes cousins ont des chevaux.
++10. Elle a les yeux verts.
+ 
+ ## Time and dates
+ 
+ **Week:** 6
+ 
+-**Rule:** Ask the time with Quelle heure est-il. Answer with Il est plus the hour. Il est deux heures. Il est deux heures et demie. Il est deux heures moins le quart. Use à for the time of an event: le cours est à neuf heures. Days and months do not take a capital in a sentence: lundi, mars. A date uses le plus the number plus the month: le 4 janvier. On Monday is le lundi.
++**Rule:** Tell the time with il est plus the number plus heure or heures: il est une heure, il est deux heures. Add the minutes after heures, et quart for a quarter past, and et demie for half past. Before the next hour, use moins plus the minutes, or moins le quart. Midi is noon and minuit is midnight. Schedules use the 24-hour clock with plain minutes, as in dix-huit heures trente. Use à for the time of an event. Days and months take no capital letter. A day with no article means one day, and le plus the day means every week. A date is le plus the number plus the month, and only the first of the month uses premier, written 1er. Use en before a month. Memorize the question Quelle heure est-il ? as a fixed phrase, because quel is taught in week 9.
++
++**Table:**
++
++| Form | Use | Example |
++|---|---|---|
++| il est plus a number plus heure or heures | the hour | Il est une heure. Il est deux heures. |
++| heures plus the minutes | minutes past | Il est deux heures dix. |
++| et quart | a quarter past | Il est deux heures et quart. |
++| et demie | half past | Il est deux heures et demie. |
++| moins le quart | a quarter to | Il est trois heures moins le quart. |
++| moins plus the minutes | minutes to | Il est trois heures moins dix. |
++| midi, minuit | noon, midnight | Il est midi. Il est minuit. |
++| the 24-hour clock | schedules | Il est dix-huit heures trente. |
++| à plus the time | the time of an event | à neuf heures |
++
++| Form | Use | Example |
++|---|---|---|
++| lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche | the days, no capital letter | Nous sommes lundi. |
++| janvier, février, mars, avril, mai, juin, juillet, août, septembre, octobre, novembre, décembre | the months, no capital letter | janvier, février |
++| a day with no article | one day | Je travaille lundi. |
++| le plus a day | every week | Je travaille le lundi. |
++| le plus a number plus the month | a date | le 4 janvier |
++| le 1er, said le premier | the first of the month | le 1er mai |
++| a day plus a number plus the month | a full date | le lundi 8 février |
++| en plus a month | in that month | en février |
+ 
+ **Examples:**
+ 
+-1. Quelle heure est-il ?
+-2. Il est huit heures et quart.
+-3. Le cours est à neuf heures.
+-4. Nous partons le 4 janvier.
++1. Il est huit heures et quart.
++2. Il est dix heures moins le quart.
++3. Le cours commence à neuf heures.
++4. Le train arrive à dix-huit heures trente.
++5. Je travaille le mardi et le jeudi.
++6. Samedi, nous allons à Ottawa en train.
++7. Nous sommes le lundi 8 février.
++8. Mon frère arrive le 1er mai.
++
++**Mistakes:** English speakers drop the word for hours and write il est huit. French keeps heure or heures after the number, so il est huit heures is the form, and one o'clock is une heure, with the feminine une and no s. They write et le quart or moins quart. The forms are et quart and moins le quart. They put a capital letter on Lundi and Janvier, and French writes lundi and janvier. They translate on and write sur lundi. A day takes no preposition, so write lundi for one day and le lundi for every week. They put the month first, or they write le 4 de janvier or le quatrième janvier. The number comes first with no de, so the form is le 4 janvier, and only the first of the month is le premier.
++
++**Practice:**
++
++1. Write the time in words. 7:00. Il est ____.
++2. Write the time in words. 1:15. Il est ____.
++3. Write the time in words. 9:30. Il est ____.
++4. Write the time in words. 4:45. Il est ____.
++5. Fill in the preposition. Le film commence ____ vingt heures.
++6. Translate. I work on Mondays, every week.
++7. Translate. We go to Montréal on Friday. One Friday only.
++8. Write the date in French. January 4. Nous sommes ____.
++9. Translate. My sister arrives on March 1.
++10. Translate. He travels in July. Use voyager.
+ 
+ **Answers:**
+ 
+-1. Quelle heure est-il ?
+-2. Il est huit heures et quart.
+-3. Le cours est à neuf heures.
+-4. Nous partons le 4 janvier.
++1. Il est sept heures.
++2. Il est une heure et quart.
++3. Il est neuf heures et demie.
++4. Il est cinq heures moins le quart.
++5. Le film commence à vingt heures.
++6. Je travaille le lundi.
++7. Nous allons à Montréal vendredi.
++8. Nous sommes le 4 janvier.
++9. Ma sœur arrive le 1er mars.
++10. Il voyage en juillet.
+ 
+ ## The weather
+ 
+ **Week:** 8
+ 
+-**Rule:** Weather uses il fait plus an adjective or a noun, or a verb of its own. Il fait beau, il fait froid, il fait chaud, il fait du vent, il fait du soleil. Il pleut and il neige do not use fait. Ask with Quel temps fait-il.
++**Rule:** Weather sentences use the impersonal subject il, and that subject never changes. Use il fait plus an adjective for the general weather, and il fait plus a number for the temperature: il fait beau, il fait froid, il fait dix degrés. Use il y a plus the partitive and a noun: il y a du vent, il y a du soleil, il y a des nuages. You will also hear il fait du vent and il fait du soleil. Rain and snow have verbs of their own, il pleut and il neige, with no fait. For a forecast, use the near future: il va pleuvoir, il va neiger, il va faire beau. A person who feels hot or cold uses avoir, as in j'ai froid. Memorize the question Quel temps fait-il ? as a fixed phrase, because quel is taught in week 9.
++
++**Table:**
++
++| Pattern | Forms | Example |
++|---|---|---|
++| il fait plus an adjective | beau, mauvais, chaud, froid, frais | Il fait froid. |
++| il fait plus a temperature | a number plus degrés | Il fait dix degrés. |
++| il y a plus the partitive and a noun | du vent, du soleil, des nuages | Il y a du vent. |
++| a verb of its own | il pleut, il neige | Il neige à Québec. |
++| negation | ne and pas around the verb | Il ne pleut pas. |
++| negation with il y a | pas de or pas d' | Il n'y a pas de vent. |
++| near future | il va plus an infinitive | Il va pleuvoir. |
++
++| Season | Form | Example |
++|---|---|---|
++| l'hiver | en hiver | En hiver, il neige. |
++| le printemps | au printemps | Au printemps, il pleut. |
++| l'été | en été | En été, il fait chaud. |
++| l'automne | en automne | En automne, il fait frais. |
+ 
+ **Examples:**
+ 
+-1. Il fait beau aujourd'hui.
+-2. Il fait froid ce matin.
+-3. Il pleut depuis une heure.
+-4. Quel temps fait-il ?
++1. Il fait beau à Vancouver aujourd'hui.
++2. Il fait froid à Montréal en hiver.
++3. Il fait moins dix degrés à Québec.
++4. Il y a du vent et des nuages.
++5. Il pleut à Paris aujourd'hui.
++6. Il neige et j'ai froid.
++7. Il ne fait pas chaud au printemps.
++8. Demain, il va neiger à Toronto.
++
++**Mistakes:** English speakers translate it is word for word and write il est froid for the weather. Weather uses il fait, so il fait froid is the form, and a person who feels cold says j'ai froid. They add fait to the two weather verbs and write il fait pleut or il fait neige. The forms are il pleut and il neige. They confuse il pleut, which means it is raining, with il pleure, which means he is crying. They leave out the article and write il y a vent. The noun takes the partitive, so write il y a du vent, and after pas write il n'y a pas de vent. In the near future they keep the present form and write il va pleut. The verb after va is the infinitive, so the form is il va pleuvoir.
++
++**Practice:**
++
++1. Fill in the verb. Il ____ cinq degrés à Toronto.
++2. Fill in il fait or il y a. ____ du soleil à Lyon.
++3. Fill in il fait or il y a. ____ chaud en été.
++4. Fill in the partitive. Il y a ____ vent.
++5. Fill in the partitive after pas. Il n'y a pas ____ nuages.
++6. Translate. It is raining in Ottawa.
++7. Translate. It is not snowing.
++8. Translate. It is going to rain tomorrow. Start with Demain.
++9. Translate. It is cold and I am cold.
++10. Translate with est-ce que. Is the weather nice in Montréal?
+ 
+ **Answers:**
+ 
+-1. Il fait beau aujourd'hui.
+-2. Il fait froid ce matin.
+-3. Il pleut depuis une heure.
+-4. Quel temps fait-il ?
++1. Il fait cinq degrés à Toronto.
++2. Il y a du soleil à Lyon.
++3. Il fait chaud en été.
++4. Il y a du vent.
++5. Il n'y a pas de nuages.
++6. Il pleut à Ottawa.
++7. Il ne neige pas.
++8. Demain, il va pleuvoir.
++9. Il fait froid et j'ai froid.
++10. Est-ce qu'il fait beau à Montréal ?
+--- original/A2.md	2026-12-15 04:29:55.717798400 +0000
++++ curriculum/A2.md	2026-12-15 04:29:55.737798400 +0000
+@@ -33,8 +33,8 @@
+ 
+ **Examples:**
+ 
+-1. Hier, j'ai parlé à mon frère.
+-2. Elle a fini le livre.
++1. Hier, nous avons parlé à Julie.
++2. Vous avez fini le repas.
+ 3. Nous avons fait un gâteau.
+ 4. Ils ont pris le train.
+ 5. J'ai été malade.
+@@ -42,7 +42,7 @@
+ 7. Tu as écrit une lettre.
+ 8. Je n'ai pas bu de lait.
+ 
+-**Mistakes:** English speakers choose être because English uses to be, and they write je suis parlé or je suis été. Avoir is the auxiliary, so the forms are j'ai parlé and j'ai été. They also put pas at the end and write je n'ai mangé pas. Pas goes between the auxiliary and the participle, and the participle does not gain an e only because the subject is feminine.
++**Mistakes:** English speakers drop the auxiliary and write je parlé, because English says I spoke in one word. The passé composé always has two parts, so the form is j'ai parlé. They write the infinitive after avoir, as in j'ai parler, because parler and parlé sound the same. They use être as the auxiliary of être and write je suis été. The auxiliary is avoir, so the form is j'ai été. They put pas at the end and write je n'ai mangé pas. Pas goes between the auxiliary and the participle, as in je n'ai pas mangé. They add an e for a feminine subject and write elle a finie. With avoir, the participle does not agree with the subject.
+ 
+ **Practice:**
+ 
+@@ -50,12 +50,12 @@
+ 2. Fill in the passé composé of finir. Marc ____ ses devoirs.
+ 3. Fill in the passé composé of faire. Elles ____ la cuisine.
+ 4. Fill in the passé composé of prendre. Elle ____ le bus.
+-5. Fill in the passé composé of être for je. Hier, ____ malade.
++5. Fill in the passé composé of être. Hier, Paul ____ malade.
+ 6. Translate. I saw a film. Use voir.
+-7. Translate. She did not drink any milk.
++7. Translate. She did not drink any coffee.
+ 8. Translate. We wrote a letter. Use écrire.
+ 9. Translate to a friend with est-ce que. Did you read the newspaper? Use lire.
+-10. Translate for a masculine group. They had a dog. Use avoir as the main verb.
++10. Translate for a masculine group. They had a problem yesterday. Use avoir as the main verb and start with Hier.
+ 
+ **Answers:**
+ 
+@@ -63,18 +63,18 @@
+ 2. Marc a fini ses devoirs.
+ 3. Elles ont fait la cuisine.
+ 4. Elle a pris le bus.
+-5. Hier, j'ai été malade.
++5. Hier, Paul a été malade.
+ 6. J'ai vu un film.
+-7. Elle n'a pas bu de lait.
++7. Elle n'a pas bu de café.
+ 8. Nous avons écrit une lettre.
+ 9. Est-ce que tu as lu le journal ?
+-10. Ils ont eu un chien.
++10. Hier, ils ont eu un problème.
+ 
+ ## Passé composé with être, and agreement
+ 
+ **Week:** 12
+ 
+-**Rule:** Aller, venir, arriver, partir, entrer, sortir, monter, descendre, rester, passer, rentrer, retourner, tomber, naître, and mourir use être in the passé composé when there is no direct object. The participle then agrees with the subject. If monter, descendre, sortir, passer, rentrer, or retourner has a direct object, use avoir and do not agree the participle with the subject: elle a sorti les valises. For a reflexive verb, agree the participle with the reflexive pronoun when that pronoun is the direct object: elle s'est levée. Do not agree it when a direct object follows: elle s'est lavé les mains, because les mains is the direct object and se is indirect.
++**Rule:** Aller, venir, arriver, partir, entrer, sortir, monter, descendre, rester, passer, rentrer, retourner, tomber, naître, and mourir use être in the passé composé when there is no direct object. The participle then agrees with the subject. If monter, descendre, sortir, passer, rentrer, or retourner has a direct object, use avoir and do not agree the participle with the subject: il a sorti le chien. For a reflexive verb, agree the participle with the reflexive pronoun when that pronoun is the direct object: elle s'est levée. Do not agree it when a direct object follows: elle s'est lavé les mains, because les mains is the direct object and se is indirect.
+ 
+ **Table:**
+ 
+@@ -103,6 +103,8 @@
+ | elle | elle est allée | elle s'est levée |
+ | nous, men or mixed | nous sommes allés | nous nous sommes levés |
+ | nous, all women | nous sommes allées | nous nous sommes levées |
++| vous, one man | vous êtes allé | vous vous êtes levé |
++| vous, one woman | vous êtes allée | vous vous êtes levée |
+ | vous, men or mixed | vous êtes allés | vous vous êtes levés |
+ | vous, all women | vous êtes allées | vous vous êtes levées |
+ | ils | ils sont allés | ils se sont levés |
+@@ -115,7 +117,7 @@
+ 3. Nina et Sara sont arrivées hier.
+ 4. Paul et Marie sont entrés dans la maison.
+ 5. Elle s'est levée tôt.
+-6. Marie est restée à la maison.
++6. Marie est restée au bureau.
+ 7. Il est tombé.
+ 8. Elle s'est lavé les mains.
+ 
+@@ -123,27 +125,27 @@
+ 
+ **Practice:**
+ 
+-1. Fill in the passé composé of aller. Nadia ____ à Ottawa.
+-2. Fill in the passé composé of partir. Luc ____ hier soir.
+-3. Fill in the passé composé of arriver. Léa et Julie ____ hier.
+-4. Fill in the passé composé of entrer. Luc et Nina ____ dans la maison.
+-5. Fill in the passé composé of se lever. Marie ____ tôt.
++1. Fill in the passé composé of aller. Mes parents ____ au marché.
++2. Fill in the passé composé of partir. Sara ____ en train.
++3. Fill in the passé composé of venir. Léa et Julie ____ à la maison.
++4. Fill in the passé composé of monter. Luc et Nina ____ dans le train.
++5. Fill in the passé composé of se lever, speaking as a man. Je ____ à six heures.
+ 6. Translate, speaking as a woman. I stayed home.
+ 7. Translate. Julie was born in Lyon.
+-8. Translate. Marie washed her hands.
++8. Translate for a group of women. They washed their hands.
+ 9. Translate. She took the suitcases out. Use sortir with avoir.
+ 10. Translate for a group of women. They went to bed late. Use se coucher.
+ 
+ **Answers:**
+ 
+-1. Nadia est allée à Ottawa.
+-2. Luc est parti hier soir.
+-3. Léa et Julie sont arrivées hier.
+-4. Luc et Nina sont entrés dans la maison.
+-5. Marie s'est levée tôt.
++1. Mes parents sont allés au marché.
++2. Sara est partie en train.
++3. Léa et Julie sont venues à la maison.
++4. Luc et Nina sont montés dans le train.
++5. Je me suis levé à six heures.
+ 6. Je suis restée à la maison.
+ 7. Julie est née à Lyon.
+-8. Marie s'est lavé les mains.
++8. Elles se sont lavé les mains.
+ 9. Elle a sorti les valises.
+ 10. Elles se sont couchées tard.
+ 
+@@ -151,7 +153,7 @@
+ 
+ **Week:** 13
+ 
+-**Rule:** Build the imparfait from the nous form of the present by dropping -ons and adding -ais, -ais, -ait, -ions, -iez, or -aient. Être is the only irregular verb, with the forms j'étais, tu étais, il était, nous étions, vous étiez, and ils étaient. Use the imparfait for a habit, a description, or what was already going on, and use the passé composé for a finished event you could count or point to, including the event that cuts into a background.
++**Rule:** Build the imparfait from the nous form of the present by dropping -ons and adding -ais, -ais, -ait, -ions, -iez, or -aient. Être is the only irregular verb, with the forms j'étais, tu étais, il était, nous étions, vous étiez, and ils étaient. Verbs in -ger keep an e before a, as in je mangeais, and the weather verbs give il pleuvait and il neigeait. Use the imparfait for a habit, a description, or what was already going on, and use the passé composé for a finished event you could count or point to, including the event that cuts into a background.
+ 
+ **Table:**
+ 
+@@ -167,9 +169,9 @@
+ **Examples:**
+ 
+ 1. Quand j'étais enfant, j'habitais à Lyon.
+-2. Tous les dimanches, nous visitions ma grand-mère.
++2. Tous les samedis, je jouais dans le parc.
+ 3. Il faisait froid et le ciel était gris.
+-4. Marie lisait quand Paul est arrivé.
++4. Marie mangeait quand Paul est arrivé.
+ 5. Tous les soirs, ils regardaient un film.
+ 6. J'avais un vieux vélo.
+ 7. La porte était ouverte.
+@@ -180,34 +182,34 @@
+ **Practice:**
+ 
+ 1. Fill in the imparfait of être. Quand ____ petit, il habitait à Ottawa.
+-2. Fill in the imparfait of visiter. Nous ____ ma grand-mère tous les dimanches.
+-3. Fill in the imparfait of faire. Il ____ froid quand Marie est sortie.
+-4. Fill in the imparfait of lire and the passé composé of arriver. Je ____ quand Paul ____.
+-5. Translate for a feminine group. Every evening, they watched a film. Use the imparfait.
++2. Fill in the imparfait of téléphoner. Nous ____ à ma grand-mère tous les dimanches.
++3. Fill in the imparfait of faire. Il ____ beau quand Marie est sortie.
++4. Fill in the imparfait of travailler and the passé composé of arriver. Je ____ quand Paul ____.
++5. Translate for a feminine group. Every morning, they listened to the radio. Use the imparfait.
+ 6. Translate. The house was big. Use the imparfait of être.
+ 7. Translate. I ate an apple yesterday. One finished action. Use manger.
+-8. Translate, speaking as a man. She was reading when I arrived.
++8. Translate, speaking as a man. She was studying when I arrived. Use étudier.
+ 9. Fill in the imparfait of avoir. Elles ____ un chien.
+-10. Translate. It was raining, so we stayed home. The rain is background. Staying home is the completed result.
++10. Translate. It was raining, and we stayed home. The rain is background. Staying home is the completed result.
+ 
+ **Answers:**
+ 
+ 1. Quand il était petit, il habitait à Ottawa.
+-2. Nous visitions ma grand-mère tous les dimanches.
+-3. Il faisait froid quand Marie est sortie.
+-4. Je lisais quand Paul est arrivé.
+-5. Tous les soirs, elles regardaient un film.
++2. Nous téléphonions à ma grand-mère tous les dimanches.
++3. Il faisait beau quand Marie est sortie.
++4. Je travaillais quand Paul est arrivé.
++5. Tous les matins, elles écoutaient la radio.
+ 6. La maison était grande.
+ 7. Hier, j'ai mangé une pomme.
+-8. Elle lisait quand je suis arrivé.
++8. Elle étudiait quand je suis arrivé.
+ 9. Elles avaient un chien.
+-10. Il pleuvait, alors nous sommes restés à la maison.
++10. Il pleuvait et nous sommes restés à la maison.
+ 
+ ## Futur simple
+ 
+ **Week:** 14
+ 
+-**Rule:** For a regular verb, add -ai, -as, -a, -ons, -ez, or -ont to the infinitive, and for an -re verb drop the final e before those endings. Être, avoir, aller, faire, and venir use the stems ser-, aur-, ir-, fer-, and viendr- with the same endings. Use this one-word tense for a later event, a promise, or a prediction, and keep aller plus an infinitive for a plan that is already set.
++**Rule:** For a regular verb, add -ai, -as, -a, -ons, -ez, or -ont to the infinitive, and for an -re verb drop the final e before those endings. Être, avoir, aller, faire, and venir use the stems ser-, aur-, ir-, fer-, and viendr- with the same endings. A few more verbs have a stem to memorize, and the second table lists them. Use this one-word tense for a later event, a promise, or a prediction, and keep aller plus an infinitive for a plan that is already set.
+ 
+ **Table:**
+ 
+@@ -220,6 +222,16 @@
+ | vous | vous parlerez | vous vendrez | vous serez | vous aurez | vous irez | vous ferez | vous viendrez |
+ | ils/elles | ils parleront | ils vendront | ils seront | ils auront | ils iront | ils feront | ils viendront |
+ 
++| Infinitive | Stem | Example |
++|---|---|---|
++| pouvoir | pourr- | je pourrai |
++| vouloir | voudr- | tu voudras |
++| voir | verr- | elle verra |
++| devoir | devr- | nous devrons |
++| envoyer | enverr- | vous enverrez |
++| falloir | faudr- | il faudra |
++| pleuvoir | pleuvr- | il pleuvra |
++
+ **Examples:**
+ 
+ 1. Demain, je parlerai à ma mère.
+@@ -231,33 +243,33 @@
+ 7. Je ferai la vaisselle.
+ 8. Elle viendra lundi.
+ 
+-**Mistakes:** An s on the je form makes the conditional, so je serais means I would be, and the future is je serai. The same s problem appears on regular verbs, and je parlerais means I would speak, not I will speak. Aller, avoir, and faire do not keep their infinitives, so the forms are j'irai, j'aurai, and je ferai. Venir uses the stem viendr-, and je venirai is not a French form.
++**Mistakes:** An s on the je form makes the conditional, so je serais means I would be, and the future is je serai. The same s problem appears on regular verbs, and je parlerais means I would speak, not I will speak. Aller, avoir, and faire do not keep their infinitives, so the forms are j'irai, j'aurai, and je ferai. Venir uses the stem viendr-, and je venirai is not a French form. English speakers also keep the e of an -re verb and write je vendreai, and the form is je vendrai.
+ 
+ **Practice:**
+ 
+-1. Fill in the futur simple of parler. Demain, elle ____ à son père.
+-2. Fill in the futur simple of être. Nous ____ à la maison.
+-3. Fill in the futur simple of venir. Il ____ mardi.
+-4. Fill in the futur simple of aller for je. ____ à Toronto.
+-5. Fill in the futur simple of faire. Vous ____ la vaisselle.
+-6. Translate. I will have time. Use avoir and the futur simple.
+-7. Translate for a masculine group. They will sell the car. Use vendre.
+-8. Translate. She will finish the book.
+-9. Translate for a mixed group. We will be ready.
+-10. Translate to a friend. You will come with us.
++1. Fill in the futur simple of téléphoner. Demain, elle ____ à son père.
++2. Fill in the futur simple of être. Tu ____ en retard.
++3. Fill in the futur simple of venir. Mes cousins ____ en juillet.
++4. Fill in the futur simple of aller. Nous ____ à Toronto en train.
++5. Fill in the futur simple of faire. Vous ____ un gâteau.
++6. Translate. She will have time tomorrow. Use avoir le temps and end with demain.
++7. Translate for a masculine group. They will sell the house. Use vendre.
++8. Translate. She will finish the report.
++9. Translate for a mixed group. We will be able to come. Use pouvoir.
++10. Translate to a friend. You will see the film tomorrow. Use voir and end with demain.
+ 
+ **Answers:**
+ 
+-1. Demain, elle parlera à son père.
+-2. Nous serons à la maison.
+-3. Il viendra mardi.
+-4. J'irai à Toronto.
+-5. Vous ferez la vaisselle.
+-6. J'aurai le temps.
+-7. Ils vendront la voiture.
+-8. Elle finira le livre.
+-9. Nous serons prêts.
+-10. Tu viendras avec nous.
++1. Demain, elle téléphonera à son père.
++2. Tu seras en retard.
++3. Mes cousins viendront en juillet.
++4. Nous irons à Toronto en train.
++5. Vous ferez un gâteau.
++6. Elle aura le temps demain.
++7. Ils vendront la maison.
++8. Elle finira le rapport.
++9. Nous pourrons venir.
++10. Tu verras le film demain.
+ 
+ ## Direct and indirect object pronouns
+ 
+@@ -274,31 +286,31 @@
+ 
+ | Sentence | Position | Example |
+ |---|---|---|
+-| present | before the verb | Je le vois. |
+-| negation | between ne and the verb | Je ne le vois pas. |
+-| infinitive | before the infinitive | Je vais le voir. |
+-| passé composé | before the auxiliary | Je l'ai vu. / Je l'ai vue. |
++| present | before the verb | Je le prends. |
++| negation | between ne and the verb | Je ne le prends pas. |
++| infinitive | before the infinitive | Je vais le prendre. |
++| passé composé | before the auxiliary | Je l'ai pris. / Je l'ai prise. |
+ 
+ **Examples:**
+ 
+-1. Paul est mon ami et je le vois souvent.
+-2. Marie est ici et tu la connais.
++1. Paul est mon ami et je l'invite souvent.
++2. La porte est ouverte et tu la fermes.
+ 3. Les clés sont sur la table et nous les prenons.
+ 4. Luc a un problème et je lui parle.
+-5. Mes parents sont à Lyon et je leur écris.
+-6. Le mot est nouveau et je ne le comprends pas.
++5. Mes parents sont à Lyon et je leur téléphone le dimanche.
++6. Le film est mauvais et je ne le regarde pas.
+ 7. Le livre est long et je vais le finir demain.
+ 8. J'ai rencontré Sara et je l'ai vue au café.
+ 
+-**Mistakes:** English speakers leave the pronoun after the verb and write je vois le. The pronoun comes before the conjugated verb, or before the infinitive when you say je vais le voir. Before a vowel, le and la become l', and les does not, so je l'aime is singular and je les aime is plural. Parler and téléphoner take lui or leur, écouter takes le, la, or les, and a past participle agrees only with a direct object pronoun, so je l'ai vue agrees and je lui ai parlé does not.
++**Mistakes:** English speakers leave the pronoun after the verb and write je regarde le. The pronoun comes before the conjugated verb, or before the infinitive when you say je vais le regarder. Before a vowel, le and la become l', and les does not, so je l'aime is singular and je les aime is plural. Parler and téléphoner take lui or leur, écouter takes le, la, or les, and a past participle agrees only with a direct object pronoun, so je l'ai vue agrees and je lui ai parlé does not.
+ 
+ **Practice:**
+ 
+-1. Fill in the direct pronoun. Luc est mon ami et je ____ vois souvent.
+-2. Fill in the direct pronoun. Nina est ici et tu ____ connais.
+-3. Fill in the indirect pronoun. J'écris à mes parents et je ____ écris souvent.
+-4. Fill in the direct pronoun. Le mot est difficile et je ne ____ comprends pas.
+-5. Fill in the direct pronoun. Sara est au parc et je ____ ai vue.
++1. Fill in the direct pronoun. Le gâteau est prêt et je ____ mange.
++2. Fill in the direct pronoun. La radio est ici et tu ____ écoutes.
++3. Fill in the indirect pronoun. Mes cousins habitent à Ottawa et je ____ parle souvent.
++4. Fill in the direct pronoun. Les exercices sont longs et je ne ____ finis pas.
++5. Fill in the direct pronoun and the participle of écrire. La lettre est ici et je ____ ai ____.
+ 6. Translate. I am going to buy it. The thing is le livre.
+ 7. Translate. She phones him. Use téléphoner.
+ 8. Translate. We like them. The group is masculine or mixed. Use aimer.
+@@ -307,11 +319,11 @@
+ 
+ **Answers:**
+ 
+-1. Luc est mon ami et je le vois souvent.
+-2. Nina est ici et tu la connais.
+-3. J'écris à mes parents et je leur écris souvent.
+-4. Le mot est difficile et je ne le comprends pas.
+-5. Sara est au parc et je l'ai vue.
++1. Le gâteau est prêt et je le mange.
++2. La radio est ici et tu l'écoutes.
++3. Mes cousins habitent à Ottawa et je leur parle souvent.
++4. Les exercices sont longs et je ne les finis pas.
++5. La lettre est ici et je l'ai écrite.
+ 6. Je vais l'acheter.
+ 7. Elle lui téléphone.
+ 8. Nous les aimons.
+@@ -322,7 +334,7 @@
+ 
+ **Week:** 16
+ 
+-**Rule:** Y replaces a place, and it also replaces à plus a thing, but à plus a person becomes à lui, à elle, à eux, or à elles. En replaces de plus a thing, a partitive, or a quantity, and the number stays after the verb. For a specific person after de, use de lui, d'elle, d'eux, or d'elles, not en.
++**Rule:** Y replaces a place, and it also replaces à plus a thing. After penser à, a person does not become y, so use à lui, à elle, à eux, or à elles. Verbs such as parler à still take lui or leur, as in week 15. En replaces de plus a thing, a partitive, or a quantity, and the number stays after the verb. For a specific person after de, use de lui, d'elle, d'eux, or d'elles, not en. Y and en go before the conjugated verb, and je and ne elide before them: j'y vais, je n'en veux pas.
+ 
+ **Table:**
+ 
+@@ -334,7 +346,7 @@
+ | à Nina, a person | à elle | Je pense à elle. |
+ | du fromage | en | J'en veux. |
+ | deux sœurs | en, and the number stays | J'en ai deux. |
+-| de Paris | en | Il en revient. |
++| de Paris | en | Il en arrive. |
+ | de Paul, about a person | de lui | Je parle de lui. |
+ 
+ **Examples:**
+@@ -346,88 +358,88 @@
+ 5. Tu veux du fromage et j'en veux aussi.
+ 6. Elle a deux sœurs et elle en a deux.
+ 7. Je ne mange pas de viande et je n'en veux pas.
+-8. Il est à Paris aujourd'hui et il en revient demain.
++8. Mes parents sont à Paris et ils en arrivent demain.
+ 
+ **Mistakes:** English speakers write je y vais with no apostrophe, or they put y at the end and write je vais y. The present form is j'y vais. They use y for a person and say j'y pense about Nina, but a person needs à elle or à lui. They also keep the noun beside en and say j'en ai deux sœurs, but the noun drops and the number stays, so j'en ai deux is the sentence.
+ 
+ **Practice:**
+ 
+-1. Fill in y or en for je. Ma sœur habite à Lyon et ____ vais en bus.
+-2. Fill in y or en for je. Elle veut du lait et ____ veux.
+-3. Fill in y or en. Il a trois chats et il ____ a trois.
+-4. Fill in the person form. Je pense à Luc et je pense ____ lui.
+-5. Fill in y or en. Elle ne mange pas de fromage et elle n'____ veut pas.
+-6. Translate. It is there. The thing is le stylo and the place is dans le sac. Use il and y.
++1. Fill in y or en. Le parc est grand et les enfants ____ jouent.
++2. Fill in y or en. Il y a du café et ils ____ veulent.
++3. Fill in y or en. Nous avons quatre chaises et nous ____ vendons deux.
++4. Fill in the stressed pronoun. Paul pense à ses parents et il pense à ____.
++5. Fill in y or en. Le cinéma est fermé et nous n'____ allons pas.
++6. Translate. We work there. The place is au bureau. Use y.
+ 7. Translate. She talks about it. The thing is le film. Use en.
+-8. Translate. He is coming back from there. Use en and the present of revenir.
+-9. Translate. I have three. The noun is des pommes. Use en.
+-10. Translate. We are going there. The place is à Montréal. Use the present of aller and y.
++8. Translate. She came out of there. The place is de la banque. Use en and the passé composé of sortir.
++9. Translate. I am taking three. The noun is des pommes. Use en and prendre.
++10. Translate for a feminine group. They go there by bus. The place is à Montréal. Use y.
+ 
+ **Answers:**
+ 
+-1. Ma sœur habite à Lyon et j'y vais en bus.
+-2. Elle veut du lait et j'en veux.
+-3. Il a trois chats et il en a trois.
+-4. Je pense à Luc et je pense à lui.
+-5. Elle ne mange pas de fromage et elle n'en veut pas.
+-6. Il y est.
++1. Le parc est grand et les enfants y jouent.
++2. Il y a du café et ils en veulent.
++3. Nous avons quatre chaises et nous en vendons deux.
++4. Paul pense à ses parents et il pense à eux.
++5. Le cinéma est fermé et nous n'y allons pas.
++6. Nous y travaillons.
+ 7. Elle en parle.
+-8. Il en revient.
+-9. J'en ai trois.
+-10. Nous y allons.
++8. Elle en est sortie.
++9. J'en prends trois.
++10. Elles y vont en bus.
+ 
+ ## Relative qui and que
+ 
+ **Week:** 17
+ 
+-**Rule:** Use qui when a verb comes next, because the noun before qui is the subject of that verb. Use que when a subject comes next, because the noun before que is the direct object, and write qu' before a vowel. When que is the object of a passé composé with avoir, the participle agrees with the noun que stands for.
++**Rule:** Use qui when a verb comes next, because the noun before qui is the subject of that verb. Ne or an object pronoun can stand between qui and the verb. Use que when a subject comes next, because the noun before que is the direct object, and write qu' before a vowel. When que is the object of a passé composé with avoir, the participle agrees with the noun que stands for.
+ 
+ **Table:**
+ 
+ | Next word | Pronoun | Why | Example |
+ |---|---|---|---|
+ | a verb | qui | the noun is the subject | la femme qui parle |
+-| a subject, consonant | que | the noun is the object | le livre que je lis |
++| a subject, consonant | que | the noun is the object | le livre que je cherche |
+ | a subject, vowel | qu' | que before a vowel | la chanson qu'elle chante |
+ 
+ **Examples:**
+ 
+-1. J'ai une sœur qui habite à Calgary.
++1. Nous avons un voisin qui parle trois langues.
+ 2. Le bus qui va à l'université est en retard.
+ 3. La femme qui parle est ma tante.
+-4. Le livre que je lis est court.
++4. Le livre que je cherche est court.
+ 5. La chanson qu'elle chante est belle.
+ 6. Les pommes que j'ai achetées sont rouges.
+ 7. Le film que nous avons vu est long.
+-8. C'est Marc qui a les clés.
++8. J'ai une amie qui ne mange pas de viande.
+ 
+-**Mistakes:** English speakers choose qui or que by translating who or which. The test is the next word. A verb next means qui, and a subject next means que, so la femme qui parle and le livre que je lis are the two patterns. Que becomes qu' before a vowel, qui does not become qu', and a passé composé participle agrees with the noun that que stands for, so la lettre que j'ai écrite takes écrite.
++**Mistakes:** English speakers choose qui or que by translating who or which. The test is the next word. A verb next means qui, and a subject next means que, so la femme qui parle and le livre que je cherche are the two patterns. Que becomes qu' before a vowel, qui does not become qu', and a passé composé participle agrees with the noun that que stands for, so la lettre que j'ai écrite takes écrite.
+ 
+ **Practice:**
+ 
+-1. Fill in qui or que. J'ai un frère ____ habite à Ottawa.
+-2. Fill in qui or que. Le journal ____ je lis est court.
+-3. Fill in qui or que. La chanson ____ il chante est belle.
+-4. Fill in qui or que. Les pommes ____ il a achetées sont rouges.
++1. Fill in qui, que, or qu'. Le médecin ____ travaille ici est canadien.
++2. Fill in qui, que, or qu'. Le café ____ tu prépares est bon.
++3. Fill in qui, que, or qu'. La radio ____ ils écoutent est canadienne.
++4. Fill in qui, que, or qu'. Les chaises ____ il a vendues sont vieilles.
+ 5. Translate. I have a friend who works in Toronto. Use un ami and qui.
+-6. Translate. The letter that she is writing is long.
+-7. Translate. The film that she saw is long. Use the passé composé.
+-8. Translate. It is Nina who has the keys.
++6. Translate. The song that she is listening to is long.
++7. Translate. The cake that she made is good. Use the passé composé of faire.
++8. Translate for a masculine or mixed group. The students who arrived yesterday are Canadian.
+ 9. Translate. The keys that I took are on the table. Use prendre in the passé composé.
+-10. Translate. The man who is speaking is my father.
++10. Translate. The children who are playing in the park are my cousins.
+ 
+ **Answers:**
+ 
+-1. J'ai un frère qui habite à Ottawa.
+-2. Le journal que je lis est court.
+-3. La chanson qu'il chante est belle.
+-4. Les pommes qu'il a achetées sont rouges.
++1. Le médecin qui travaille ici est canadien.
++2. Le café que tu prépares est bon.
++3. La radio qu'ils écoutent est canadienne.
++4. Les chaises qu'il a vendues sont vieilles.
+ 5. J'ai un ami qui travaille à Toronto.
+-6. La lettre qu'elle écrit est longue.
+-7. Le film qu'elle a vu est long.
+-8. C'est Nina qui a les clés.
++6. La chanson qu'elle écoute est longue.
++7. Le gâteau qu'elle a fait est bon.
++8. Les étudiants qui sont arrivés hier sont canadiens.
+ 9. Les clés que j'ai prises sont sur la table.
+-10. L'homme qui parle est mon père.
++10. Les enfants qui jouent dans le parc sont mes cousins.
+ 
+ ## Comparatives and a short superlative
+ 
+@@ -443,7 +455,7 @@
+ | moins + adjective + que | less | moins cher que ce vélo |
+ | aussi + adjective + que | as | aussi lourd que ton sac |
+ | meilleur, meilleure | better, for bon | meilleur que l'autre |
+-| mieux | better, for bien | mieux que moi |
++| mieux | better, for bien | mieux que lui |
+ | le, la, les plus + adjective | the most | le plus grand |
+ | le meilleur, la meilleure | the best | la meilleure soupe |
+ 
+@@ -453,38 +465,38 @@
+ 2. Ce vélo est moins cher que cette voiture.
+ 3. Mon sac est aussi lourd que ton sac.
+ 4. Le gâteau de Julie est meilleur que le gâteau de Luc.
+-5. Tu chantes mieux que moi.
++5. Tu chantes mieux que lui.
+ 6. Hugo est le plus grand de la famille.
+-7. C'est la meilleure soupe de la maison.
++7. Cette soupe est la meilleure de la ville.
+ 8. Ces livres sont les plus intéressants de la liste.
+ 
+-**Mistakes:** English speakers use comme after a comparative and write plus grand comme, but the second item is introduced by que. They also say plus bon and plus bien, but bon becomes meilleur and bien becomes mieux. The adjective agrees with the first noun, so ce vélo est moins cher que cette voiture keeps cher in the masculine. Le plus meilleur doubles the superlative, and le meilleur is already the superlative of bon.
++**Mistakes:** English speakers use comme after a comparative and write plus grand comme, but the second item is introduced by que. They also say plus bon and plus bien, but bon becomes meilleur and bien becomes mieux. The adjective agrees with the first noun, so ce vélo est moins cher que cette voiture keeps cher in the masculine. Le plus meilleur doubles the superlative, and le meilleur is already the superlative of bon. After a superlative, English in becomes de, so write le plus grand de la famille.
+ 
+ **Practice:**
+ 
+-1. Fill in more. Léa est ____ grande ____ Nina.
+-2. Fill in as. Ton sac est ____ lourd ____ mon sac.
+-3. Fill in better for bon. Ce gâteau est ____ que l'autre.
+-4. Fill in the most. Luc est ____ grand de la famille.
++1. Fill in more. Le train est ____ rapide ____ le bus.
++2. Fill in as. Ma chambre est ____ grande ____ ta chambre.
++3. Fill in better for bon and agree it. Ces pommes sont ____ que les autres.
++4. Fill in the most. Sara est ____ jeune de la classe.
+ 5. Translate. Marie is less tall than Paul.
+-6. Translate to a friend. She sings better than you. Use mieux.
+-7. Translate. This is the best soup. Use meilleur.
+-8. Translate. These films are the most interesting on the list.
++6. Translate. She sings better than them. The group is masculine. Use mieux.
++7. Translate. This soup is the best. Use meilleur.
++8. Translate. These days are the longest of the year.
+ 9. Translate. She is as patient as her brother.
+-10. Translate. This car is less expensive than that bike.
++10. Translate. This house is less expensive than that apartment.
+ 
+ **Answers:**
+ 
+-1. Léa est plus grande que Nina.
+-2. Ton sac est aussi lourd que mon sac.
+-3. Ce gâteau est meilleur que l'autre.
+-4. Luc est le plus grand de la famille.
++1. Le train est plus rapide que le bus.
++2. Ma chambre est aussi grande que ta chambre.
++3. Ces pommes sont meilleures que les autres.
++4. Sara est la plus jeune de la classe.
+ 5. Marie est moins grande que Paul.
+-6. Elle chante mieux que toi.
+-7. C'est la meilleure soupe.
+-8. Ces films sont les plus intéressants de la liste.
++6. Elle chante mieux qu'eux.
++7. Cette soupe est la meilleure.
++8. Ces jours sont les plus longs de l'année.
+ 9. Elle est aussi patiente que son frère.
+-10. Cette voiture est moins chère que ce vélo.
++10. Cette maison est moins chère que cet appartement.
+ 
+ ## The imperative
+ 
+@@ -518,35 +530,35 @@
+ 2. Allons au marché.
+ 3. Dis-le à ton frère.
+ 4. Ne le dis pas à ton frère.
+-5. Vas-y.
+-6. N'y va pas.
+-7. Lève-toi.
+-8. Ne te lève pas.
++5. Vas-y avec ta sœur.
++6. N'y va pas ce soir.
++7. Lève-toi à sept heures.
++8. Ne te couche pas tard.
+ 
+ **Mistakes:** English speakers keep the final s and write parles, but the tu command of an -er verb is parle. They put the pronoun in the English place and write ne dis le pas or dis le, but the affirmative is dis-le and the negative is ne le dis pas. Before y or en the s returns, so vas-y and parles-en have an s, and n'y va pas has no s because y comes first. Me and te become moi and toi after an affirmative command, so lève-toi and écoute-moi are the forms, and the negative uses te and me in front, as in ne te lève pas and ne m'écoute pas.
+ 
+ **Practice:**
+ 
+-1. Fill in the tu command of parler. ____ plus lentement.
+-2. Fill in the tu command of dire with the object le. ____ à ta sœur.
+-3. Translate to a friend. Don't say it.
++1. Fill in the tu command of regarder. ____ le tableau.
++2. Fill in the tu command of prendre with the pronoun for le livre. ____.
++3. Translate to a friend. Don't take it. The thing is le livre.
+ 4. Translate to a group. Go there.
+ 5. Translate to a group. Don't go there.
+ 6. Translate to a group. Get up. Use se lever.
+-7. Translate to a group. Don't get up.
+-8. Fill in the nous command of aller. ____ à la gare.
++7. Translate to a mixed group. Be patient. Use être.
++8. Fill in the nous command of finir. ____ le travail.
+ 9. Translate to a group. Listen to me. Use écouter.
+-10. Translate to a friend. Buy some bread. Use acheter.
++10. Translate to a friend. Eat some bread. Use manger.
+ 
+ **Answers:**
+ 
+-1. Parle plus lentement.
+-2. Dis-le à ta sœur.
+-3. Ne le dis pas.
++1. Regarde le tableau.
++2. Prends-le.
++3. Ne le prends pas.
+ 4. Allez-y.
+ 5. N'y allez pas.
+ 6. Levez-vous.
+-7. Ne vous levez pas.
+-8. Allons à la gare.
++7. Soyez patients.
++8. Finissons le travail.
+ 9. Écoutez-moi.
+-10. Achète du pain.
++10. Mange du pain.
+--- original/B1.md	2026-12-15 04:29:55.717798400 +0000
++++ curriculum/B1.md	2026-12-15 04:29:55.737798400 +0000
+@@ -4,28 +4,28 @@
+ 
+ **Week:** 21
+ 
+-**Rule:** The present conditional uses the futur simple stem and the imparfait endings. Tu devrais and il faudrait, followed by an infinitive, soften advice, and je voudrais softens a request. Il faudrait has no other subject, because falloir is impersonal.
++**Rule:** The present conditional uses the futur simple stem and the imparfait endings. Tu devrais and il faudrait, followed by an infinitive, soften advice, and je voudrais softens a request. Pourriez-vous plus an infinitive asks a stranger to do something, and j'aimerais is another polite way to say what you would like. Il faudrait has no other subject, because falloir is impersonal.
+ 
+ **Table:**
+ 
+-| Person | devoir | vouloir | falloir | parler |
+-| --- | --- | --- | --- | --- |
+-| je | je devrais | je voudrais | none | je parlerais |
+-| tu | tu devrais | tu voudrais | none | tu parlerais |
+-| il | il devrait | il voudrait | il faudrait | il parlerait |
+-| nous | nous devrions | nous voudrions | none | nous parlerions |
+-| vous | vous devriez | vous voudriez | none | vous parleriez |
+-| ils | ils devraient | ils voudraient | none | ils parleraient |
++| Person | devoir | vouloir | pouvoir | falloir | parler |
++| --- | --- | --- | --- | --- | --- |
++| je | je devrais | je voudrais | je pourrais | none | je parlerais |
++| tu | tu devrais | tu voudrais | tu pourrais | none | tu parlerais |
++| il | il devrait | il voudrait | il pourrait | il faudrait | il parlerait |
++| nous | nous devrions | nous voudrions | nous pourrions | none | nous parlerions |
++| vous | vous devriez | vous voudriez | vous pourriez | none | vous parleriez |
++| ils | ils devraient | ils voudraient | ils pourraient | none | ils parleraient |
+ 
+ **Examples:**
+ 
+ 1. Tu devrais dormir avant l'examen.
+-2. Tu devrais envoyer ton dossier aujourd'hui.
+-3. Vous devriez vérifier le contrat.
+-4. Il faudrait réserver les billets cette semaine.
+-5. Il faudrait arriver dix minutes avant le rendez-vous.
+-6. Je voudrais un café, s'il vous plaît.
+-7. Je voudrais poser une question.
++2. Vous devriez vérifier le contrat.
++3. Il faudrait réserver les billets cette semaine.
++4. Je voudrais un café, s'il vous plaît.
++5. Je voudrais poser une question.
++6. Pourriez-vous répéter le prix, s'il vous plaît ?
++7. J'aimerais réserver une chambre.
+ 8. Je parlerais au conseiller à ta place.
+ 
+ **Mistakes:**
+@@ -33,20 +33,21 @@
+ 1. Je veux un café is a demand, so a polite request uses je voudrais un café.
+ 2. Je voudrai is the futur simple and means you will want, while je voudrais has an s on the je form and means you would like.
+ 3. Tu dois is a strong obligation, while tu devrais leaves the person a choice.
+-4. Do not put this conditional after si. Say tu devrais réserver.
++4. Do not put the conditional right after si. Si tu voudrais is wrong, and week 31 teaches si plus the imparfait.
++5. English would for a past habit is not the conditional. Every summer we would go to the lake takes the imparfait, nous allions.
+ 
+ **Practice:**
+ 
+-1. Advise a friend to leave earlier.
+-2. Politely ask for the bill.
+-3. Give soft advice that a person should read the lease.
+-4. Advise a friend to call the clinic.
+-5. Politely ask to visit an apartment.
+-6. Advise a group to take the bus.
+-7. Give soft advice to compare two offers.
+-8. Politely ask for a glass of water.
+-9. Advise a friend to speak to the landlord.
+-10. Politely ask to change the appointment.
++1. Advise a friend to leave earlier. Use devoir.
++2. Politely ask for the bill. Use vouloir.
++3. Give general advice to read the lease. Use il faudrait.
++4. Advise a friend to call the clinic. Use devoir and appeler.
++5. Politely ask to visit an apartment. Use vouloir.
++6. Advise a group to take the bus. Use devoir.
++7. Give general advice to compare the two offers. Use il faudrait.
++8. Politely ask a stranger to close the door. Use pouvoir and inversion.
++9. Advise a friend to speak to the landlord. Use devoir.
++10. Say that in your friend's place you would change the appointment. Start with À ta place.
+ 
+ **Answers:**
+ 
+@@ -57,9 +58,9 @@
+ 5. Je voudrais visiter un appartement.
+ 6. Vous devriez prendre le bus.
+ 7. Il faudrait comparer les deux offres.
+-8. Je voudrais un verre d'eau.
++8. Pourriez-vous fermer la porte, s'il vous plaît ?
+ 9. Tu devrais parler au propriétaire.
+-10. Je voudrais changer le rendez-vous.
++10. À ta place, je changerais le rendez-vous.
+ 
+ ## Si with the present, and a result in the futur simple
+ 
+@@ -71,36 +72,36 @@
+ 
+ | Si clause, present | Result, futur simple |
+ | --- | --- |
+-| Si tu lis | tu comprendras |
+-| Si j'ai le temps | j'écrirai |
+-| Si elle veut | elle appellera |
++| Si tu écoutes | tu comprendras |
++| Si j'ai une réponse | j'écrirai |
++| Si elle veut | elle téléphonera |
+ | Si nous sommes en avance | nous attendrons |
+ | S'il neige | nous resterons |
+ | Si le loyer augmente | nous chercherons |
+ 
+ **Examples:**
+ 
+-1. Si tu lis le bail, tu comprendras les dates.
++1. Si tu écoutes le message, tu comprendras le problème.
+ 2. S'il neige demain, nous resterons chez nous.
+-3. Si j'ai une question, j'écrirai au tuteur.
++3. Si j'ai une réponse, j'écrirai au directeur.
+ 4. Si vous finissez tôt, vous pourrez partir.
+-5. Si elle veut une visite, elle appellera l'agence.
++5. Si elle veut une visite, elle téléphonera à l'agence.
+ 6. Si nous sommes en avance, nous attendrons dehors.
+-7. Si tu pars à huit heures, tu seras à l'heure.
++7. Si tu quittes la maison à huit heures, tu seras à l'heure.
+ 8. Si le loyer augmente, nous chercherons un autre appartement.
+ 
+ **Mistakes:**
+ 
+ 1. English "if it will rain" is not French. S'il pleuvra is wrong, and s'il pleut is required in this pattern.
+ 2. Si tu étudiais belongs to the unreal pattern in week 31, so this week keeps a present after si.
+-3. Do not drop the futur simple in the result. Si tu pars tôt, tu arrives is a general habit, not this pattern.
+-4. Si il is missing the required elision, so write s'il and s'ils.
++3. Do not drop the futur simple in the result. Si tu arrives tôt, tu attends is a general habit, not this pattern.
++4. Si il is missing the required elision, so write s'il and s'ils. Si elle and si on do not elide.
+ 
+ **Practice:**
+ 
+-1. If I have time, I will call the clinic.
+-2. If it rains, they will stay home.
+-3. If you (vous) leave early, you will arrive on time.
++1. If I have time, I will phone the clinic. Use téléphoner.
++2. If it rains, we will watch a film.
++3. If you (vous) arrive early, you will have a seat. Use une place.
+ 4. If she finishes the file, she will send it on Friday.
+ 5. If we have a question, we will ask the tutor.
+ 6. If you (tu) want this apartment, you will write to the landlord.
+@@ -111,9 +112,9 @@
+ 
+ **Answers:**
+ 
+-1. Si j'ai le temps, j'appellerai la clinique.
+-2. S'il pleut, ils resteront à la maison.
+-3. Si vous partez tôt, vous arriverez à l'heure.
++1. Si j'ai le temps, je téléphonerai à la clinique.
++2. S'il pleut, nous regarderons un film.
++3. Si vous arrivez tôt, vous aurez une place.
+ 4. Si elle finit le dossier, elle l'enverra vendredi.
+ 5. Si nous avons une question, nous demanderons au tuteur.
+ 6. Si tu veux cet appartement, tu écriras au propriétaire.
+@@ -130,7 +131,7 @@
+ 
+ For je, tu, il, and ils, many verbs use the ils form of the present indicative with -ent dropped, then -e, -es, -e, and -ent. Finir has ils finissent, so those forms are je finisse, tu finisses, il finisse, ils finissent. Nous and vous do not use that ils stem when the verb has two stems. They use the stem of the present nous form, with -ons dropped, then -ions and -iez. Nous venons gives que nous venions. Vous prenez gives que vous preniez. Nous buvons gives que nous buvions. The ils stem of venir is vienn-, and viennions would be wrong. Three verbs do not use the regular ils stem at all. Pouvoir gives puisse, savoir gives sache, and vouloir gives veuille. Their nous and vous forms still follow the nous stem: puissions, puissiez, sachions, sachiez, voulions, vouliez.
+ 
+-The same forms follow pour que, avant que, and bien que. Pour que gives a purpose. Avant que gives a time before something else. Bien que gives a concession. This week still drills il faut que and vouloir que. The Sunday pass task stays those two triggers.
++Other triggers use these same forms. Week 24 adds emotion and doubt, and week 35 adds bien que. This week drills only il faut que and vouloir que. The Sunday pass task stays those two triggers.
+ 
+ **Table:**
+ 
+@@ -150,64 +151,50 @@
+ 3. Il faut qu'elle aille à la clinique.
+ 4. Je veux que vous fassiez une copie du bail.
+ 5. Il faut que vous parliez au conseiller.
+-6. Je veux qu'ils soient patients.
+-7. Il faut que j'aie mon passeport.
+-8. Mes parents veulent que j'aille les voir.
+-9. Il faut que tu finisses le formulaire.
+-10. Je reste pour que tu puisses entrer.
+-11. Appelle-moi avant que le bureau ferme.
+-12. Bien qu'il sache la date, il vérifie.
+-13. Bien qu'il veuille partir, il reste.
++6. Mes parents veulent que j'aille les voir.
++7. Il faut que tu finisses le formulaire.
++8. Je veux que tu puisses entrer.
+ 
+ **Mistakes:**
+ 
+ 1. Do not keep the indicative after il faut que. Il faut que tu es is wrong, and il faut que tu sois is the subjunctive.
+-2. When both verbs share one subject, use an infinitive. Je veux réserver is right, and je veux que je réserve is wrong.
+-3. Nous faisions is the imparfait. After il faut que, the nous form of faire is fassions.
+-4. Do not add a circumflex to aie, ait, ayons, or ayez.
+-5. Do not build the subjunctive of pouvoir, savoir, or vouloir from ils peuvent, ils savent, or ils veulent. Use puisse, sache, and veuille.
++2. English says I want you to go, with an infinitive. French needs que, a new subject, and the subjunctive, so je veux que tu ailles is the form, and je te veux aller is wrong.
++3. When both verbs share one subject, use an infinitive. Je veux réserver is right, and je veux que je réserve is wrong.
++4. Nous faisions is the imparfait. After il faut que, the nous form of faire is fassions.
++5. Do not add a circumflex to aie, ait, ayons, or ayez.
++6. Do not build the subjunctive of pouvoir, savoir, or vouloir from ils peuvent, ils savent, or ils veulent. Use puisse, sache, and veuille.
+ 
+ **Practice:**
+ 
+-1. It is necessary that you (tu) be on time.
++1. It is necessary that you (tu) be at the office at nine.
+ 2. She wants us to go to the bank.
+ 3. It is necessary that they have a plan.
+-4. I want you (vous) to do the form.
++4. He wants us to do the dishes. Use faire la vaisselle.
+ 5. It is necessary that we speak to the landlord.
+ 6. He wants me to be calm.
+ 7. It is necessary that I go to Montreal.
+ 8. They want her to have the keys.
+-9. It is necessary that you (tu) do your part.
+-10. I want them to be on time.
+-11. It is necessary that you (tu) finish the form. Build finir from the ils stem.
+-12. I am staying so that you (tu) can enter. Use pour que and pouvoir.
+-13. Call me before the office closes. Use avant que.
+-14. Although he knows the date, he checks. Use bien que and savoir.
+-15. Although he wants to leave, he stays. Use bien que and vouloir.
++9. It is necessary that you (vous) finish the report. Build finir from the nous stem.
++10. It is necessary that you (vous) know the date. Use savoir.
+ 
+ **Answers:**
+ 
+-1. Il faut que tu sois à l'heure.
++1. Il faut que tu sois au bureau à neuf heures.
+ 2. Elle veut que nous allions à la banque.
+ 3. Il faut qu'ils aient un plan.
+-4. Je veux que vous fassiez le formulaire.
++4. Il veut que nous fassions la vaisselle.
+ 5. Il faut que nous parlions au propriétaire.
+ 6. Il veut que je sois calme.
+ 7. Il faut que j'aille à Montréal.
+ 8. Ils veulent qu'elle ait les clés.
+-9. Il faut que tu fasses ta part.
+-10. Je veux qu'ils soient à l'heure.
+-11. Il faut que tu finisses le formulaire.
+-12. Je reste pour que tu puisses entrer.
+-13. Appelle-moi avant que le bureau ferme.
+-14. Bien qu'il sache la date, il vérifie.
+-15. Bien qu'il veuille partir, il reste.
++9. Il faut que vous finissiez le rapport.
++10. Il faut que vous sachiez la date.
+ 
+ ## Subjunctive after emotion and after doubt
+ 
+ **Week:** 24
+ 
+-**Rule:** A different subject after an emotion, such as je suis content que, takes the subjunctive, and so does the doubt phrase je ne pense pas que. Use the subjunctive forms from week 23. Warning: affirmative je pense que takes the indicative. In these answers, je suis content and ils sont contents are masculine, because this packet is for one man. A woman says je suis contente. The person after que must be the person named in the prompt, not a different one.
++**Rule:** A different subject after an emotion, such as je suis content que, takes the subjunctive, and so do the doubt phrases je doute que and je ne pense pas que. Use the subjunctive forms from week 23. Warning: affirmative je pense que takes the indicative. In these answers, je suis content and ils sont contents are masculine, because this packet is for one man. A woman says je suis contente. The person after que must be the person named in the prompt, not a different one.
+ 
+ **Table:**
+ 
+@@ -215,19 +202,20 @@
+ | --- | --- | --- |
+ | je suis content que | subjunctive | je suis content que tu sois là |
+ | j'ai peur que | subjunctive | j'ai peur qu'il fasse une erreur |
++| je doute que | subjunctive | je doute qu'ils aient la réponse |
+ | je ne pense pas que | subjunctive | je ne pense pas qu'elle ait le temps |
+ | je pense que | indicative | je pense que le bus est en retard |
+ 
+ **Examples:**
+ 
+-1. Je suis content que tu sois là.
++1. Je suis content que vous soyez ici.
+ 2. Elle est contente que nous ayons une réponse.
+ 3. Je suis surpris qu'il fasse froid.
+ 4. J'ai peur qu'ils aillent trop vite.
+-5. Je ne pense pas que ce loyer soit raisonnable.
+-6. Je ne pense pas qu'elle ait le temps.
++5. Je doute que le magasin soit ouvert.
++6. Je ne pense pas que ce loyer soit raisonnable.
+ 7. Ils ne pensent pas que nous parlions assez clairement.
+-8. Je pense que le bus est en retard.
++8. Je pense que la réunion est à dix heures.
+ 
+ **Mistakes:**
+ 
+@@ -235,38 +223,39 @@
+ 2. Affirmative je pense que stays in the indicative. Je pense qu'il soit is the wrong mood for that sentence, and je pense qu'il est is right.
+ 3. For the same subject, use de plus an infinitive. Je suis content de partir is right, and je suis content que je parte is wrong.
+ 4. For "I do not think he has time," put ne...pas on pense and use the subjunctive: je ne pense pas qu'il ait le temps. Je pense qu'il n'a pas le temps is a different sentence, because pense is affirmative and the verb stays indicative.
++5. English speakers expect the subjunctive after hope. Espérer que takes the indicative, so j'espère que tu es là is right.
+ 
+ **Practice:**
+ 
+-1. Say that you are glad she is here.
+-2. Say that you do not think they have the keys.
+-3. Say that you think the train is late.
+-4. Say that she is glad you (nous) are going to the clinic.
+-5. Say that you do not think this plan is clear.
+-6. Say that they are glad you (je) are on time.
+-7. Say that you are afraid he will make a mistake.
+-8. Say that you do not think we speak clearly enough.
+-9. Say that she does not think you (je) have the document.
+-10. Say that you (nous) are glad they (vous) are doing the form.
++1. Say that you are glad that she has a job. Use un travail.
++2. Say that you do not think that they have the keys.
++3. Say that you think that the office is closed.
++4. Say that she is glad that we are going to the clinic.
++5. Say that you do not think that this plan is clear.
++6. Say that they are glad that I am on time. The group is masculine.
++7. Say that you are afraid that we do not have the time.
++8. Say that you doubt that he speaks French.
++9. Say that she does not think that I have the document.
++10. Say that we are glad that you (vous) are doing the exercise.
+ 
+ **Answers:**
+ 
+-1. Je suis content qu'elle soit ici.
++1. Je suis content qu'elle ait un travail.
+ 2. Je ne pense pas qu'ils aient les clés.
+-3. Je pense que le train est en retard.
++3. Je pense que le bureau est fermé.
+ 4. Elle est contente que nous allions à la clinique.
+ 5. Je ne pense pas que ce plan soit clair.
+ 6. Ils sont contents que je sois à l'heure.
+-7. J'ai peur qu'il fasse une erreur.
+-8. Je ne pense pas que nous parlions assez clairement.
++7. J'ai peur que nous n'ayons pas le temps.
++8. Je doute qu'il parle français.
+ 9. Elle ne pense pas que j'aie le document.
+-10. Nous sommes contents que vous fassiez le formulaire.
++10. Nous sommes contents que vous fassiez l'exercice.
+ 
+ ## Relative dont and où
+ 
+ **Week:** 26
+ 
+-**Rule:** Dont stands in for de plus a person or a thing, including the "whose" pattern dont plus a noun. D'où stands in for de plus a place: elle vient de cette entreprise becomes c'est l'entreprise d'où elle vient. Où stands in for dans or à plus a place, or for a time. A person who does the action needs qui, not où.
++**Rule:** Dont stands in for de plus a person or a thing, including the "whose" pattern dont plus a noun. D'où stands in for de plus a place: elle est venue de ce village becomes le village d'où elle est venue. Où stands in for dans or à plus a place, or for a time. A person who does the action needs qui, not où.
+ 
+ **Table:**
+ 
+@@ -275,53 +264,54 @@
+ | Replace de after parler | dont | le rapport dont je parle |
+ | Replace de after avoir besoin | dont | le document dont nous avons besoin |
+ | Whose | dont plus a noun | l'ami dont le frère habite à Ottawa |
+-| From a place | d'où | l'entreprise d'où elle vient |
++| From a place | d'où | le village d'où elle est venue |
+ | In or at a place | où | le quartier où je travaille |
+ | Time | où | le jour où le cours a commencé |
+ 
+ **Examples:**
+ 
+ 1. Voici le rapport dont je t'ai parlé.
+-2. C'est le document dont nous avons besoin.
+-3. J'ai un ami dont le frère habite à Ottawa.
++2. Voici le formulaire dont vous avez besoin.
++3. Nous avons une collègue dont le mari travaille à Québec.
+ 4. Le cours dont elle parle commence lundi.
+-5. C'est le quartier où je cherche un appartement.
+-6. Le jour où le cours a commencé, il pleuvait.
++5. Voici la rue où je cherche un appartement.
++6. Le soir où nous sommes arrivés, il neigeait.
+ 7. L'année où nous avons déménagé, le loyer était plus bas.
+-8. Montre-moi l'école où tu étudies.
++8. Voici la gare d'où le train est parti.
+ 
+ **Mistakes:**
+ 
+ 1. Parler uses de, so le rapport que je t'ai parlé is wrong and le rapport dont je t'ai parlé is right.
+-2. From a place, use d'où, not dont. C'est l'entreprise dont elle vient is the wrong form for "she comes from that company."
++2. From a place, use d'où, not dont. Le village dont elle est venue is wrong, and le village d'où elle est venue is right.
+ 3. Où is not for a person. La personne où habite ici is wrong, and la personne qui habite ici is right.
+ 4. "Whose" is dont plus the noun. L'ami que son frère habite ici copies English word order, and l'ami dont le frère habite ici is the French pattern.
++5. English says the year when. After a time noun French uses où, so l'année quand j'ai déménagé is wrong and l'année où j'ai déménagé is right.
+ 
+ **Practice:**
+ 
+-1. Combine "je te parle de ce livre" into one sentence that points to the book.
+-2. Combine "elle vient de cette entreprise" into one sentence about that company.
+-3. Combine "le loyer de cet appartement est trop élevé" into one sentence about the apartment.
+-4. Combine "j'habite dans ce quartier" into one sentence about the neighborhood.
+-5. Say that 2024 is the year you (nous) visited Montreal.
+-6. Point to the papers you (tu) need.
+-7. Say which hospital he works in.
++1. Say that the film that they are talking about is long. The group is masculine.
++2. Point to the store that he came out of. Start with Voici and use sortir in the passé composé.
++3. Say that you have an apartment whose rent is too high. Use trop élevé.
++4. Point to the neighborhood where you live. Start with Voici.
++5. Say that July is the month when we visited Montréal.
++6. Point to the papers that a friend needs. Start with Voici and use avoir besoin de.
++7. Say that the hospital where he works is big.
+ 8. Say that you have a neighbor whose sister is a doctor.
+-9. Say that you remember the day the course started.
+-10. Say which problem you (nous) are talking about.
++9. Say that it was raining on the day when you arrived. Speak as a man.
++10. Say that the exam that she is afraid of is on Monday. Use avoir peur de.
+ 
+ **Answers:**
+ 
+-1. Voici le livre dont je te parle.
+-2. C'est l'entreprise d'où elle vient.
+-3. C'est un appartement dont le loyer est trop élevé.
+-4. C'est le quartier où j'habite.
+-5. 2024 est l'année où nous avons visité Montréal.
++1. Le film dont ils parlent est long.
++2. Voici le magasin d'où il est sorti.
++3. J'ai un appartement dont le loyer est trop élevé.
++4. Voici le quartier où j'habite.
++5. Juillet est le mois où nous avons visité Montréal.
+ 6. Voici les papiers dont tu as besoin.
+-7. C'est l'hôpital où il travaille.
++7. L'hôpital où il travaille est grand.
+ 8. J'ai un voisin dont la sœur est médecin.
+-9. Je me souviens du jour où le cours a commencé.
+-10. C'est le problème dont nous parlons.
++9. Il pleuvait le jour où je suis arrivé.
++10. L'examen dont elle a peur est lundi.
+ 
+ ## Passive with être and a past participle
+ 
+@@ -355,38 +345,39 @@
+ 2. Do not use avoir alone as the passive auxiliary. Les lettres ont écrites is wrong. The present passive is sont écrites, and the past passive is ont été écrites.
+ 3. Elle est arrivée is not passive. Arriver already uses être in the passé composé, and the subject is not receiving an action from someone else.
+ 4. English "was written" needs a été plus the participle, and the participle still agrees. La lettre a été écrite.
++5. English can make the person who receives something the subject, as in I was given a form. French cannot do that with donner. Use on and an active verb: on m'a donné un formulaire.
+ 
+ **Practice:**
+ 
+ 1. Rewrite in the passive: The bank approves the loan.
+-2. Rewrite in the passive: The school sends the form.
+-3. Rewrite in the passive: The city publishes the rules.
+-4. Rewrite in the passive: The nurse prepares the files.
++2. Rewrite in the passive: The school changes the schedule.
++3. Rewrite in the passive: The city repairs the streets.
++4. Rewrite in the passive: The nurse calls the patients.
+ 5. Rewrite in the passive: The company accepted the offer.
+-6. Rewrite in the passive: The lawyer checked the contract.
++6. Rewrite in the passive: The lawyer read the contract.
+ 7. Rewrite in the passive: The tenants paid the rents.
+-8. Rewrite in the passive: My sister closed the windows.
+-9. Rewrite in the passive: The clinic writes the letter.
++8. Rewrite in the passive: My sister opened the windows.
++9. Rewrite in the passive: The journalist takes the photos.
+ 10. Rewrite in the passive: The manager reserved the rooms.
+ 
+ **Answers:**
+ 
+ 1. Le prêt est approuvé par la banque.
+-2. Le formulaire est envoyé par l'école.
+-3. Les règles sont publiées par la ville.
+-4. Les dossiers sont préparés par l'infirmière.
++2. L'horaire est changé par l'école.
++3. Les rues sont réparées par la ville.
++4. Les patients sont appelés par l'infirmière.
+ 5. L'offre a été acceptée par l'entreprise.
+-6. Le contrat a été vérifié par l'avocat.
++6. Le contrat a été lu par l'avocat.
+ 7. Les loyers ont été payés par les locataires.
+-8. Les fenêtres ont été fermées par ma sœur.
+-9. La lettre est écrite par la clinique.
++8. Les fenêtres ont été ouvertes par ma sœur.
++9. Les photos sont prises par le journaliste.
+ 10. Les salles ont été réservées par le responsable.
+ 
+ ## Reported speech with a present reporting verb
+ 
+ **Week:** 28
+ 
+-**Rule:** When the reporting verb is in the present, as in il dit que, keep the tense of the original words. Change pronouns and possessives so they match the speaker in the new sentence. Que is required before the reported clause.
++**Rule:** When the reporting verb is in the present, as in il dit que, keep the tense of the original words. Change pronouns and possessives so they match the speaker in the new sentence. Que is required before the reported clause, and it becomes qu' before a vowel. A yes-no question is reported with demander si, and si becomes s' before il or ils. The present of dire is irregular, and the second table gives it.
+ 
+ **Table:**
+ 
+@@ -397,24 +388,37 @@
+ | Je partirai lundi. | Il dit qu'il partira lundi. |
+ | J'ai signé le bail. | Le propriétaire dit qu'il a signé le bail. |
+ | Nous voulons une réponse. | Ils disent qu'ils veulent une réponse. |
++| Mon frère est malade. | Elle dit que son frère est malade. |
++| Est-ce que le bureau est ouvert ? | Il demande si le bureau est ouvert. |
++
++| Subject | dire |
++| --- | --- |
++| je | je dis |
++| tu | tu dis |
++| il/elle/on | il dit |
++| nous | nous disons |
++| vous | vous dites |
++| ils/elles | ils disent |
+ 
+ **Examples:**
+ 
+-1. Paul dit qu'il est prêt.
+-2. Léa dit qu'elle a les clés.
+-3. Il dit qu'il partira lundi.
+-4. Elle explique que le train est en retard.
+-5. Ils disent qu'ils veulent une réponse.
+-6. Marie dit qu'elle enverra le fichier.
+-7. Le propriétaire dit que le bail est prêt.
+-8. Tu dis que tu peux venir.
++1. Hugo dit qu'il est à la gare.
++2. Nina dit qu'elle a fini le rapport.
++3. Elle explique que le train est en retard.
++4. Vous dites que vous pouvez venir samedi.
++5. Marie dit qu'elle enverra le fichier.
++6. Le propriétaire dit que le bail est prêt.
++7. Luc dit que sa voiture est au garage.
++8. Elle demande s'ils ont les clés.
+ 
+ **Mistakes:**
+ 
+ 1. Do not move the tense backward when the reporting verb is present. Il dit qu'il était prêt changes a present into the imparfait, and il dit qu'il est prêt keeps it.
+ 2. A passé composé also stays. If he says "j'ai signé," il dit qu'il a signé is right, and il dit qu'il signait is a different tense.
+ 3. Change the pronoun with the speaker. Paul dit que je suis prêt reports you, not Paul, and Paul dit qu'il est prêt reports Paul.
+-4. Do not drop que. Il dit il est prêt is missing it.
++4. Change the possessive with the speaker. If Paul says "mon frère," the report is Paul dit que son frère, not Paul dit que mon frère.
++5. Do not drop que. Il dit il est prêt is missing it.
++6. Do not keep est-ce que in a reported question. Il demande est-ce que le bureau est ouvert is wrong, and il demande si le bureau est ouvert is right.
+ 
+ **Practice:**
+ 
+@@ -423,11 +427,11 @@
+ 3. Marc says, "I will come at eight."
+ 4. Sophie says, "The rent is too high."
+ 5. The students say, "We have a question."
+-6. Nadia says, "I will send the photos tomorrow."
++6. Nadia says, "I will bring the photos tomorrow." Use apporter.
+ 7. My parents say, "We are arriving on Friday."
+ 8. The tutor tells you, "You are making progress." Report it about yourself.
+-9. Claire says, "I can help."
+-10. The landlord says, "I signed the lease."
++9. Claire says, "My sister can help."
++10. The landlord asks, "Is the apartment clean?" Use demander si and propre.
+ 
+ **Answers:**
+ 
+@@ -436,17 +440,17 @@
+ 3. Marc dit qu'il viendra à huit heures.
+ 4. Sophie dit que le loyer est trop élevé.
+ 5. Les étudiants disent qu'ils ont une question.
+-6. Nadia dit qu'elle enverra les photos demain.
++6. Nadia dit qu'elle apportera les photos demain.
+ 7. Mes parents disent qu'ils arrivent vendredi.
+ 8. Le tuteur dit que je fais des progrès.
+-9. Claire dit qu'elle peut aider.
+-10. Le propriétaire dit qu'il a signé le bail.
++9. Claire dit que sa sœur peut aider.
++10. Le propriétaire demande si l'appartement est propre.
+ 
+ ## Connectors in a TEF section B answer
+ 
+ **Week:** 29
+ 
+-**Rule:** Mais and cependant mark a contrast, parce que gives a reason, and donc gives a result. In a TEF section B answer, put the connector between points that each contain a concrete detail. A paraphrase of CCI advice recorded in the research file says that generic introductions are ignored and that the answer must develop points.
++**Rule:** Mais and cependant mark a contrast, parce que gives a reason, and donc gives a result. In a TEF section B answer, put the connector between points that each contain a concrete detail. The official CCI Paris Île-de-France advice page for section B says, in paraphrase, that evaluators do not count long generic introductions and conclusions, and that you should develop your own ideas.
+ 
+ https://www.lefrancaisdesaffaires.fr/largumentation-preparer-la-section-b-de-lexpression-ecrite-du-tef/
+ 
+@@ -454,9 +458,9 @@
+ 
+ | Connector | Job in the answer | A developed sentence |
+ | --- | --- | --- |
+-| parce que | reason | Beaucoup d'employés finissent tard, parce que les bureaux restent ouverts. |
+-| cependant | contrast | Cependant, des bus vides coûtent cher à la ville. |
+-| donc | result | La ville peut donc commencer par trois lignes. |
++| parce que | reason | Je prends le métro parce que le stationnement coûte cher. |
++| cependant | contrast, opens a new sentence | Le métro est rapide. Cependant, il est plein le matin. |
++| donc | result | Le métro est plein, donc je prends le bus de sept heures. |
+ | mais | contrast inside one sentence | Le trajet est long, mais il est direct. |
+ 
+ **Examples:**
+@@ -465,8 +469,8 @@
+ 2. Beaucoup d'employés finissent après neuf heures, parce que les hôpitaux, les magasins et les bureaux restent ouverts.
+ 3. Cependant, des bus vides coûtent cher à la ville.
+ 4. La ville peut donc commencer par trois lignes, vers les hôpitaux, les magasins et les bureaux.
+-5. Le trajet est long, mais il est direct.
+-6. Cependant, je peux aller au travail à pied depuis ce quartier.
++5. Le loyer est bas, mais l'appartement est petit.
++6. Ce quartier est loin du centre. Cependant, je peux aller au travail à pied.
+ 7. Je garde cet appartement parce que le bus passe devant la porte.
+ 8. Le bus passe souvent, donc je n'ai pas besoin d'une voiture.
+ 
+@@ -475,30 +479,31 @@
+ 1. Parce que needs a clause with a verb. Parce que le prix is a fragment, and parce que le prix est bas is a clause.
+ 2. A connector does not replace a developed point. Donc, c'est important does not tell the reader what follows from what.
+ 3. Do not open the answer with a stock line such as "De nos jours, ce sujet est très important." The first sentence should carry a point you can explain.
+-4. Mais usually joins two parts of one sentence. Cependant usually opens the contrasting sentence.
++4. Mais usually joins two parts of one sentence. Cependant usually opens the contrasting sentence, so it needs a sentence before it.
++5. Parce que elides before a vowel. Parce que il is wrong, so write parce qu'il and parce qu'elle.
+ 
+ **Practice:**
+ 
+ 1. Join these ideas with mais: the apartment is small, and it is close to the metro.
+-2. Write one full sentence that begins with Cependant and says this apartment stays practical for work.
+-3. Give a reason with parce que: you prefer this job because the schedule is flexible.
+-4. Give a result with donc: the clinic is far, so you leave early.
+-5. Join these ideas with mais: the French class is hard, and it helps at work.
+-6. Write one full sentence that begins with Cependant and says team meetings should stay at the office.
+-7. Give a reason with parce que: she takes the bus because her car is at the garage.
+-8. Give a result with donc: the documents are ready, so you (nous) can sign today.
++2. The first sentence is: Le loyer est élevé. Add a second sentence that begins with Cependant and says that the apartment stays practical for work.
++3. Give a reason with parce que: you like this job because the schedule is flexible.
++4. Give a result with donc: the clinic is far, so you leave the house early. Use quitter.
++5. Join these ideas with mais: the French class is hard, and it is useful.
++6. The first sentence is: Beaucoup d'employés aiment travailler à la maison. Add a second sentence that begins with Cependant and says that team meetings should stay at the office.
++7. Give a reason with parce que: she takes the bus because it is direct.
++8. Give a result with donc: the documents are ready, so we can sign today.
+ 9. Join these ideas with mais: the city is expensive, and the transit is reliable.
+-10. Give a reason with parce que: you (nous) need a budget because prices went up.
++10. Give a reason with parce que: we need a budget because prices went up.
+ 
+ **Answers:**
+ 
+ 1. L'appartement est petit, mais il est proche du métro.
+-2. Cependant, cet appartement reste pratique pour le travail.
+-3. Je préfère ce poste parce que l'horaire est flexible.
+-4. La clinique est loin, donc je pars tôt.
+-5. Le cours de français est difficile, mais il aide au travail.
+-6. Cependant, les réunions d'équipe devraient rester au bureau.
+-7. Elle prend le bus parce que sa voiture est au garage.
++2. Le loyer est élevé. Cependant, l'appartement reste pratique pour le travail.
++3. J'aime ce poste parce que l'horaire est flexible.
++4. La clinique est loin, donc je quitte la maison tôt.
++5. Le cours de français est difficile, mais il est utile.
++6. Beaucoup d'employés aiment travailler à la maison. Cependant, les réunions d'équipe devraient rester au bureau.
++7. Elle prend le bus parce qu'il est direct.
+ 8. Les documents sont prêts, donc nous pouvons signer aujourd'hui.
+ 9. La ville est chère, mais les transports sont fiables.
+ 10. Nous avons besoin d'un budget parce que les prix ont augmenté.
+@@ -516,42 +521,49 @@
+ | thing then person | Je le lui donne. | Donne-le-lui. |
+ | person then thing, me | Il me le donne. | Donne-le-moi. |
+ | feminine direct object in the past | Je la lui ai donnée. | Donne-la-lui. |
++| lui or leur, then en | Il leur en donne. | Donne-leur-en. |
+ 
+ **Examples:**
+ 
+-1. Je le lui donne.
+-2. Elle me le montre.
+-3. Nous la leur envoyons.
+-4. Donne-le-moi.
+-5. Donnez-la-moi.
+-6. Ne me le donne pas.
+-7. Je la lui ai donnée.
+-8. Je le lui ai donné.
++1. Elle me le montre.
++2. Je te la donne demain.
++3. Nous la leur expliquons.
++4. Il nous les apporte.
++5. Elle leur en parle.
++6. Montre-la-moi.
++7. Ne me le dis pas.
++8. Je les lui ai données.
++
++**Mistakes:**
+ 
+-**Mistakes:** English speakers write donne-moi-le. In an affirmative command the thing comes before moi. They also write je lui la donne. Before the verb, me or le comes before lui.
++1. English speakers write donne-moi-le. In an affirmative command the thing comes before moi, so the form is donne-le-moi.
++2. They write je lui le donne. Before the verb, le, la, or les comes before lui or leur, so the form is je le lui donne.
++3. They keep the English order and write je donne le à lui. Both pronouns go before the verb.
++4. They keep the command order in a negative command and write ne donne-le-moi pas. A negative command puts the pronouns back before the verb, with no hyphens: ne me le donne pas.
++5. They forget the agreement in the passé composé. The participle agrees with le, la, or les before it, and never with lui or leur.
+ 
+ **Practice:**
+ 
+-1. Replace the nouns. Je donne le livre à Paul.
++1. Replace the nouns. Je prête le livre à Paul.
+ 2. Replace the nouns. Elle montre la photo à ses parents.
+-3. Command to a friend. Give it to me. The thing is le livre.
++3. Command to a friend. Lend it to me. The thing is le stylo. Use prêter.
+ 4. Command to a group. Give it to me. The thing is la clé.
+-5. Negative command to a friend. Don't give it to me. The thing is le livre.
+-6. Past. I gave it to him. The thing is la lettre.
+-7. Past. I gave it to him. The thing is le dossier.
+-8. Replace the nouns. Il envoie les clés à Marie.
+-9. Command to a friend. Send it to her. The thing is le message.
+-10. Replace the nouns. Tu passes le sel à ton frère.
++5. Negative command to a friend. Don't show it to them. The thing is la photo.
++6. Past. I showed it to her. The thing is la photo.
++7. Past. We explained it to them. The thing is le problème.
++8. Replace the nouns. Il apporte les clés à Marie.
++9. Command to a friend. Bring it to her. The thing is le café. Use apporter.
++10. Replace the nouns. Je donne du pain à mon frère. Use en for du pain.
+ 
+ **Answers:**
+ 
+-1. Je le lui donne.
++1. Je le lui prête.
+ 2. Elle la leur montre.
+-3. Donne-le-moi.
++3. Prête-le-moi.
+ 4. Donnez-la-moi.
+-5. Ne me le donne pas.
+-6. Je la lui ai donnée.
+-7. Je le lui ai donné.
+-8. Il les lui envoie.
+-9. Envoie-le-lui.
+-10. Tu le lui passes.
++5. Ne la leur montre pas.
++6. Je la lui ai montrée.
++7. Nous le leur avons expliqué.
++8. Il les lui apporte.
++9. Apporte-le-lui.
++10. Je lui en donne.
+--- original/B2.md	2026-12-15 04:29:55.717798400 +0000
++++ curriculum/B2.md	2026-12-15 04:29:55.737798400 +0000
+@@ -37,27 +37,27 @@
+ 
+ **Practice:**
+ 
+-1. If I had a car, I would visit my parents.
++1. If I had a car, I would go to my parents' home. Use aller and chez.
+ 2. If you (tu) studied French every day, you would speak better.
+ 3. If she were the director, she would change the schedule.
+ 4. If we had the documents, we would sign today.
+-5. If you (vous) wanted help, you would call me.
++5. If you (vous) wanted help, you would phone me. Use téléphoner.
+ 6. If it rained, they would stay home.
+-7. If I were you, I would take the bus.
+-8. If they had time, they would compare the rents.
++7. If I were you, I would accept the offer.
++8. If they had more money, they would rent a bigger apartment. Use louer.
+ 9. If we were downtown, we would walk.
+ 10. If she had a question, she would ask the tutor.
+ 
+ **Answers:**
+ 
+-1. Si j'avais une voiture, je visiterais mes parents.
++1. Si j'avais une voiture, j'irais chez mes parents.
+ 2. Si tu étudiais le français tous les jours, tu parlerais mieux.
+ 3. Si elle était la directrice, elle changerait l'horaire.
+ 4. Si nous avions les documents, nous signerions aujourd'hui.
+-5. Si vous vouliez de l'aide, vous m'appelleriez.
++5. Si vous vouliez de l'aide, vous me téléphoneriez.
+ 6. S'il pleuvait, ils resteraient à la maison.
+-7. Si j'étais toi, je prendrais le bus.
+-8. S'ils avaient le temps, ils compareraient les loyers.
++7. Si j'étais toi, j'accepterais l'offre.
++8. S'ils avaient plus d'argent, ils loueraient un appartement plus grand.
+ 9. Si nous étions au centre-ville, nous marcherions.
+ 10. Si elle avait une question, elle demanderait au tuteur.
+ 
+@@ -65,7 +65,7 @@
+ 
+ **Week:** 32
+ 
+-**Rule:** The plus-que-parfait is the imparfait of avoir or être plus a past participle. Use it for the event that happened earlier, and use the passé composé or the imparfait for the later event. Verbs that take être in the passé composé still take être here, and the participle agrees with the subject.
++**Rule:** The plus-que-parfait is the imparfait of avoir or être plus a past participle. Use it for the event that happened earlier, and use the passé composé or the imparfait for the later event. Verbs that take être in the passé composé, including reflexive verbs, still take être here, and the participle agrees with the subject.
+ 
+ **Table:**
+ 
+@@ -75,7 +75,7 @@
+ | tu | tu avais parlé | tu étais parti, or partie |
+ | il / elle | il avait parlé / elle avait parlé | il était parti / elle était partie |
+ | nous | nous avions parlé | nous étions partis, or parties |
+-| vous | vous aviez parlé | the participle agrees with the people you address |
++| vous | vous aviez parlé | vous étiez parti, partie, partis, or parties |
+ | ils / elles | ils avaient parlé / elles avaient parlé | ils étaient partis / elles étaient parties |
+ 
+ **Examples:**
+@@ -95,6 +95,7 @@
+ 2. J'ai eu fini is wrong. The auxiliary is the imparfait: j'avais fini.
+ 3. With être, the participle agrees with the subject. Elle était partie. Ils étaient arrivés. Elles étaient arrivées.
+ 4. With avoir, do not agree the participle with a noun that comes after the verb. Le gardien avait fermé les portes is right, and fermées would be wrong there.
++5. English often keeps the simple past for both events, as in when I arrived, he already left. French marks the earlier event: quand je suis arrivé, il était déjà sorti.
+ 
+ **Practice:**
+ 
+@@ -102,10 +103,10 @@
+ 2. She had finished the report before the meeting.
+ 3. They (women) had already left when the film started.
+ 4. We had reserved the room before the call.
+-5. The guard had closed the doors before eight.
+-6. Marie had left before the end of the class.
+-7. I had read the message before I replied.
+-8. The children had eaten when their father came home.
++5. The secretary (a woman) had sent the invoices before noon.
++6. Marie had gone to bed before the end of the film. Use se coucher.
++7. I had read the message before I replied. Use avant de.
++8. The children had eaten when Paul came home. Use rentrer.
+ 9. You (tu) had already spoken to the landlord when I called.
+ 10. The visitors (women) had arrived before the rain.
+ 
+@@ -115,10 +116,10 @@
+ 2. Elle avait fini le rapport avant la réunion.
+ 3. Elles étaient déjà parties quand le film a commencé.
+ 4. Nous avions réservé la salle avant l'appel.
+-5. Le gardien avait fermé les portes avant huit heures.
+-6. Marie était partie avant la fin du cours.
++5. La secrétaire avait envoyé les factures avant midi.
++6. Marie s'était couchée avant la fin du film.
+ 7. J'avais lu le message avant de répondre.
+-8. Les enfants avaient mangé quand leur père est rentré.
++8. Les enfants avaient mangé quand Paul est rentré.
+ 9. Tu avais déjà parlé au propriétaire quand j'ai appelé.
+ 10. Les visiteuses étaient arrivées avant la pluie.
+ 
+@@ -126,18 +127,18 @@
+ 
+ **Week:** 33
+ 
+-**Rule:** The past conditional is the conditional of the same auxiliary the passé composé uses, plus the past participle. Être the verb, avoir, and regular -er verbs use avoir: j'aurais été, j'aurais eu, j'aurais parlé. Aller, venir, and partir use être: elle serait allée, il serait venu, ils seraient partis. The participle agrees with the subject when the auxiliary is être.
++**Rule:** The past conditional is the conditional of the same auxiliary the passé composé uses, plus the past participle. Être the verb, avoir, and regular -er verbs use avoir: j'aurais été, j'aurais eu, j'aurais parlé. Aller, venir, and partir use être: elle serait allée, il serait venu, ils seraient partis. The participle agrees with the subject when the auxiliary is être. Memorize two fixed regrets: j'aurais dû plus an infinitive means I should have, and j'aurais pu plus an infinitive means I could have.
+ 
+ **Table:**
+ 
+-| Person | être | avoir | parler |
+-| --- | --- | --- | --- |
+-| je | j'aurais été | j'aurais eu | j'aurais parlé |
+-| tu | tu aurais été | tu aurais eu | tu aurais parlé |
+-| il / elle | il aurait été / elle aurait été | il aurait eu / elle aurait eu | il aurait parlé / elle aurait parlé |
+-| nous | nous aurions été | nous aurions eu | nous aurions parlé |
+-| vous | vous auriez été | vous auriez eu | vous auriez parlé |
+-| ils / elles | ils auraient été / elles auraient été | ils auraient eu / elles auraient eu | ils auraient parlé / elles auraient parlé |
++| Person | être | avoir | parler | aller |
++| --- | --- | --- | --- | --- |
++| je | j'aurais été | j'aurais eu | j'aurais parlé | je serais allé, or allée |
++| tu | tu aurais été | tu aurais eu | tu aurais parlé | tu serais allé, or allée |
++| il / elle | il aurait été / elle aurait été | il aurait eu / elle aurait eu | il aurait parlé / elle aurait parlé | il serait allé / elle serait allée |
++| nous | nous aurions été | nous aurions eu | nous aurions parlé | nous serions allés, or allées |
++| vous | vous auriez été | vous auriez eu | vous auriez parlé | vous seriez allé, allée, allés, or allées |
++| ils / elles | ils auraient été / elles auraient été | ils auraient eu / elles auraient eu | ils auraient parlé / elles auraient parlé | ils seraient allés / elles seraient allées |
+ 
+ **Examples:**
+ 
+@@ -145,58 +146,61 @@
+ 2. Tu aurais aimé ce quartier.
+ 3. Elle aurait été contente de rester.
+ 4. Nous aurions eu plus de temps le matin.
+-5. Vous auriez visité le musée.
+-6. Ils auraient accepté une visite samedi.
+-7. J'aurais réservé la salle avant jeudi.
+-8. Elle aurait eu besoin d'une copie du bail.
++5. Ils auraient accepté une visite samedi.
++6. Nous serions allés au musée.
++7. Ils seraient partis avant la pluie.
++8. J'aurais dû réserver la salle avant jeudi.
+ 
+ **Mistakes:**
+ 
+ 1. Je serais été is wrong. Être in this tense still uses avoir as the auxiliary: j'aurais été.
+ 2. J'avais parlé is the plus-que-parfait from week 32. A regret in this week uses aurais: j'aurais parlé.
+ 3. With avoir as the auxiliary, the participle does not agree with the subject. Elles auraient parlé is right, and parlées would be wrong. Été does not change either, but an adjective after it agrees: elle aurait été contente, and elles auraient été contentes.
+-4. Do not write elle aurait allée. Aller uses être: elle serait allée. Do not write je serais été. The verb être uses avoir: j'aurais été.
++4. Do not write elle aurait allée. Aller uses être, and the participle agrees with the subject: elle serait allée.
++5. English builds should have and could have with have. French uses the past conditional of devoir or pouvoir plus an infinitive: j'aurais dû partir, j'aurais pu partir.
+ 
+ **Practice:**
+ 
+-1. Write the regret: I would have spoken to the landlord.
+-2. Write the regret: she would have liked the apartment.
+-3. Write the regret: we would have had a question.
++1. Write the regret: I would have phoned the landlord. Use téléphoner.
++2. Write the regret: she would have chosen the other apartment. Use choisir.
++3. Write the regret: we would have had a problem.
+ 4. Write the regret: they (male or mixed) would have been ready.
+-5. Write the regret: you (tu) would have visited the clinic.
+-6. Write the regret: I would have accepted the offer.
+-7. Write the regret: she would have been happy to help.
++5. Write the regret: you (tu) would have finished the report.
++6. Write the regret: I would have sold the car.
++7. Write the regret: she would have gone to the clinic.
+ 8. Write the regret: you (vous) would have compared the rents.
+-9. Write the regret: they (women) would have signed the lease.
+-10. Write the regret: I would have had the keys.
++9. Write the regret: they (women) would have come on Friday.
++10. Write the regret: I should have signed the lease. Use devoir.
+ 
+ **Answers:**
+ 
+-1. J'aurais parlé au propriétaire.
+-2. Elle aurait aimé l'appartement.
+-3. Nous aurions eu une question.
++1. J'aurais téléphoné au propriétaire.
++2. Elle aurait choisi l'autre appartement.
++3. Nous aurions eu un problème.
+ 4. Ils auraient été prêts.
+-5. Tu aurais visité la clinique.
+-6. J'aurais accepté l'offre.
+-7. Elle aurait été contente d'aider.
++5. Tu aurais fini le rapport.
++6. J'aurais vendu la voiture.
++7. Elle serait allée à la clinique.
+ 8. Vous auriez comparé les loyers.
+-9. Elles auraient signé le bail.
+-10. J'aurais eu les clés.
++9. Elles seraient venues vendredi.
++10. J'aurais dû signer le bail.
+ 
+ ## Gérondif and après avoir
+ 
+ **Week:** 34
+ 
+-**Rule:** The gérondif is en plus a present participle, and it must have the same subject as the main verb. Après avoir plus a past participle keeps that same subject and marks an earlier action when the verb takes avoir in the passé composé. A verb that takes être uses après être, and the participle agrees with the subject: après être arrivée, après être allé.
++**Rule:** The gérondif is en plus a present participle, and it must have the same subject as the main verb. Build the present participle from the nous form of the present: drop -ons and add -ant. Three verbs are irregular: étant for être, ayant for avoir, and sachant for savoir. Après avoir plus a past participle keeps that same subject and marks an earlier action when the verb takes avoir in the passé composé. A verb that takes être uses après être, and the participle agrees with the subject: après être arrivée, après être allé.
+ 
+ **Table:**
+ 
+-| Infinitive | nous form | Gérondif | après avoir |
++| Infinitive | nous form | Gérondif | après avoir or après être |
+ | --- | --- | --- | --- |
+ | parler | nous parlons | en parlant | après avoir parlé |
+ | finir | nous finissons | en finissant | après avoir fini |
+ | lire | nous lisons | en lisant | après avoir lu |
+ | faire | nous faisons | en faisant | après avoir fait |
++| prendre | nous prenons | en prenant | après avoir pris |
++| arriver | nous arrivons | en arrivant | après être arrivé, or arrivée |
+ 
+ **Examples:**
+ 
+@@ -204,8 +208,8 @@
+ 2. Elle écoute de la musique en marchant.
+ 3. Nous avons trouvé l'adresse en demandant au gardien.
+ 4. En comparant les loyers, vous verrez la différence.
+-5. Après avoir signé le bail, il a reçu les clés.
+-6. Après avoir fini le cours, Marie est rentrée.
++5. Après avoir signé le bail, il a pris les clés.
++6. Après être rentrée, Marie a préparé le dîner.
+ 7. Elle a appelé la clinique après avoir lu le message.
+ 8. Après avoir réservé la salle, ils ont envoyé une confirmation.
+ 
+@@ -215,30 +219,31 @@
+ 2. En sortant, j'ai fermé la porte is right, because I did both actions.
+ 3. En parler uses the infinitive. The gérondif is en parlant.
+ 4. Après avoir signer leaves the infinitive. Après avoir signé is the pattern. Arriver and aller take être, so write après être arrivé or après être allée, not après avoir arrivé and not après avoir allé.
++5. English uses an -ing form after after. Après signant is wrong. Use après avoir or après être plus a past participle.
+ 
+ **Practice:**
+ 
+-1. I noted the price while reading the ad.
+-2. She practices French while walking.
+-3. We found the office by asking at reception.
+-4. You (vous) will understand the rule by comparing two examples.
+-5. After signing the form, he left.
+-6. After finishing the report, they sent the report.
+-7. I called my sister after reading her message.
+-8. After reserving the tickets, we checked the time.
+-9. She improved her text by rereading each sentence.
++1. I noted the address while talking to the agent.
++2. He listens to the news while cooking. Use faire la cuisine.
++3. We saved money by taking the bus. Use économiser.
++4. You (vous) will make progress by studying every day.
++5. After paying the invoice, he left.
++6. After writing the report, they sent it.
++7. I phoned my sister after seeing her message. Use téléphoner.
++8. After arriving at the station, we checked the time. The speakers are women.
++9. She improved her text by rereading each sentence. Use relire.
+ 10. After preparing dinner, he set the table.
+ 
+ **Answers:**
+ 
+-1. En lisant l'annonce, j'ai noté le prix.
+-2. Elle pratique le français en marchant.
+-3. Nous avons trouvé le bureau en demandant à l'accueil.
+-4. Vous comprendrez la règle en comparant deux exemples.
+-5. Après avoir signé le formulaire, il est parti.
+-6. Après avoir fini le rapport, ils ont envoyé le rapport.
+-7. J'ai appelé ma sœur après avoir lu son message.
+-8. Après avoir réservé les billets, nous avons vérifié l'heure.
++1. En parlant à l'agent, j'ai noté l'adresse.
++2. Il écoute les nouvelles en faisant la cuisine.
++3. Nous avons économisé de l'argent en prenant le bus.
++4. Vous ferez des progrès en étudiant tous les jours.
++5. Après avoir payé la facture, il est parti.
++6. Après avoir écrit le rapport, ils l'ont envoyé.
++7. J'ai téléphoné à ma sœur après avoir vu son message.
++8. Après être arrivées à la gare, nous avons vérifié l'heure.
+ 9. Elle a amélioré son texte en relisant chaque phrase.
+ 10. Après avoir préparé le dîner, il a mis la table.
+ 
+@@ -263,7 +268,7 @@
+ 3. Bien qu'elle fasse attention, elle oublie parfois un document.
+ 4. Même s'il pleut, nous irons à la clinique.
+ 5. Même si le loyer est élevé, l'appartement reste intéressant.
+-6. Même si tu préfères le bus, la gare est plus proche de la maison.
++6. Même si tu aimes mieux le bus, la gare est plus proche de la maison.
+ 7. Malgré la pluie, le match a eu lieu.
+ 8. Malgré le prix, j'ai choisi ce quartier.
+ 
+@@ -273,31 +278,32 @@
+ 2. Même s'il soit tard puts a subjunctive after même si. Même si needs the indicative: même s'il est tard.
+ 3. Malgré il pleut puts a verb after malgré. Use the noun: malgré la pluie. If you need a verb, switch to bien que or même si.
+ 4. Do not use malgré que in this course.
++5. English although can stand before an adjective alone, as in although tired. French needs a full clause after bien que: bien qu'elle soit fatiguée.
+ 
+ **Practice:**
+ 
+-1. Although it is late, I am staying. Use bien que.
+-2. Although we have a question, we are signing. Use bien que.
++1. Although the office is far, I go there on foot. Use bien que and y.
++2. Although we have a car, we take the metro. Use bien que.
+ 3. Although she is tired, she is finishing the report. Use bien que.
+ 4. Even if the bus is late, I will arrive before nine. Use même si.
+-5. Even if you (tu) prefer downtown, this neighborhood is quieter. Use même si.
+-6. Even if the course is hard, it helps at work. Use même si.
++5. Even if you (tu) like downtown, this neighborhood is quieter. Use même si.
++6. Even if the course is hard, it is useful. Use même si.
+ 7. Despite the fatigue, she finished the report. Use malgré.
+-8. Despite the cost, they chose the apartment. Use malgré.
+-9. Although I have little time, I check the contract. Use bien que.
++8. Despite the distance, they chose the apartment. Use malgré.
++9. Although he can come, he is staying home. Use bien que and pouvoir.
+ 10. Despite the noise, she works at home. Use malgré.
+ 
+ **Answers:**
+ 
+-1. Bien qu'il soit tard, je reste.
+-2. Bien que nous ayons une question, nous signons.
++1. Bien que le bureau soit loin, j'y vais à pied.
++2. Bien que nous ayons une voiture, nous prenons le métro.
+ 3. Bien qu'elle soit fatiguée, elle finit le rapport.
+ 4. Même si le bus est en retard, j'arriverai avant neuf heures.
+-5. Même si tu préfères le centre-ville, ce quartier est plus calme.
+-6. Même si le cours est difficile, il aide au travail.
++5. Même si tu aimes le centre-ville, ce quartier est plus calme.
++6. Même si le cours est difficile, il est utile.
+ 7. Malgré la fatigue, elle a fini le rapport.
+-8. Malgré le coût, ils ont choisi l'appartement.
+-9. Bien que j'aie peu de temps, je vérifie le contrat.
++8. Malgré la distance, ils ont choisi l'appartement.
++9. Bien qu'il puisse venir, il reste à la maison.
+ 10. Malgré le bruit, elle travaille à la maison.
+ 
+ ## Cause and consequence
+@@ -318,13 +324,13 @@
+ 
+ **Examples:**
+ 
+-1. Je prends le bus parce que ma voiture est au garage.
++1. Elle travaille à la maison parce que le bureau est fermé.
+ 2. Puisque tu as le bail, tu peux vérifier la date.
+-3. Je reste à la maison, car je dois finir le rapport.
++3. Je reste à la maison, car je veux finir le rapport.
+ 4. Le dernier bus est passé, donc je marche.
+-5. Les prix ont augmenté, et par conséquent nous revoyons notre budget.
+-6. Elle compare deux offres parce que les salaires sont différents.
+-7. Puisque la clinique est loin, nous partons tôt.
++5. Les prix ont augmenté, et par conséquent nous achetons moins.
++6. Elle cherche un autre poste parce que le salaire est bas.
++7. Puisque la clinique est loin, nous quittons la maison tôt.
+ 8. Le dossier est incomplet, car il manque une signature.
+ 
+ **Mistakes:**
+@@ -333,334 +339,347 @@
+ 2. If someone asks pourquoi, answer with parce que. Car does not answer that question by itself.
+ 3. Puisque treats the reason as shared knowledge. Parce que is the ordinary way to supply a reason the listener may not know.
+ 4. Par conséquent does not replace the subject. Par conséquent, nous attendons is a sentence, and par conséquent, attendre is a fragment.
++5. English since has two meanings. For a cause, use puisque. For a starting time, French uses depuis, so puisque lundi is wrong for since Monday.
+ 
+ **Practice:**
+ 
+-1. Answer in one sentence: you take the train because it is direct. Use parce que.
+-2. Your friend can see that he has the keys. Tell him to open the door. Use puisque.
+-3. Link the ideas with car: you are writing tonight, and you have an exam tomorrow.
+-4. Link the ideas with donc: the office is closed, so you (nous) will come back on Monday.
++1. Answer in one sentence: you take the train because it is faster. Use parce que.
++2. Your friend can see that he has the keys. Tell him to close the door. Use puisque.
++3. Link the ideas with car: you are studying tonight, and you have an exam tomorrow.
++4. Link the ideas with donc: the office is closed, so we will come back on Monday. Use revenir.
+ 5. Link the ideas with par conséquent: rents went up, and families are looking farther away.
+ 6. She refuses the apartment because it is far from the metro. Use parce que.
+-7. Since the form is ready, you (nous) can send it. Use puisque.
++7. Since the form is ready, we can send it. Use puisque.
+ 8. Link the ideas with car: he is comparing cities, and the offers are different.
+ 9. Link the ideas with donc: you missed the bus, so you are taking a taxi.
+-10. Link the ideas with par conséquent: the contract is not clear, and the lawyer is reading it again.
++10. Link the ideas with par conséquent: the contract is not clear, and the lawyer is checking it.
+ 
+ **Answers:**
+ 
+-1. Je prends le train parce qu'il est direct.
+-2. Puisque tu as les clés, ouvre la porte.
+-3. J'écris ce soir, car j'ai un examen demain.
++1. Je prends le train parce qu'il est plus rapide.
++2. Puisque tu as les clés, ferme la porte.
++3. J'étudie ce soir, car j'ai un examen demain.
+ 4. Le bureau est fermé, donc nous reviendrons lundi.
+ 5. Les loyers ont augmenté, et par conséquent les familles cherchent plus loin.
+ 6. Elle refuse l'appartement parce qu'il est loin du métro.
+ 7. Puisque le formulaire est prêt, nous pouvons l'envoyer.
+ 8. Il compare les villes, car les offres sont différentes.
+ 9. J'ai manqué le bus, donc je prends un taxi.
+-10. Le contrat n'est pas clair, et par conséquent l'avocat le relit.
++10. Le contrat n'est pas clair, et par conséquent l'avocat le vérifie.
+ 
+ ## Nominalization with le manque de and la hausse de
+ 
+ **Week:** 37
+ 
+-**Rule:** Turn manquer into the noun subject le manque de, and augmenter into the noun subject la hausse de. Hausser is transitive, so do not write les loyers haussent. Write les loyers augmentent, then la hausse des loyers. The new noun is singular, so the verb after it is singular. De is written d' before a vowel, du before le, and des before les.
++**Rule:** Nominalization turns a verb or an adjective into a noun, so the idea can be the subject of a formal sentence. From verbs, manquer gives le manque de, augmenter gives la hausse de, and baisser gives la baisse de. From adjectives, lent gives la lenteur de, and rare gives la rareté de. Hausser is transitive, so do not write les loyers haussent. Write les loyers augmentent, then la hausse des loyers. After le manque, de stands alone with no article, and it is d' before a vowel: le manque de temps, le manque d'information. After the other four nouns, de joins the article of the next noun: du for de plus le, des for de plus les, and de la or de l' with no change. The new noun is singular, so the verb after it is singular.
+ 
+ **Table:**
+ 
+-| Verbal sentence | Nominalized subject |
+-| --- | --- |
+-| Il manque des logements. | Le manque de logements touche les étudiants. |
+-| Il manque des médecins. | Le manque de médecins inquiète les petites villes. |
+-| Les loyers augmentent. | La hausse des loyers inquiète les familles. |
+-| Les prix augmentent. | La hausse des prix change le budget. |
++| Starting sentence | Source | Nominalized subject |
++| --- | --- | --- |
++| Il manque des logements. | verb manquer | Le manque de logements touche les étudiants. |
++| Les loyers augmentent. | verb augmenter | La hausse des loyers préoccupe les familles. |
++| Le chômage baisse. | verb baisser | La baisse du chômage rassure la région. |
++| Le service est lent. | adjective lent | La lenteur du service décourage les clients. |
++| Les médecins de famille sont rares. | adjective rare | La rareté des médecins de famille fragilise les petites villes. |
+ 
+ **Examples:**
+ 
+-1. Le manque de logements touche les étudiants.
+-2. Le manque de médecins inquiète les petites villes.
+-3. Le manque de temps ralentit le projet.
+-4. Le manque d'information crée des erreurs.
+-5. La hausse des loyers inquiète les familles.
+-6. La hausse des prix change le budget.
+-7. La hausse du coût du transport continue cette année.
+-8. La hausse de la demande remplit les cliniques.
++1. Le manque de sommeil fatigue les élèves.
++2. Le manque d'argent limite les choix des familles.
++3. La hausse des salaires motive les employés.
++4. La hausse du prix de l'essence change les habitudes.
++5. La baisse des ventes explique la fermeture du magasin.
++6. La baisse de la demande ralentit la construction.
++7. La lenteur des trains allonge le trajet.
++8. La rareté de l'eau oblige les fermes à changer de méthode.
+ 
+ **Mistakes:**
+ 
+-1. The verb agrees with manque or hausse, not with the noun that follows de. Le manque de médecins inquiète is singular, and inquiètent would be wrong.
+-2. Les médecins manquent dans la région is still a verbal sentence. Le manque de médecins touche la région makes the noun the subject.
+-3. La hausse and l'augmentation are both correct nominalizations of a rise. La hausse des loyers and l'augmentation des loyers say the same thing. Do not write les loyers haussent. The verb is augmenter.
+-4. Write du coût and des prix, not de le coût or de les prix.
++1. The verb agrees with manque, hausse, baisse, lenteur, or rareté, not with the noun that follows de. Le manque de médecins préoccupe is singular, and préoccupent would be wrong.
++2. After le manque, do not add an article. Le manque des logements is wrong in this course, and le manque de logements is right. After la hausse, the article stays, so write du coût and des prix, never de le coût or de les prix.
++3. English says a rise in rents and a drop in prices. French uses de here, not dans: la hausse des loyers, la baisse des prix.
++4. La hausse and l'augmentation are both correct nouns for a rise. Do not write les loyers haussent. The verb is augmenter.
++5. Do not guess the noun from English. Rarity suggests la rarité, but the French noun is la rareté. Lent gives la lenteur, not la lentesse.
+ 
+ **Practice:**
+ 
+-1. Rewrite with le manque de: there are not enough daycare places, and this affects parents.
+-2. Rewrite with le manque de: there are not enough buses after nine, and this affects workers.
+-3. Rewrite with le manque de: time is short, and this slows our work.
+-4. Rewrite with le manque de: staff is missing on Sunday, and this affects the hospital.
+-5. Rewrite with la hausse de: rents are rising in this neighborhood, and this worries tenants.
+-6. Rewrite with la hausse de: prices are rising at the supermarket, and this changes the budget.
+-7. Rewrite with la hausse de: the cost of heating is rising, and this worries families.
+-8. Rewrite with la hausse de: demand is rising, and this lengthens the wait at the clinic.
+-9. Rewrite with le manque de: clear information is missing, and this creates questions.
+-10. Rewrite with la hausse de: the price of bus tickets is rising, and this worries riders.
++1. Rewrite with le manque de: there are not enough daycare places, and this complicates life for parents. Use garderie.
++2. Rewrite with le manque de: there are not enough buses in the evening, and this isolates the neighborhood.
++3. Rewrite with le manque de: experience is missing, and this slows the new team.
++4. Rewrite with la hausse de: rents are rising in this neighborhood, and this pushes tenants toward the suburbs. Use la banlieue.
++5. Rewrite with la hausse de: the cost of heating is rising, and this worries retirees.
++6. Rewrite with la baisse de: prices are falling at the market, and this attracts customers.
++7. Rewrite with la baisse de: the number of students is falling, and this threatens the village school.
++8. Rewrite with la lenteur de: the administration is slow, and this delays the files.
++9. Rewrite with la lenteur de: the connection is slow, and this bothers the employees who work at home.
++10. Rewrite with la rareté de: affordable apartments are rare, and this lengthens the search. Use abordable.
+ 
+ **Answers:**
+ 
+-1. Le manque de places en garderie touche les parents.
+-2. Le manque de bus après neuf heures touche les travailleurs.
+-3. Le manque de temps ralentit notre travail.
+-4. Le manque de personnel le dimanche touche l'hôpital.
+-5. La hausse des loyers dans ce quartier inquiète les locataires.
+-6. La hausse des prix au supermarché change le budget.
+-7. La hausse du coût du chauffage inquiète les familles.
+-8. La hausse de la demande allonge l'attente à la clinique.
+-9. Le manque d'informations claires crée des questions.
+-10. La hausse du prix des billets de bus inquiète les usagers.
++1. Le manque de places en garderie complique la vie des parents.
++2. Le manque de bus le soir isole le quartier.
++3. Le manque d'expérience ralentit la nouvelle équipe.
++4. La hausse des loyers dans ce quartier pousse les locataires vers la banlieue.
++5. La hausse du coût du chauffage préoccupe les retraités.
++6. La baisse des prix au marché attire les clients.
++7. La baisse du nombre d'élèves menace l'école du village.
++8. La lenteur de l'administration retarde les dossiers.
++9. La lenteur de la connexion gêne les employés qui travaillent à la maison.
++10. La rareté des appartements abordables allonge la recherche.
+ 
+ ## Reported speech with a past reporting verb
+ 
+ **Week:** 38
+ 
+-**Rule:** When the reporting verb is in the past, a present in the original words becomes the imparfait, and a futur simple becomes the present conditional. Pronouns change in the same way as in week 28. Time words move with the tense: aujourd'hui becomes ce jour-là, demain becomes le lendemain, and hier becomes la veille.
++**Rule:** When the reporting verb is in the past, the tense of the original words moves back. A present becomes the imparfait, a futur simple becomes the present conditional, and a passé composé becomes the plus-que-parfait. Pronouns change in the same way as in week 28. Time words move with the tense: aujourd'hui becomes ce jour-là, demain becomes le lendemain, and hier becomes la veille. A yes-no question still uses demander si, and a command becomes de plus an infinitive.
+ 
+ **Table:**
+ 
+-| Original words | After a dit or ont dit |
++| Original words | After a dit, ont dit, or a demandé |
+ | --- | --- |
+ | Present: je suis fatigué. | Paul a dit qu'il était fatigué. |
+-| Present: j'ai un appartement. | Léa a dit qu'elle avait un appartement. |
+ | Present: nous voulons une réunion. | Ils ont dit qu'ils voulaient une réunion. |
+-| Futur: je viendrai à huit heures. | Marc a dit qu'il viendrait à huit heures. |
+-| Futur: j'enverrai les photos. | Elle a dit qu'elle enverrait les photos. |
++| Futur: je viendrai demain. | Marc a dit qu'il viendrait le lendemain. |
++| Passé composé: j'ai fini le rapport. | Léa a dit qu'elle avait fini le rapport. |
++| Passé composé: je suis arrivée hier. | Nora a dit qu'elle était arrivée la veille. |
++| Question: est-ce que le bail est prêt ? | Il a demandé si le bail était prêt. |
++| Command: signe ici. | Il m'a dit de signer. |
+ 
+ **Examples:**
+ 
+-1. Paul a dit qu'il était prêt.
+-2. Léa a dit qu'elle avait les clés.
+-3. Il a dit qu'il partirait lundi.
+-4. Elle a expliqué que le train était en retard.
+-5. Ils ont dit qu'ils voulaient une réponse.
+-6. Marie a dit qu'elle enverrait le fichier.
+-7. Le propriétaire a dit que le bail était prêt.
+-8. Tu as dit que tu pouvais venir.
++1. Le gardien a dit que l'ascenseur était en panne ce jour-là.
++2. Mes voisins ont dit qu'ils cherchaient un garage.
++3. La directrice a annoncé que le bureau fermerait à midi.
++4. Tu as dit que tu prendrais le train de sept heures.
++5. Karim a dit qu'il avait perdu son passeport.
++6. Elles ont expliqué qu'elles étaient restées à l'hôtel.
++7. Le médecin a demandé si j'avais de la fièvre.
++8. La secrétaire m'a dit de remplir le formulaire.
+ 
+ **Mistakes:**
+ 
+ 1. Do not leave a present after a dit. Il a dit qu'il est prêt keeps the present, and il a dit qu'il était prêt is the shift for this week.
+ 2. Do not leave a futur simple after a dit. Il a dit qu'il partira should become il a dit qu'il partirait.
+-3. A passé composé in the quote becomes the plus-que-parfait: j'ai fini becomes il a dit qu'il avait fini. An imperative becomes de plus the infinitive: attends becomes il m'a dit d'attendre. A question drops est-ce que and inversion: il a demandé où était la gare.
+-4. Pronouns still change. Paul a dit que j'étais prêt reports you, and Paul a dit qu'il était prêt reports Paul.
++3. Do not leave a passé composé after a dit. Elle a dit qu'elle a signé should become elle a dit qu'elle avait signé.
++4. Move the time word with the tense. Il a dit qu'il viendrait demain points to the day after today. If he spoke last week, write le lendemain.
++5. English says he told me to sign. French needs de before the infinitive. Il m'a dit signer is wrong, and il m'a dit de signer is right.
+ 
+ **Practice:**
+ 
+-Report each quote with a past reporting verb. The quoted verb is either a present or a futur simple.
++Report each quote with a past reporting verb. Shift the tense, the pronoun, and the time word.
+ 
+-1. Paul said, "I am tired."
+-2. Léa said, "I have an apartment."
+-3. Marc said, "I will come at eight."
+-4. Sophie said, "The rent is too high."
+-5. The students said, "We want a meeting."
+-6. Nadia said, "I will send the photos."
+-7. My parents said, "We are arriving on Friday."
++1. Hugo said, "I am sick."
++2. The agent told you, "Wait at the entrance." Report it about yourself.
++3. The neighbors said, "We work at night."
++4. Marc said, "I will be at the station at six."
++5. Nadia said, "I will send the photos tomorrow."
++6. Sophie said, "I rented an apartment yesterday."
++7. My parents said, "We left at noon."
+ 8. The tutor told you, "You are making progress." Report it about yourself.
+-9. Claire said, "I can help."
+-10. The landlord said, "I will sign tomorrow."
++9. The client, a woman, asked, "Is the clinic open on Saturdays?"
++10. The landlord said, "I will sign the lease today."
+ 
+ **Answers:**
+ 
+-1. Paul a dit qu'il était fatigué.
+-2. Léa a dit qu'elle avait un appartement.
+-3. Marc a dit qu'il viendrait à huit heures.
+-4. Sophie a dit que le loyer était trop élevé.
+-5. Les étudiants ont dit qu'ils voulaient une réunion.
+-6. Nadia a dit qu'elle enverrait les photos.
+-7. Mes parents ont dit qu'ils arrivaient vendredi.
+-8. Le tuteur a dit que je faisais des progrès.
+-9. Claire a dit qu'elle pouvait aider.
+-10. Le propriétaire a dit qu'il signerait le lendemain.
++1. Hugo a dit qu'il était malade.
++2. L'agent m'a dit d'attendre à l'entrée.
++3. Les voisins ont dit qu'ils travaillaient la nuit.
++4. Marc a dit qu'il serait à la gare à six heures.
++5. Nadia a dit qu'elle enverrait les photos le lendemain.
++6. Sophie a dit qu'elle avait loué un appartement la veille.
++7. Mes parents ont dit qu'ils étaient partis à midi.
++8. Le tuteur m'a dit que je faisais des progrès.
++9. La cliente a demandé si la clinique était ouverte le samedi.
++10. Le propriétaire a dit qu'il signerait le bail ce jour-là.
+ 
+ ## Register for TEF writing
+ 
+ **Week:** 39
+ 
+-**Rule:** In TEF writing, skip the stock introduction and state your position in the first sentence. A reader who sees only that sentence should be able to name your side. The following sentences develop that position in complete, formal French.
++**Rule:** In TEF writing, skip the stock introduction and state your position in the first sentence. A reader who sees only that sentence should be able to name your side. The sentence must answer the exact statement in the task, not the general topic. Write in formal French: keep ne in every negation, use nous and not on when you mean we, and replace spoken fillers with donc, car, or par conséquent. The official CCI Paris Île-de-France advice page for section B says, in paraphrase, that evaluators look at how well the content fits the topic, and that they do not count long generic introductions and conclusions.
++
++https://www.lefrancaisdesaffaires.fr/largumentation-preparer-la-section-b-de-lexpression-ecrite-du-tef/
+ 
+ **Table:**
+ 
+-| Stock opening | First sentence that states a position |
+-| --- | --- |
+-| De nos jours, le logement est un sujet important. | La ville devrait construire plus de logements près des transports. |
+-| Il est important de parler du télétravail. | Le télétravail devrait rester un choix pour les employés. |
+-| Ce sujet est très intéressant. | Les cliniques devraient ouvrir un soir par semaine. |
++| Weak line | Problem | Stronger line |
++| --- | --- | --- |
++| De nos jours, le logement est un sujet important. | stock opening that fits any topic | La ville devrait construire plus de logements près des transports. |
++| Ce sujet est très intéressant. | no position | Les employeurs devraient publier le salaire dans chaque offre. |
++| Le logement coûte cher. (The task is about a four-day week.) | does not answer the task | La semaine de quatre jours devrait rester un choix pour chaque entreprise. |
++| Je suis pas d'accord. | spoken negation with no ne | Je ne suis pas d'accord avec cette mesure. |
++| Du coup, on prend tous la voiture. | spoken filler, and on for we | Par conséquent, nous prenons tous la voiture. |
+ 
+ **Examples:**
+ 
+-1. Le télétravail devrait rester un choix, pas une obligation.
+-2. Les villes devraient investir dans les bus avant d'élargir les routes.
++1. Je suis favorable à la gratuité des musées pour les étudiants.
++2. Les villes devraient investir dans les bus, pas dans de nouvelles routes.
+ 3. Un loyer trop élevé pousse les employés à quitter le centre-ville.
+-4. Les cliniques de quartier ont besoin de plus de rendez-vous le soir.
+-5. L'école devrait enseigner un métier pratique à côté des cours généraux.
+-6. Je suis favorable à deux jours de télétravail par semaine.
+-7. Limiter les voitures au centre-ville est utile seulement si le bus est fréquent.
+-8. Les employeurs devraient publier le salaire dans chaque offre.
++4. Je ne suis pas d'accord avec la fermeture de la bibliothèque le dimanche.
++5. Bien que la voiture soit pratique, le centre-ville devrait être réservé aux piétons.
++6. La ville a besoin de plus de médecins, car les cliniques refusent de nouveaux patients.
++7. Il faut que chaque quartier ait un parc.
++8. Le manque de garderies oblige beaucoup de parents à rester à la maison.
+ 
+ **Mistakes:**
+ 
+ 1. "De nos jours, ce sujet est très important" could open any topic, so it does not state a position.
+ 2. "En conclusion, il y a du pour et du contre" does not close on a point you developed. End on the concrete choice you support.
+-3. Fillers such as "du coup," "genre," and "c'est clair que" drop the register. Use donc or parce que and a full clause.
+-4. A clear sentence about rent does not answer a question about remote work. The first sentence has to match the question in front of you.
++3. Spoken forms drop the register. Replace "du coup" and "genre" with donc or car and a full clause. Keep ne and use nous for we: "on est pas d'accord" becomes "nous ne sommes pas d'accord."
++4. A clear sentence about rent does not answer a statement about remote work. "Je suis d'accord" alone does not help either, because the reader cannot tell what you agree with. Name the subject of the statement in your first sentence.
++5. English in my opinion is à mon avis, not dans mon opinion. English I agree is je suis d'accord, not j'agrée.
+ 
+ **Practice:**
+ 
+-Rewrite each stock line as one first sentence that states a position on the named topic.
+-
+-1. Topic: remote work. Stock line: De nos jours, le télétravail est un sujet important.
+-2. Topic: evening buses. Stock line: Dans la société actuelle, les transports comptent.
+-3. Topic: housing. Stock line: Il est important de parler du logement.
+-4. Topic: French class at work. Stock line: Depuis toujours, les langues sont utiles.
+-5. Topic: clinic hours. Stock line: Ce sujet est très intéressant.
+-6. Topic: university cost. Stock line: Tout le monde a un avis sur les études.
+-7. Topic: phones in class. Stock line: En conclusion, il y a du pour et du contre.
+-8. Topic: cars downtown. Stock line: Beaucoup de gens pensent que ce sujet est complexe.
+-9. Topic: overtime. Stock line: Je vais vous parler d'un sujet de société.
+-10. Topic: food at work. Stock line: Il existe de nombreux arguments.
++For items 1 to 5, replace the stock line with one first sentence that states the position given. For items 6 to 10, write one first sentence that answers the exact statement. The answers are models. Your sentence is right if a reader who sees only that sentence can name your side on that statement.
++
++1. Topic: remote work. Stock line: Dans la société actuelle, le travail change. Position: employees should be able to choose two days of remote work a week.
++2. Topic: school meals. Stock line: Depuis toujours, l'école est importante. Position: schools should offer a free meal to each student.
++3. Topic: French class at work. Stock line: Tout le monde a un avis sur les langues. Position: you are in favor of a French class during work hours. Use je suis favorable à.
++4. Topic: overtime. Stock line: Je vais vous parler d'un sujet de société. Position: overtime has to stay voluntary. Use il faut que.
++5. Topic: university cost. Stock line: Il existe de nombreux arguments. Position: since costs are rising, the university should publish the total cost before registration. Use puisque.
++6. Statement: "Les téléphones aident les élèves en classe." Disagree: phones should stay in the bag, because they stop students from listening. Use car.
++7. Statement: "Il faut interdire les voitures au centre-ville." Agree with a condition: a downtown with no cars is useful only if buses are frequent.
++8. Statement: "Les cliniques n'ont pas besoin d'ouvrir le soir." Disagree: clinics should open in the evening, because employees work during the day. Use parce que.
++9. Statement: "L'école devrait enseigner seulement les cours généraux." Disagree: although general courses are useful, school should also teach a practical trade. Use bien que.
++10. Statement: "Les jeunes ont besoin d'une voiture en ville." Disagree: in the city, a car is useless for young people, because the metro and the bus are faster. Use car.
+ 
+ **Answers:**
+ 
+ 1. Les employés devraient pouvoir choisir deux jours de télétravail par semaine.
+-2. La ville devrait ajouter des bus le soir dans les quartiers éloignés.
+-3. Les villes devraient construire plus de logements près des transports.
+-4. Les employeurs devraient offrir un cours de français pendant les heures de travail.
+-5. Les cliniques devraient ouvrir un soir par semaine pour les employés.
+-6. L'université devrait publier le coût total avant l'inscription.
+-7. Les téléphones devraient rester dans le sac pendant le cours.
+-8. Le centre-ville devrait réserver les rues principales aux bus et aux vélos.
+-9. Les heures supplémentaires devraient rester volontaires.
+-10. Les cantines devraient proposer un plat local chaque jour.
++2. Les écoles devraient offrir un repas gratuit à chaque élève.
++3. Je suis favorable à un cours de français pendant les heures de travail.
++4. Il faut que les heures supplémentaires restent volontaires.
++5. Puisque les coûts augmentent, l'université devrait publier le coût total avant l'inscription.
++6. Les téléphones devraient rester dans le sac, car ils empêchent les élèves d'écouter.
++7. Un centre-ville sans voitures est utile seulement si les bus sont fréquents.
++8. Les cliniques devraient ouvrir le soir, parce que les employés travaillent pendant la journée.
++9. Bien que les cours généraux soient utiles, l'école devrait aussi enseigner un métier pratique.
++10. En ville, une voiture est inutile pour les jeunes, car le métro et le bus sont plus rapides.
+ 
+ ## The third si pattern
+ 
+ **Week:** 33
+ 
+-**Rule:** There are three si patterns in this syllabus. Week 22 is si plus the present, then the futur simple. Week 31 is si plus the imparfait, then the present conditional. This third pattern is a past hypothesis: si plus the plus-que-parfait, then the past conditional. The si clause does not take the conditional.
++**Rule:** There are three si patterns in this syllabus. Week 22 is si plus the present, then the futur simple. Week 31 is si plus the imparfait, then the present conditional. This third pattern is a past hypothesis: si plus the plus-que-parfait from week 32, then the past conditional from this week. It describes something that did not happen, so it often states a regret. The si clause does not take the conditional. Each clause chooses its own auxiliary: si tu avais pris le train uses avoir, and tu serais arrivé uses être. Ne and pas go around the auxiliary in both clauses. Memorize the fixed phrase si j'avais su, which means if I had known.
+ 
+ **Table:**
+ 
+ | Pattern | Si clause | Result |
+ | --- | --- | --- |
+-| realistic future | si tu pars | tu arriveras |
+-| present hypothesis | si tu partais | tu arriverais |
+-| past hypothesis | si tu étais parti | tu serais arrivé |
++| realistic future, week 22 | si tu prends le train | tu arriveras à l'heure |
++| present hypothesis, week 31 | si tu prenais le train | tu arriverais à l'heure |
++| past hypothesis, week 33 | si tu avais pris le train | tu serais arrivé à l'heure |
+ 
+ **Examples:**
+ 
+-1. Si j'avais su, j'aurais appelé.
+-2. Si tu étais parti plus tôt, tu serais arrivé à l'heure.
++1. Si j'avais su, j'aurais réservé une table.
++2. Si tu étais venu samedi, tu aurais vu mes parents.
+ 3. Si elle avait lu le bail, elle aurait posé une question.
+-4. Si nous avions eu le temps, nous aurions comparé les loyers.
+-5. Si vous aviez pris le bus, vous seriez arrivés avant neuf heures.
+-6. S'ils avaient vu l'avis, ils seraient restés chez eux.
+-7. Si j'étais toi, je parlerais au conseiller.
+-8. Si tu lis le contrat, tu comprendras la date.
++4. Si j'avais eu le temps, j'aurais visité le musée.
++5. Si vous n'aviez pas fermé la fenêtre, la pluie serait entrée.
++6. S'ils étaient restés à Lyon, ils auraient gardé l'appartement.
++7. Si Marie était allée à la clinique lundi, elle aurait parlé au médecin.
++8. Si tu avais demandé, j'aurais pu t'aider.
++
++**Mistakes:**
+ 
+-**Mistakes:** English speakers put the conditional after si and write si j'aurais su. The si clause in this pattern is the plus-que-parfait: si j'avais su. They also use aurait with aller. Aller takes être: tu serais arrivé.
++1. English speakers put the conditional after si and write si j'aurais su. The si clause in this pattern is the plus-que-parfait: si j'avais su.
++2. Do not use avoir for a verb that takes être. Tu aurais arrivé is wrong, and tu serais arrivé is right.
++3. With être, the participle agrees with the subject in both clauses. Si elle était parti is wrong, and si elle était partie is right.
++4. Do not mix this pattern with week 31. Si j'avais le temps, j'aurais visité le musée puts an imparfait after si. A past hypothesis needs si j'avais eu le temps.
++5. English had had looks odd, and learners drop one word. French needs both words too: si j'avais eu is the plus-que-parfait of avoir.
+ 
+ **Practice:**
+ 
+-1. If I had known, I would have written.
++1. If I had known, I would have brought the documents. Use apporter.
+ 2. If she had left earlier, she would have arrived on time.
+ 3. If we had had the keys, we would have opened the door.
+-4. If you (tu) had taken the train, you would have arrived before noon.
++4. If you (tu, a woman) had stayed at the hotel, you would have paid more. Use plus cher.
+ 5. If they (masculine) had read the notice, they would have stayed home.
+-6. If you (vous, mixed group) had called, we would have waited.
+-7. Keep week 31. If I were you, I would take the bus.
+-8. Keep week 22. If you (tu) read the notice, you will understand.
+-9. If she had seen the price, she would have asked a question.
+-10. If I had had time, I would have compared the two offers.
++6. If you (vous) had phoned, we would have waited.
++7. Keep the week 31 pattern. If the rent were lower, we would stay.
++8. Keep the week 22 pattern. If she has the address, she will find the office.
++9. If she had seen the price, she would have chosen another store.
++10. If I had not lost my keys, I would not have been late.
+ 
+ **Answers:**
+ 
+-1. Si j'avais su, j'aurais écrit.
++1. Si j'avais su, j'aurais apporté les documents.
+ 2. Si elle était partie plus tôt, elle serait arrivée à l'heure.
+ 3. Si nous avions eu les clés, nous aurions ouvert la porte.
+-4. Si tu avais pris le train, tu serais arrivé avant midi.
+-5. S'ils avaient lu l'avis, ils seraient restés chez eux.
+-6. Si vous aviez appelé, nous aurions attendu.
+-7. Si j'étais toi, je prendrais le bus.
+-8. Si tu lis l'avis, tu comprendras.
+-9. Si elle avait vu le prix, elle aurait posé une question.
+-10. Si j'avais eu le temps, j'aurais comparé les deux offres.
++4. Si tu étais restée à l'hôtel, tu aurais payé plus cher.
++5. S'ils avaient lu l'avis, ils seraient restés à la maison.
++6. Si vous aviez téléphoné, nous aurions attendu.
++7. Si le loyer était plus bas, nous resterions.
++8. Si elle a l'adresse, elle trouvera le bureau.
++9. Si elle avait vu le prix, elle aurait choisi un autre magasin.
++10. Si je n'avais pas perdu mes clés, je n'aurais pas été en retard.
+ 
+ ## Connectors by function
+ 
+ **Week:** 29
+ 
+-**Rule:** Use a connector only when the sentence before it makes that relation true. Parce que and puisque give a cause. Donc and par conséquent give a result. Mais and cependant mark a contrast inside the argument. Pourtant answers an objection. En revanche sets two parallel facts against each other and does not answer an objection. Pour que and avant que take the subjunctive. Bien que takes the subjunctive. Même si takes the indicative.
++**Rule:** Choose a connector by its function, and use it only when the sentence before it makes that relation true. Parce que gives a cause, and donc gives a result. Mais and cependant mark a contrast. Pourtant and or answer an objection: pourtant shows that the expected result does not follow, and or brings in a fact that weakens the claim. En revanche sets two parallel facts against each other and does not answer an objection. Pour que and avant que take the subjunctive from weeks 23 and 24. D'abord, ensuite, and enfin put points in order. De plus adds a point, en effet explains the sentence before it, and par exemple gives a case. In reading texts you will also meet en outre and par ailleurs for addition, néanmoins for contrast, and c'est pourquoi for a result. Weeks 35 and 36 add the connectors for concession and more connectors for cause and result.
+ 
+ **Table:**
+ 
+ | Function | Connector | Mood after it |
+ | --- | --- | --- |
+-| cause | parce que, puisque | indicative |
+-| result | donc, par conséquent | indicative |
++| cause | parce que | indicative |
++| result | donc | indicative |
+ | contrast | mais, cependant | indicative |
+-| objection | pourtant | indicative |
++| answer to an objection | pourtant, or | indicative |
+ | parallel contrast | en revanche | indicative |
+ | purpose | pour que | subjunctive |
+ | time before | avant que | subjunctive |
+-| concession | bien que | subjunctive |
+-| concession | même si | indicative |
+ | sequence | d'abord, ensuite, enfin | indicative |
+-| addition | en outre, par ailleurs, de plus | indicative |
+-| concession | néanmoins | indicative |
+-| new point | or | indicative |
+-| result | c'est pourquoi | indicative |
++| addition | de plus | indicative |
+ | explanation | en effet | indicative |
+ | example | par exemple | indicative |
+-| conclusion | en conclusion | indicative |
+ 
+ **Examples:**
+ 
+-1. Je prends le bus parce que ma voiture est au garage.
+-2. Le bus est passé, donc je marche.
+-3. Le trajet est long, mais il est direct.
+-4. Le loyer est élevé. Pourtant, je garde l'appartement.
+-5. Le déneigement permet de circuler. Les activités, en revanche, donnent une raison de sortir.
+-6. J'écris pour que tu aies les dates.
+-7. Appelle-moi avant que le bureau ferme.
+-8. Bien qu'il soit tard, je finis le dossier.
+-9. D'abord je lis le bail. Ensuite je note les dates. Enfin je signe.
+-10. Le loyer est élevé. En outre, les charges augmentent. De plus, le chauffage est faible.
+-11. Le dossier est complet. Néanmoins, le délai est court. C'est pourquoi j'écris aujourd'hui.
+-12. Or le bus du soir n'existe pas. En effet, le dernier départ est à 18 h. Par exemple, le jeudi il n'y a rien après le travail. En conclusion, il faut un départ plus tard.
+-
+-**Mistakes:** Do not open an objection with en revanche. Certains dirigeants craignent une comparaison. Pourtant, le silence crée déjà des écarts. En revanche would be wrong there, because the second sentence answers the fear. It does not set two parallel facts side by side.
++1. Nous restons dans ce quartier parce que l'école est proche, donc les enfants vont en classe à pied.
++2. Ce poste est bien payé, mais il est loin. Cependant, je peux travailler dans le train.
++3. Tu dis que le français est trop difficile. Pourtant, tu écoutes déjà la radio en français.
++4. Le propriétaire dit que l'appartement est calme. Or, la fenêtre de la chambre donne sur l'autoroute.
++5. Au centre-ville, les loyers sont élevés. En banlieue, en revanche, ils restent abordables.
++6. Je note l'adresse pour que tu aies le bon numéro. Téléphone à l'agence avant qu'elle ferme.
++7. D'abord, je compare les loyers. Ensuite, je visite deux appartements. Enfin, je signe le bail.
++8. Ce quartier est pratique. En effet, tout est proche. Par exemple, la clinique est à cinq minutes. De plus, le métro passe toute la nuit.
++
++**Mistakes:**
++
++1. Do not open an answer to an objection with en revanche. Certains dirigeants ont peur d'une comparaison. Pourtant, le silence crée déjà des écarts. En revanche would be wrong there, because the second sentence answers the fear. It does not set two parallel facts side by side.
++2. French or is not the English word or. For a choice, French uses ou. Or opens a sentence and brings in a fact that weakens the claim before it.
++3. English so has two jobs. So as a result is donc. So that as a purpose is pour que plus the subjunctive.
++4. Pour que tu as and avant qu'il est keep the indicative. Write pour que tu aies and avant qu'il soit. When both verbs have the same subject, use pour plus an infinitive: je note l'adresse pour avoir le bon numéro.
++5. En effet does not correct the sentence before it. It confirms and explains that sentence. To correct a claim, French uses en fait.
+ 
+ **Practice:**
+ 
+-1. Give a cause with parce que. You take the train because it is direct.
+-2. Give a result with donc. The office is closed, so you (nous) come back Monday.
+-3. Join with mais. The apartment is small, and it is close to the metro.
+-4. Answer an objection with pourtant. The rent is high, and you keep the apartment.
+-5. Set two parallel facts with en revanche. Snow clearing lets people move. Activities give a reason to go out.
+-6. Purpose with pour que. I write so that you (tu) have the dates.
+-7. Time with avant que. Call me before the office closes.
+-8. Concession with bien que. Although it is late, I finish the file.
+-9. Concession with même si. Even if it rains, we will go.
+-10. Do not answer this objection with en revanche. Rewrite it with pourtant. Some managers fear a comparison. The silence already creates gaps.
++1. Choose parce que or donc. The elevator is out of order. We take the stairs.
++2. Add a point with de plus. The apartment is bright. It is close to the park.
++3. Answer the objection with pourtant. Report the claim with tu dis que: the course costs too much. Your answer: your friend goes to the restaurant three times a week.
++4. Set two parallel facts with en revanche. In summer, the buses are empty. In winter, they are full.
++5. Choose pourtant or en revanche. My brother says that he has no time. He watches television every evening.
++6. Bring in a fact with or. The ad says that the apartment is near the metro. The station is twenty minutes away on foot.
++7. Purpose with pour que. I am leaving the documents on the table so that you (tu) can sign them.
++8. Time with avant que. Tell a friend to finish the report before the director, a woman, arrives.
++9. Put three steps in order with d'abord, ensuite, and enfin. I fill out the form. I sign the last page. I wait for the answer.
++10. Explain with en effet, then give a case with par exemple. This job is tiring. The days are long. On Mondays, I finish at nine in the evening.
+ 
+ **Answers:**
+ 
+-1. Je prends le train parce qu'il est direct.
+-2. Le bureau est fermé, donc nous reviendrons lundi.
+-3. L'appartement est petit, mais il est proche du métro.
+-4. Le loyer est élevé. Pourtant, je garde l'appartement.
+-5. Le déneigement permet de circuler. Les activités, en revanche, donnent une raison de sortir.
+-6. J'écris pour que tu aies les dates.
+-7. Appelle-moi avant que le bureau ferme.
+-8. Bien qu'il soit tard, je finis le dossier.
+-9. Même s'il pleut, nous irons.
+-10. Certains dirigeants craignent une comparaison. Pourtant, le silence crée déjà des écarts.
++1. L'ascenseur est en panne, donc nous prenons l'escalier.
++2. L'appartement est clair. De plus, il est proche du parc.
++3. Tu dis que le cours coûte trop cher. Pourtant, tu vas au restaurant trois fois par semaine.
++4. En été, les bus sont vides. En hiver, en revanche, ils sont pleins.
++5. Mon frère dit qu'il n'a pas le temps. Pourtant, il regarde la télévision tous les soirs.
++6. L'annonce dit que l'appartement est près du métro. Or, la station est à vingt minutes à pied.
++7. Je laisse les documents sur la table pour que tu puisses les signer.
++8. Finis le rapport avant que la directrice arrive.
++9. D'abord, je remplis le formulaire. Ensuite, je signe la dernière page. Enfin, j'attends la réponse.
++10. Ce poste est fatigant. En effet, les journées sont longues. Par exemple, le lundi, je finis à neuf heures du soir.
+--- original/grammar_week_map.md	2026-12-15 04:29:55.717798400 +0000
++++ curriculum/grammar_week_map.md	2026-12-15 04:29:55.737798400 +0000
+@@ -3,14 +3,14 @@
+ Each line: the week, then the grammar point taught that week. A form may appear in answer keys only in or after the week that teaches it.
+ 
+ - Week 1. Monday 4 January 2027 to Sunday 10 January 2027. Phase 1.: Greetings, tu and vous, s'appeler, and the present of être and avoir.
+-- Week 2. Monday 11 January 2027 to Sunday 17 January 2027. Phase 1.: Gender, le, la, les, un, une, and il y a.
++- Week 2. Monday 11 January 2027 to Sunday 17 January 2027. Phase 1.: Gender, le, la, les, un, une, and il y a. Adjective agreement and position, and de in place of des before a plural adjective. C'est and ce sont.
+ - Week 3. Monday 18 January 2027 to Sunday 24 January 2027. Phase 1.: Regular -er verbs in the present, ne...pas, and est-ce que.
+-- Week 4. Monday 25 January 2027 to Sunday 31 January 2027. Phase 1.: Aller, faire, prendre, vouloir, pouvoir, and aimer plus an infinitive.
++- Week 4. Monday 25 January 2027 to Sunday 31 January 2027. Phase 1.: Aller, faire, prendre, vouloir, pouvoir, and aimer plus an infinitive. The present of finir and vendre, the models for regular -ir and -re verbs.
+ - Week 5. Monday 1 February 2027 to Sunday 7 February 2027. Phase 1.: Possessive adjectives, family words, and plural nouns.
+ - Week 6. Monday 8 February 2027 to Sunday 14 February 2027. Phase 1.: Telling the time, days and dates, à versus en for transport, and prepositions of place.
+ - Week 7. Monday 15 February 2027 to Sunday 21 February 2027. Phase 1.: The near future with aller plus an infinitive, and the partitive for food.
+ - Week 8. Monday 22 February 2027 to Sunday 28 February 2027. Phase 1.: Reflexive verbs in the present, and the weather. This is the A1 skill checkpoint.
+-- Week 9. Monday 1 March 2027 to Sunday 7 March 2027. Phase 2.: Demonstratives ce, cette, ces, and the question words qui, que, où, quand, comment, pourquoi.
++- Week 9. Monday 1 March 2027 to Sunday 7 March 2027. Phase 2.: Demonstratives ce, cette, ces, and the question words qui, que, où, quand, comment, pourquoi. Cet before a vowel or a mute h, combien, and quel, quelle, quels, quelles. The present of venir, voir, devoir, savoir, dire, lire, écrire, mettre, partir, and sortir.
+ - Week 10. Monday 8 March 2027 to Sunday 14 March 2027. Phase 2.: Deload. Repair articles, the present tense, and negation. No new grammar point.
+ - Week 11. Monday 15 March 2027 to Sunday 21 March 2027. Phase 2.: Passé composé with avoir, and regular past participles.
+ - Week 12. Monday 22 March 2027 to Sunday 28 March 2027. Phase 2.: Passé composé with être, and agreement of the participle.
+@@ -30,7 +30,7 @@
+ - Week 26. Monday 28 June 2027 to Sunday 4 July 2027. Phase 3.: Relative dont and où.
+ - Week 27. Monday 5 July 2027 to Sunday 11 July 2027. Phase 3.: The passive with être plus a past participle.
+ - Week 28. Monday 12 July 2027 to Sunday 18 July 2027. Phase 3.: Reported speech in the present.
+-- Week 29. Monday 19 July 2027 to Sunday 25 July 2027. Phase 4.: Connectors for a short opinion: mais, cependant, donc, parce que.
++- Week 29. Monday 19 July 2027 to Sunday 25 July 2027. Phase 4.: Connectors for a short opinion: mais, cependant, donc, parce que. Connectors by function: pourtant, or, en revanche, pour que, avant que, d'abord, ensuite, enfin, de plus, en effet, par exemple.
+ - Week 30. Monday 26 July 2027 to Sunday 1 August 2027. Phase 4.: Deload. Repair the subjunctive and the conditional.
+ - Week 31. Monday 2 August 2027 to Sunday 8 August 2027. Phase 4.: Hypothesis with si plus the imparfait, and a result in the conditional.
+ - Week 32. Monday 9 August 2027 to Sunday 15 August 2027. Phase 4.: The plus-que-parfait.
