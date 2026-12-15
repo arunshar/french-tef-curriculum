@@ -30,7 +30,7 @@
 
 **Practice:**
 
-1. Fill in se lever. Je me ____ à six heures.
+1. Fill in se lever. Tu te ____ à huit heures.
 2. Fill in se coucher. Nous nous ____ tard.
 3. Fill in the pronoun and the verb. Elle ____ ____ tôt. Use se lever.
 4. Fill in the pronoun. Je ne ____ couche pas tard.
@@ -43,7 +43,7 @@
 
 **Answers:**
 
-1. Je me lève à six heures.
+1. Tu te lèves à huit heures.
 2. Nous nous couchons tard.
 3. Elle se lève tôt.
 4. Je ne me couche pas tard.

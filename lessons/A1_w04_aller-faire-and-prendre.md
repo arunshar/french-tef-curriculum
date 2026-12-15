@@ -30,7 +30,7 @@
 
 **Practice:**
 
-1. Fill in aller. Je ____ à la banque.
+1. Fill in aller. Tu ____ à la banque.
 2. Fill in faire. Nous ____ un gâteau.
 3. Fill in prendre. Il ____ le train.
 4. Fill in vouloir. Tu ____ un café.
@@ -43,7 +43,7 @@
 
 **Answers:**
 
-1. Je vais à la banque.
+1. Tu vas à la banque.
 2. Nous faisons un gâteau.
 3. Il prend le train.
 4. Tu veux un café.

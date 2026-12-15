@@ -47,7 +47,7 @@
 5. Fill in the preposition for under. Le sac est ____ la table.
 6. Translate. She goes on foot.
 7. Translate for a feminine group. They travel by bus.
-8. Translate. The cat is on the chair.
+8. Translate. The phone is on the bed.
 9. Translate. He goes to the bank by bike.
 10. Fill in by plane. Julie va à Toronto ____.
 
@@ -60,6 +60,6 @@
 5. Le sac est sous la table.
 6. Elle va à pied.
 7. Elles voyagent en bus.
-8. Le chat est sur la chaise.
+8. Le téléphone est sur le lit.
 9. Il va à la banque à vélo.
 10. Julie va à Toronto en avion.

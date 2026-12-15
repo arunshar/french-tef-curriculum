@@ -35,7 +35,7 @@
 6. Translate to a friend. Your sister is here.
 7. Translate. Her father is in Ottawa.
 8. Translate. His father is in Ottawa.
-9. Translate. My books are here.
+9. Translate. My keys are here.
 10. Fill in your for a friend. ____ vélo est ici.
 
 **Answers:**
@@ -48,5 +48,5 @@
 6. Ta sœur est ici.
 7. Son père est à Ottawa.
 8. Son père est à Ottawa.
-9. Mes livres sont ici.
+9. Mes clés sont ici.
 10. Ton vélo est ici.
