@@ -47,7 +47,7 @@
 1. Write the time in words. 7:00. Il est ____.
 2. Write the time in words. 1:15. Il est ____.
 3. Write the time in words. 9:30. Il est ____.
-4. Write the time in words. 4:45. Il est ____.
+4. Write the time in words. 4:45. Le train arrive à ____.
 5. Fill in the preposition. Le film commence ____ vingt heures.
 6. Translate. I swim on Wednesdays, every week.
 7. Translate. We go to Montréal on Friday. One Friday only.
@@ -60,7 +60,7 @@
 1. Il est sept heures.
 2. Il est une heure et quart.
 3. Il est neuf heures et demie.
-4. Il est cinq heures moins le quart.
+4. Le train arrive à cinq heures moins le quart.
 5. Le film commence à vingt heures.
 6. Je nage le mercredi.
 7. Nous allons à Montréal vendredi.

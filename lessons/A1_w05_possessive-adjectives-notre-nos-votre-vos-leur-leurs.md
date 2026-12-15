@@ -27,7 +27,7 @@
 
 **Practice:**
 
-1. Fill in our. ____ appartement est petit.
+1. Fill in our. ____ appartement est à Ottawa.
 2. Fill in our. ____ cousins habitent à Québec.
 3. Fill in your for vous. ____ sœur travaille ici.
 4. Fill in your for vous. ____ enfants sont à l'école.
@@ -40,7 +40,7 @@
 
 **Answers:**
 
-1. Notre appartement est petit.
+1. Notre appartement est à Ottawa.
 2. Nos cousins habitent à Québec.
 3. Votre sœur travaille ici.
 4. Vos enfants sont à l'école.

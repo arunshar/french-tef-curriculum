@@ -39,7 +39,7 @@
 
 **Practice:**
 
-1. Choose ce or cet. ____ hôtel est ouvert.
+1. Choose ce or cet. ____ homme est canadien.
 2. Choose cette or ces. ____ tables sont libres.
 3. Fill in the demonstrative. ____ école est grande.
 4. Translate. Who is here?
@@ -52,7 +52,7 @@
 
 **Answers:**
 
-1. Cet hôtel est ouvert.
+1. Cet homme est canadien.
 2. Ces tables sont libres.
 3. Cette école est grande.
 4. Qui est ici ?

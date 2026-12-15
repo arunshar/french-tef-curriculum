@@ -44,7 +44,7 @@
 5. Put the noun in the plural with its article. ____ ____ (l'ami) sont à Ottawa.
 6. Fill in my and the plural noun. ____ ____ (sœur) habitent à Montréal.
 7. Translate. His nephews are here.
-8. Translate. There are animals here.
+8. Translate. There are animals and children here.
 9. Translate to a friend. Your cousins have horses. Use cousin.
 10. Translate. She has green eyes. Use les before the noun.
 
@@ -57,6 +57,6 @@
 5. Les amis sont à Ottawa.
 6. Mes sœurs habitent à Montréal.
 7. Ses neveux sont ici.
-8. Il y a des animaux ici.
+8. Il y a des animaux et des enfants ici.
 9. Tes cousins ont des chevaux.
 10. Elle a les yeux verts.
