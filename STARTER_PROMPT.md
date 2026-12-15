@@ -3,7 +3,7 @@
 Paste everything in the block below as your first message in Claude Code.
 
 ```text
-You are taking over a French curriculum project from an earlier session in another tool. Everything from that session is in a private GitHub repository. Do the steps below in order.
+You are taking over a French curriculum project from an earlier session in another tool. Everything from that session is in a public GitHub repository. Do the steps below in order.
 
 1. Fetch the work.
    - If the current folder is not already the repository, run: gh repo clone arunshar/french-tef-curriculum

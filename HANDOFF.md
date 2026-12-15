@@ -2,7 +2,7 @@
 
 Written on 14 December 2026 at the end of a Perplexity Computer session. Read this file first, then RULES.md.
 
-The bundle lives in the private GitHub repository arunshar/french-tef-curriculum.
+The bundle lives in the public GitHub repository arunshar/french-tef-curriculum.
 
 ## 1. What this project is
 
