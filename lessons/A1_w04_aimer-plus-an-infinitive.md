@@ -38,8 +38,8 @@
 **Practice:**
 
 1. Fill in je and aimer. ____ lire le matin.
-2. Fill in aimer. Nous ____ voyager.
-3. Fill in the right form of chanter. Elle aime ____.
+2. Fill in aimer. Nous ____ marcher le matin.
+3. Fill in the right form of dormir. Elle aime ____ à la maison.
 4. Fill in détester. Ils ____ attendre.
 5. Make the sentence negative. Tu aimes travailler le soir.
 6. Translate. I like to swim.
@@ -51,8 +51,8 @@
 **Answers:**
 
 1. J'aime lire le matin.
-2. Nous aimons voyager.
-3. Elle aime chanter.
+2. Nous aimons marcher le matin.
+3. Elle aime dormir à la maison.
 4. Ils détestent attendre.
 5. Tu n'aimes pas travailler le soir.
 6. J'aime nager.

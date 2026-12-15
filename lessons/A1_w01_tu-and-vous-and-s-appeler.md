@@ -42,7 +42,7 @@
 4. Fill in the form of s'appeler. Je ____ André.
 5. Fill in the form of s'appeler. Tu ____ Julie.
 6. Translate to one male friend. You are a student. Use étudiant with no article.
-7. Translate to a group. You are late.
+7. Translate to a group. You are in Paris.
 8. Translate. His name is Paul. Use il.
 9. Translate. My name is Luc.
 10. Fill in the form of s'appeler. Ils ____ Luc et Julien.
@@ -55,7 +55,7 @@
 4. Je m'appelle André.
 5. Tu t'appelles Julie.
 6. Tu es étudiant.
-7. Vous êtes en retard.
+7. Vous êtes à Paris.
 8. Il s'appelle Paul.
 9. Je m'appelle Luc.
 10. Ils s'appellent Luc et Julien.

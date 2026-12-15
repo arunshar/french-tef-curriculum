@@ -44,9 +44,9 @@
 
 **Practice:**
 
-1. Agree the adjective. La soupe est ____ (bon).
+1. Agree the adjective. La tarte est ____ (bon).
 2. Agree the adjective. Julie est ____ (canadien).
-3. Agree the adjective. Les filles sont ____ (sportif).
+3. Agree the adjective. Les amies sont ____ (sportif).
 4. Agree the adjective. Les garçons sont ____ (heureux).
 5. Agree the adjective. J'ai une ____ (nouveau) amie.
 6. Fill in des or de. Il y a ____ petites tables ici.
@@ -57,9 +57,9 @@
 
 **Answers:**
 
-1. La soupe est bonne.
+1. La tarte est bonne.
 2. Julie est canadienne.
-3. Les filles sont sportives.
+3. Les amies sont sportives.
 4. Les garçons sont heureux.
 5. J'ai une nouvelle amie.
 6. Il y a de petites tables ici.
