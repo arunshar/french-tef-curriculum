@@ -1,0 +1,420 @@
+{
+ "chunk": "P11-15",
+ "texts": [
+  {
+   "num": 11,
+   "title": "A new work schedule",
+   "level": "A2",
+   "kind": "Email",
+   "topic": "Work",
+   "note": "",
+   "body": "Objet : Horaire de la semaine prochaine\n\nBonjour à tous,\n\nLe magasin change un peu son horaire la semaine prochaine. Lundi, nous ouvrons à 10 h au lieu de 9 h. Un camion arrive tôt le matin avec les nouveaux manteaux d'hiver, et nous devons les ranger avant l'arrivée des clients. Mardi et mercredi, rien ne change. Vous travaillez de 9 h à 17 h.\n\nJeudi, le magasin ferme à 15 h au lieu de 17 h. Un technicien vient montrer la nouvelle caisse. Les deux employés qui ont commencé ce mois-ci doivent venir. Les autres peuvent venir aussi, mais ce n'est pas obligatoire. Vendredi, Priya est absente. David prend sa place à l'accueil, de 12 h à 16 h.\n\nSi vous ne pouvez pas venir un jour, appelez-moi au moins 24 heures avant. Ne prévenez pas seulement un collègue, parce que je dois savoir tout de suite qui est absent. Merci de répondre à ce courriel avant dimanche soir pour confirmer votre lecture.\n\nClaire Gagnon\nResponsable du magasin",
+   "questions": [
+    {
+     "stem": "Pourquoi le magasin ouvre-t-il plus tard lundi ?",
+     "hint": "",
+     "key": "Il faut préparer de la marchandise avant les clients",
+     "distractors": [
+      "Une formation sur la caisse occupe les employés le matin",
+      "Priya est absente et David commence plus tard à l'accueil",
+      "Un technicien présente la nouvelle caisse aux clients"
+     ],
+     "reason": "Claire writes \"nous devons les ranger avant l'arrivée des clients\" about the new coats from the morning truck.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Qui doit absolument venir à la présentation de la caisse ?",
+     "hint": "",
+     "key": "Les deux personnes qui viennent de commencer",
+     "distractors": [
+      "Tous les employés qui travaillent jeudi",
+      "Les personnes qui travaillent à l'accueil le jeudi",
+      "Les employés qui sont absents le vendredi"
+     ],
+     "reason": "Claire says \"Les deux employés qui ont commencé ce mois-ci doivent venir. Les autres peuvent venir aussi, mais ce n'est pas obligatoire.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Combien d'heures de moins le magasin est-il ouvert jeudi ?",
+     "hint": "",
+     "key": "Deux heures de moins",
+     "distractors": [
+      "Une heure de moins",
+      "Trois heures de moins",
+      "Quatre heures de moins"
+     ],
+     "reason": "The learner must combine \"le magasin ferme à 15 h au lieu de 17 h\": 17 h minus 15 h is two hours.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pendant quelle période David remplace-t-il Priya ?",
+     "hint": "",
+     "key": "Quatre heures, à partir de midi",
+     "distractors": [
+      "Quatre heures, à partir de 13 h",
+      "Six heures, à partir de midi",
+      "Toute la journée, de 9 h à 17 h"
+     ],
+     "reason": "Claire writes \"David prend sa place à l'accueil, de 12 h à 16 h\", so he works four hours from noon.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi Claire demande-t-elle de l'appeler directement ?",
+     "hint": "",
+     "key": "Elle veut être informée elle-même des absences",
+     "distractors": [
+      "Elle veut que chaque collègue confirme sa lecture",
+      "Elle doit choisir elle-même le remplaçant de Priya",
+      "Elle préfère que les collègues règlent le problème"
+     ],
+     "reason": "Claire says \"je dois savoir tout de suite qui est absent\", so a message to a colleague is not enough for her to plan the schedule.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que doivent faire les employés avant dimanche soir ?",
+     "hint": "",
+     "key": "Répondre au message pour dire qu'on l'a lu",
+     "distractors": [
+      "Choisir les jours où l'on veut travailler",
+      "Prévenir Claire de l'absence de Priya",
+      "Dire à David qu'il remplace Priya vendredi"
+     ],
+     "reason": "Claire writes \"Merci de répondre à ce courriel avant dimanche soir pour confirmer votre lecture.\"",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 12,
+   "title": "Heat and recycling",
+   "level": "A2",
+   "kind": "Notice",
+   "topic": "Housing",
+   "note": "",
+   "body": "Avis aux locataires\n\nÀ partir du 1er novembre, le chauffage fonctionne tous les jours de 6 h à 23 h. Si votre appartement reste froid après 8 h du matin, écrivez au concierge, M. Tremblay. Ne mettez pas de meubles ou de vêtements sur les radiateurs. Cela peut causer un incendie. Le loyer de décembre est dû avant le 5 décembre. Vous pouvez payer en ligne ou déposer un chèque au bureau du rez-de-chaussée. Le bureau est fermé le dimanche.\n\nLe recyclage change aussi. Le papier et le carton vont dans le bac bleu. Les bouteilles et les canettes vont dans le bac vert. Les sacs de plastique vont à la poubelle, parce qu'ils bloquent les machines du centre de tri. Sortez les bacs devant l'immeuble le lundi soir, avant 21 h. Le camion passe mardi à 7 h.\n\nPour un gros objet, comme un canapé, ne le laissez pas dans la rue. Téléphonez au 416-555-0172 pour prendre rendez-vous avec la ville. Merci pour votre aide.",
+   "questions": [
+    {
+     "stem": "Jusqu'à quelle heure le chauffage fonctionne-t-il chaque jour ?",
+     "hint": "",
+     "key": "Jusqu'à onze heures du soir",
+     "distractors": [
+      "Jusqu'à dix heures du soir",
+      "Jusqu'à huit heures du matin",
+      "Jusqu'à neuf heures du soir"
+     ],
+     "reason": "The notice says \"le chauffage fonctionne tous les jours de 6 h à 23 h\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que faut-il faire si l'appartement est encore froid le matin ?",
+     "hint": "",
+     "key": "Prévenir le concierge par écrit",
+     "distractors": [
+      "Payer le loyer en ligne plus tôt",
+      "Demander un rendez-vous à la ville",
+      "Couvrir les radiateurs avec des vêtements"
+     ],
+     "reason": "The notice says \"Si votre appartement reste froid après 8 h du matin, écrivez au concierge\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Un locataire veut payer le loyer de décembre un dimanche. Que peut-il faire ?",
+     "hint": "",
+     "key": "Le payer en ligne, parce que le bureau n'ouvre pas ce jour-là",
+     "distractors": [
+      "Déposer un chèque au bureau, comme les autres jours",
+      "Écrire au concierge pour lui remettre un chèque",
+      "Attendre lundi, car le loyer se paie après le 5 décembre"
+     ],
+     "reason": "The learner must combine \"payer en ligne ou déposer un chèque au bureau\" with \"Le bureau est fermé le dimanche\", so only online payment is possible.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Où faut-il mettre les canettes ?",
+     "hint": "",
+     "key": "Avec les bouteilles, dans le contenant vert",
+     "distractors": [
+      "Avec le carton, dans le contenant bleu",
+      "Avec les sacs de plastique, dans la poubelle",
+      "Au centre de tri, en les apportant soi-même"
+     ],
+     "reason": "The notice says \"Les bouteilles et les canettes vont dans le bac vert.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi faut-il sortir les bacs le soir ?",
+     "hint": "",
+     "key": "Le camion vient très tôt le lendemain matin",
+     "distractors": [
+      "Le concierge les vérifie avant 21 h le lundi",
+      "La poubelle est vidée au même moment",
+      "Le bureau ferme à 21 h le lundi soir"
+     ],
+     "reason": "The learner must link \"le lundi soir, avant 21 h\" with \"Le camion passe mardi à 7 h\": the truck comes early the next morning.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que doit faire un locataire avec un vieux canapé ?",
+     "hint": "",
+     "key": "Prendre rendez-vous par téléphone avec la ville",
+     "distractors": [
+      "Le laisser devant l'immeuble avant le passage du camion",
+      "Le mettre dans le bac bleu avec le carton",
+      "Écrire au concierge pour qu'il le prenne"
+     ],
+     "reason": "The notice says \"Téléphonez au 416-555-0172 pour prendre rendez-vous avec la ville.\"",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 13,
+   "title": "A winter clinic",
+   "level": "A2",
+   "kind": "Short article",
+   "topic": "Health",
+   "note": "",
+   "body": "La clinique sans rendez-vous du centre-ville d'Edmonton\n\nChaque hiver, beaucoup de personnes attrapent un rhume ou la grippe. La clinique du centre-ville reçoit les patients sans rendez-vous, du lundi au samedi. Elle est fermée le dimanche. Les portes ouvrent à 8 h 30, mais la clinique accepte seulement 40 patients par jour. Souvent, il n'y a plus de place dès 10 h du matin.\n\nUne infirmière vous accueille. Elle prend votre température et vous pose des questions sur vos symptômes. Puis vous attendez le médecin, parfois pendant deux heures. Apportez votre carte d'assurance maladie. Si vous venez d'arriver dans la province et que vous n'avez pas encore de carte, montrez votre passeport avec une preuve de votre adresse.\n\nLa clinique n'a pas d'appareil pour les radiographies. Le médecin vous donne un papier pour l'hôpital, à dix minutes à pied. Les médicaments simples se vendent à la pharmacie voisine, ouverte jusqu'à 20 h. Si vous avez du mal à respirer, n'attendez pas ici. Ce problème est urgent. Allez directement aux urgences de l'hôpital.",
+   "questions": [
+    {
+     "stem": "Quand peut-on aller à la clinique sans rendez-vous ?",
+     "hint": "",
+     "key": "Six jours par semaine, sauf le dimanche",
+     "distractors": [
+      "Cinq jours par semaine, du lundi au vendredi seulement",
+      "Tous les jours, même le dimanche",
+      "Seulement le matin, jusqu'à dix heures"
+     ],
+     "reason": "The article says \"du lundi au samedi. Elle est fermée le dimanche.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi une personne peut-elle ne pas voir de médecin à 10 h 30 ?",
+     "hint": "",
+     "key": "La clinique a déjà pris tous les patients du jour",
+     "distractors": [
+      "Les portes de la clinique n'ouvrent qu'à 11 h",
+      "Le médecin ne reçoit que les patients avec un rendez-vous",
+      "La clinique ferme tous les jours à 10 h"
+     ],
+     "reason": "The learner must combine \"seulement 40 patients par jour\" with \"plus de place à 10 h\": the daily limit is often reached by 10 h.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que fait le patient après la conversation avec l'infirmière ?",
+     "hint": "",
+     "key": "Il patiente avant de voir un médecin",
+     "distractors": [
+      "Il va chercher des médicaments à la pharmacie",
+      "Il part pour l'hôpital faire une radiographie",
+      "Il revient le lendemain à 8 h 30"
+     ],
+     "reason": "The article says \"Ensuite, vous attendez le médecin, parfois pendant deux heures.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que peut montrer un nouveau patient sans carte d'assurance maladie ?",
+     "hint": "",
+     "key": "Son passeport et une preuve de son adresse",
+     "distractors": [
+      "Son passeport et le dossier d'un médecin",
+      "Une preuve d'adresse seulement",
+      "Son passeport et le papier de l'hôpital"
+     ],
+     "reason": "The article says \"montrez votre passeport avec une preuve de votre adresse\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Où un patient va-t-il pour une radiographie ?",
+     "hint": "",
+     "key": "À l'hôpital, avec un papier du médecin de la clinique",
+     "distractors": [
+      "À la pharmacie voisine, où l'on vend des médicaments",
+      "Dans une autre clinique, à dix minutes à pied",
+      "Chez l'infirmière, après deux heures d'attente"
+     ],
+     "reason": "The article says \"Le médecin vous donne un papier pour l'hôpital, à dix minutes à pied.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi le texte dit-il de ne pas attendre à la clinique en cas de difficulté à respirer ?",
+     "hint": "",
+     "key": "Ce problème grave demande de l'aide tout de suite",
+     "distractors": [
+      "Le médecin ne soigne pas les problèmes de respiration le dimanche",
+      "Le médecin doit d'abord faire une radiographie",
+      "La clinique n'a pas de médecin le matin"
+     ],
+     "reason": "The article says \"n'attendez pas ici. Ce problème est urgent.\" The learner must infer that fast care is needed.",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 14,
+   "title": "News from French class",
+   "level": "A2",
+   "kind": "Email",
+   "topic": "School",
+   "note": "",
+   "body": "Objet : Réunion et examen du cours de français\n\nBonjour à tous,\n\nJe suis Julien Morel, votre enseignant du cours de français du mardi soir. Merci d'être venus la semaine dernière. Nous avons joué des dialogues à la gare et nous avons appris des mots pour demander son chemin en ville. Mardi prochain, le 16 mars, le cours commence à 18 h 30, dans la salle 204. Nous allons pratiquer le passé composé avec des histoires sur votre week-end.\n\nAvant le cours, à 18 h, je fais une courte réunion à propos de l'examen du jeudi 8 avril. L'examen dure 45 minutes et il porte sur les leçons 1 à 5. Vous pouvez apporter un dictionnaire papier, mais pas votre téléphone. Si vous avez manqué plus de deux cours, écrivez-moi. Nous pouvons trouver un moment pour revoir les devoirs. Pour recevoir le certificat, il faut passer l'examen le 8 avril. Je n'ai pas d'autre date en avril.\n\nBien à vous,\nJulien Morel",
+   "questions": [
+    {
+     "stem": "Qu'est-ce que la classe a appris la semaine dernière ?",
+     "hint": "",
+     "key": "Du vocabulaire pour s'orienter dans la ville",
+     "distractors": [
+      "Du vocabulaire pour parler de son week-end",
+      "Les verbes au passé composé, pour raconter",
+      "Les règles de l'examen et la date du certificat"
+     ],
+     "reason": "Julien writes \"nous avons appris des mots pour demander son chemin en ville\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que va-t-on faire à 18 h mardi prochain ?",
+     "hint": "",
+     "key": "Parler de l'examen dans une courte réunion",
+     "distractors": [
+      "Commencer le cours à 18 h 30 dans la salle 204",
+      "Pratiquer des histoires au passé composé en classe",
+      "Passer l'examen de quarante-cinq minutes"
+     ],
+     "reason": "Julien writes \"Avant le cours, à 18 h, je fais une courte réunion à propos de l'examen\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Combien de temps y a-t-il entre le début de la réunion et le début du cours ?",
+     "hint": "",
+     "key": "Trente minutes",
+     "distractors": [
+      "Quinze minutes",
+      "Une heure",
+      "Quarante-cinq minutes"
+     ],
+     "reason": "The learner must compare the meeting at \"18 h\" with the class at \"18 h 30\": thirty minutes.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Qu'est-ce qu'on peut apporter à l'examen ?",
+     "hint": "",
+     "key": "Un dictionnaire imprimé",
+     "distractors": [
+      "Un téléphone avec un dictionnaire",
+      "Un cahier avec tous les devoirs",
+      "Un ordinateur portable"
+     ],
+     "reason": "Julien writes \"Vous pouvez apporter un dictionnaire papier, mais pas votre téléphone.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi les personnes qui ont manqué plus de deux cours doivent-elles écrire à Julien ?",
+     "hint": "",
+     "key": "Pour fixer un moment de révision",
+     "distractors": [
+      "Pour recevoir le certificat sans examen",
+      "Pour changer la date de l'examen",
+      "Pour s'inscrire à un autre cours du mardi soir"
+     ],
+     "reason": "Julien writes \"Si vous avez manqué plus de deux cours, écrivez-moi. Nous pouvons trouver un moment pour revoir les devoirs.\"",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Qu'arrive-t-il à une personne malade le 8 avril ?",
+     "hint": "",
+     "key": "Elle n'aura aucune autre date ce mois-là",
+     "distractors": [
+      "Elle passera l'examen le mardi suivant, à 18 h",
+      "Elle recevra le certificat sans examen écrit",
+      "Elle fera un examen plus court plus tard en avril"
+     ],
+     "reason": "The learner must combine \"il faut passer l'examen le 8 avril\" with \"Je n'ai pas d'autre date en avril\": a sick student has no second chance that month.",
+     "qtype": "inference"
+    }
+   ]
+  },
+  {
+   "num": 15,
+   "title": "Train closure",
+   "level": "A2",
+   "kind": "Notice",
+   "topic": "Transport",
+   "note": "",
+   "body": "Avis aux voyageurs : travaux sur la ligne verte\n\nDu 11 au 14 juin, les trains ne circulent pas entre les stations Rivière et Collège, à cause de travaux sur les rails. Une navette (un bus) remplace les trains entre ces deux stations. Elle part de la station Rivière toutes les 10 minutes, du lundi au vendredi, de 6 h à 23 h. Le samedi et le dimanche, elle passe seulement toutes les 20 minutes. Le trajet dure environ 15 minutes.\n\nVotre carte mensuelle est valable dans la navette. Ne payez pas un deuxième billet. On n'accepte pas les vélos dans la navette de 7 h à 9 h et de 16 h à 18 h. Un employé aide les personnes en fauteuil roulant à la station Rivière, de 7 h à 19 h. Le 15 juin, les trains roulent normalement.",
+   "questions": [
+    {
+     "stem": "Entre quelles stations les trains ne circulent-ils pas pendant les travaux ?",
+     "hint": "",
+     "key": "Entre Rivière et Collège",
+     "distractors": [
+      "Entre Rivière et Cathédrale",
+      "Entre Collège et Centre-ville",
+      "Entre toutes les stations de la ligne verte"
+     ],
+     "reason": "The notice says \"les trains ne s'arrêtent pas aux stations Rivière et Collège\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Un voyageur arrive à la station Rivière un samedi à 10 h. Combien de temps attend-il au maximum ?",
+     "hint": "",
+     "key": "Jusqu'à vingt minutes",
+     "distractors": [
+      "Jusqu'à dix minutes",
+      "Jusqu'à quinze minutes",
+      "Jusqu'à trente minutes"
+     ],
+     "reason": "The learner must combine Saturday with \"Le samedi et le dimanche, elle passe seulement toutes les 20 minutes\".",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que peut faire un voyageur qui a une carte mensuelle ?",
+     "hint": "",
+     "key": "Il peut utiliser la navette sans payer de billet en plus",
+     "distractors": [
+      "Acheter un billet spécial pour monter dans la navette",
+      "Montrer sa carte à un employé de Collège",
+      "Payer la moitié du prix du trajet"
+     ],
+     "reason": "The notice says \"Votre carte mensuelle est valable dans la navette. Ne payez pas un deuxième billet.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Un cycliste veut prendre la navette à 17 h. Que peut-il faire ?",
+     "hint": "",
+     "key": "Attendre après 18 h, puis monter avec son vélo",
+     "distractors": [
+      "Monter tout de suite, car l'heure de pointe finit",
+      "Laisser son vélo à un employé de la station",
+      "Payer un billet de plus pour le vélo"
+     ],
+     "reason": "The learner must combine \"de 16 h à 18 h\" (bikes refused) with the time 17 h: he must wait until after 18 h.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Combien de temps dure le trajet en navette ?",
+     "hint": "",
+     "key": "Environ un quart d'heure",
+     "distractors": [
+      "Environ vingt minutes",
+      "Environ dix minutes",
+      "Environ une demi-heure"
+     ],
+     "reason": "The notice says \"Le trajet dure environ 15 minutes.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi un employé est-il à la station Rivière de 7 h à 19 h ?",
+     "hint": "",
+     "key": "Pour aider les gens en fauteuil roulant",
+     "distractors": [
+      "Pour vendre des billets de navette aux voyageurs",
+      "Pour garder les vélos pendant les heures de pointe",
+      "Pour dire quand les trains recommencent à rouler"
+     ],
+     "reason": "The notice says \"Un employé aide les personnes en fauteuil roulant à la station Rivière, de 7 h à 19 h.\"",
+     "qtype": "fact"
+    }
+   ]
+  }
+ ]
+}

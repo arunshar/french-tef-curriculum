@@ -1,0 +1,480 @@
+{
+ "chunk": "P36-40",
+ "texts": [
+  {
+   "num": 36,
+   "title": "Réparer avant d'inaugurer",
+   "level": "B2",
+   "kind": "Opinion",
+   "topic": "Environment",
+   "note": "",
+   "body": "Chaque année, une ville canadienne coupe le ruban d'une tour de verre qu'elle présente comme écologique. Je pense que cette fierté est mal placée. Avant même l'arrivée du premier locataire, le béton et l'acier de la tour ont rejeté beaucoup de carbone. Ces émissions sont déjà dans l'air, quelle que soit la qualité du chauffage installé ensuite. Une ville sérieuse commencerait donc par compter ces émissions avant de se féliciter. Beaucoup de ces tours restent à moitié vides pendant des années.\n\nÀ Winnipeg, plusieurs écoles et logements sociaux ont gardé leurs fenêtres à simple vitrage et leurs toits mal isolés. En isolant les toits et en changeant les fenêtres, on voit la facture de chauffage baisser dès le premier hiver. Un conseil municipal préfère pourtant parfois une façade spectaculaire, parce qu'une photo d'inauguration rapporte plus de votes qu'un chantier d'isolation. Le gain par dollar dépensé est alors plus faible que dans une simple rénovation. Les élèves y gagneraient des classes plus chaudes, et les familles, des factures plus basses.\n\nLes promoteurs répondent que les bâtiments neufs respectent des normes plus sévères. C'est vrai, mais une bonne norme ne reprend pas le carbone déjà émis. Je propose que la ville publie chaque année la consommation d'énergie des grands bâtiments publics. Elle devrait aussi exiger un plan de rénovation dès qu'un bâtiment dépasse un seuil.\n\nIl reste une condition. Si les locataires paient les travaux par une hausse de loyer, ils quittent le quartier et le bénéfice social disparaît. Les subventions devraient ainsi imposer un gel du loyer pendant le chantier et pendant l'année suivante. Isoler un immeuble occupé aide le climat et les gens qui l'habitent, ce que ne fait pas une tour à moitié vide.",
+   "questions": [
+    {
+     "stem": "Quelle est la thèse principale de l'auteur ?",
+     "hint": "",
+     "key": "Les efforts écologiques devraient viser d'abord les immeubles qui existent déjà.",
+     "distractors": [
+      "Les villes devraient arrêter de bâtir des tours de verre.",
+      "Les tours de verre devraient respecter des normes encore plus sévères.",
+      "Les écoles de Winnipeg devraient passer avant les logements sociaux."
+     ],
+     "reason": "The author says new towers emit carbon before anyone moves in and that renovating school and housing buildings cuts heating bills \"dès le premier hiver\"; he asks the city to renovate first.",
+     "qtype": "main idea"
+    },
+    {
+     "stem": "Pourquoi le carbone d'une tour neuve compte-t-il dans le raisonnement de l'auteur, même si la tour est performante ?",
+     "hint": "",
+     "key": "Parce que les émissions de la construction ont lieu avant l'occupation et restent définitives.",
+     "distractors": [
+      "Parce que les tours de verre consomment beaucoup plus de chauffage que les vieilles écoles de Winnipeg.",
+      "Parce que les promoteurs ne respectent pas les normes des bâtiments neufs.",
+      "Parce que le carbone du béton disparaît seulement après plusieurs hivers."
+     ],
+     "reason": "The first paragraph says concrete and steel \"ont rejeté beaucoup de carbone\" before the first tenant arrives, and that these emissions \"sont déjà dans l'air\"; the learner infers that later performance cannot cancel them.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pourquoi l'auteur mentionne-t-il la photo d'inauguration ?",
+     "hint": "",
+     "key": "Pour suggérer que des élus choisissent l'image plutôt que le gain réel.",
+     "distractors": [
+      "Pour montrer que les rénovations plaisent surtout aux journalistes et aux photographes locaux.",
+      "Pour expliquer pourquoi une façade coûte moins cher qu'une isolation.",
+      "Pour critiquer les photographes qui couvrent chaque inauguration."
+     ],
+     "reason": "The council prefers a showy facade \"parce qu'une photo d'inauguration rapporte plus de votes\", and the next sentence says the gain per dollar is lower; the learner combines both to see the criticism of choosing visibility.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Quelle réponse l'auteur donne-t-il aux promoteurs ?",
+     "hint": "",
+     "key": "Il reconnaît leur avantage, puis rappelle que le carbone de construction est déjà dans l'air.",
+     "distractors": [
+      "Il conteste que ces normes soient vraiment plus sévères que celles des anciens immeubles du quartier.",
+      "Il accepte leur argument et propose de bâtir davantage de tours neuves.",
+      "Il répond que ces normes coûtent trop cher aux locataires du quartier."
+     ],
+     "reason": "He says \"C'est vrai, mais une bonne norme ne reprend pas le carbone déjà émis\" and adds that \"Ces émissions sont déjà dans l'air\"; the learner combines the concession with the earlier point about construction carbon.",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Dans la dernière phrase, que désigne « ce » dans « ce que ne fait pas une tour à moitié vide » ?",
+     "hint": "",
+     "key": "Aider ensemble la planète et les locataires.",
+     "distractors": [
+      "Réduire la facture de chauffage des promoteurs.",
+      "Publier chaque année la consommation des bâtiments publics.",
+      "Obtenir une subvention municipale sans geler les loyers."
+     ],
+     "reason": "The last sentence says isolating an occupied building \"aide le climat et les gens qui l'habitent, ce que ne fait pas une tour à moitié vide\"; \"ce\" points back to helping both.",
+     "qtype": "reference"
+    },
+    {
+     "stem": "Pourquoi l'auteur veut-il que le gel du loyer continue après la fin du chantier ?",
+     "hint": "",
+     "key": "Pour empêcher qu'une hausse arrive juste après les travaux et chasse les locataires.",
+     "distractors": [
+      "Pour que les propriétaires remboursent plus vite le coût de l'isolation.",
+      "Pour laisser à la ville le temps de publier les chiffres de consommation.",
+      "Pour obliger les locataires à rester une année de plus."
+     ],
+     "reason": "He wants a freeze \"pendant le chantier et pendant l'année suivante\" because rent increases push tenants out of the neighborhood and the social benefit disappears; the learner links the two ideas.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que devrait publier la ville chaque année ?",
+     "hint": "",
+     "key": "Les chiffres de consommation d'énergie des plus gros édifices municipaux.",
+     "distractors": [
+      "La liste des tours de verre autorisées par le conseil.",
+      "Le coût total de chaque chantier de construction.",
+      "Les loyers payés dans les immeubles rénovés."
+     ],
+     "reason": "The author proposes that the city publish \"la consommation d'énergie des grands bâtiments publics\".",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 37,
+   "title": "L'application ne doit pas être le seul chemin",
+   "level": "B2",
+   "kind": "Article",
+   "topic": "Technology",
+   "note": "",
+   "body": "Depuis deux ans, la Ville de Québec propose une application pour payer le stationnement, réserver une salle ou signaler un nid-de-poule. Je ne critique pas l'outil, mais l'idée qu'il devienne l'unique porte d'entrée. Bien que la plupart des résidents aient un téléphone, certains n'ont pas de forfait de données suffisant, et d'autres refusent de créer un compte pour un service public.\n\nLe stationnement près de l'hôpital illustre le problème. Un visiteur qui reste vingt minutes devrait pouvoir payer à une borne, sans télécharger une application, sans lire de longues conditions d'utilisation et sans créer de compte. Mais la Ville retire peu à peu les bornes, car l'application coûte moins cher à exploiter.\n\nCette économie est en fait plus faible qu'elle n'en a l'air. Les personnes perdues ne disparaissent pas. Elles demandent de l'aide à un neveu, à une bibliothécaire ou à un préposé de l'hôpital. Ces gens consacrent du temps à un service que la Ville a déjà financé, et leur temps n'apparaît dans aucun budget. Un neveu qui aide sa tante au téléphone perd une heure de travail, et une bibliothécaire laisse son comptoir. Par conséquent, le coût change de colonne sans diminuer.\n\nL'application garde sa place pour suivre un dossier ou recevoir un rappel. La Ville devrait seulement offrir une solution de rechange, comme une borne, un guichet ou un numéro de téléphone. Une solution de rechange coûte peu, parce que la Ville possède déjà les guichets. Elle devrait aussi prévoir une personne joignable quand le site tombe en panne. Un service payé par les impôts ne devrait pas exiger un appareil particulier, même pour un arrêt de vingt minutes.",
+   "questions": [
+    {
+     "stem": "Quelle est la position de l'auteur ?",
+     "hint": "",
+     "key": "L'application est acceptable, à condition de laisser d'autres moyens d'accéder aux services.",
+     "distractors": [
+      "L'application devrait disparaître complètement, parce qu'elle coûte trop cher à la Ville de Québec.",
+      "Les bornes devraient remplacer l'application dans tous les services municipaux.",
+      "Le stationnement de l'hôpital devrait devenir gratuit pour les visiteurs."
+     ],
+     "reason": "The author says \"Je ne critique pas l'outil, mais l'idée qu'il devienne l'unique porte d'entrée\" and asks for alternatives such as a kiosk, a counter or a phone number.",
+     "qtype": "main idea"
+    },
+    {
+     "stem": "Pourquoi l'auteur choisit-il l'exemple du stationnement de l'hôpital ?",
+     "hint": "",
+     "key": "Parce qu'une courte visite rend l'obligation de s'inscrire particulièrement déraisonnable.",
+     "distractors": [
+      "Parce que les hôpitaux sont les seuls endroits où l'application est obligatoire.",
+      "Parce que tous les visiteurs de l'hôpital manquent de données mobiles.",
+      "Parce que les préposés de l'hôpital se plaignent de l'application depuis plus de deux ans."
+     ],
+     "reason": "The visitor stays only \"vingt minutes\" yet would have to download an app, read long conditions and create an account; the learner sees that the short stay makes the demand excessive.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Dans le troisième paragraphe, à quoi renvoie « cette économie » ?",
+     "hint": "",
+     "key": "À la dépense que la Ville évite en retirant les bornes au profit de l'application.",
+     "distractors": [
+      "Au temps que gagne un visiteur qui règle son stationnement en moins de vingt minutes.",
+      "À l'argent que la Ville perçoit auprès des visiteurs de l'hôpital.",
+      "Au budget que la Ville consacre à la réservation des salles municipales."
+     ],
+     "reason": "The second paragraph says the Ville removes kiosks \"car l'application coûte moins cher à exploiter\"; that saving is \"cette économie\".",
+     "qtype": "reference"
+    },
+    {
+     "stem": "Quelle différence l'auteur établit-il entre le coût pour la Ville et le coût réel ?",
+     "hint": "",
+     "key": "La Ville réduit son budget, mais d'autres personnes donnent du temps pour compenser.",
+     "distractors": [
+      "La Ville dépense plus pour l'application, mais les résidents gagnent du temps.",
+      "Les résidents versent plus d'impôts qu'avant, mais la Ville épargne sur l'entretien des bornes.",
+      "Le coût réel est plus faible, parce que les proches aident gratuitement."
+     ],
+     "reason": "He says helpers give time to a service already financed and \"leur temps n'apparaît dans aucun budget\"; the cost \"change de colonne sans diminuer\".",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Qu'est-ce qui rend la proposition de l'auteur peu coûteuse pour la Ville ?",
+     "hint": "",
+     "key": "Elle dispose déjà de guichets pour accueillir les personnes en difficulté.",
+     "distractors": [
+      "Elle économise déjà sur les bornes retirées de l'hôpital.",
+      "Elle recevrait de l'aide financière de la part des hôpitaux.",
+      "Elle confierait le service aux bibliothèques, qui ont déjà du personnel."
+     ],
+     "reason": "A fallback costs little \"parce que la Ville possède déjà les guichets\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que souhaite l'auteur pour le moment où le site tombe en panne ?",
+     "hint": "",
+     "key": "Qu'un employé reste disponible pour répondre aux usagers.",
+     "distractors": [
+      "Que l'application affiche un message d'excuse plus clair.",
+      "Que la Ville rembourse le stationnement de la journée.",
+      "Que les bibliothécaires remplacent les préposés de l'hôpital."
+     ],
+     "reason": "The author wants \"une personne joignable quand le site tombe en panne\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que peut-on conclure sur les personnes qui demandent de l'aide à un proche ?",
+     "hint": "",
+     "key": "Elles ont besoin du service, mais elles n'arrivent pas à utiliser seules l'application.",
+     "distractors": [
+      "Elles aiment mieux l'application, mais elles ont perdu leur téléphone.",
+      "Elles évitent le service, parce que le stationnement coûte trop cher.",
+      "Elles savent déjà utiliser le service, mais elles aiment demander conseil."
+     ],
+     "reason": "The text says lost users ask a nephew, a librarian or an attendant for help; the learner infers they need the service but cannot manage the app alone.",
+     "qtype": "inference"
+    }
+   ]
+  },
+  {
+   "num": 38,
+   "title": "Une correction doit rester visible",
+   "level": "B2",
+   "kind": "Opinion",
+   "topic": "Media",
+   "note": "",
+   "body": "À Halifax, quand un journal remplace un chiffre faux sans prévenir, le lecteur de la première version ne sait pas que l'information a changé. Je défends la correction visible, car la confiance repose sur ce que le lecteur peut vérifier.\n\nPrenons un article qui annonce la fermeture d'une école pendant une semaine, alors que le conseil scolaire a décidé une seule journée. Deux heures plus tard, la phrase est corrigée sans aucune mention. Entre-temps, des parents ont déjà demandé congé à leur employeur. Une note courte en haut de la page aurait suffi. Elle indiquerait l'heure du changement, l'ancienne phrase et la nouvelle, et chacun ajusterait son horaire. Un lecteur qui revient plus tard voit la bonne durée et croit que le journal a toujours dit la même chose.\n\nDes journalistes craignent qu'une telle note donne l'impression qu'ils se trompent souvent. Même si cette crainte se comprend, l'erreur existe de toute façon. Le jour où quelqu'un publie une capture d'écran de l'ancienne version, le doute touche tout le site et pas seulement une phrase.\n\nToutes les corrections n'exigent pas la même note. Une virgule oubliée ou un accent manquant peuvent se corriger en silence. En revanche, un nombre, un nom, un lieu ou une date modifié doit toujours être signalé, car des gens prennent des décisions à partir de ces détails. Cette règle retarde un peu la mise en ligne. Malgré ce retard, elle évite un tort plus grave. Un journal local sert ses lecteurs quand on peut le citer, et on le cite plus volontiers quand il montre ses corrections.",
+   "questions": [
+    {
+     "stem": "Quelle idée l'ensemble du texte défend-il ?",
+     "hint": "",
+     "key": "Le public fait confiance à un journal qui montre ce qu'il a modifié.",
+     "distractors": [
+      "Les journaux locaux devraient publier moins vite pour éviter toute erreur.",
+      "Les parents devraient vérifier chaque horaire auprès du conseil scolaire.",
+      "Les lecteurs devraient conserver une capture d'écran de chaque article."
+     ],
+     "reason": "The author says \"Je défends la correction visible, car la confiance repose sur ce que le lecteur peut vérifier.\"",
+     "qtype": "main idea"
+    },
+    {
+     "stem": "Pourquoi l'exemple de l'école montre-t-il le danger d'une correction silencieuse ?",
+     "hint": "",
+     "key": "Des lecteurs ont agi selon l'information fausse et ne savent pas qu'elle a changé.",
+     "distractors": [
+      "Le conseil scolaire a refusé de confirmer la durée exacte de la fermeture à ce journal.",
+      "Les parents ont lu seulement la version corrigée et l'ont mal comprise.",
+      "Le journal a corrigé l'erreur après la fin de la fermeture."
+     ],
+     "reason": "The phrase is changed \"sans aucune mention\" two hours later, and \"des parents ont déjà demandé congé\"; the learner combines both to see readers acted on false information.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Comment l'auteur juge-t-il la crainte des journalistes ?",
+     "hint": "",
+     "key": "Il la comprend, mais il pense qu'elle repose sur une illusion.",
+     "distractors": [
+      "Il la juge exagérée, parce que les lecteurs remarquent rarement une correction.",
+      "Il la juge fondée, parce qu'une note ferait douter les lecteurs.",
+      "Il la juge sans objet, parce que les captures d'écran restent rares."
+     ],
+     "reason": "He writes \"cette crainte se comprend\" but adds \"l'erreur existe de toute façon\", so hiding errors does not protect the paper.",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Dans le dernier paragraphe, que désigne « cette règle » ?",
+     "hint": "",
+     "key": "L'obligation de signaler tout changement touchant un fait précis.",
+     "distractors": [
+      "L'interdiction de corriger une virgule sans prévenir les lecteurs.",
+      "L'habitude de placer chaque note au bas de l'article.",
+      "La décision du conseil scolaire concernant la fermeture."
+     ],
+     "reason": "The sentence before says a number, name, place or date \"doit toujours être signalé\"; \"cette règle\" refers to that duty.",
+     "qtype": "reference"
+    },
+    {
+     "stem": "Quelle différence l'auteur fait-il entre une coquille et un fait modifié ?",
+     "hint": "",
+     "key": "La coquille se corrige sans bruit, tandis que le fait modifié exige une note.",
+     "distractors": [
+      "La coquille exige une note longue, tandis que le fait se corrige sans laisser de trace.",
+      "Les deux exigent une note, mais celle de la coquille se place plus bas.",
+      "La coquille touche le titre, tandis que le fait touche seulement le texte."
+     ],
+     "reason": "A comma or accent \"peuvent se corriger en silence\", but a number, name, place or date \"doit toujours être signalé\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi cacher les erreurs finit-il par nuire à tout le site ?",
+     "hint": "",
+     "key": "Une capture d'écran prouve le changement, et le lecteur doute du reste.",
+     "distractors": [
+      "Les journalistes cessent de corriger leurs erreurs par peur des notes.",
+      "Les lecteurs aiment mieux les sites qui publient les erreurs plus vite.",
+      "Le conseil scolaire retire sa confiance au journal local."
+     ],
+     "reason": "He says that when a screenshot circulates, \"le doute touche tout le site et pas seulement une phrase\"; the learner links hiding with later suspicion of everything.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que doit contenir la note selon l'auteur ?",
+     "hint": "",
+     "key": "L'heure de la modification, le texte supprimé et le texte ajouté.",
+     "distractors": [
+      "Le nom du responsable, la phrase corrigée et une excuse au conseil scolaire.",
+      "La date de publication, le titre de l'article et le nom du lecteur.",
+      "L'heure de la correction, un résumé du conseil et le nombre de lecteurs."
+     ],
+     "reason": "The note gives \"l'heure du changement, l'ancienne phrase et la nouvelle\".",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 39,
+   "title": "Garder des heures sans rendez-vous",
+   "level": "B2",
+   "kind": "Article",
+   "topic": "Government services",
+   "note": "",
+   "body": "Les centres de services de la Colombie-Britannique, à Victoria comme ailleurs, orientent les résidents vers un rendez-vous réservé en ligne. Je reconnais que cette méthode raccourcit l'attente pour les dossiers compliqués. Je refuse toutefois qu'elle soit la seule porte, car beaucoup de démarches ne demandent que quelques minutes.\n\nRemplacer une carte d'assurance maladie perdue, remettre une preuve d'adresse ou faire certifier une photocopie ne prend pas plus de cinq minutes. Or, une personne qui se présente sans réservation doit attendre le prochain créneau, parfois trois semaines plus tard. Ce délai peut dépasser la date limite imposée par un autre ministère. Une réservation en ligne ne règle pas ce cas, car le prochain créneau libre tombe après la date. Le système protège l'horaire des employés, mais il protège mal l'usager pressé.\n\nJe propose une période sans rendez-vous, de 8 h 30 à 10 h 30, réservée aux démarches courtes. Les demandes plus longues, comme une première demande avec plusieurs documents, resteraient sur rendez-vous. Cette séparation est plus claire qu'une file unique où chacun attend autant, quel que soit son besoin. La période libre aiderait aussi les personnes qui n'ont pas d'ordinateur à la maison.\n\nLes employés craignent le retour des longues files. Ils auraient raison si le centre acceptait toutes les démarches sans réservation. Pour calmer cette inquiétude, le centre pourrait afficher sur place une courte liste des démarches acceptées, avec des exemples en langage simple, et proposer un rendez-vous pour tout le reste. Un service public n'est pas plus moderne parce qu'il refuse les arrivées imprévues. Il est plus juste quand il distingue ce qui peut attendre de ce qui doit se régler avant la fin de la semaine.",
+   "questions": [
+    {
+     "stem": "Quelle est la position de l'auteur sur le rendez-vous en ligne ?",
+     "hint": "",
+     "key": "Il convient aux cas complexes, sans bloquer les cas simples.",
+     "distractors": [
+      "Il devrait disparaître de tous les centres de services.",
+      "Il devrait rester réservé aux démarches de moins de cinq minutes.",
+      "Il devrait être obligatoire pour les démarches simples comme pour les complexes."
+     ],
+     "reason": "The author says the appointment shortens waiting \"pour les dossiers compliqués\" but refuses that it be \"la seule porte\".",
+     "qtype": "main idea"
+    },
+    {
+     "stem": "Pourquoi le délai de trois semaines est-il particulièrement grave dans l'exemple ?",
+     "hint": "",
+     "key": "Il peut dépasser une échéance fixée par une autre administration.",
+     "distractors": [
+      "Il oblige l'usager à refaire sa demande tous les trois mois.",
+      "Il retarde le traitement des dossiers complexes au centre.",
+      "Il force le centre à fermer plus tôt le vendredi."
+     ],
+     "reason": "A person may wait \"trois semaines\" and this \"peut dépasser la date limite imposée par un autre ministère\"; the learner links the wait to the missed deadline.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pourquoi l'auteur propose-t-il une liste affichée sur place ?",
+     "hint": "",
+     "key": "Pour rassurer les employés en limitant la période libre aux cas courts.",
+     "distractors": [
+      "Pour remplacer la réservation en ligne par une liste de noms tenue au comptoir.",
+      "Pour laisser les usagers choisir eux-mêmes leur créneau.",
+      "Pour publier les dates limites des autres ministères."
+     ],
+     "reason": "Employees fear long lines, so the center would post a short list of accepted procedures \"pour calmer cette inquiétude\".",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Quelle différence y a-t-il entre les cas de la période libre et les autres ?",
+     "hint": "",
+     "key": "Les cas courts passent le matin sans réservation, mais les cas longs exigent une réservation.",
+     "distractors": [
+      "Les cas courts exigent une réservation, tandis que les cas longs passent le matin.",
+      "Les cas courts se règlent par téléphone, tandis que les cas longs se règlent au comptoir.",
+      "Les deux types attendent le même temps, mais dans deux files différentes."
+     ],
+     "reason": "Short procedures go to the 8:30 to 10:30 period; longer requests such as a first application with several documents \"resteraient sur rendez-vous\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que pense l'auteur de l'idée qu'un service devient moderne en refusant les arrivées imprévues ?",
+     "hint": "",
+     "key": "Il la conteste, car un service juste s'adapte aux besoins de chacun.",
+     "distractors": [
+      "Il l'approuve, car elle protège l'horaire des employés et réduit les files.",
+      "Il la juge sans importance, car les files restent courtes.",
+      "Il la défend, car elle évite les erreurs dans les dossiers."
+     ],
+     "reason": "He writes \"Un service public n'est pas plus moderne parce qu'il refuse les arrivées imprévues\" and says it is \"plus juste\" when it separates what can wait from what cannot.",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Dans le deuxième paragraphe, à quoi renvoie « ce délai » ?",
+     "hint": "",
+     "key": "À l'attente du prochain créneau disponible quand on n'a pas réservé.",
+     "distractors": [
+      "À la durée d'une démarche simple faite au comptoir.",
+      "Au temps qu'exige une première demande avec plusieurs pièces à fournir.",
+      "À la période de deux heures sans rendez-vous."
+     ],
+     "reason": "The sentence before says the person \"doit attendre le prochain créneau, parfois trois semaines plus tard\"; \"ce délai\" is that wait.",
+     "qtype": "reference"
+    },
+    {
+     "stem": "Quelle démarche l'auteur cite-t-il comme exemple de cas court ?",
+     "hint": "",
+     "key": "Faire valider la copie d'un document par un employé.",
+     "distractors": [
+      "Déposer une première demande avec plusieurs pièces.",
+      "Obtenir une carte d'assurance maladie pour la première fois.",
+      "Prendre un rendez-vous au nom d'un autre ministère."
+     ],
+     "reason": "He lists \"faire certifier une photocopie\" among procedures that take about five minutes.",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 40,
+   "title": "Une activité au début de la soirée",
+   "level": "B2",
+   "kind": "Opinion",
+   "topic": "Daily life in Canada",
+   "note": "",
+   "body": "En décembre, à Edmonton, le soleil se couche vers 16 h. Beaucoup de gens quittent la maison dans le noir et rentrent aussi dans le noir. Les activités gratuites du quartier ont lieu surtout le samedi matin. Je pense que la Ville et les centres communautaires devraient en proposer au moins une en semaine, entre 16 h et 18 h. En effet, les adultes qui travaillent ne croisent leurs voisins que la fin de semaine, quand ils sont déjà fatigués.\n\nUne marche avec des lampes frontales, une heure de patin ou un atelier de cuisine dans la salle commune changerait le rapport à l'hiver. Si le centre offrait l'activité deux soirs, le mardi et le jeudi, les personnes aux horaires variables auraient une deuxième chance, car tout le monde ne finit pas à 17 h. Le samedi pourrait rester au calendrier, mais il ne serait plus le seul choix.\n\nCertains élus jugent ces activités secondaires, puisque le déneigement passe avant tout. Mais les deux dépenses n'ont pas le même rôle. Le déneigement permet de circuler, tandis que les activités donnent une raison de sortir quand la rue est praticable. Supprimer les activités au nom du déneigement n'enlève pas la neige. Cela appauvrit seulement la saison.\n\nLe coût resterait bas, parce qu'on utiliserait des salles déjà chauffées et des bénévoles déjà formés. De plus, l'organisation tient en trois gestes. D'abord, annoncer l'heure longtemps à l'avance. Ensuite, choisir un lieu facile à atteindre en autobus. Enfin, répéter l'activité chaque semaine. Sans cela, l'idée reste une affiche sans suite. En sortant ensemble au début de la soirée, les voisins finissent par mieux se connaître.",
+   "questions": [
+    {
+     "stem": "Que propose l'auteur dans l'ensemble du texte ?",
+     "hint": "",
+     "key": "Offrir au moins une activité communautaire de fin de journée pendant la semaine.",
+     "distractors": [
+      "Déplacer toutes les activités du samedi matin vers le dimanche soir, après le souper.",
+      "Réduire le déneigement pour financer de nouveaux programmes.",
+      "Ouvrir les centres le matin pour les travailleurs de nuit."
+     ],
+     "reason": "The author asks the city and community centers to offer \"au moins une\" activity on a weekday between 4 and 6 p.m.",
+     "qtype": "main idea"
+    },
+    {
+     "stem": "Selon l'auteur, pourquoi les adultes qui travaillent profitent-ils mal des activités actuelles ?",
+     "hint": "",
+     "key": "Ils sont épuisés en fin de semaine et n'ont qu'une occasion de voir leurs voisins.",
+     "distractors": [
+      "Ils doivent déneiger leur entrée et leur rue pendant que l'activité a lieu le samedi.",
+      "Les centres communautaires sont fermés le samedi en décembre.",
+      "Les enfants occupent déjà toutes les places à cette heure."
+     ],
+     "reason": "Workers see neighbors only on the weekend \"quand ils sont déjà fatigués\", and most free activities take place on Saturday morning; the learner combines both.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pourquoi l'auteur propose-t-il deux soirs de semaine ?",
+     "hint": "",
+     "key": "Pour qu'une personne aux horaires changeants ait une autre possibilité de venir.",
+     "distractors": [
+      "Pour que les bénévoles puissent travailler deux fois plus longtemps.",
+      "Pour remplacer l'activité du samedi qu'il juge trop chère.",
+      "Pour que les centres utilisent une salle différente chaque jour."
+     ],
+     "reason": "Two evenings give \"les personnes aux horaires variables\" a \"deuxième chance\", because not everyone finishes at 5 p.m.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Que laisse entendre l'auteur sur les conséquences d'une suppression des activités ?",
+     "hint": "",
+     "key": "Les habitants perdraient leur motif de sortir sans meilleur déneigement.",
+     "distractors": [
+      "Le déneigement deviendrait plus cher si les activités disparaissaient.",
+      "Les activités remplaceraient le déneigement dans le budget de la Ville.",
+      "Les habitants sortiraient davantage si les rues restaient mal déneigées."
+     ],
+     "reason": "Cutting the activities \"n'enlève pas la neige\" and \"appauvrit seulement la saison\"; combined with \"les activités donnent une raison de sortir\", the learner infers residents lose that reason while snow removal stays the same.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que pense l'auteur de l'argument des élus ?",
+     "hint": "",
+     "key": "Il le trouve faible, parce que supprimer les activités ne réduit pas la neige.",
+     "distractors": [
+      "Il le trouve juste, puisque la sécurité des rues doit toujours passer en premier lieu.",
+      "Il le trouve exagéré, parce que le déneigement coûte déjà peu.",
+      "Il le trouve utile, parce que les deux dépenses sont identiques."
+     ],
+     "reason": "He says the two expenses have different roles and that cutting activities \"n'enlève pas la neige\" and only \"appauvrit la saison\".",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Pourquoi l'auteur décrit-il trois gestes d'organisation ?",
+     "hint": "",
+     "key": "Pour montrer que l'idée échoue si elle reste une annonce sans suite régulière.",
+     "distractors": [
+      "Pour prouver que les bénévoles refusent de travailler sans une formation payée par la Ville.",
+      "Pour expliquer pourquoi les salles chauffées coûtent cher.",
+      "Pour montrer que l'autobus est plus utile que l'activité."
+     ],
+     "reason": "He lists announcing the time, a bus-accessible place and weekly repetition, then says \"Sans cela, l'idée reste une affiche sans suite.\"",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Où les activités auraient-elles lieu pour garder un coût bas ?",
+     "hint": "",
+     "key": "Dans des salles de quartier qui sont déjà chauffées.",
+     "distractors": [
+      "Dans de nouveaux bâtiments construits près des arrêts d'autobus.",
+      "Dans des gymnases loués à des entreprises privées.",
+      "Dans des parcs éclairés par la Ville."
+     ],
+     "reason": "The cost stays low because centers would use \"des salles déjà chauffées\".",
+     "qtype": "fact"
+    }
+   ]
+  }
+ ]
+}

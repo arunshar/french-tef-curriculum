@@ -1,0 +1,420 @@
+{
+ "chunk": "S11-15",
+ "texts": [
+  {
+   "num": 11,
+   "title": "A room near the metro",
+   "level": "A2",
+   "kind": "dialogue",
+   "topic": "housing",
+   "note": "Two speakers. A is the person who shows the room. B is the visitor. They use vous. Clear, slow pace, two different voices.",
+   "body": "A: Bonjour. Vous venez pour la chambre près de la station de métro ?\n\nB: Oui, bonjour. Hier, j'ai visité deux appartements, mais ils étaient loin du métro. Je n'ai pas de voiture.\n\nA: Je comprends. Cette chambre est au deuxième étage, et la station est à sept minutes à pied. Elle sera libre le premier du mois. Le loyer est de neuf cents dollars. Il comprend l'électricité et l'internet, mais pas le chauffage.\n\nB: D'accord. Est-ce que la cuisine est partagée ?\n\nA: Oui. Vous partagez la cuisine et la salle de bains avec Inès. Elle travaille le soir et elle se lève tard. Le matin, la cuisine est tranquille.\n\nB: Et le bus ? Est-ce qu'il passe souvent ?\n\nA: Oui, il passe devant la porte toutes les vingt minutes.\n\nB: J'ai apporté mes papiers. Je peux vous les montrer aujourd'hui ?\n\nA: Bien sûr. Nous pouvons signer le contrat vendredi, au bureau. N'oubliez pas votre pièce d'identité.\n\nB: Merci. Je vais réfléchir ce soir, et je vous téléphonerai demain matin.",
+   "questions": [
+    {
+     "stem": "Pourquoi la station de métro est-elle importante pour le visiteur ?",
+     "hint": "",
+     "key": "Il se déplace sans voiture",
+     "distractors": [
+      "Il travaille dans la station",
+      "Il habite déjà près du bus",
+      "Il veut y rencontrer Inès"
+     ],
+     "reason": "B says \"Je n'ai pas de voiture\" after rejecting two apartments \"loin du métro\". The learner must link the two statements.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Qu'est-ce que le loyer ne comprend pas ?",
+     "hint": "",
+     "key": "Le chauffage de la chambre",
+     "distractors": [
+      "L'électricité du logement",
+      "La connexion internet",
+      "Le ticket de bus du mois"
+     ],
+     "reason": "A says \"Il comprend l'électricité et l'internet, mais pas le chauffage.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi la cuisine est-elle tranquille le matin ?",
+     "hint": "",
+     "key": "Inès dort encore à cette heure-là",
+     "distractors": [
+      "Inès part travailler très tôt",
+      "La cuisine reste fermée jusqu'à midi",
+      "Le visiteur la partage avec quatre personnes"
+     ],
+     "reason": "A says \"Elle travaille le soir et elle se lève tard. Le matin, la cuisine est tranquille.\" The learner must infer that Inès is still asleep.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Combien de temps faut-il pour aller de la chambre à la station ?",
+     "hint": "",
+     "key": "Une marche de sept minutes",
+     "distractors": [
+      "Une marche de dix-sept minutes",
+      "Une marche de cinq minutes",
+      "Une marche de vingt minutes"
+     ],
+     "reason": "A says \"la station est à sept minutes à pied.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quand le visiteur donnera-t-il sa réponse ?",
+     "hint": "",
+     "key": "Demain, dans la matinée, par téléphone",
+     "distractors": [
+      "Vendredi, au bureau, pour signer le contrat",
+      "Aujourd'hui, avec ses papiers",
+      "Ce soir, en téléphonant à Inès"
+     ],
+     "reason": "B says \"je vous téléphonerai demain matin.\" Friday is only the possible signing day.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Qu'est-ce que le visiteur a déjà fait pour louer la chambre ?",
+     "hint": "",
+     "key": "Il a préparé ses documents",
+     "distractors": [
+      "Il a signé le contrat au bureau",
+      "Il a visité cette chambre hier",
+      "Il a téléphoné à Inès ce matin"
+     ],
+     "reason": "B says \"J'ai apporté mes papiers.\" He visited two other apartments yesterday, and the contract is for Friday.",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 12,
+   "title": "New hours at the clinic",
+   "level": "A2",
+   "kind": "announcement",
+   "topic": "health",
+   "note": "One speaker. A clinic receptionist reads a short announcement to the waiting room. Clear and slow, with a pause after each time.",
+   "body": "Bonjour. Voici un message de la clinique du Canal, à Montréal. Lundi dernier, la clinique n'a pas ouvert, parce qu'il a neigé toute la nuit. Cette semaine, tout est normal.\n\nLes rendez-vous du matin commencent à huit heures trente. L'après-midi, nous fermons à dix-sept heures. Vendredi prochain, le docteur Caron est absent. Le docteur Malik va voir les patients du docteur Caron. Votre heure de rendez-vous reste la même.\n\nNous avons aussi ajouté des rendez-vous le mercredi soir, de dix-huit heures à vingt heures. Ils sont pratiques pour les personnes qui ne sont pas libres pendant la journée.\n\nVoici trois rappels. Pour annuler un rendez-vous, téléphonez le jour même, avant midi. Si vous avez plus de quinze minutes de retard, téléphonez à la clinique avant d'entrer. Apportez votre carte et la liste de vos médicaments. Merci de votre attention.",
+   "questions": [
+    {
+     "stem": "Pourquoi la clinique a-t-elle ajouté des rendez-vous le mercredi soir ?",
+     "hint": "",
+     "key": "Des patients ne peuvent pas venir en journée",
+     "distractors": [
+      "Le docteur Caron est absent ce jour de la semaine",
+      "La neige a fermé la clinique lundi",
+      "Le docteur Malik commence plus tard"
+     ],
+     "reason": "The reader says the evening appointments are \"pratiques pour les personnes qui ne sont pas libres pendant la journée.\"",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Que doit faire un patient qui annule sa visite ?",
+     "hint": "",
+     "key": "Appeler le matin même du rendez-vous",
+     "distractors": [
+      "Appeler la veille avant dix-sept heures",
+      "Venir avant huit heures trente",
+      "Écrire au docteur Malik vendredi"
+     ],
+     "reason": "The reader says \"téléphonez le jour même, avant midi.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que doit faire un patient qui arrive avec vingt minutes de retard ?",
+     "hint": "",
+     "key": "Appeler l'accueil avant son arrivée",
+     "distractors": [
+      "Venir sans appeler et attendre son tour",
+      "Prendre un autre rendez-vous le jour même",
+      "Téléphoner après la fin de sa visite"
+     ],
+     "reason": "The reader says \"Si vous avez plus de quinze minutes de retard, téléphonez à la clinique avant d'entrer.\" Twenty is more than fifteen.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que se passe-t-il vendredi prochain pour un patient du docteur Caron ?",
+     "hint": "",
+     "key": "Il garde son heure avec un autre médecin",
+     "distractors": [
+      "Il doit choisir une nouvelle heure de visite",
+      "Il passe au mercredi soir",
+      "Il est remis au lundi suivant"
+     ],
+     "reason": "The reader says \"Le docteur Malik va voir ses patients\" and \"Votre heure de rendez-vous reste la même.\" The learner must combine both.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Jusqu'à quelle heure peut-on venir le mercredi soir ?",
+     "hint": "",
+     "key": "Jusqu'à huit heures le soir",
+     "distractors": [
+      "Jusqu'à cinq heures le soir",
+      "Jusqu'à six heures le soir",
+      "Jusqu'à midi le matin"
+     ],
+     "reason": "The reader says \"de dix-huit heures à vingt heures.\" Twenty o'clock is eight in the evening.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Qu'est-ce qui s'est passé lundi dernier ?",
+     "hint": "",
+     "key": "Les portes sont restées fermées à cause de la neige",
+     "distractors": [
+      "Le docteur Caron était malade toute la journée",
+      "Les patients sont arrivés très en retard à la clinique",
+      "Le docteur Malik a remplacé le docteur Caron"
+     ],
+     "reason": "The reader says \"la clinique n'a pas ouvert, parce qu'il a neigé toute la nuit.\"",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 13,
+   "title": "Class, a test, and the library",
+   "level": "A2",
+   "kind": "voicemail",
+   "topic": "school",
+   "note": "One speaker. Madame Bernard, a French teacher, leaves a voicemail for her class. Clear voice, slower on the days, the times and the room.",
+   "body": "Bonjour, c'est madame Bernard, votre professeure de français à Ottawa. Hier, nous avons terminé l'unité sur la ville. Vous avez bien travaillé. Demain, nous commençons l'unité sur le travail. Apportez votre cahier et un stylo. Nous allons écouter un dialogue, et vous répondrez à cinq questions.\n\nAttention, le test n'est pas demain. Il aura lieu vendredi à dix heures, en salle trois.\n\nJ'ai préparé une feuille de révision. Elle n'est pas sur Internet. Vous la trouverez sur la table près de la porte de la classe. Si vous n'étiez pas là hier, recopiez les phrases du cours à partir du cahier d'un camarade avant vendredi.\n\nJeudi, nous visiterons la bibliothèque du campus. Nous partirons à treize heures, devant l'entrée principale. Si vous ne pouvez pas venir, écrivez-moi un message avant mercredi soir. Bon courage à toutes et à tous.",
+   "questions": [
+    {
+     "stem": "Que feront les étudiants en classe demain ?",
+     "hint": "",
+     "key": "Ils écouteront un dialogue et répondront à des questions",
+     "distractors": [
+      "Ils passeront le test final de l'unité sur la ville",
+      "Ils visiteront la bibliothèque du campus avec la classe",
+      "Ils recopieront la feuille de révision de la table"
+     ],
+     "reason": "She says \"Nous allons écouter un dialogue, et vous répondrez à cinq questions.\" The test is on Friday.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi madame Bernard dit-elle que le test n'est pas demain ?",
+     "hint": "",
+     "key": "Elle rappelle la bonne date pour éviter une erreur",
+     "distractors": [
+      "Elle annule le test de vendredi",
+      "Elle déplace le test à jeudi, jour de la sortie",
+      "Elle demande de réviser dès ce soir"
+     ],
+     "reason": "She says \"Attention, le test n'est pas demain\" and then gives Friday. The learner must see that she is preventing a mistake about the date.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Où peut-on trouver la feuille de révision ?",
+     "hint": "",
+     "key": "Sur la table, à côté de l'entrée de la classe",
+     "distractors": [
+      "En ligne, sur le site du cours",
+      "Dans la salle trois, sur le bureau",
+      "À la bibliothèque, devant l'entrée principale"
+     ],
+     "reason": "She says \"Elle n'est pas sur Internet\" and \"Vous la trouverez sur la table près de la porte de la classe.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que doit faire un étudiant qui était absent hier ?",
+     "hint": "",
+     "key": "Recopier le cours d'un camarade avant le test",
+     "distractors": [
+      "Passer le test lundi matin avec un autre groupe",
+      "Écrire à la professeure avant mercredi soir",
+      "Aller à la bibliothèque jeudi avec la classe"
+     ],
+     "reason": "She says \"copiez les phrases du cours dans le cahier d'un camarade avant vendredi.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que doit faire un étudiant qui ne peut pas visiter la bibliothèque ?",
+     "hint": "",
+     "key": "Prévenir la professeure par écrit avant mercredi soir",
+     "distractors": [
+      "Téléphoner à la bibliothèque jeudi matin",
+      "Passer en salle trois mercredi soir avant le test",
+      "Prévenir ses camarades avant vendredi après-midi"
+     ],
+     "reason": "She says \"écrivez un message à madame Bernard avant mercredi soir.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quel jour et dans quelle salle aura lieu le test ?",
+     "hint": "",
+     "key": "Vendredi, dans la salle trois",
+     "distractors": [
+      "Demain, dans la salle trois",
+      "Vendredi, à la bibliothèque",
+      "Jeudi, devant l'entrée principale"
+     ],
+     "reason": "She says \"Il aura lieu vendredi à dix heures, en salle trois.\" The learner must not confuse it with \"demain\" or with Thursday's visit.",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 14,
+   "title": "A train that arrived late",
+   "level": "A2",
+   "kind": "interview",
+   "topic": "transport",
+   "note": "Two speakers. A is an interviewer. B is David, a commuter in Vancouver. They use vous. Clear, slow pace, two different voices.",
+   "body": "A: Bonjour. Nous préparons un petit reportage sur les transports à Vancouver. Vous prenez le train pour aller au travail ?\n\nB: Oui, tous les matins. Hier, mon train est arrivé avec vingt minutes de retard.\n\nA: Il est souvent en retard ?\n\nB: Non, pas souvent. Le train de sept heures trente est presque toujours à l'heure. Mais le train de huit heures est souvent plein. À partir de lundi, je prendrai celui de sept heures trente.\n\nA: Et le bus ? Vous pouvez le prendre ?\n\nB: Oui, il passe près de chez moi. Mais le trajet dure une heure. Le train dure trente-cinq minutes, quand tout va bien.\n\nA: Et votre carte de transport ?\n\nB: Elle marche encore deux semaines. Je vais la renouveler vendredi à la gare, pas en ligne. Le bureau ferme à dix-huit heures. Samedi, il est fermé.\n\nA: Merci, David. Ces détails vont aider les autres voyageurs.",
+   "questions": [
+    {
+     "stem": "Qu'est-ce qui est arrivé à David hier matin ?",
+     "hint": "",
+     "key": "Son train est arrivé plus tard que prévu",
+     "distractors": [
+      "Son train est parti sans lui",
+      "Il a perdu sa carte de transport",
+      "Son bus est arrivé avec vingt minutes de retard"
+     ],
+     "reason": "David says \"mon train est arrivé avec vingt minutes de retard.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi David changera-t-il de train lundi ?",
+     "hint": "",
+     "key": "Il préfère un train moins plein et plus ponctuel",
+     "distractors": [
+      "Son travail commence une heure plus tôt lundi",
+      "Le train de huit heures ne circule plus le lundi",
+      "Le trajet en bus devient plus court"
+     ],
+     "reason": "He says the 7:30 train is \"presque toujours à l'heure\" and the 8:00 train is \"souvent plein.\" The learner must combine the two.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pourquoi David ne prend-il pas le bus ?",
+     "hint": "",
+     "key": "Le trajet est presque deux fois plus long",
+     "distractors": [
+      "Le bus passe trop loin de chez lui le matin",
+      "Le bus est toujours plein à l'heure de pointe",
+      "Le bus coûte plus cher que le train du matin"
+     ],
+     "reason": "He says \"le trajet dure une heure. Le train dure trente-cinq minutes.\" The learner must compare 60 and 35 minutes.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que va faire David vendredi ?",
+     "hint": "",
+     "key": "Renouveler sa carte au bureau de la gare",
+     "distractors": [
+      "Renouveler sa carte sur Internet",
+      "Acheter un billet de bus à la gare",
+      "Changer son train de sept heures trente"
+     ],
+     "reason": "David says \"Je vais la renouveler vendredi à la gare, pas en ligne.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "À quelle heure le bureau de la gare ferme-t-il vendredi ?",
+     "hint": "",
+     "key": "À six heures du soir",
+     "distractors": [
+      "À huit heures du soir",
+      "À sept heures du matin",
+      "À midi et demi"
+     ],
+     "reason": "David says \"Le bureau ferme à dix-huit heures.\" Eighteen o'clock is six in the evening.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi l'intervieweur remercie-t-il David ?",
+     "hint": "",
+     "key": "Son récit peut servir à d'autres usagers",
+     "distractors": [
+      "David a promis de prendre le bus lundi",
+      "Le reportage parle seulement des retards",
+      "David a accepté de renouveler sa carte en ligne"
+     ],
+     "reason": "The interviewer says \"Ces détails vont aider les autres voyageurs.\"",
+     "qtype": "purpose"
+    }
+   ]
+  },
+  {
+   "num": 15,
+   "title": "Volunteers at the lake",
+   "level": "A2",
+   "kind": "short news",
+   "topic": "environment",
+   "note": "One speaker. A radio news reader, neutral, steady and not too fast.",
+   "body": "Voici une information sur l'environnement à Toronto. Samedi dernier, quatre-vingts bénévoles ont nettoyé la rive du lac. Ils ont ramassé des bouteilles en verre et des sacs en plastique. Chaque type de déchet avait son bac, un pour le verre, un pour le plastique et un pour le papier.\n\nLe travail a commencé à neuf heures. La pluie est arrivée à midi, mais personne n'est parti. Le groupe a terminé à treize heures.\n\nDimanche prochain, le groupe revient au lac. Cette fois, les familles vont planter de jeunes arbres près du sentier nord. Elles ne vont pas travailler près du stationnement. L'organisation donne les gants et les sacs, mais chaque personne apporte ses bottes. Les enfants viennent avec un adulte, et les chiens restent à la maison.\n\nLe rendez-vous est à dix heures, devant le centre communautaire. Pour participer, donnez votre nom au centre avant vendredi. Le centre accepte cent personnes. Aujourd'hui, soixante-dix personnes sont déjà inscrites.",
+   "questions": [
+    {
+     "stem": "Combien de personnes peuvent encore s'inscrire pour dimanche ?",
+     "hint": "",
+     "key": "Trente personnes",
+     "distractors": [
+      "Soixante-dix personnes",
+      "Quatre-vingts personnes",
+      "Cent personnes"
+     ],
+     "reason": "The reader says \"Le centre accepte cent personnes\" and \"soixante-dix personnes sont déjà inscrites.\" The learner must subtract.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que s'est-il passé à midi samedi ?",
+     "hint": "",
+     "key": "Le mauvais temps est arrivé, et le groupe est resté",
+     "distractors": [
+      "Le groupe a fini le nettoyage de la rive",
+      "Les bénévoles ont commencé à ramasser les déchets",
+      "Les familles sont arrivées avec les enfants"
+     ],
+     "reason": "The reader says \"La pluie est arrivée à midi, mais personne n'est parti.\" The work started at nine and ended at one.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Où les familles travailleront-elles dimanche ?",
+     "hint": "",
+     "key": "Le long du chemin du nord",
+     "distractors": [
+      "Près du stationnement du lac",
+      "Dans le centre communautaire",
+      "Sur la rive sud du lac"
+     ],
+     "reason": "The reader says \"près du sentier nord\" and \"Elles ne vont pas travailler près du stationnement.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que doit apporter chaque participant dimanche ?",
+     "hint": "",
+     "key": "Sa propre paire de bottes",
+     "distractors": [
+      "Ses gants de jardin",
+      "Des sacs pour les déchets",
+      "Un repas pour le groupe"
+     ],
+     "reason": "The reader says \"L'organisation donne les gants et les sacs, mais chaque personne apporte ses bottes.\"",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Quel est le but principal de cette information ?",
+     "hint": "",
+     "key": "Inviter les gens à une nouvelle action au lac",
+     "distractors": [
+      "Annoncer les résultats d'un concours de nettoyage",
+      "Demander de l'argent pour acheter des arbres",
+      "Expliquer comment trier le verre et le papier"
+     ],
+     "reason": "The report tells about last Saturday and then gives the Sunday plan, the meeting time and how to register. The learner must see that it invites listeners to join.",
+     "qtype": "main idea"
+    },
+    {
+     "stem": "Comment les déchets étaient-ils séparés samedi ?",
+     "hint": "",
+     "key": "Un bac différent recevait chaque sorte de déchet",
+     "distractors": [
+      "Les bénévoles triaient les déchets chez eux",
+      "Chaque famille gardait ses propres déchets",
+      "Les bouteilles et les sacs allaient ensemble"
+     ],
+     "reason": "The reader says \"Chaque type de déchet avait son bac, un pour le verre, un pour le plastique et un pour le papier.\"",
+     "qtype": "fact"
+    }
+   ]
+  }
+ ]
+}

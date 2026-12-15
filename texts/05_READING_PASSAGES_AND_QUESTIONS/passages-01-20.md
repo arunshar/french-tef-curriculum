@@ -811,7 +811,7 @@ Objet : Réunion et examen du cours de français
 
 Bonjour à tous,
 
-Ici Julien Morel, votre enseignant du cours de français du mardi soir. Merci d'être venus la semaine dernière. Nous avons joué des dialogues à la gare et nous avons appris des mots pour demander son chemin en ville. Mardi prochain, le 16 mars, le cours commence à 18 h 30, dans la salle 204. Nous allons pratiquer le passé composé avec des histoires sur votre week-end.
+Je suis Julien Morel, votre enseignant du cours de français du mardi soir. Merci d'être venus la semaine dernière. Nous avons joué des dialogues à la gare et nous avons appris des mots pour demander son chemin en ville. Mardi prochain, le 16 mars, le cours commence à 18 h 30, dans la salle 204. Nous allons pratiquer le passé composé avec des histoires sur votre week-end.
 
 Avant le cours, à 18 h, je fais une courte réunion à propos de l'examen du jeudi 8 avril. L'examen dure 45 minutes et il porte sur les leçons 1 à 5. Vous pouvez apporter un dictionnaire papier, mais pas votre téléphone. Si vous avez manqué plus de deux cours, écrivez-moi. Nous pouvons trouver un moment pour revoir les devoirs. Pour recevoir le certificat, il faut passer l'examen le 8 avril. Je n'ai pas d'autre date en avril.
 

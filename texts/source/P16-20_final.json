@@ -1,0 +1,420 @@
+{
+ "chunk": "P16-20",
+ "texts": [
+  {
+   "num": 16,
+   "title": "Saving water at home",
+   "level": "A2",
+   "kind": "Short article",
+   "topic": "Environment",
+   "note": "",
+   "body": "Économiser l'eau à la maison\n\nDans plusieurs villes du Canada, l'été est souvent très sec. Les services de l'eau demandent aux habitants de faire attention. Une famille peut baisser sa consommation sans faire de gros travaux.\n\nDans la maison, quelques gestes simples aident déjà. Un robinet qui goutte perd plus de cent litres d'eau en une semaine. Une réparation rapide coûte peu et aide beaucoup. Une douche de cinq minutes utilise deux fois moins d'eau qu'un bain. Le lave-vaisselle demande une règle facile : on le met en marche seulement quand il est plein.\n\nDehors, on arrose le jardin tôt le matin ou le soir. À midi, le soleil sèche la terre très vite, et une grande partie de l'eau disparaît avant d'arriver aux racines. Beaucoup de familles installent un grand bac pour garder l'eau de pluie. Cette eau ne coûte rien, et elle convient bien aux plantes. Pour laver la voiture, il vaut mieux prendre un seau, parce que le tuyau coule pendant tout le lavage.",
+   "questions": [
+    {
+     "stem": "Quelle idée résume le mieux cet article ?",
+     "hint": "",
+     "key": "On peut réduire sa consommation d'eau avec des gestes simples",
+     "distractors": [
+      "Les villes canadiennes manquent d'eau pendant toute l'année, même en hiver",
+      "Il faut faire de gros travaux pour payer moins d'eau",
+      "Le jardin est la seule partie de la maison à surveiller"
+     ],
+     "reason": "The article opens with \"Une famille peut baisser sa consommation sans faire de gros travaux\" and then lists easy gestures at home and in the garden. The learner must see that this idea covers every paragraph.",
+     "qtype": "main idea"
+    },
+    {
+     "stem": "Pourquoi vaut-il mieux arroser le jardin tôt le matin ou le soir ?",
+     "hint": "",
+     "key": "L'eau se perd au soleil de midi avant de toucher les plantes",
+     "distractors": [
+      "L'eau du robinet est plus fraîche à ces heures-là",
+      "Les services de l'eau coupent l'arrivée d'eau chaque jour à midi",
+      "Le tuyau d'arrosage coule moins fort le soir"
+     ],
+     "reason": "The text says \"À midi, le soleil sèche la terre très vite, et une grande partie de l'eau disparaît\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi le texte conseille-t-il un seau pour laver la voiture ?",
+     "hint": "",
+     "key": "Le tuyau gaspille de l'eau pendant toute la durée du lavage",
+     "distractors": [
+      "Le seau nettoie mieux la voiture que le tuyau d'arrosage",
+      "Le tuyau d'arrosage coûte plus cher qu'un seau",
+      "Le seau garde l'eau de pluie pour les plantes"
+     ],
+     "reason": "The text says \"le tuyau coule pendant tout le lavage\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quelle différence le texte fait-il entre un bain et une douche ?",
+     "hint": "",
+     "key": "Une douche rapide demande environ la moitié de l'eau d'un bain",
+     "distractors": [
+      "Une douche rapide demande deux fois plus d'eau qu'un bain",
+      "Un bain de cinq minutes demande moins d'eau qu'une douche rapide",
+      "Un bain et une douche demandent la même quantité d'eau"
+     ],
+     "reason": "The text says \"Une douche de cinq minutes utilise deux fois moins d'eau qu'un bain\". \"Deux fois moins\" means half as much.",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Quand faut-il mettre le lave-vaisselle en marche ?",
+     "hint": "",
+     "key": "Seulement lorsque la machine est complètement remplie",
+     "distractors": [
+      "Chaque soir, même quand il reste de la place dans la machine",
+      "Tous les matins, avant de partir au travail",
+      "Après chaque repas, pour garder la cuisine propre"
+     ],
+     "reason": "The text says \"on le met en marche seulement quand il est plein\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Dans le texte, à quoi se rapporte « elle » dans « elle convient bien aux plantes » ?",
+     "hint": "",
+     "key": "À l'eau de pluie gardée dans un grand bac",
+     "distractors": [
+      "À la famille qui installe le bac dans son jardin",
+      "À la terre que le soleil sèche à midi",
+      "À la voiture que l'on lave avec un seau"
+     ],
+     "reason": "The text says \"garder l'eau de pluie. Cette eau ne coûte rien, et elle convient bien aux plantes\". \"Elle\" refers back to \"cette eau\", the rain water.",
+     "qtype": "reference"
+    }
+   ]
+  },
+  {
+   "num": 17,
+   "title": "Internet plan change",
+   "level": "A2",
+   "kind": "Email",
+   "topic": "Technology",
+   "note": "",
+   "body": "Objet : Changement de votre forfait Internet\n\nBonjour Monsieur Diallo,\n\nMerci de votre appel d'hier. Nous confirmons le changement de votre forfait. À partir du 1er juin, vous passez du forfait Basique au forfait Famille. Il coûte 65 dollars par mois, au lieu de 45 dollars. En échange, la connexion est plus rapide et vous pouvez brancher douze appareils, contre cinq avec le forfait actuel.\n\nPour installer le nouveau modem, un technicien passe chez vous le 2 juin, entre 13 h et 17 h. Quelqu'un doit être à la maison, parce que le technicien entre dans le logement. Ce rendez-vous ne vous convient pas ? Écrivez-nous avant le 28 mai, et le changement est gratuit. Après cette date, il coûte 30 dollars.\n\nVous devez aussi rapporter l'ancien modem à une boutique avant le 20 juin. Sinon, nous ajoutons 8 dollars par mois à votre facture. De plus, le mot de passe de votre nouveau réseau est sur une feuille dans la boîte du modem. Ne le donnez à personne et ne l'écrivez pas dans un courriel.\n\nService client, NordNet",
+   "questions": [
+    {
+     "stem": "Pourquoi NordNet écrit-il à Monsieur Diallo ?",
+     "hint": "",
+     "key": "Pour confirmer un changement de forfait demandé par téléphone",
+     "distractors": [
+      "Pour répondre à sa plainte sur la vitesse de sa connexion",
+      "Pour lui réclamer le paiement d'une facture en retard",
+      "Pour lui annoncer la fermeture de la boutique de son quartier"
+     ],
+     "reason": "The email begins with \"Merci de votre appel d'hier. Nous confirmons le changement de votre forfait.\" The learner must combine the call with the confirmation.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Combien Monsieur Diallo va-t-il payer de plus chaque mois avec le nouveau forfait ?",
+     "hint": "",
+     "key": "Vingt dollars de plus",
+     "distractors": [
+      "Trente dollars de plus",
+      "Huit dollars de plus",
+      "Soixante-cinq dollars de plus"
+     ],
+     "reason": "The email says \"Il coûte 65 dollars par mois, au lieu de 45 dollars\". The learner must subtract 45 from 65.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pourquoi une personne doit-elle être présente le 2 juin ?",
+     "hint": "",
+     "key": "L'installation du modem se fait à l'intérieur de la maison",
+     "distractors": [
+      "Le technicien doit reprendre l'ancien modem pour la boutique",
+      "Le client doit payer le technicien avant son départ",
+      "Le technicien doit remettre le mot de passe en personne"
+     ],
+     "reason": "The email says \"Quelqu'un doit être à la maison, parce que le technicien entre dans le logement\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que se passe-t-il si Monsieur Diallo demande un autre rendez-vous le 30 mai ?",
+     "hint": "",
+     "key": "Il doit payer trente dollars pour déplacer la visite",
+     "distractors": [
+      "Le changement de rendez-vous reste gratuit pour lui",
+      "Il doit rapporter l'ancien modem avant le 28 mai",
+      "Sa facture augmente de huit dollars par mois"
+     ],
+     "reason": "The email says \"Écrivez-nous avant le 28 mai, et le changement est gratuit. Après cette date, il coûte 30 dollars.\" The learner must see that 30 May is after 28 May.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que doit faire Monsieur Diallo avant le 20 juin pour éviter des frais ?",
+     "hint": "",
+     "key": "Retourner le modem de l'ancien forfait dans une boutique",
+     "distractors": [
+      "Brancher douze appareils au nouveau modem avant la visite",
+      "Changer le mot de passe de son réseau",
+      "Payer trente dollars au service client"
+     ],
+     "reason": "The email says \"rapporter l'ancien modem à une boutique avant le 20 juin. Sinon, nous ajoutons 8 dollars par mois\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que recommande NordNet pour le mot de passe du nouveau réseau ?",
+     "hint": "",
+     "key": "Le garder secret et ne pas le mettre dans un message",
+     "distractors": [
+      "Le donner au technicien pour qu'il le note sur la boîte du modem",
+      "L'écrire sur le modem pour ne pas l'oublier",
+      "Le communiquer au service client par courriel"
+     ],
+     "reason": "The email says \"Ne le donnez à personne et ne l'écrivez pas dans un courriel.\"",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 18,
+   "title": "Video workshop",
+   "level": "A2",
+   "kind": "Notice",
+   "topic": "Media",
+   "note": "",
+   "body": "Avis : atelier de vidéo à la bibliothèque\n\nLa bibliothèque du quartier organise un atelier gratuit pour apprendre à faire des vidéos courtes. Il a lieu le samedi 22 juin, de 13 h à 16 h, dans la salle des médias, au sous-sol. Il reste douze places. Pendant l'atelier, on filme avec un téléphone, on coupe trois scènes et on ajoute un titre. Vous n'avez pas besoin de caméra : un téléphone chargé suffit.\n\nLes résidents de 16 ans et plus peuvent venir. Si vous avez moins de 18 ans, un parent doit signer une autorisation, et vous la donnez à l'accueil le jour même. Inscrivez-vous à l'accueil ou sur le site avant le 18 juin. Vous ne pouvez plus venir ? Prévenez la bibliothèque deux jours avant. Une autre personne peut prendre votre place.\n\nÀ la fin, le journal du quartier choisit trois vidéos pour son site. Vous ne voulez pas apparaître sur le site ? Dites-le au début de l'atelier, et votre vidéo reste privée.",
+   "questions": [
+    {
+     "stem": "Que font les participants pendant l'atelier ?",
+     "hint": "",
+     "key": "Ils tournent des images, les assemblent et ajoutent un titre",
+     "distractors": [
+      "Ils regardent trois films, puis ils discutent avec le journal",
+      "Ils écrivent un article, puis ils le mettent sur le site",
+      "Ils apprennent à réparer une caméra et à la charger"
+     ],
+     "reason": "On filme avec un téléphone, \"on coupe trois scènes et on ajoute un titre\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Une résidente de 17 ans veut participer. Que doit-elle faire ?",
+     "hint": "",
+     "key": "Apporter une autorisation signée par son père ou sa mère",
+     "distractors": [
+      "Attendre ses dix-huit ans avant de pouvoir s'inscrire à l'atelier",
+      "Venir avec un parent pendant tout l'atelier",
+      "Payer une petite somme réservée aux jeunes"
+     ],
+     "reason": "The notice says \"Les résidents de 16 ans et plus peuvent venir. Si vous avez moins de 18 ans, un parent doit signer une autorisation\". The learner must combine the age limit of 16 with the rule for people under 18.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Combien de temps avant l'atelier faut-il prévenir quand on ne peut plus venir ?",
+     "hint": "",
+     "key": "Deux jours avant l'atelier",
+     "distractors": [
+      "Une semaine avant l'atelier",
+      "Quatre jours avant l'atelier",
+      "Une heure avant l'atelier"
+     ],
+     "reason": "The notice says \"Prévenez la bibliothèque deux jours avant.\" Two days is the same as forty-eight hours.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi la bibliothèque demande-t-elle de la prévenir en cas d'absence ?",
+     "hint": "",
+     "key": "La place devient libre pour une autre personne",
+     "distractors": [
+      "Le journal doit savoir qui filme les trois scènes",
+      "L'accueil doit rendre l'autorisation signée au parent",
+      "La salle des médias est trop petite pour tout le monde"
+     ],
+     "reason": "The notice says \"Prévenez la bibliothèque deux jours avant. Une autre personne peut prendre votre place.\" The learner must link the warning to the twelve places left.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Que se passe-t-il pour quelqu'un qui ne veut pas apparaître sur le site ?",
+     "hint": "",
+     "key": "Il prévient au début, et sa vidéo n'est pas publiée",
+     "distractors": [
+      "Il doit quitter l'atelier avant la fin de la séance",
+      "Il donne son nom à l'accueil le jour de l'atelier",
+      "Il écrit au journal avant la date de l'inscription"
+     ],
+     "reason": "The notice says \"Dites-le au début de l'atelier, et votre vidéo reste privée.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi l'avis précise-t-il qu'un téléphone chargé suffit ?",
+     "hint": "",
+     "key": "Pour montrer qu'on n'a pas besoin de matériel spécial",
+     "distractors": [
+      "Pour dire que l'atelier prête des téléphones aux participants",
+      "Pour demander d'arriver à l'heure avec un appareil",
+      "Pour annoncer que la salle manque de prises électriques"
+     ],
+     "reason": "The notice says \"Vous n'avez pas besoin de caméra : un téléphone chargé suffit.\" The learner must infer the purpose of the remark: nobody needs to buy expensive equipment.",
+     "qtype": "purpose"
+    }
+   ]
+  },
+  {
+   "num": 19,
+   "title": "A provincial health card",
+   "level": "A2",
+   "kind": "Short article",
+   "topic": "Government services",
+   "note": "",
+   "body": "Demander sa carte d'assurance maladie\n\nQuand vous arrivez dans une nouvelle province, vous devez demander une carte d'assurance maladie. Avec cette carte, vous voyez un médecin du système public sans payer la consultation. Chaque province a ses propres règles, donc il faut lire les consignes de la vôtre.\n\nCommencez par le site du ministère de la Santé de votre province. Vous y trouvez le formulaire et la liste des papiers à fournir. En général, on demande trois choses : une pièce d'identité, une preuve d'adresse et un document qui montre votre statut au Canada. Un passeport peut servir de pièce d'identité. Ne mettez pas l'original à la poste : une copie suffit souvent, ou vous allez au bureau avec le document.\n\nDans certaines provinces, la carte ne marche pas tout de suite. Il peut y avoir une période d'attente de plusieurs semaines. Pendant ce temps, gardez les factures de vos visites chez le médecin, car vous pourrez peut-être demander un remboursement plus tard. Quand la carte arrive, lisez bien votre nom. Il y a une erreur ? Signalez-la vite pour avoir une carte corrigée.",
+   "questions": [
+    {
+     "stem": "Pourquoi la carte d'assurance maladie est-elle utile ?",
+     "hint": "",
+     "key": "Elle permet d'aller chez le docteur sans payer soi-même",
+     "distractors": [
+      "Elle prouve le statut légal de la personne dans tout le pays",
+      "Elle sert de pièce d'identité à la place du passeport",
+      "Elle remplace le formulaire du ministère de la Santé"
+     ],
+     "reason": "The article says \"Avec cette carte, vous voyez un médecin du système public sans payer la consultation.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Qu'est-ce que le site du ministère de la Santé offre au lecteur ?",
+     "hint": "",
+     "key": "Le formulaire à remplir et une liste de documents demandés",
+     "distractors": [
+      "L'adresse du bureau le plus proche et le prix de la carte",
+      "La liste complète des médecins de la province",
+      "La date exacte où la carte arrive par la poste"
+     ],
+     "reason": "The article says \"Vous y trouvez le formulaire et la liste des papiers à fournir.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Un lecteur déménage de l'Alberta en Ontario. Que doit-il faire ?",
+     "hint": "",
+     "key": "Demander une nouvelle carte selon les consignes de sa nouvelle province",
+     "distractors": [
+      "Garder sa carte de l'Alberta, qui marche partout au pays",
+      "Suivre les règles de l'Alberta, qui sont les mêmes en Ontario",
+      "Attendre que le médecin lui donne le formulaire"
+     ],
+     "reason": "The article says \"Quand vous arrivez dans une nouvelle province, vous devez demander une carte\" and \"Chaque province a ses propres règles\". The learner must apply this general rule to the example.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que faut-il faire avec le passeport pendant la demande ?",
+     "hint": "",
+     "key": "Envoyer une copie par la poste ou montrer l'original au bureau",
+     "distractors": [
+      "Poster l'original avec le formulaire déjà rempli en ligne",
+      "Le faire certifier chez un notaire avant de l'envoyer",
+      "Le garder, car personne ne le demande en général"
+     ],
+     "reason": "The article says \"Ne mettez pas l'original à la poste : une copie suffit souvent, ou vous allez au bureau avec le document.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi faut-il garder les factures pendant l'attente ?",
+     "hint": "",
+     "key": "Elles peuvent aider à obtenir un remboursement après coup",
+     "distractors": [
+      "Elles prouvent l'adresse de la personne auprès du ministère",
+      "Elles remplacent la carte quand on voit un médecin",
+      "Le ministère les demande en même temps que le formulaire"
+     ],
+     "reason": "The article says \"gardez les factures de vos visites chez le médecin, car vous pourrez peut-être demander un remboursement plus tard.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que doit faire une personne si son nom est mal écrit sur la carte ?",
+     "hint": "",
+     "key": "Prévenir vite le bureau pour obtenir une version corrigée",
+     "distractors": [
+      "Utiliser la carte quand même, car l'erreur est très petite",
+      "Refaire toute la demande avec un nouveau passeport",
+      "Attendre la fin de la période d'attente de la province"
+     ],
+     "reason": "The article says \"Il y a une erreur ? Signalez-la vite pour avoir une carte corrigée.\"",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 20,
+   "title": "A shared meal",
+   "level": "A2",
+   "kind": "Email",
+   "topic": "Daily life in Canada",
+   "note": "",
+   "body": "Objet : Repas partagé dans l'immeuble\n\nBonjour à tous,\n\nLe dimanche 14 septembre, nous faisons un repas partagé dans la salle commune de l'immeuble, de 17 h à 20 h. Chaque famille cuisine un plat pour quatre personnes. Dites-moi avant vendredi ce que vous préparez. Ainsi, nous n'avons pas dix salades et aucun plat chaud. L'association offre l'eau, le thé et le jus, donc inutile d'apporter des boissons. N'apportez pas d'alcool, car il y aura des enfants.\n\nNous collectons aussi de la nourriture pour la banque alimentaire du quartier. Posez vos conserves ou votre riz, non ouverts, sur la table près de la porte. Les produits frais ne sont pas acceptés. Le concierge ferme la salle à 20 h 30. Il faut tout ranger avant ce moment-là. Vous ne restez pas pour le repas ? Vous pouvez déposer votre plat entre 16 h 30 et 17 h. Répondez à ce courriel et écrivez le nombre de personnes de votre famille.\n\nÀ dimanche !\nFatima Benali, appartement 12",
+   "questions": [
+    {
+     "stem": "Où le repas du 14 septembre a-t-il lieu ?",
+     "hint": "",
+     "key": "Dans l'espace commun du bâtiment où habitent les voisins",
+     "distractors": [
+      "Chez Fatima Benali, dans l'appartement douze de l'immeuble",
+      "Dans le local de la banque alimentaire du quartier",
+      "Au parc, juste devant l'immeuble"
+     ],
+     "reason": "The email says \"dans la salle commune de l'immeuble\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi faut-il dire à l'avance quel plat on prépare ?",
+     "hint": "",
+     "key": "Pour équilibrer le menu et avoir de la nourriture chaude",
+     "distractors": [
+      "Pour calculer le prix que chaque famille devra payer au concierge",
+      "Pour réserver la salle auprès du concierge",
+      "Pour décider qui apporte les boissons"
+     ],
+     "reason": "The email says \"Dites-moi avant vendredi ce que vous préparez. Ainsi, nous n'avons pas dix salades et aucun plat chaud.\" The learner must infer that the aim is a varied menu with a hot dish.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Que fournit l'association pour le repas ?",
+     "hint": "",
+     "key": "Des boissons sans alcool, chaudes ou froides",
+     "distractors": [
+      "Les conserves pour la banque alimentaire du quartier",
+      "Le plat chaud que chaque famille apporte pour quatre",
+      "Le riz et les salades pour tout le monde"
+     ],
+     "reason": "The email says \"L'association offre l'eau, le thé et le jus\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Un voisin finit de travailler à 16 h et ne reste pas pour manger. Que peut-il faire ?",
+     "hint": "",
+     "key": "Laisser son plat une demi-heure avant le début du repas",
+     "distractors": [
+      "Laisser son plat vers 18 h, pendant le repas",
+      "Apporter son plat à la banque alimentaire",
+      "Donner son plat au concierge, qui ferme la salle à 20 h 30"
+     ],
+     "reason": "The email says \"Vous pouvez déposer votre plat entre 16 h 30 et 17 h\" and the meal starts at 17 h. The learner must combine the drop-off window with the start time.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que peut-on poser sur la table près de la porte ?",
+     "hint": "",
+     "key": "Des aliments en boîte ou du riz encore fermé",
+     "distractors": [
+      "Des légumes frais cueillis dans le jardin du quartier",
+      "Des plats chauds pour la banque alimentaire",
+      "Du pain frais acheté le matin à la boulangerie"
+     ],
+     "reason": "The email says \"Posez vos conserves ou votre riz, non ouverts, sur la table près de la porte. Les produits frais ne sont pas acceptés.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quel ton Fatima prend-elle dans son message ?",
+     "hint": "",
+     "key": "Chaleureux, mais avec des consignes précises",
+     "distractors": [
+      "Froid, comme dans une lettre d'un ministère",
+      "Inquiet, comme si le repas allait échouer",
+      "Impatient, comme après une plainte de voisins"
+     ],
+     "reason": "Fatima writes \"Bonjour à tous\" and \"À dimanche !\", which is warm, and she also gives exact times, quantities and rules. The learner must combine both signals to judge the tone.",
+     "qtype": "attitude"
+    }
+   ]
+  }
+ ]
+}

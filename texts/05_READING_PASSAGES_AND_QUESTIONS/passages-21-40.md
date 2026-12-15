@@ -302,7 +302,7 @@ Demain, mercredi 18 septembre, le train qui quitte Oakville à 7 h 42 ne circule
 
 Nous vous proposons deux solutions. D'abord, le train suivant quitte Oakville à 8 h 12 et arrive à Union à 9 h 05. Il dessert les mêmes gares que le train annulé, et votre billet de 7 h 42 sera accepté sans supplément. Ensuite, un autobus de remplacement part d'Oakville à 7 h 30. Il ne passe pas par Port Credit : il s'arrête à Clarkson, puis il roule directement vers Union, où il arrive à 8 h 50. Si vous devez être à Toronto avant 9 h, c'est le seul choix possible.
 
-L'autobus n'a que quarante places. Réservez votre siège sur le site de la compagnie avant 22 h ce soir, pour ne pas manquer de place. Notre personnel sera présent à la gare d'Oakville dès 7 h pour vous guider.
+L'autobus n'a que quarante places. Réservez votre siège sur le site de la compagnie avant 22 h ce soir, pour être sûr d'avoir une place. Notre personnel sera présent à la gare d'Oakville dès 7 h pour vous guider.
 
 Voyagez-vous avec un vélo ? Dans ce cas, choisissez le train de 8 h 12, car l'autobus n'accepte pas les vélos. Ils sont admis dans la dernière voiture, comme d'habitude. Nous nous excusons pour ce changement.
 
@@ -375,7 +375,7 @@ Avis de la Ville d'Edmonton, quartier de Strathcona
 
 Pour les branches, la règle est précise. Elles doivent mesurer moins d'un mètre et moins de deux centimètres d'épaisseur. Attachez-les avec de la ficelle et posez le paquet à côté du bac. Un paquet qui dépasse ces mesures reste sur place. Les sacs en plastique sont toujours refusés, même s'ils sont biodégradables. Les machines du centre de compost ne les séparent pas bien du reste.
 
-En octobre, n'ajoutez ni terre ni pierres dans le bac vert. Les restes de cuisine y reviendront le 4 novembre. Jusque-là, mettez-les dans le bac noir. Le bac bleu de recyclage ne change pas.
+N'ajoutez jamais de terre ni de pierres dans le bac vert. Les restes de cuisine y reviendront le 4 novembre. Jusque-là, mettez-les dans le bac noir. Le bac bleu de recyclage ne change pas.
 
 Votre bac vert est cassé ? Commandez-en un nouveau sur le site de la Ville avant le 20 septembre, car la livraison prend dix jours. Le jour de la collecte, sortez le bac avant 7 h. Les équipes passent une seule fois, donc un bac sorti trop tard attendra deux semaines.
 
@@ -739,7 +739,7 @@ D. Les entreprises devraient fixer un même salaire pour tout poste semblable
 
 2. Pourquoi la candidate qui gagne 70 000 dollars perd-elle du temps ?
 A. Elle refuse le poste de 52 000 dollars avant d'avoir écrit sa lettre
-B. Elle passe deux entretiens pour un poste payé nettement moins de 40 000 dollars par an
+B. Elle passe deux entretiens pour un poste payé 18 000 dollars de moins que son salaire actuel
 C. Elle découvre à la dernière étape un salaire qu'elle aurait refusé d'emblée
 D. Elle apprend dès sa lettre que la fourchette va de 58 000 à 66 000 dollars
 
@@ -942,9 +942,9 @@ C. Les cours de mathématiques devraient être remplacés par un cours de commer
 D. Un court cours de finances personnelles devrait faire partie du programme du secondaire
 
 2. Pourquoi l'auteur propose-t-il de calculer le coût d'un forfait sur deux ans ?
-A. Pour lui faire éviter tout forfait de téléphone à long terme
-B. Pour qu'il choisisse un fournisseur avant la fin de sa onzième année
-C. Pour lui apprendre à négocier le prix de l'appareil directement avec le vendeur du magasin
+A. Pour dissuader l'élève de souscrire tout forfait de téléphone à long terme
+B. Pour que l'élève choisisse un fournisseur avant la fin de sa onzième année
+C. Pour apprendre à l'élève à négocier le prix de l'appareil directement avec le vendeur du magasin
 D. Pour montrer à l'élève la somme totale que son abonnement lui coûte vraiment
 
 3. À qui renvoie le mot « ceux-là » dans le dernier paragraphe ?
@@ -995,7 +995,7 @@ D. Les élèves convaincraient leurs parents de changer de fournisseur
 
 À Ottawa, la voie réservée de la rue Bank oblige les voitures à partager une seule file, mais elle fait gagner du temps aux autobus, qui transportent beaucoup plus de monde. Je défends son maintien de 7 h à 9 h 30 et de 15 h 30 à 18 h 30, car le temps de nombreux passagers compte plus que le confort d'une file d'automobilistes.
 
-Les commerçants craignent de perdre les clients qui viennent en voiture. Or le rapport municipal de mars, six mois après l'ouverture de la voie, montre deux changements. Les montées dans les autobus ont augmenté de 12 pour cent sur ce tronçon, et le trajet en autobus a raccourci de huit minutes aux heures de pointe. Un passager qui descend à l'arrêt devant un magasin est un client aussi réel qu'un automobiliste en quête de stationnement.
+Les commerçants craignent de perdre les clients qui viennent en voiture. Or le rapport municipal de mars, six mois après l'ouverture de la voie, montre deux changements. Les montées dans les autobus ont augmenté de 12 pour cent sur ce tronçon, et le trajet en autobus a diminué de huit minutes aux heures de pointe. Un passager qui descend à l'arrêt devant un magasin est un client aussi réel qu'un automobiliste en quête de stationnement.
 
 Certains automobilistes voudraient ouvrir la voie à tous le vendredi. Mais le vendredi, les autobus sont pleins, et si l'horaire changeait selon la circulation, personne ne pourrait organiser sa journée. Une famille qui dépose son enfant à la garderie avant d'aller travailler a besoin d'un autobus qui passe à l'heure, tous les jours de la semaine.
 

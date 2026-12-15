@@ -1,0 +1,480 @@
+{
+ "chunk": "S26-30",
+ "texts": [
+  {
+   "num": 26,
+   "title": "Bags and gloves at the park",
+   "level": "B1",
+   "kind": "dialogue",
+   "topic": "environment",
+   "note": "Two neighbors in Ottawa. A is Paul, a volunteer organizer. B is Nina. Friendly, quick pace, with small hesitations. Pause between turns.",
+   "body": "A: Salut, Nina ! Tu viens samedi au nettoyage du parc de l'Est, ben, celui d'Ottawa, près de la rivière ?\n\nB: Euh, oui, je pense. C'est à quelle heure, déjà ?\n\nA: À neuf heures, à la porte est. Non, attends, pas la porte sud, la porte est. La ville donne les sacs et les gants, mais il faut que tu apportes de l'eau et des chaussures fermées.\n\nB: Ah bon. Ça veut dire que mes sandales restent à la maison.\n\nA: Exactement. On finit vers midi. Un camion passe à onze heures trente pour prendre les sacs, donc on sépare le plastique et le papier avant.\n\nB: Et s'il pleut, tu annules ?\n\nA: Non, on remet ça à dimanche, à la même heure. Bon, la météo n'est pas géniale pour samedi, mais on verra.\n\nB: Mon neveu a dix ans. Il peut venir ?\n\nA: Oui, s'il vient avec un adulte. Toi, par exemple.\n\nB: Parfait. Je dois m'inscrire avant la fin de semaine ?\n\nA: Non, pas besoin. Tu arrives à la porte est, une bénévole note les prénoms sur une feuille, et c'est tout.\n\nB: Super. Et après, y a quelque chose ? Je dois partir tantôt, vers midi et quart, j'ai un dîner chez ma mère.\n\nA: Le centre communautaire, juste en face du parc, sert un café gratuit jusqu'à treize heures. Après, les bénévoles rangent les tables, vingt minutes environ, mais t'es pas obligée de rester pour ça.\n\nB: Bon, je prendrai un café vite fait, puis je file.",
+   "questions": [
+    {
+     "stem": "Qu'est-ce que Nina doit apporter pour participer au nettoyage ?",
+     "hint": "",
+     "key": "De quoi s'hydrater et des souliers qui couvrent les pieds",
+     "distractors": [
+      "Des gants de travail et des sacs pour les déchets",
+      "Une feuille avec son prénom et un sac réutilisable",
+      "Un adulte responsable et des sandales ouvertes"
+     ],
+     "reason": "Paul says \"il faut que tu apportes de l'eau et des chaussures fermées\" and the city gives the bags and gloves.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que doivent faire les participants avant le passage du camion ?",
+     "hint": "",
+     "key": "Classer les déchets ramassés selon leur matière",
+     "distractors": [
+      "Les peser, puis les ranger dans le centre communautaire",
+      "Les compter devant la porte sud pour la ville",
+      "Les déposer chez les bénévoles qui notent les prénoms"
+     ],
+     "reason": "Paul says \"on sépare le plastique et le papier avant\" the truck comes at 11 h 30.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que se passe-t-il s'il pleut samedi ?",
+     "hint": "",
+     "key": "L'activité est reportée au lendemain, sans changer l'heure de début",
+     "distractors": [
+      "L'activité est annulée pour cette fois et reprendra le mois suivant",
+      "Le nettoyage passe à l'après-midi, au centre communautaire d'Ottawa",
+      "Le nettoyage a lieu le même jour, mais les enfants restent chez eux"
+     ],
+     "reason": "Paul says \"on remet ça à dimanche, à la même heure\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que peut-on conclure au sujet du neveu de Nina ?",
+     "hint": "",
+     "key": "Il pourra participer, à condition que Nina l'accompagne",
+     "distractors": [
+      "Il doit s'inscrire seul auprès d'une bénévole à la porte",
+      "Il est trop jeune pour porter les sacs et les gants",
+      "Il peut venir seul, parce qu'il a déjà dix ans"
+     ],
+     "reason": "Nina says her nephew is ten, and Paul answers \"s'il vient avec un adulte. Toi, par exemple.\" The learner combines age and the adult rule.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pourquoi Nina demande-t-elle ce qui se passe après le nettoyage ?",
+     "hint": "",
+     "key": "Elle veut savoir si elle pourra rester un peu avant son repas",
+     "distractors": [
+      "Elle voudrait savoir si la ville offre un repas aux bénévoles à midi",
+      "Elle voudrait aider les bénévoles à ranger les tables après le café",
+      "Elle craint que le camion passe avant la fin du café"
+     ],
+     "reason": "Nina says \"Je dois partir tantôt, vers midi et quart, j'ai un dîner chez ma mère\", so she checks what she can still do before leaving.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Quel est le but de Paul au début de la conversation ?",
+     "hint": "",
+     "key": "Vérifier que Nina vient et lui expliquer ce qu'elle doit apporter",
+     "distractors": [
+      "Lui demander de remplacer un bénévole absent à la porte sud",
+      "L'inviter à prendre un café au centre communautaire, face au parc",
+      "Lui demander de recruter d'autres voisins pour samedi"
+     ],
+     "reason": "Paul asks \"Tu viens samedi au nettoyage ?\" and then explains the time, the gate and what to bring.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Qu'est-ce que Nina n'est pas obligée de faire ?",
+     "hint": "",
+     "key": "Participer à la remise en ordre de la salle",
+     "distractors": [
+      "Apporter de l'eau en arrivant à la porte est du parc",
+      "Porter des chaussures fermées pendant toute la matinée",
+      "Trier le plastique et le papier avant le camion"
+     ],
+     "reason": "Paul says \"les bénévoles rangent les tables ... t'es pas obligée de rester pour ça\". The other three tasks are required.",
+     "qtype": "contrast"
+    }
+   ]
+  },
+  {
+   "num": 27,
+   "title": "Library computers go offline",
+   "level": "B1",
+   "kind": "announcement",
+   "topic": "technology",
+   "note": "One speaker at a public library in Montréal. Friendly and a little hesitant, like a live announcement. Pause between paragraphs.",
+   "body": "Bonjour, euh, bonjour à tous. Ici la bibliothèque municipale de Montréal. Un petit message pour la fin de semaine.\n\nSamedi, les ordinateurs publics seront hors service de neuf heures à... pardon, de neuf heures à treize heures. On installe une mise à jour. Pendant ce temps, le réseau sans fil sera coupé, et les imprimantes ne marcheront pas non plus.\n\nBon, la bibliothèque reste ouverte, hein. Vous pourrez lire sur place et rendre vos livres au comptoir. Les salles de travail déjà réservées restent à vous. Par contre, le personnel ne pourra pas imprimer de documents. Si vous avez besoin d'une copie papier, venez après treize heures.\n\nAprès la mise à jour, il y aura un nouveau catalogue. Il sera plus simple : vous chercherez un livre par titre, par auteur ou par sujet. De plus, chaque usager aura un nouveau mot de passe, envoyé par courriel vendredi. Si votre boîte reste vide, passez au comptoir, le personnel va vous aider. Un aide-mémoire d'une page sera posé près du comptoir.\n\nAh oui, j'oubliais. La boîte de retour, à l'extérieur, reste accessible toute la journée, et on ferme à dix-sept heures comme d'habitude. Merci de votre patience !",
+   "questions": [
+    {
+     "stem": "Quel est le sujet principal de ce message ?",
+     "hint": "",
+     "key": "Une interruption planifiée des ordinateurs de la bibliothèque",
+     "distractors": [
+      "La fermeture définitive de la bibliothèque le samedi matin",
+      "Le déménagement de la bibliothèque dans un autre quartier",
+      "Une hausse des tarifs pour l'impression de documents"
+     ],
+     "reason": "The speaker says \"les ordinateurs publics seront hors service\", the wireless network is cut and the printers stop, all for an update.",
+     "qtype": "main idea"
+    },
+    {
+     "stem": "Comment les usagers recevront-ils leur nouveau mot de passe ?",
+     "hint": "",
+     "key": "Par courriel, un jour avant la coupure des ordinateurs",
+     "distractors": [
+      "Au comptoir de la bibliothèque, dès l'ouverture samedi matin",
+      "Sur une feuille posée près du comptoir, avec l'aide-mémoire",
+      "Par message texte, samedi, une fois la mise à jour terminée"
+     ],
+     "reason": "The speaker says the password is \"envoyé par courriel vendredi\" and the outage is on Saturday, so it arrives the day before.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que doit faire un étudiant qui veut imprimer un article samedi ?",
+     "hint": "",
+     "key": "Revenir en début d'après-midi, quand les machines marcheront",
+     "distractors": [
+      "Demander à un employé du comptoir de l'imprimer pour lui",
+      "Utiliser le wifi d'une salle de travail déjà réservée",
+      "Se connecter au nouveau catalogue dès neuf heures du matin"
+     ],
+     "reason": "The speaker says the staff cannot print and \"venez après treize heures\". The learner infers the printers work again in the afternoon.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Qu'est-ce qui reste possible pendant la coupure ?",
+     "hint": "",
+     "key": "S'installer dans un local qu'on a retenu d'avance",
+     "distractors": [
+      "Réserver une salle de travail à un poste public du comptoir",
+      "Imprimer sa carte de lecteur au comptoir de la bibliothèque",
+      "Se servir d'un poste public pour chercher dans le catalogue"
+     ],
+     "reason": "The speaker says \"Les salles de travail déjà réservées restent à vous\", while computers, wifi and printers are off.",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Pourquoi la personne qui parle précise-t-elle que la bibliothèque reste ouverte ?",
+     "hint": "",
+     "key": "Pour rassurer le public sur les services encore disponibles",
+     "distractors": [
+      "Pour annoncer des heures d'ouverture plus longues ce samedi",
+      "Pour demander aux usagers de venir seulement l'après-midi",
+      "Pour inviter les gens à utiliser la boîte de retour dehors"
+     ],
+     "reason": "After the list of outages the speaker says \"la bibliothèque reste ouverte\" and lists what still works, so he reassures listeners.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Quels critères permettront de chercher dans le nouveau catalogue ?",
+     "hint": "",
+     "key": "Le nom de l'ouvrage, son auteur ou son thème",
+     "distractors": [
+      "Le titre, l'éditeur ou la langue du livre cherché",
+      "L'auteur, la date ou la ville de publication du livre",
+      "Le sujet, l'éditeur ou la cote du livre en rayon"
+     ],
+     "reason": "The speaker says \"par titre, par auteur ou par sujet\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que doit faire un usager dont la boîte courriel reste vide vendredi ?",
+     "hint": "",
+     "key": "Aller voir un membre du personnel au comptoir",
+     "distractors": [
+      "Attendre samedi matin pour consulter le site",
+      "Écrire un courriel à la bibliothèque et attendre lundi",
+      "Utiliser un ordinateur public pour redemander le mot de passe"
+     ],
+     "reason": "The speaker says \"Si votre boîte reste vide, passez au comptoir, le personnel va vous aider\".",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 28,
+   "title": "Eight minutes on the air",
+   "level": "B1",
+   "kind": "voicemail",
+   "topic": "media",
+   "note": "One speaker, Élise Morin, a radio producer in Vancouver. Friendly and quick, with one self-correction. Slow down on the times and the phone number.",
+   "body": "Bonjour, ici Élise Morin, de l'émission La Ville ce soir, à Vancouver. Euh, je vous appelle au sujet de votre entrevue de lundi.\n\nBen, voilà le plan. Vous passez en direct à dix-huit heures dix. Votre partie dure huit minutes, pas plus. Nous allons parler du marché de votre quartier, et comme on n'a pas le temps pour une longue présentation, commencez par le nom du marché. Ensuite, donnez l'exemple d'un marchand. Un seul, hein, un seul exemple, court.\n\nPour l'arrivée, venez au studio à dix-sept heures trente, non, pardon, dix-sept heures quarante. C'est au numéro douze de la rue du Port, porte B, au rez-de-chaussée. Dites votre nom à la réception, puis attendez-moi près de la porte B. Il faudrait que vous soyez prêt avant dix-sept heures quarante-cinq, car j'irai vous chercher à ce moment-là.\n\nApportez deux photos sur une clé USB. Si l'une est floue, apportez-en une autre, parce qu'on veut deux photos nettes. Ah, et évitez les bijoux qui font du bruit, le micro les entend. Si vous êtes en retard, appelez-moi au six zéro quatre, cinq cinq cinq, zéro un sept sept.\n\nAprès votre passage, vous pouvez rester cinq minutes pour écouter le sujet suivant, mais ce n'est pas obligatoire. À lundi !",
+   "questions": [
+    {
+     "stem": "Pourquoi Élise Morin laisse-t-elle ce message ?",
+     "hint": "",
+     "key": "Pour préparer l'invité à son passage à la radio",
+     "distractors": [
+      "Pour annuler l'entrevue prévue lundi et la déplacer",
+      "Pour demander à l'invité un texte écrit à lire",
+      "Pour proposer un autre sujet que celui du marché"
+     ],
+     "reason": "She gives the live time, the length, the topic, the arrival time and what to bring, all to prepare the guest (\"au sujet de votre entrevue de lundi\").",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Pourquoi l'invité doit-il arriver à dix-sept heures quarante ?",
+     "hint": "",
+     "key": "Il doit s'annoncer et rejoindre Élise avant le direct",
+     "distractors": [
+      "Le direct commence à cette heure-là, au rez-de-chaussée",
+      "La réceptionniste doit d'abord vérifier les deux photos",
+      "Le studio ferme ses portes à dix-huit heures précises"
+     ],
+     "reason": "The live segment is at 18 h 10 and the guest must give his name at reception and wait for Élise (\"J'irai vous chercher\"). The learner combines the two. The learner infers a 30-minute buffer before the 18 h 10 broadcast.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Qu'est-ce que l'invité doit apporter ?",
+     "hint": "",
+     "key": "Deux images nettes enregistrées sur une clé",
+     "distractors": [
+      "Une seule photo imprimée et un exemple de marchand",
+      "Un texte de huit minutes et une clé USB",
+      "Trois photos de marchands sur une carte mémoire"
+     ],
+     "reason": "Élise says \"Apportez deux photos sur une clé USB\" and \"on veut deux photos nettes\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que peut-on conclure de la consigne de ne donner qu'un seul exemple court ?",
+     "hint": "",
+     "key": "L'entretien est trop bref pour entrer dans les détails",
+     "distractors": [
+      "Le quartier compte un seul marchand qui vend ses produits",
+      "Le micro capte mal plusieurs voix en même temps",
+      "L'émission passe déjà un autre sujet sur les marchands"
+     ],
+     "reason": "Élise says \"Votre partie dure huit minutes\" and \"on n'a pas le temps pour une longue présentation\". The learner combines the short slot with the one-example rule.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Où l'invité doit-il attendre Élise ?",
+     "hint": "",
+     "key": "À l'entrée B de l'immeuble, après s'être annoncé",
+     "distractors": [
+      "Au deuxième étage, devant le studio du direct",
+      "Devant le numéro dix-huit, dans la rue du Port",
+      "À la réception, jusqu'à ce qu'on l'appelle par son nom"
+     ],
+     "reason": "Élise says \"Dites votre nom à la réception, puis attendez-moi près de la porte B\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi faut-il éviter les bijoux bruyants ?",
+     "hint": "",
+     "key": "Le micro capte tous les petits bruits pendant l'entretien",
+     "distractors": [
+      "Ils sont interdits à l'entrée du studio de radio",
+      "Ils risquent de gêner la prise des photos de l'invité",
+      "Ils distraient les autres invités de l'émission en cours"
+     ],
+     "reason": "Élise says \"évitez les bijoux qui font du bruit, le micro les entend\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que prévoit Élise pour la fin du passage de l'invité ?",
+     "hint": "",
+     "key": "L'invité peut rester pour écouter la suite, sans obligation",
+     "distractors": [
+      "L'invité doit rester cinq minutes pour répondre aux auditeurs",
+      "L'invité repart tout de suite, car le studio doit fermer",
+      "L'invité reste trente minutes pour une autre entrevue"
+     ],
+     "reason": "She says \"vous pouvez rester cinq minutes pour écouter le sujet suivant, mais ce n'est pas obligatoire\".",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 29,
+   "title": "Renovation permits by appointment",
+   "level": "B1",
+   "kind": "interview",
+   "topic": "government services",
+   "note": "Two speakers. A is a radio journalist. B is Monsieur Lemoine, a city employee in Ottawa. B is calm and a little hesitant. The office rules are made up for practice.",
+   "body": "A: Bonjour, monsieur Lemoine. Vous travaillez au bureau des permis de la ville d'Ottawa. Qu'est-ce qui change au premier avril ?\n\nB: Bonjour. Ben, à partir du premier avril, pour un permis de rénovation, il faudra prendre rendez-vous en ligne, euh, enfin, sur le site de la ville. Le bureau reste au numéro cent de l'avenue des Érables.\n\nA: Donc c'est fini, on ne peut plus venir sans rendez-vous ?\n\nB: Si, si, mais seulement le mardi et le jeudi, de neuf heures à midi. C'est pour les gens qui n'ont pas Internet. Les gens dont la connexion est lente peuvent venir aussi. On ne veut laisser personne de côté.\n\nA: D'accord. Et quels documents faut-il apporter ?\n\nB: Une pièce d'identité et une preuve d'adresse, euh, qui montre votre nom. Une facture récente suffit.\n\nA: Et si on veut une copie d'un permis déjà délivré, est-ce que...\n\nB: Une copie ? Là, ce sont trente dollars. On paie par carte ou en espèces.\n\nA: Le temps d'attente va baisser ?\n\nB: Avant, les gens attendaient souvent quarante-cinq minutes. Avec un rendez-vous en ligne, en revanche, on vise quinze minutes. Ça change tout.\n\nA: Et si le site ne marche pas, un jour ?\n\nB: Pas de problème. Appelez le six un trois, cinq cinq cinq, zéro un zéro huit. Un agent prend le rendez-vous par téléphone.",
+   "questions": [
+    {
+     "stem": "Quel est le sujet principal de l'entrevue ?",
+     "hint": "",
+     "key": "Une nouvelle façon de réserver pour les permis de travaux",
+     "distractors": [
+      "La fermeture du bureau des permis de la ville d'Ottawa",
+      "Une hausse des frais pour obtenir la copie d'un permis",
+      "La construction d'un nouvel édifice municipal à Ottawa"
+     ],
+     "reason": "M. Lemoine says \"à partir du premier avril, pour un permis de rénovation, il faudra prendre rendez-vous en ligne\".",
+     "qtype": "main idea"
+    },
+    {
+     "stem": "Pourquoi la ville offre-t-elle à la fois des matinées sans rendez-vous et un numéro de téléphone ?",
+     "hint": "",
+     "key": "Pour que ceux sans connexion, ou face à un site en panne, puissent faire leur demande",
+     "distractors": [
+      "Pour que les personnes qui réservent en ligne attendent moins longtemps",
+      "Pour traiter les copies de permis plus vite que les demandes de rénovation",
+      "Pour que les agents aient moins d'appels le mardi et le jeudi"
+     ],
+     "reason": "The learner combines the walk-in mornings \"pour les gens qui n'ont pas Internet\" with the phone number given if the site fails (\"Un agent prend le rendez-vous par téléphone\"): both serve people who cannot book online.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Quels papiers faut-il apporter pour une demande ?",
+     "hint": "",
+     "key": "Un papier qui prouve l'identité et un autre pour l'adresse",
+     "distractors": [
+      "Un plan de la maison et une facture des matériaux achetés",
+      "Un formulaire rempli et un chèque de trente dollars canadiens",
+      "Une carte de crédit et la copie de l'ancien permis de travaux"
+     ],
+     "reason": "He says \"Une pièce d'identité et une preuve d'adresse\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quelle différence y a-t-il entre l'attente d'avant et celle que la ville vise ?",
+     "hint": "",
+     "key": "On passe d'environ trois quarts d'heure à un quart d'heure",
+     "distractors": [
+      "On passe de quinze minutes à quarante-cinq minutes d'attente",
+      "On passe d'une heure à une demi-heure d'attente",
+      "On passe de quarante-cinq minutes à cinq minutes"
+     ],
+     "reason": "He says \"quarante-cinq minutes\" before and \"on vise quinze minutes\" now. The learner converts the numbers into fractions of an hour.",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Que doit faire quelqu'un dont le site de réservation ne marche pas ?",
+     "hint": "",
+     "key": "Téléphoner pour qu'un agent prenne son rendez-vous",
+     "distractors": [
+      "Se présenter au bureau le lundi matin sans rendez-vous",
+      "Écrire à la ville pour demander un nouveau mot de passe",
+      "Attendre le lendemain et réessayer de réserver en ligne"
+     ],
+     "reason": "He says \"Appelez le six un trois ... Un agent prend le rendez-vous par téléphone\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Une dame sans Internet veut une copie d'un permis déjà délivré. Que doit-elle prévoir ?",
+     "hint": "",
+     "key": "Venir un mardi ou un jeudi matin avec trente dollars",
+     "distractors": [
+      "Réserver sur le site, puis payer la facture en ligne",
+      "Venir le lundi après-midi et payer seulement en espèces",
+      "Poster un chèque de trente dollars, avec une copie de l'identité"
+     ],
+     "reason": "The learner combines \"le mardi et le jeudi, de neuf heures à midi\" for people without Internet with \"trente dollars ... par carte ou en espèces\".",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Comment M. Lemoine présente-t-il ce changement ?",
+     "hint": "",
+     "key": "Comme un progrès qui réduit l'attente sans exclure personne",
+     "distractors": [
+      "Comme une obligation que le bureau regrette d'imposer aux gens",
+      "Comme un test dont la ville doute encore beaucoup",
+      "Comme une dépense que la ville aimerait éviter"
+     ],
+     "reason": "He says \"Ça change tout\" about the shorter wait and \"On ne veut laisser personne de côté\" about walk-ins, so his attitude is positive.",
+     "qtype": "attitude"
+    }
+   ]
+  },
+  {
+   "num": 30,
+   "title": "Sunday market in the gym",
+   "level": "B1",
+   "kind": "short news",
+   "topic": "daily life in Canada",
+   "note": "One speaker, a local radio host in Montréal. Light, lively voice with a few small hesitations. Stress the day, the hours and the two times of entry.",
+   "body": "Une bonne nouvelle pour les amateurs de produits frais : un marché d'hiver ouvre à Montréal.\n\nD'abord, l'endroit. C'est le gymnase de l'école des Ormes. Le premier marché a lieu dimanche, euh, ce dimanche. Ensuite, il ouvrira chaque dimanche, de dix heures à quatorze heures, jusqu'à la fin de mars.\n\nVingt-cinq marchands seront sur place. Ils viennent de Montréal et des villes voisines. On y trouvera des légumes, du pain, des plats chauds, mais aussi du miel et du savon. L'entrée est gratuite, et un chocolat chaud coûte trois dollars. On ne peut pas réserver un plat à l'avance, et on paie directement le marchand, par carte ou en espèces.\n\nPour les marchands, l'école ouvre ses portes à neuf heures quarante-cinq. Le public, lui, entre à dix heures. L'autobus numéro dix-huit s'arrête devant l'école. Les chiens ne sont pas admis dans le gymnase, sauf les chiens d'assistance.\n\nUn conseil des organisateurs : apportez un sac réutilisable, parce que les sacs en plastique ne seront pas fournis. De plus, il n'y aura pas assez de plats chauds pour tout le monde. Il vaut donc mieux arriver avant onze heures si on veut manger sur place. Le marché ferme à quatorze heures pile. Bon magasinage, tout le monde !",
+   "questions": [
+    {
+     "stem": "Quelle est l'idée principale de cette nouvelle ?",
+     "hint": "",
+     "key": "Un marché qui revient chaque semaine pendant l'hiver",
+     "distractors": [
+      "La fermeture d'une école pendant la saison froide",
+      "Un concours de cuisine ouvert aux élèves de l'école",
+      "Une campagne contre les sacs en plastique à Montréal"
+     ],
+     "reason": "The host announces \"un marché d'hiver ouvre à Montréal\" and every Sunday until the end of March.",
+     "qtype": "main idea"
+    },
+    {
+     "stem": "Pourquoi les organisateurs conseillent-ils d'arriver avant onze heures ?",
+     "hint": "",
+     "key": "Parce que les repas chauds risquent de manquer ensuite",
+     "distractors": [
+      "Parce que le marché ferme plus tôt le dimanche matin",
+      "Parce que l'autobus ne passe plus après cette heure-là",
+      "Parce que l'entrée devient payante après onze heures"
+     ],
+     "reason": "The host says \"il n'y aura pas assez de plats chauds pour tout le monde\" and \"arriver avant onze heures si on veut manger sur place\".",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Comment un client règle-t-il ses achats ?",
+     "hint": "",
+     "key": "Directement au vendeur, par carte ou avec de l'argent comptant",
+     "distractors": [
+      "À l'entrée, avant de recevoir un sac réutilisable",
+      "En ligne, après avoir réservé son plat chaud",
+      "Au comptoir de l'école, en échange d'un billet"
+     ],
+     "reason": "The host says \"on paie directement le marchand, par carte ou en espèces\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Une visiteuse arrive à dix heures cinq avec son chien-guide. Que peut-on conclure ?",
+     "hint": "",
+     "key": "Elle peut entrer, car les animaux d'assistance sont acceptés",
+     "distractors": [
+      "Elle doit attendre onze heures, car les chiens passent après le public",
+      "Elle doit attendre onze heures, car les animaux entrent plus tard",
+      "Elle doit réserver, car les animaux entrent sur inscription"
+     ],
+     "reason": "The public enters at 10 h and \"Les chiens ne sont pas admis ... sauf les chiens d'assistance\". The learner combines the time and the exception.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Quelle différence y a-t-il entre l'ouverture pour les marchands et pour le public ?",
+     "hint": "",
+     "key": "Les vendeurs entrent un quart d'heure avant les visiteurs",
+     "distractors": [
+      "Les vendeurs entrent une heure avant les visiteurs",
+      "Le public entre quinze minutes avant les vendeurs",
+      "Les vendeurs entrent à dix heures et le public, à dix heures et quart"
+     ],
+     "reason": "The school opens at \"neuf heures quarante-cinq\" for vendors and the public enters at \"dix heures\", fifteen minutes later.",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Que conseillent les organisateurs d'apporter, et pourquoi ?",
+     "hint": "",
+     "key": "Un sac à usages multiples, car le plastique n'est pas offert",
+     "distractors": [
+      "Une carte de membre, car l'entrée est réservée aux inscrits",
+      "Un sac isotherme, car les plats chauds se refroidissent vite",
+      "Une chaise pliante, car le gymnase manque de places assises"
+     ],
+     "reason": "The host says \"apportez un sac réutilisable, parce que les sacs en plastique ne seront pas fournis\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pendant combien de temps le public peut-il circuler dans le marché chaque dimanche ?",
+     "hint": "",
+     "key": "Pendant quatre heures, de l'ouverture à la fermeture",
+     "distractors": [
+      "Pendant trois heures et quart, comme les marchands",
+      "Pendant quatre heures et quart, avec les marchands",
+      "Pendant six heures, du lever du soleil jusqu'au soir"
+     ],
+     "reason": "The public enters at \"dix heures\" and the market closes at \"quatorze heures pile\". The learner subtracts: four hours.",
+     "qtype": "inference"
+    }
+   ]
+  }
+ ]
+}

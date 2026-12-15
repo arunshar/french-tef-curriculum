@@ -1,0 +1,480 @@
+{
+ "chunk": "S31-35",
+ "texts": [
+  {
+   "num": 31,
+   "title": "Three office days, on trial",
+   "level": "B2",
+   "kind": "dialogue",
+   "topic": "work",
+   "note": "Two coworkers in Vancouver. A is Camille, a team lead. B is Julien. They use tu. Relaxed conversational pace with a few hesitations. Use two different voices and pause between turns.",
+   "body": "A: T'as lu le courriel sur le travail hybride ? Euh, la direction veut trois jours au bureau, ici à Vancouver. Pas deux, trois.\n\nB: Ouais, je l'ai lu tantôt. Ben, franchement, je trouve que deux jours suffiraient. Mon trajet dure une heure et demie, et je suis pas le seul à habiter loin.\n\nA: Je comprends, Julien, vraiment. Mais la direction tient à ses trois jours, puisque les rencontres avec les clients se passent mal à l'écran. Quand ils sont dans la salle, ils posent plus de questions et les décisions se prennent plus vite.\n\nB: Bon. Et quels jours, au juste ?\n\nA: Le mardi, le mercredi et le jeudi. Le lundi et le vendredi, on reste à la maison, comme ça la fin de semaine est plus longue. C'est un essai de six semaines pour l'équipe, on est douze.\n\nB: Même si les clients viennent surtout le mercredi ?\n\nA: Oui, même si. Les deux autres jours, on fait nos réunions d'équipe, ce qui est plus facile en personne.\n\nB: Et qui note les problèmes pendant l'essai ?\n\nA: Toi, si t'es d'accord. Un petit message de trois ou quatre lignes chaque vendredi, ça suffit. On fait le bilan le vingt mars, à dix heures, en salle trois.\n\nB: Ça va, je peux faire ça. Mais y a des collègues avec de jeunes enfants. Ils pourraient avoir une journée de plus à la maison, non ?\n\nA: Pas pendant l'essai. La direction veut les mêmes jours pour tout le monde, sinon on saurait pas ce qui marche. Par contre, quelqu'un de malade reste chez lui, pourvu qu'il prévienne le matin. Pour les enfants, on en reparlera après le vingt mars.\n\nB: Bon, correct. J'aurais aimé deux jours, mais six semaines, ça se supporte, malgré le trajet.",
+   "questions": [
+    {
+     "stem": "Quel avantage de la présence au bureau la direction met-elle en avant ?",
+     "hint": "",
+     "key": "Les clients s'investissent davantage en personne, ce qui accélère les décisions.",
+     "distractors": [
+      "Les collègues qui habitent loin ont demandé à se voir plus souvent au bureau.",
+      "La direction veut remplir les salles de réunion que l'entreprise loue déjà chaque mois.",
+      "Les clients exigent que toute l'équipe de douze personnes vienne cinq jours."
+     ],
+     "reason": "Camille says \"les rencontres avec les clients se passent mal à l'écran\" and that in the room \"ils posent plus de questions et les décisions se prennent plus vite\"; the learner must combine the two turns.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Qu'est-ce qui distingue le mercredi des deux autres jours au bureau ?",
+     "hint": "",
+     "key": "Les clients passent surtout ce jour-là, tandis que les autres jours servent à l'équipe.",
+     "distractors": [
+      "L'équipe travaille à la maison ce jour-là, tandis que les clients viennent les autres jours.",
+      "Le mercredi sert aux bilans de l'essai, tandis que le vendredi est réservé aux clients.",
+      "Les clients viennent le mardi, tandis que les réunions d'équipe ont lieu le jeudi."
+     ],
+     "reason": "Julien asks \"Même si les clients viennent surtout le mercredi ?\" and Camille answers \"Les deux autres jours, on fait nos réunions d'équipe\"; the learner must combine both turns.",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Quand et où aura lieu le bilan de l'essai ?",
+     "hint": "",
+     "key": "Un matin de mars, dans la salle numéro trois.",
+     "distractors": [
+      "Un soir de mars, dans la salle numéro trois.",
+      "Un matin d'avril, dans la salle numéro trois.",
+      "Un matin de mars, dans la salle numéro douze."
+     ],
+     "reason": "Camille says \"On fait le bilan le vingt mars, à dix heures, en salle trois.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que laisse comprendre le refus de Camille d'accorder un jour de plus aux parents ?",
+     "hint": "",
+     "key": "Elle veut des conditions identiques pour juger l'essai, mais cela pourra changer.",
+     "distractors": [
+      "Elle trouve la demande injuste et la refusera aussi après le bilan du vingt mars.",
+      "Elle pense que les parents doivent prévenir le matin, comme les personnes malades de l'équipe.",
+      "Elle craint que les clients se plaignent si des parents restent à la maison."
+     ],
+     "reason": "Camille says \"sinon on saurait pas ce qui marche\" and \"on en reparlera après le vingt mars\"; the learner must infer the reason for the refusal and its temporary nature.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Comment Julien accepte-t-il l'essai à la fin de la conversation ?",
+     "hint": "",
+     "key": "Il l'accepte sans enthousiasme, tout en regrettant la longueur de son trajet.",
+     "distractors": [
+      "Il se range à l'essai, mais seulement parce que les clients viennent le mercredi.",
+      "Il accepte l'essai, mais il refuse d'écrire le message du vendredi.",
+      "Il approuve les trois jours, car son trajet est court."
+     ],
+     "reason": "Julien says \"J'aurais aimé deux jours, mais six semaines, ça se supporte, malgré le trajet\"; the learner must read his attitude from the whole closing turn and his earlier complaint.",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Dans « Pas pendant l'essai », que refuse Camille ?",
+     "hint": "",
+     "key": "Un jour de télétravail supplémentaire pour les collègues qui ont des enfants en bas âge.",
+     "distractors": [
+      "Un jour de congé de plus pour les personnes qui tombent malades pendant l'essai.",
+      "Un jour de moins au bureau pour toute l'équipe de douze personnes cette année.",
+      "Un message de bilan plus court pour les parents chaque vendredi de l'essai."
+     ],
+     "reason": "Julien asks whether people with young children could have \"une journée de plus à la maison\" and Camille answers \"Pas pendant l'essai\"; the learner must resolve what the answer refers to.",
+     "qtype": "reference"
+    },
+    {
+     "stem": "Que doit faire une personne malade pendant l'essai ?",
+     "hint": "",
+     "key": "Rester chez elle, à condition de prévenir dès le matin.",
+     "distractors": [
+      "Venir quand même au bureau et prévenir le vendredi.",
+      "Rester chez elle et s'expliquer au bilan du vingt mars.",
+      "Travailler au bureau le jeudi pour rattraper le retard."
+     ],
+     "reason": "Camille says \"quelqu'un de malade reste chez lui, pourvu qu'il prévienne le matin.\"",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 32,
+   "title": "Points for a larger home",
+   "level": "B2",
+   "kind": "announcement",
+   "topic": "housing",
+   "note": "One speaker from a housing co-op board in Toronto. Clear, courteous, spoken style with one small self-correction. Pause between paragraphs.",
+   "body": "Bonsoir à toutes et à tous. Ici le conseil de la coopérative d'habitation Lumière, à Toronto. Nous avons un message important au sujet des grands logements.\n\nJeudi à dix-neuf heures, dans la salle deux, nous expliquerons le nouveau système de points. Bien que tout le monde soit invité, la réunion concerne surtout les ménages qui trouvent leur logement trop petit.\n\nVoici le principe. Chaque dossier reçoit des points selon le nombre de personnes dans le logement et selon les années passées dans la coopérative. Les familles avec des enfants reçoivent des points supplémentaires. Euh, pardon, je corrige : ces points supplémentaires s'ajoutent aux autres, ils ne les remplacent pas.\n\nCette année, seulement huit logements plus grands seront offerts, c'est-à-dire des logements qui comptent au moins une chambre de plus que le logement actuel. La demande est forte. Par conséquent, les points ne garantissent rien. Ils servent à classer les dossiers, et le conseil attribue chaque logement quand il se libère.\n\nUne précision pour les personnes seules qui habitent ici depuis plus de cinq ans : le nouveau système ne retire rien à personne. Vous gardez votre logement actuel.\n\nLes demandes écrites doivent arriver avant le douze mai. Il n'y a pas de frais. Apportez votre bail et une pièce d'identité jeudi, ou transmettez des copies au conseil par courriel avant mercredi. Un dossier incomplet sera renvoyé, et la demande peut être refusée s'il ne revient pas complet avant le douze mai. Gardez donc une copie de vos papiers, pour pouvoir compléter le dossier si on vous le renvoie.\n\nLe conseil lira d'abord les dossiers complets dans l'ordre d'arrivée, puis il les classera selon les points. Les décisions finales seront communiquées le vingt mai. Si vous ne pouvez pas venir jeudi, un résumé sera affiché dans le hall vendredi, car nous voulons que personne ne manque l'information. Le résumé restera affiché toute la fin de semaine. Ben, pour les nouveaux membres, on en reparlera jeudi de toute façon. Merci, et bonne soirée.",
+   "questions": [
+    {
+     "stem": "Quel est le but principal de ce message ?",
+     "hint": "",
+     "key": "Préparer les membres à une demande de grand logement selon un nouveau barème.",
+     "distractors": [
+      "Annoncer quels ménages obtiendront l'un des huit logements offerts cette année.",
+      "Avertir les personnes seules qu'elles devront bientôt déménager.",
+      "Demander aux membres de voter sur le nouveau système de points."
+     ],
+     "reason": "The board says \"nous expliquerons le nouveau système de points\" and gives the rules and deadlines for applying; the learner must see the overall purpose across the message.",
+     "qtype": "main idea"
+    },
+    {
+     "stem": "Pourquoi, selon le conseil, les points ne garantissent-ils pas un logement ?",
+     "hint": "",
+     "key": "Il y a plus de demandes que de grands logements disponibles cette année.",
+     "distractors": [
+      "Les familles avec des enfants passent avant tous les autres dossiers.",
+      "Les points disparaissent si le dossier arrive après le douze mai.",
+      "Le conseil attribue les logements au hasard, sans jamais regarder les points des dossiers."
+     ],
+     "reason": "The speaker says \"seulement huit logements plus grands\" and \"La demande est forte. Par conséquent, les points ne garantissent rien\"; the learner must link the small supply to the strong demand.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Quelle est la situation d'une personne seule installée depuis plus de cinq ans ?",
+     "hint": "",
+     "key": "Elle garde son logement, mais elle ne reçoit pas les points des familles.",
+     "distractors": [
+      "Elle perd son logement, mais elle reçoit des points supplémentaires pour ses années.",
+      "Elle garde son logement, mais elle doit payer des frais de dossier.",
+      "Elle perd sa priorité, mais elle conserve ses années de points."
+     ],
+     "reason": "The speaker says \"le nouveau système ne retire rien à personne\" and that only \"les familles avec des enfants\" get extra points; the learner must combine both statements.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Quand les décisions arriveront-elles par rapport à la date limite des demandes ?",
+     "hint": "",
+     "key": "Environ une semaine après la date limite des demandes.",
+     "distractors": [
+      "Deux jours après la réunion de jeudi soir.",
+      "La veille de la date limite des demandes.",
+      "Le vendredi qui suit la réunion, affiché dans le hall de l'immeuble."
+     ],
+     "reason": "The deadline is \"avant le douze mai\" and \"Les décisions finales seront communiquées le vingt mai\"; the learner must compare the two dates.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quelle attitude le conseil montre-t-il envers les personnes absentes jeudi ?",
+     "hint": "",
+     "key": "Il s'efforce de les informer quand même, grâce à un résumé affiché.",
+     "distractors": [
+      "Il leur reproche leur absence et ne répondra pas à leurs questions.",
+      "Il juge que leur absence retardera l'étude de leur dossier.",
+      "Il leur demande de justifier leur absence par courriel avant mercredi."
+     ],
+     "reason": "The speaker says \"un résumé sera affiché dans le hall vendredi, car nous voulons que personne ne manque l'information\"; the learner must infer the board's attitude.",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Pourquoi le conseil conseille-t-il de garder une copie de ses papiers ?",
+     "hint": "",
+     "key": "Un dossier peut revenir incomplet, et il faudra le compléter à temps.",
+     "distractors": [
+      "Le conseil garde les originaux jusqu'à la décision finale du vingt mai.",
+      "La copie sert de preuve pour obtenir les points de famille.",
+      "Les documents apportés jeudi ne seront rendus à personne."
+     ],
+     "reason": "The speaker says \"Un dossier incomplet sera renvoyé\" and the request \"peut être refusée\" after 12 May, then \"Gardez donc une copie\"; the learner must connect the risk to the advice.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Que désigne l'expression « ces points supplémentaires » ?",
+     "hint": "",
+     "key": "Les points donnés en plus aux familles qui ont des enfants et qui s'ajoutent aux autres.",
+     "distractors": [
+      "Des points qui remplacent ceux des années passées dans la coopérative.",
+      "Des points donnés aux huit ménages qui obtiennent un grand logement.",
+      "Des points retirés aux personnes seules qui habitent là depuis cinq ans."
+     ],
+     "reason": "After the correction \"ces points supplémentaires s'ajoutent aux autres, ils ne les remplacent pas\", the learner must resolve what the phrase refers to and how it relates to the other points.",
+     "qtype": "reference"
+    }
+   ]
+  },
+  {
+   "num": 33,
+   "title": "A slow start for the knee",
+   "level": "B2",
+   "kind": "voicemail",
+   "topic": "health",
+   "note": "One speaker, Nora, from a physiotherapy clinic in Montréal. She uses vous with Monsieur Tremblay. Calm phone voice with a few natural hesitations. Do not rush the home instructions.",
+   "body": "Bonjour, monsieur Tremblay. Ici Nora, de la clinique de physiothérapie de la rue des Érables, à Montréal. Euh, je vous appelle pour votre prochain rendez-vous, mardi à huit heures trente. Apportez des souliers de sport, s'il vous plaît.\n\nBon, côté argent. La séance coûte soixante dollars. Nous ne facturons pas votre assureur. Ça veut dire que vous payez ici, mardi, et que vous demandez un reçu pour le transmettre vous-même à l'assurance.\n\nMaintenant, les exercices. Vous m'aviez dit la semaine dernière que vous vouliez recommencer à courir bientôt. Or, le genou a surtout besoin de mouvement régulier, pas d'efforts brusques. Si j'étais à votre place, je commencerais doucement. Faites les exercices un jour sur deux, pas tous les jours, même si vous avez envie d'en faire plus. Une douleur légère peut durer deux semaines. C'est normal au début, et pourtant ça inquiète beaucoup de monde.\n\nAprès chaque séance, mettez de la glace pendant quinze minutes, mais jamais directement sur la peau. Un linge mince suffit. Le soir, quand vous êtes assis, gardez le genou un peu plus haut que la hanche, avec un coussin sous le pied. Pendant dix jours, évitez les escaliers rapides. Si vous devez monter, faites-le lentement, en tenant la rampe.\n\nJe vous donnerai une feuille avec quatre exercices. Ben, faites seulement ceux-là. Si la douleur dépasse sept sur dix, ou si le genou enfle beaucoup, appelez la clinique avant de continuer. Le numéro est sur votre carte de rendez-vous. Et en cas de douleur brutale, allez aux urgences. À mardi, monsieur Tremblay !",
+   "questions": [
+    {
+     "stem": "Pourquoi Nora rappelle-t-elle ce que monsieur Tremblay avait dit sur la course ?",
+     "hint": "",
+     "key": "Pour lui faire comprendre qu'il doit reprendre l'activité progressivement.",
+     "distractors": [
+      "Pour lui reprocher d'avoir manqué sa dernière séance de physiothérapie.",
+      "Pour lui annoncer que la course est interdite pendant les dix prochains jours.",
+      "Pour lui demander de changer ses souliers avant le rendez-vous."
+     ],
+     "reason": "Nora says \"Vous m'aviez dit ... que vous vouliez recommencer à courir bientôt. Or, le genou a surtout besoin de mouvement régulier\"; the learner must infer her purpose from the contrast.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Que doit faire le patient pour être remboursé par son assureur ?",
+     "hint": "",
+     "key": "Payer lui-même la séance, puis envoyer à l'assureur le papier remis par la clinique.",
+     "distractors": [
+      "Attendre que la clinique envoie elle-même la facture à l'assureur.",
+      "Payer la séance mardi, puis demander à la clinique de prévenir l'assureur.",
+      "Appeler l'assureur mardi pour qu'il règle la séance à la clinique."
+     ],
+     "reason": "Nora says \"Nous ne facturons pas votre assureur\" and that he asks for a receipt \"pour le transmettre vous-même\"; the learner must combine both statements into the steps.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Quelle différence y a-t-il entre une douleur légère et une douleur forte ?",
+     "hint": "",
+     "key": "La légère est normale au début, tandis que la forte demande un contact avec la clinique.",
+     "distractors": [
+      "La légère oblige à appeler la clinique, tandis que la forte disparaît après deux semaines.",
+      "La légère oblige à arrêter les exercices, tandis que la forte se soigne avec un coussin.",
+      "La légère dure dix jours, tandis que la forte empêche seulement de monter les escaliers."
+     ],
+     "reason": "Nora says \"Une douleur légère peut durer deux semaines. C'est normal au début\" and \"Si la douleur dépasse sept sur dix ... appelez la clinique\"; the learner must contrast the two passages.",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Quelle attitude Nora adopte-t-elle envers le patient ?",
+     "hint": "",
+     "key": "Elle le rassure, mais elle lui demande de rester prudent.",
+     "distractors": [
+      "Elle a très peur pour le genou et lui conseille d'arrêter le traitement.",
+      "Elle est optimiste et lui conseille de courir dès mardi.",
+      "Elle est stricte et lui reproche de négliger ses exercices."
+     ],
+     "reason": "Nora says \"C'est normal au début\" but also \"je commencerais doucement\" and \"Faites seulement ceux-là\"; the learner must read her reassuring yet cautious tone across the message.",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Que désigne « ceux-là » dans « faites seulement ceux-là » ?",
+     "hint": "",
+     "key": "Les quatre mouvements que la clinique lui remettra sur papier.",
+     "distractors": [
+      "Les mouvements que le patient faisait avant de se blesser au genou.",
+      "Les exercices de course que le patient veut reprendre.",
+      "Les mouvements à faire après la glace, le soir, assis."
+     ],
+     "reason": "Nora says \"Je vous donnerai une feuille avec quatre exercices. Ben, faites seulement ceux-là\"; the learner must resolve the pronoun to the exercises on the sheet.",
+     "qtype": "reference"
+    },
+    {
+     "stem": "Comment le patient doit-il mettre la glace après la séance ?",
+     "hint": "",
+     "key": "Pendant un quart d'heure, avec un linge mince sur la peau.",
+     "distractors": [
+      "Pendant dix minutes, directement sur la peau, juste après la séance.",
+      "Pendant un quart d'heure, avant le début de la séance.",
+      "Pendant une demi-heure, avec le genou sous la hanche."
+     ],
+     "reason": "Nora says \"mettez de la glace pendant quinze minutes, mais jamais directement sur la peau. Un linge mince suffit.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que doit faire le patient si le genou enfle beaucoup un soir ?",
+     "hint": "",
+     "key": "Prévenir la clinique par téléphone avant de reprendre ses exercices.",
+     "distractors": [
+      "Aller directement aux urgences sans appeler la clinique d'abord.",
+      "Mettre de la glace vingt minutes, puis continuer.",
+      "Faire les exercices un jour sur deux jusqu'au mardi."
+     ],
+     "reason": "Nora says \"si le genou enfle beaucoup, appelez la clinique avant de continuer.\"",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 34,
+   "title": "Evening certificate, sixteen computers",
+   "level": "B2",
+   "kind": "interview",
+   "topic": "school",
+   "note": "Two speakers. A is a radio journalist. B is Madame Diallo, who leads an evening program at a college in Ottawa. Natural spoken pace with a few hesitations. Keep every number separate and easy to hear.",
+   "body": "A: Madame Diallo, vous dirigez un nouveau certificat du soir à Ottawa. À qui s'adresse-t-il ?\n\nB: Ben, surtout aux adultes qui veulent changer de travail, pas aux jeunes qui sortent du secondaire. Les cours durent douze semaines, le lundi et le mercredi, de dix-huit heures trente à vingt et une heures.\n\nA: Et le prix, c'est...\n\nB: J'y viens, j'y viens. Euh, non, d'abord une précision : il y a deux montants. Les frais de dossier sont de cent quatre-vingts dollars, et les droits d'inscription, de neuf cents dollars. Les deux doivent être payés avant le trois août, sinon, euh, la place n'est plus réservée.\n\nA: Mais y a un test avant de commencer, non ?\n\nB: Oui, un test de placement, le dix août. Payer réserve la place, et le test la confirme. Sans test, pas de place. Le groupe compte vingt-quatre personnes au maximum.\n\nA: Les salles sont prêtes ?\n\nB: Le programme est solide, selon moi. Mais le laboratoire a seulement seize ordinateurs, et le groupe peut monter à vingt-quatre. Si le budget l'avait permis, on aurait ajouté des postes, mais bon.\n\nA: Où s'inscrit-on ?\n\nB: Sur la page du collège, dans la section Formation continue. Et on organise une séance d'information le vingt juillet, à dix-neuf heures, à l'amphithéâtre B. C'est gratuit, et ce n'est pas obligatoire.\n\nA: Les cours sont enregistrés ?\n\nB: Non, la présence compte. On accepte deux absences. À la troisième, la place peut être retirée. Si vous êtes malade, prévenez le secrétariat par courriel avant le cours. Pour le certificat, il n'y a pas d'examen de trois heures. C'est un court dossier à remettre à la fin.",
+   "questions": [
+    {
+     "stem": "Combien d'étudiants devront apporter leur propre ordinateur si le groupe est complet ?",
+     "hint": "",
+     "key": "Un tiers du groupe, soit huit personnes.",
+     "distractors": [
+      "La moitié du groupe, soit douze personnes.",
+      "Les deux tiers du groupe, soit seize personnes.",
+      "Un sixième du groupe, soit quatre personnes."
+     ],
+     "reason": "Madame Diallo says the lab has \"seize ordinateurs\" and the group can reach \"vingt-quatre\"; the learner must subtract sixteen from twenty-four, and notice that eight is one third.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que doit comprendre une personne qui règle les frais avant le trois août ?",
+     "hint": "",
+     "key": "Sa place est réservée, mais elle doit encore passer le test du dix août.",
+     "distractors": [
+      "Sa place est confirmée, et le test du dix août devient facultatif.",
+      "Sa place est réservée, mais le test a lieu avant la date de paiement.",
+      "Elle obtient une place seulement si elle vient à la séance d'information de juillet."
+     ],
+     "reason": "Madame Diallo says \"Payer réserve la place, et le test la confirme. Sans test, pas de place.\" The learner must combine the payment deadline, the test date and this rule.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que pense Madame Diallo du programme et de son laboratoire ?",
+     "hint": "",
+     "key": "Le programme lui paraît solide, mais elle regrette le nombre limité d'ordinateurs.",
+     "distractors": [
+      "Elle juge le programme fragile, mais le matériel largement suffisant.",
+      "Elle est fière du laboratoire et refuse que les étudiants apportent leur propre ordinateur.",
+      "Elle trouve le programme solide et le matériel suffisant, puisque la plupart ont un portable."
+     ],
+     "reason": "She says \"Le programme est solide\" and \"Si le budget l'avait permis, on aurait ajouté des postes, mais bon\"; the learner must read her mixed attitude.",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Quelle différence y a-t-il entre la séance d'information et le test de placement ?",
+     "hint": "",
+     "key": "La séance est facultative, tandis que le test conditionne l'obtention de la place.",
+     "distractors": [
+      "La séance est payante, tandis que le test est facultatif pour tous les adultes inscrits.",
+      "La séance a lieu après le test, mais elle décide de la place.",
+      "La séance est réservée aux inscrits, tandis que le test est ouvert à tous."
+     ],
+     "reason": "She says of the session \"C'est gratuit, et ce n'est pas obligatoire\" and of the test \"Sans test, pas de place\"; the learner must contrast the two.",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Pourquoi Madame Diallo précise-t-elle qu'il n'y a pas d'examen de trois heures ?",
+     "hint": "",
+     "key": "Pour rassurer les adultes inquiets, puisque le certificat repose sur un court dossier.",
+     "distractors": [
+      "Pour expliquer que les cours du soir sont plus courts que ceux donnés pendant la journée.",
+      "Pour avertir que le dossier final demande trois heures de travail à la maison.",
+      "Pour dire que les absents ne passeront aucun travail final, même avec un motif."
+     ],
+     "reason": "She ends with \"il n'y a pas d'examen de trois heures. C'est un court dossier à remettre à la fin\"; the learner must infer that she addresses adult learners' worry about exams.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Quelle somme faut-il régler en tout avant le trois août ?",
+     "hint": "",
+     "key": "Mille quatre-vingts dollars pour les deux montants.",
+     "distractors": [
+      "Neuf cents dollars, car les frais de dossier sont offerts.",
+      "Mille deux cent quatre-vingts dollars en tout.",
+      "Mille cent quatre-vingts dollars pour les deux postes."
+     ],
+     "reason": "She says the file fee is \"cent quatre-vingts dollars\" and enrollment \"neuf cents dollars\", and \"Les deux doivent être payés\"; the learner must add 180 and 900.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que se passe-t-il à la troisième absence d'un étudiant ?",
+     "hint": "",
+     "key": "Le collège peut lui retirer sa place dans le groupe.",
+     "distractors": [
+      "Le collège lui demande un certificat médical écrit.",
+      "L'étudiant doit repasser le test de placement.",
+      "L'étudiant perd seulement ses frais de dossier."
+     ],
+     "reason": "She says \"On accepte deux absences. À la troisième, la place peut être retirée.\"",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 35,
+   "title": "A bike lane on the bridge",
+   "level": "B2",
+   "kind": "short news",
+   "topic": "transport",
+   "note": "One radio news reader. Neutral tone about a Vancouver bridge trial, with one small self-correction. Read the spokesperson's view and the limits on drivers as separate points.",
+   "body": "Bonjour, voici les nouvelles de la circulation à Vancouver. Dès le quatre mai, la ville teste une piste cyclable sur le pont du Nord, et l'essai durera quatre mois.\n\nConcrètement, une voie est réservée aux vélos. Les autobus gardent la leur, mais vingt places de stationnement disparaissent près de l'entrée sud. Au nord, euh, à l'extrémité nord, le passage est trop étroit pour rouler en sécurité. Les cyclistes devront donc descendre de leur vélo et marcher.\n\nInterrogée ce matin, la porte-parole de la ville a expliqué que la ville avait choisi ce pont parce que beaucoup de cyclistes le traversaient déjà, malgré le danger. Elle a reconnu que les automobilistes perdent une voie à l'heure de pointe, et que le trajet du matin pourrait s'allonger d'une dizaine de minutes. Elle croit pourtant que ce désagrément vaut la peine pour les courts trajets. La fin de semaine, elle prévoit peu de retard, puisque la circulation est moins dense.\n\nLes vélos sont admis sept jours sur sept, de six heures à vingt-deux heures. La nuit, la piste est fermée pour le nettoyage. Les piétons gardent le trottoir.\n\nLa ville comptera les vélos grâce à un capteur placé près de l'entrée sud. Elle publiera ces chiffres en juillet, en même temps que les résultats d'un sondage. Ce sondage reste ouvert jusqu'au trente juin sur la page Transports du site de la ville. La ville décidera si la piste reste seulement après cette publication de juillet. Les automobilistes, eux, peuvent toujours traverser le pont, et personne n'est obligé de prendre un autre trajet.",
+   "questions": [
+    {
+     "stem": "Quelle est l'idée principale de ce reportage ?",
+     "hint": "",
+     "key": "La ville teste un partage du pont qui favorise les vélos, avant de trancher.",
+     "distractors": [
+      "La ville ferme définitivement le pont aux autos et aux autobus dès le quatre mai.",
+      "La ville déplace le stationnement du pont vers l'entrée nord.",
+      "La ville oblige les automobilistes à prendre un autre pont pendant l'essai."
+     ],
+     "reason": "The report says \"la ville teste une piste cyclable\" for four months and \"Après cela seulement, la ville décidera\"; the learner must see that it is a temporary trial.",
+     "qtype": "main idea"
+    },
+    {
+     "stem": "Comment l'effet sur les automobilistes varie-t-il selon le jour ?",
+     "hint": "",
+     "key": "Un retard est possible le matin en semaine, mais il serait faible le week-end.",
+     "distractors": [
+      "Le retard est plus fort le week-end, puisque les cyclistes sont plus nombreux ces jours-là.",
+      "Le retard est le même tous les jours, car la voie perdue reste la même partout.",
+      "En semaine, le trajet du matin raccourcit, mais le samedi il s'allonge beaucoup plus."
+     ],
+     "reason": "The spokesperson says drivers lose a lane at rush hour so the morning trip may grow by about ten minutes, and \"La fin de semaine, elle prévoit peu de retard\"; the learner must contrast weekdays and weekends.",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Pourquoi la ville a-t-elle choisi ce pont, selon la porte-parole ?",
+     "hint": "",
+     "key": "Beaucoup de cyclistes l'utilisaient déjà, même si la traversée était risquée.",
+     "distractors": [
+      "Les automobilistes l'avaient déjà abandonné pour un autre pont, plus rapide.",
+      "Les autobus y roulaient trop lentement à l'heure de pointe, le matin surtout.",
+      "Un sondage de l'an dernier avait demandé une piste au nord."
+     ],
+     "reason": "The report says she \"a expliqué que la ville avait choisi ce pont parce que beaucoup de cyclistes le traversaient déjà, malgré le danger.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quelle position la porte-parole prend-elle sur l'essai ?",
+     "hint": "",
+     "key": "Elle admet un inconvénient pour les conducteurs, mais juge l'essai utile.",
+     "distractors": [
+      "Elle nie tout retard possible et juge l'essai sans aucun risque pour la circulation.",
+      "Elle regrette la perte de stationnement et voudrait garder la piste pour toujours.",
+      "Elle doute que les cyclistes utilisent la nouvelle piste pendant l'hiver."
+     ],
+     "reason": "She \"a reconnu\" that drivers lose a lane, yet \"Elle croit pourtant que ce désagrément vaut la peine\"; the learner must read her stance across both sentences.",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Que désigne « ce désagrément » ?",
+     "hint": "",
+     "key": "L'allongement possible du trajet du matin pour les conducteurs.",
+     "distractors": [
+      "L'obligation de marcher sur le trottoir pour les piétons du pont.",
+      "La fermeture de la piste la nuit pour le nettoyage.",
+      "Le coût du capteur placé près de l'entrée sud du pont."
+     ],
+     "reason": "The sentence before says \"le trajet du matin pourrait s'allonger d'une dizaine de minutes\" and the next says \"ce désagrément vaut la peine\"; the learner must resolve the reference.",
+     "qtype": "reference"
+    },
+    {
+     "stem": "À quel moment la ville disposera-t-elle de quoi décider du sort de la piste ?",
+     "hint": "",
+     "key": "Après la publication en juillet des comptages et des réponses au sondage.",
+     "distractors": [
+      "Dès le quatre mai, avec les premiers chiffres du capteur de l'entrée sud.",
+      "Le trente juin, quand le sondage se ferme sur la page Transports.",
+      "Avant la fin de juin, dès que le capteur a compté assez de vélos."
+     ],
+     "reason": "The city will publish the counts \"en juillet, en même temps que les résultats d'un sondage\" and will decide \"seulement après cette publication de juillet\"; the learner must combine these points.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Quelles règles s'appliquent aux cyclistes sur le pont ?",
+     "hint": "",
+     "key": "Ils roulent chaque jour, du matin jusqu'à dix heures du soir, mais marchent au nord.",
+     "distractors": [
+      "Ils circulent la nuit, mais descendent du vélo à l'entrée sud du pont.",
+      "Ils circulent en semaine seulement, mais partagent la voie des autobus.",
+      "Ils circulent tous les jours, mais doivent rouler sur le trottoir."
+     ],
+     "reason": "The report says bikes are allowed \"de six heures à vingt-deux heures\" and at the north end cyclists \"devront ... descendre de leur vélo et marcher\".",
+     "qtype": "fact"
+    }
+   ]
+  }
+ ]
+}

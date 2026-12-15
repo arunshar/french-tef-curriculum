@@ -1,0 +1,480 @@
+{
+ "chunk": "S21-25",
+ "texts": [
+  {
+   "num": 21,
+   "title": "Covering the Thursday phones",
+   "level": "B1",
+   "kind": "dialogue",
+   "topic": "work",
+   "note": "Two coworkers in a Toronto office. A is Léa. B is Marc. Use a natural office pace, with small hesitations. Pause between turns.",
+   "body": "A: Salut Marc, t'as une minute ? J'ai une formation jeudi, euh, jeudi matin, et je ne serai pas au bureau.\n\nB: Ben oui. C'est la formation sur le nouveau logiciel, non ?\n\nA: Oui, de neuf heures à midi. Mais les clients vont appeler quand même. Tu peux prendre ma ligne ?\n\nB: Ben, de neuf heures à onze heures, oui. Après, j'ai une réunion avec la directrice. Elle l'a déjà déplacée deux fois, et je tiens à y être.\n\nA: Bon, c'est correct. Je vais demander à Nadia pour la dernière heure. Elle m'a dit hier qu'elle était libre jeudi, euh, oui, jeudi matin.\n\nB: Parfait. Et n'oublie pas le rapport de la semaine. Il faut qu'il soit prêt vendredi avant quinze heures.\n\nA: Je vais le finir mercredi soir et je le mettrai dans le dossier partagé des clients.\n\nB: Écris aussi une petite note sur les appels importants. Et si un client est déjà fâché, mets-le en premier dans la note.\n\nA: D'accord. Je te laisse le numéro du poste, deux cent quatorze, sur ton bureau.\n\nB: Merci. Pis si la formation finit plus tôt, reviens quand même. La directrice veut voir toute l'équipe à midi et quart, dans la salle B.",
+   "questions": [
+    {
+     "stem": "Pourquoi Léa demande-t-elle une minute à Marc ?",
+     "hint": "",
+     "key": "Elle cherche quelqu'un pour répondre aux clients pendant son absence.",
+     "distractors": [
+      "Elle veut changer l'heure de sa formation sur le logiciel.",
+      "Elle voudrait lui confier la préparation du rapport de la semaine.",
+      "Elle voudrait qu'il vienne avec elle à la formation de jeudi."
+     ],
+     "reason": "Léa says she will be in training and asks \"Tu peux prendre ma ligne ?\"",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Que doit faire Léa pour que la ligne soit couverte jusqu'à midi ?",
+     "hint": "",
+     "key": "Trouver une collègue libre pour couvrir la dernière heure.",
+     "distractors": [
+      "Demander à Marc de reporter sa réunion avec la directrice.",
+      "Rester au bureau pendant les deux premières heures du matin.",
+      "Rappeler tous les clients importants après la formation."
+     ],
+     "reason": "Marc covers nine to eleven. Léa says \"Je vais demander à Nadia pour la dernière heure\", so the line is covered until noon.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que pense Marc de sa réunion avec la directrice ?",
+     "hint": "",
+     "key": "Il y tient parce que la directrice a déjà reporté cette réunion deux fois.",
+     "distractors": [
+      "Il aimerait l'éviter, parce que la directrice l'a déplacée trop souvent.",
+      "Il voudrait la reporter, parce qu'il doit remplacer Léa.",
+      "Il pense qu'elle est inutile, parce que toute l'équipe sera là à midi."
+     ],
+     "reason": "Marc says \"Elle l'a déjà déplacée deux fois, et je tiens à y être\". The learner must combine the two reasons to see why he insists on attending.",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Quelle est la date limite pour le rapport de la semaine ?",
+     "hint": "",
+     "key": "Le vendredi, au milieu de l'après-midi, à trois heures.",
+     "distractors": [
+      "Le mercredi soir, avant que Léa quitte le bureau.",
+      "Le jeudi à midi, juste avant la réunion de toute l'équipe.",
+      "Le vendredi matin, avant l'arrivée des premiers clients."
+     ],
+     "reason": "Marc says \"Il faut qu'il soit prêt vendredi avant quinze heures.\" Quinze heures is three in the afternoon.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "À quoi renvoie le mot « le » dans « Je vais le finir mercredi soir » ?",
+     "hint": "",
+     "key": "Au document hebdomadaire que Léa doit remettre vendredi.",
+     "distractors": [
+      "Au numéro de poste que Léa laisse sur le bureau de Marc.",
+      "À la note sur les appels importants.",
+      "Au dossier que les clients partagent avec l'équipe."
+     ],
+     "reason": "Marc has just mentioned the weekly report, and Léa answers \"Je vais le finir mercredi soir\". The pronoun stands for that report.",
+     "qtype": "reference"
+    },
+    {
+     "stem": "Que doit faire Léa à propos d'un client déjà fâché ?",
+     "hint": "",
+     "key": "Le signaler en tête de sa note pour que Marc le sache.",
+     "distractors": [
+      "Le transférer à Nadia pour la dernière heure.",
+      "Le rappeler elle-même pendant la formation du jeudi matin.",
+      "Le mettre dans le dossier partagé des clients avec le rapport."
+     ],
+     "reason": "Marc says \"mets-le en premier dans la note.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quand l'équipe doit-elle se réunir jeudi ?",
+     "hint": "",
+     "key": "Quinze minutes après la fin de la formation.",
+     "distractors": [
+      "À midi pile, dans la salle de formation.",
+      "À onze heures, juste avant le tour de Nadia.",
+      "À neuf heures et quart, avant la formation."
+     ],
+     "reason": "The training ends at noon and Marc says the director wants the team \"à midi et quart\". The learner must combine the two times.",
+     "qtype": "inference"
+    }
+   ]
+  },
+  {
+   "num": 22,
+   "title": "No water on Tuesday",
+   "level": "B1",
+   "kind": "announcement",
+   "topic": "housing",
+   "note": "One speaker, Madame Colin, building manager in Montréal. Clear public-address voice with one or two small hesitations. Pause at the end of each paragraph. Read the phone number slowly.",
+   "body": "Bonjour à tous, c'est madame Colin, la gérante du quarante-cinq, rue des Ormes, à Montréal. Excusez-moi, euh, j'ai un message important pour mardi prochain.\n\nMardi, l'eau sera coupée de huit heures à quatorze heures, c'est-à-dire, enfin, jusqu'à deux heures de l'après-midi. Les ouvriers vont changer des tuyaux aux étages deux et trois. On a essayé de faire ça sans couper l'eau. Or c'était impossible, et comme le même tuyau alimente tout l'immeuble, tout le monde sera touché. Remplissez des bouteilles et une casserole lundi soir.\n\nLa salle de lavage sera fermée toute la journée. Mais vous aurez de l'eau à boire, parce qu'on place une fontaine temporaire dans la cour. Attention, elle donne seulement de l'eau potable. Ne lavez pas de vêtements à cette fontaine.\n\nJe serai dans le hall de seize heures à dix-huit heures, mardi, pour répondre à vos questions. Et non, le loyer ne change pas ce mois-ci. Je sais que certains se posent la question.\n\nLes travaux devraient finir mardi après-midi. Si ça prend plus de temps, j'afficherai une note mercredi matin près des boîtes aux lettres.\n\nEn cas d'urgence mardi, appelez le cinq un quatre, cinq cinq cinq, zéro un six quatre. Ne laissez pas de message : personne n'écoutera le répondeur avant mercredi.",
+   "questions": [
+    {
+     "stem": "Quel est le but principal de ce message ?",
+     "hint": "",
+     "key": "Prévenir les résidents d'une coupure d'eau et de ses conséquences.",
+     "distractors": [
+      "Annoncer une augmentation du loyer pour payer des travaux.",
+      "Demander aux résidents de déménager leurs meubles du hall.",
+      "Inviter les locataires à une réunion sur les tuyaux du hall."
+     ],
+     "reason": "The manager announces the Tuesday water cut, the closed laundry room and the replacement options.",
+     "qtype": "main idea"
+    },
+    {
+     "stem": "Pourquoi les résidents de tous les étages perdent-ils l'eau ?",
+     "hint": "",
+     "key": "Un seul tuyau alimente l'ensemble du bâtiment.",
+     "distractors": [
+      "Les ouvriers doivent aussi réparer les étages supérieurs.",
+      "La fontaine de la cour utilise le même tuyau.",
+      "La gérante veut éviter les plaintes des étages deux et trois."
+     ],
+     "reason": "The work is on two floors, but the manager says \"le même tuyau alimente tout l'immeuble\". The learner must connect the two facts.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que peut-on faire avec la fontaine de la cour ?",
+     "hint": "",
+     "key": "Boire de l'eau, mais pas laver son linge.",
+     "distractors": [
+      "Laver son linge, mais pas boire de l'eau.",
+      "Boire de l'eau et prendre une douche rapide.",
+      "Remplir des casseroles pour la lessive du lundi."
+     ],
+     "reason": "The manager says \"elle donne seulement de l'eau potable. Ne lavez pas de vêtements à cette fontaine.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi la gérante parle-t-elle du loyer ?",
+     "hint": "",
+     "key": "Elle répond à une inquiétude que des résidents ont peut-être.",
+     "distractors": [
+      "Elle annonce une réduction du loyer à cause des travaux de mardi.",
+      "Elle rappelle la date limite pour payer le loyer de ce mois-ci.",
+      "Elle s'excuse d'une erreur faite dans le dernier avis."
+     ],
+     "reason": "She says \"le loyer ne change pas ce mois-ci\" and then \"Je sais que certains se posent la question\".",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Que se passe-t-il si les travaux durent plus longtemps ?",
+     "hint": "",
+     "key": "La gérante affichera un avis le lendemain matin, là où les résidents prennent leur courrier.",
+     "distractors": [
+      "La gérante téléphonera à chaque résident dans la soirée de mardi, avant le souper.",
+      "L'eau sera coupée aussi mercredi toute la journée, jusqu'à l'arrivée des ouvriers.",
+      "Le message du répondeur sera mis à jour mardi soir."
+     ],
+     "reason": "The manager says \"j'afficherai une note mercredi matin près des boîtes aux lettres.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi ne faut-il pas laisser de message en cas d'urgence ?",
+     "hint": "",
+     "key": "Le répondeur ne sera vérifié que mercredi, trop tard pour une urgence.",
+     "distractors": [
+      "La gérante sera dans le hall jusqu'à dix-huit heures et répondra elle-même.",
+      "Le répondeur sera coupé pendant la panne d'eau.",
+      "Les messages sont réservés aux questions sur le loyer de ce mois-ci."
+     ],
+     "reason": "The manager says nobody will listen to the answering machine before Wednesday. The learner must link this to an emergency on Tuesday.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que conseille la gérante de faire lundi soir ?",
+     "hint": "",
+     "key": "Garder des réserves d'eau à la maison.",
+     "distractors": [
+      "Déplacer ses vêtements dans la salle de lavage.",
+      "Passer au hall pour poser ses questions.",
+      "Acheter de l'eau en bouteille au dépanneur."
+     ],
+     "reason": "She says \"Remplissez des bouteilles et une casserole lundi soir.\"",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 23,
+   "title": "The clinic moves a visit",
+   "level": "B1",
+   "kind": "voicemail",
+   "topic": "health",
+   "note": "One speaker, a clinic receptionist in Ottawa. Warm phone voice, a little hurried, with one self-correction. Pause before the phone number and read it slowly.",
+   "body": "Bonjour, euh, ici la clinique du docteur Benali, à Ottawa. J'essaie de joindre monsieur Samir El Khoury.\n\nVoilà, c'est au sujet de votre rendez-vous de jeudi, euh, attendez, de jeudi à dix heures trente. Il faut le changer, parce que le docteur sera à l'hôpital jeudi matin. On peut vous offrir vendredi à quatorze heures quinze. Ça durera environ trente minutes.\n\nApportez les résultats de votre prise de sang et votre carte de santé. Pas besoin d'être à jeun cette fois. Venez avec quinze minutes d'avance, mais pas beaucoup plus tôt, parce que la salle d'attente est petite.\n\nSi vendredi ne vous convient pas, rappelez-nous avant mercredi, dix-sept heures. Notre numéro, c'est le six un trois, cinq cinq cinq, zéro un quatre deux. Par contre, ne répondez pas par texto, on ne les lit pas.\n\nPour venir : on est au trente, rue des Cèdres, au deuxième étage. Si vous prenez l'autobus, descendez devant la porte marquée Accueil. Depuis le centre-ville, comptez vingt minutes. Le stationnement dans la rue est payant, et la clinique ne le rembourse pas. Bon, à vendredi, monsieur El Khoury.",
+   "questions": [
+    {
+     "stem": "Pourquoi la clinique téléphone-t-elle à monsieur El Khoury ?",
+     "hint": "",
+     "key": "Pour déplacer un rendez-vous que le médecin ne peut pas tenir.",
+     "distractors": [
+      "Pour lui remettre les résultats de sa prise de sang de la semaine passée.",
+      "Pour confirmer l'heure de son rendez-vous de jeudi matin.",
+      "Pour lui demander de venir à jeun pour la visite du jeudi matin."
+     ],
+     "reason": "The receptionist says \"Il faut le changer, parce que le docteur sera à l'hôpital jeudi matin\" and offers Friday.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Que doit apporter le patient à la clinique ?",
+     "hint": "",
+     "key": "Ses analyses de sang et sa carte d'assurance santé.",
+     "distractors": [
+      "Ses analyses de sang et une preuve de son paiement.",
+      "Ses papiers de l'hôpital et sa carte de santé.",
+      "Une ordonnance du docteur et sa carte de santé."
+     ],
+     "reason": "The receptionist says \"Apportez les résultats de votre prise de sang et votre carte de santé.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que doit faire monsieur El Khoury si vendredi est impossible ?",
+     "hint": "",
+     "key": "Téléphoner à la clinique avant mercredi en fin de journée.",
+     "distractors": [
+      "Répondre par texto avant mercredi matin, à la première heure.",
+      "Venir à l'hôpital jeudi pour voir le docteur Benali.",
+      "Venir à la clinique jeudi à dix heures trente comme prévu."
+     ],
+     "reason": "The receptionist says \"rappelez-nous avant mercredi, dix-sept heures\" and refuses text messages. The learner must combine both points.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pourquoi faut-il arriver avec quinze minutes d'avance, mais pas beaucoup plus tôt ?",
+     "hint": "",
+     "key": "L'espace d'attente de la clinique a peu de places.",
+     "distractors": [
+      "Le docteur commence souvent ses rendez-vous plus tôt.",
+      "Le stationnement est interdit avant l'heure du rendez-vous.",
+      "La prise de sang doit se faire sur place avant la visite."
+     ],
+     "reason": "The receptionist says \"Venez quinze minutes d'avance, mais pas beaucoup plus tôt, parce que la salle d'attente est petite.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quel moyen de réponse la clinique refuse-t-elle ?",
+     "hint": "",
+     "key": "Un court message écrit envoyé par téléphone.",
+     "distractors": [
+      "Un appel fait après les heures de bureau.",
+      "Une visite à l'accueil de la clinique, au deuxième étage.",
+      "Un appel passé au numéro de la clinique."
+     ],
+     "reason": "The receptionist says \"ne répondez pas par texto, on ne les lit pas.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Monsieur El Khoury viendra en voiture vendredi. Que doit-il prévoir ?",
+     "hint": "",
+     "key": "Régler lui-même le stationnement près de l'édifice.",
+     "distractors": [
+      "Demander un remboursement au secrétariat de la clinique.",
+      "Garer sa voiture dans la cour de l'hôpital.",
+      "Arriver plus d'une demi-heure avant le rendez-vous."
+     ],
+     "reason": "The receptionist says \"Le stationnement dans la rue est payant, et la clinique ne le rembourse pas.\" The learner must apply this to a patient who drives.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Combien de temps dure le trajet en autobus depuis le centre-ville ?",
+     "hint": "",
+     "key": "Environ vingt minutes.",
+     "distractors": [
+      "Environ quinze minutes.",
+      "Environ trente minutes.",
+      "Environ quarante minutes."
+     ],
+     "reason": "The receptionist says \"comptez vingt minutes\".",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 24,
+   "title": "Homework club after class",
+   "level": "B1",
+   "kind": "interview",
+   "topic": "school",
+   "note": "Two speakers. A is a radio journalist who asks short questions. B is Madame Roy, a teacher in Vancouver, relaxed, with a few hesitations. Keep a steady pace.",
+   "body": "A: Bonjour, madame Roy. Vous enseignez dans une école secondaire de Vancouver, et vous lancez un club d'aide aux devoirs. C'est quoi, l'idée ?\n\nB: Ben, c'est simple. Après les cours, les élèves ont, euh, un endroit calme pour travailler, avec de l'aide. Ça se passe le mardi et le jeudi, de quinze heures trente à dix-sept heures, dans la salle deux cent quatorze.\n\nA: Et c'est payant ?\n\nB: Non, non, c'est gratuit. Mais le club est réservé aux élèves de neuvième et de dixième année. On aura un tuteur en mathématiques et une tutrice en français.\n\nA: Comment s'inscrit-on ?\n\nB: Un parent doit signer un formulaire, qu'on trouve au secrétariat. Le club commence le quatorze septembre. Il y a vingt places, et quand elles seront prises, les autres iront sur une liste.\n\nA: Les élèves ont besoin d'un ordinateur ?\n\nB: Pas obligé. Ils peuvent apporter leur portable, sinon, y a huit ordinateurs dans la salle. Mais huit pour vingt élèves, c'est juste, je vous l'avoue.\n\nA: Mais est-ce que les tuteurs font les devoirs à leur place ?\n\nB: Ah non, pas du tout ! Les élèves apportent leurs cahiers. On les aide à comprendre, mais le travail reste le leur. Sinon, ils n'apprendraient rien.",
+   "questions": [
+    {
+     "stem": "Quel est le but du club d'aide aux devoirs ?",
+     "hint": "",
+     "key": "Offrir un endroit tranquille avec de l'aide après la classe.",
+     "distractors": [
+      "Préparer les élèves aux examens de fin d'année scolaire.",
+      "Donner des cours de mathématiques et de français en plus.",
+      "Faire passer des examens blancs aux élèves de dixième année."
+     ],
+     "reason": "Madame Roy says students get \"un endroit calme pour travailler, avec de l'aide\" after class.",
+     "qtype": "main idea"
+    },
+    {
+     "stem": "Une élève en onzième année veut venir au club. Que se passe-t-il ?",
+     "hint": "",
+     "key": "Elle ne peut pas y aller, parce qu'il s'adresse seulement à deux niveaux.",
+     "distractors": [
+      "Elle peut venir si un parent signe le formulaire au secrétariat.",
+      "Elle doit attendre son tour sur la liste que gère le secrétariat.",
+      "Elle peut venir, mais elle doit payer ses frais."
+     ],
+     "reason": "Madame Roy says \"le club est réservé aux élèves de neuvième et de dixième année\", so an eleventh-grade student is excluded.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Quelle démarche un parent doit-il faire pour inscrire son enfant ?",
+     "hint": "",
+     "key": "Signer un formulaire disponible au bureau de l'école.",
+     "distractors": [
+      "Envoyer un message au tuteur de mathématiques en septembre.",
+      "Payer les frais à l'avance auprès de la secrétaire.",
+      "Apporter les cahiers de son enfant le premier jour."
+     ],
+     "reason": "Madame Roy says \"Un parent doit signer un formulaire, qu'on trouve au secrétariat.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que pense madame Roy du nombre d'ordinateurs dans la salle ?",
+     "hint": "",
+     "key": "Elle trouve ce nombre presque insuffisant pour tous les élèves.",
+     "distractors": [
+      "Elle trouve qu'il y en a plus qu'il n'en faut pour les vingt élèves.",
+      "Elle regrette que les élèves apportent le leur.",
+      "Elle pense que les tuteurs peuvent prêter leur portable aux élèves."
+     ],
+     "reason": "There are eight computers for twenty places, and she says \"huit pour vingt élèves, c'est juste\". The learner must combine the two numbers.",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Quelle est la différence entre le rôle des tuteurs et celui des élèves ?",
+     "hint": "",
+     "key": "Les tuteurs expliquent, et les élèves font eux-mêmes leur travail.",
+     "distractors": [
+      "Les tuteurs corrigent les devoirs, et les élèves les recopient.",
+      "Les tuteurs préparent les cahiers, et les élèves les rangent.",
+      "Les tuteurs font les exercices difficiles, et les élèves les autres."
+     ],
+     "reason": "Madame Roy says \"On les aide à comprendre, mais le travail reste le leur.\"",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Que devient un élève qui demande une place quand le club est plein ?",
+     "hint": "",
+     "key": "Son nom est ajouté à une liste en attendant une place.",
+     "distractors": [
+      "Il est envoyé dans le groupe du jeudi seulement.",
+      "Il doit attendre l'année scolaire suivante au complet.",
+      "Il utilise les ordinateurs de l'école sans aucun tuteur."
+     ],
+     "reason": "Madame Roy says \"quand elles seront prises, les autres iront sur une liste\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Combien de temps le club est-il ouvert chaque semaine ?",
+     "hint": "",
+     "key": "Trois heures au total, en deux séances.",
+     "distractors": [
+      "Une heure et demie au total, en une séance.",
+      "Cinq heures au total, en trois séances.",
+      "Sept heures au total, en quatre séances."
+     ],
+     "reason": "The club meets Tuesday and Thursday from 3:30 to 5:00, which is one and a half hours twice, so three hours.",
+     "qtype": "inference"
+    }
+   ]
+  },
+  {
+   "num": 25,
+   "title": "Bus 47 skips a stop",
+   "level": "B1",
+   "kind": "short news",
+   "topic": "transport",
+   "note": "One speaker. Neutral news voice for a Toronto transit bulletin, with one small self-correction. Slow down on the bus number, the price, and the phone number.",
+   "body": "Bonsoir. Voici une information pour les usagers de l'autobus numéro quarante-sept, à Toronto. À partir de lundi, euh, de lundi prochain, l'autobus ne s'arrêtera plus à la rue King, à cause de travaux sur la chaussée. L'arrêt le plus proche sera rue Queen, à environ cinq minutes à pied. Les autres arrêts, avant King et après Queen, restent ouverts.\n\nTrois choses à retenir. D'abord, les travaux dureront trois semaines. Ensuite, le billet coûte quatre dollars, et ce prix ne change pas. Enfin, la ville ajoute deux autobus le matin, à sept heures trente et à huit heures, mais il n'y a aucun renfort après dix-neuf heures. Le métro, lui, n'est pas touché.\n\nPour les cyclistes, un détour passe par le trottoir ouest. Comme la zone est étroite, il faut marcher à côté de son vélo. Les voitures peuvent encore circuler, mais une voie est fermée. Prévoyez plus de temps entre sept heures et neuf heures.\n\nPour les détails, allez sur la page Transports du site de la ville, ou appelez le quatre un six, cinq cinq cinq, zéro un neuf neuf.",
+   "questions": [
+    {
+     "stem": "Quel est le sujet principal de ce bulletin ?",
+     "hint": "",
+     "key": "Un changement temporaire dans le service de l'autobus 47.",
+     "distractors": [
+      "La fermeture du métro pendant les trois prochaines semaines.",
+      "Une hausse du prix du billet d'autobus à Toronto.",
+      "L'ouverture d'une nouvelle ligne vers le centre-ville."
+     ],
+     "reason": "The reporter announces that bus 47 will no longer stop at King during the work.",
+     "qtype": "main idea"
+    },
+    {
+     "stem": "Une passagère monte d'habitude à la rue King. Que doit-elle faire ?",
+     "hint": "",
+     "key": "Marcher environ cinq minutes jusqu'à la rue Queen, où l'autobus s'arrête.",
+     "distractors": [
+      "Prendre le métro jusqu'à la rue Queen en ville.",
+      "Attendre le détour par le trottoir ouest du chantier.",
+      "Monter à King quand même, parce que l'arrêt reste ouvert le soir."
+     ],
+     "reason": "The reporter says Queen is \"à environ cinq minutes à pied\" and that the bus no longer stops at King.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que devient le prix du billet pendant les travaux ?",
+     "hint": "",
+     "key": "Il reste le même pendant la période des travaux.",
+     "distractors": [
+      "Il baisse un peu pour compenser le trajet plus long.",
+      "Il monte pour payer les autobus supplémentaires.",
+      "Il change seulement après dix-neuf heures le soir."
+     ],
+     "reason": "The reporter says \"le billet coûte quatre dollars, et ce prix ne change pas.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quelle aide supplémentaire un employé qui sort à vingt heures reçoit-il ?",
+     "hint": "",
+     "key": "Aucune, parce que les départs ajoutés ont lieu le matin.",
+     "distractors": [
+      "Un autobus de plus, à huit heures du soir, pour les employés.",
+      "Un billet gratuit pour le métro, après dix-neuf heures.",
+      "Un détour spécial qui passe encore par la rue King le soir."
+     ],
+     "reason": "The two added buses run at 7:30 and 8:00, and \"il n'y a aucun renfort après dix-neuf heures\". The learner must combine both facts.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pourquoi les cyclistes doivent-ils descendre de leur vélo ?",
+     "hint": "",
+     "key": "Le passage sur le trottoir est trop serré pour rouler.",
+     "distractors": [
+      "Les voitures occupent désormais la voie des cyclistes.",
+      "Le trottoir ouest est fermé aux vélos.",
+      "Les ouvriers demandent de ralentir près du chantier."
+     ],
+     "reason": "The detour uses the west sidewalk and the reporter says \"Comme la zone est étroite, il faut marcher à côté de son vélo.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quelle différence y a-t-il entre l'autobus 47 et le métro ?",
+     "hint": "",
+     "key": "Le trajet de l'autobus change, et le métro fonctionne comme avant.",
+     "distractors": [
+      "Le métro coûte plus cher, mais il roule plus vite.",
+      "Le métro ajoute des départs le matin, et l'autobus aucun.",
+      "L'autobus s'arrête à Queen, mais le métro passe par King."
+     ],
+     "reason": "The reporter says the bus skips King, then \"Le métro, lui, n'est pas touché.\"",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "À quel moment faut-il prévoir un trajet plus long en voiture ?",
+     "hint": "",
+     "key": "Pendant les heures de pointe du matin.",
+     "distractors": [
+      "Pendant les heures de pointe du soir.",
+      "Pendant toute la fin de semaine.",
+      "Pendant la nuit, après dix-neuf heures."
+     ],
+     "reason": "One lane is closed and the reporter says \"Prévoyez plus de temps entre sept heures et neuf heures\", which is the morning rush.",
+     "qtype": "inference"
+    }
+   ]
+  }
+ ]
+}

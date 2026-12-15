@@ -1,0 +1,480 @@
+{
+ "chunk": "S36-40",
+ "texts": [
+  {
+   "num": 36,
+   "title": "Compost where the yard is missing",
+   "level": "B2",
+   "kind": "dialogue",
+   "topic": "Environment",
+   "note": "Two volunteers in Montréal. A is Inès, B is Hugo. They use tu and speak like friends, with small hesitations. Pause briefly before the line about the bins near the metro.",
+   "body": "A: Hugo, t'as vu les chiffres du compost ? Dans trois quartiers, les déchets ont baissé de quinze pour cent.\n\nB: Oui, oui, j'ai lu ça ce matin. Ben moi, je trouve que chaque immeuble devrait avoir son bac. Y a plein de monde qui n'a même pas de cour, tu vois. Sans bac, les restes de cuisine partent direct avec les ordures.\n\nA: Euh, oui, mais les petits immeubles n'ont pas la place. Le conseil l'a dit lundi. Un grand bac, ça prend tout le coin de la cour, et dans un vieux triplex, y a pas de coin.\n\nB: Bien que ces immeubles n'aient pas de cour, on ne peut pas laisser tomber ces gens-là. Bon, qu'est-ce que le conseil propose, au juste ?\n\nA: Quarante bacs près des stations de métro, pour ceux qui n'ont pas de place chez eux. La collecte, c'est le mercredi matin. On accepte les restes de fruits, de légumes, et même la viande. Mais faut un sac en papier. Le plastique, c'est refusé.\n\nB: Même ceux qu'on vend comme compostables ? Ceux du dépanneur, là ?\n\nA: Même ceux-là, oui. Ils bloquent les machines, apparemment. L'ingénieur du centre de compostage l'expliquait tantôt à la radio : le plastique compostable met trop longtemps à se décomposer, euh, à se défaire, et la machine s'arrête.\n\nB: Ah, ça, je savais pas. Et ça marche aussi les jours fériés ?\n\nA: Pendant l'essai, oui. Le mercredi reste le jour de collecte, même si c'est férié. Par contre, faut pas laisser le sac par terre la veille, les animaux l'ouvrent. Tu le mets dans le bac avant huit heures le matin.\n\nB: Et si le bac est plein ?\n\nA: Le guide l'explique. Y a une séance d'information dimanche à quatorze heures, à la bibliothèque de la rue des Pins, et on donne le guide à l'entrée.",
+   "questions": [
+    {
+     "stem": "Quel est le sujet principal de cette conversation ?",
+     "hint": "",
+     "key": "Comment aider les habitants sans cour à composter leurs restes",
+     "distractors": [
+      "Comment réduire le coût du recyclage du papier dans les quartiers",
+      "Comment former les volontaires pour la collecte du mercredi matin",
+      "Comment vendre des sacs compostables aux petits commerces du coin"
+     ],
+     "reason": "Hugo says many people have no yard and Inès describes the metro bins as the council's answer, so the talk is about composting for people without a yard.",
+     "qtype": "main idea"
+    },
+    {
+     "stem": "Pourquoi Inès doute-t-elle de l'idée défendue par Hugo ?",
+     "hint": "",
+     "key": "Les petits bâtiments manquent d'espace pour un grand contenant",
+     "distractors": [
+      "Les habitants refusent de séparer leurs restes de cuisine des ordures",
+      "Les chiffres du compost montrent que l'idée a déjà échoué ailleurs",
+      "Le conseil a interdit les bacs dans les cours des immeubles"
+     ],
+     "reason": "Inès says \"les petits immeubles n'ont pas la place\" and that a big bin takes the corner of the yard, which is the objection to one bin per building.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pourquoi les sacs en plastique dits compostables sont-ils refusés ?",
+     "hint": "",
+     "key": "Leur matière se défait trop lentement et arrête les machines",
+     "distractors": [
+      "Ils coûtent trop cher pour que la ville les fournisse aux gens",
+      "Ils attirent les animaux avant le passage de la collecte",
+      "Ils ne tiennent pas assez longtemps dans un bac plein"
+     ],
+     "reason": "The engineer says the plastic \"met trop longtemps à se décomposer\" and the machine stops; the learner must link this to the ban in the earlier line.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Dans la phrase « Même ceux-là, oui », à quoi « ceux-là » renvoie-t-il ?",
+     "hint": "",
+     "key": "Aux sachets en plastique présentés comme compostables",
+     "distractors": [
+      "Aux sacs en papier distribués par la ville",
+      "Aux bacs installés près des stations de métro du quartier",
+      "Aux restes de viande acceptés par la collecte du mercredi"
+     ],
+     "reason": "Hugo asks about bags sold as compostable, and Inès answers \"Même ceux-là\", so the pronoun means those plastic bags.",
+     "qtype": "reference"
+    },
+    {
+     "stem": "Quelle différence y a-t-il entre ce que veut Hugo et la solution du conseil ?",
+     "hint": "",
+     "key": "Hugo veut un bac par immeuble, mais le conseil en pose quarante près du métro",
+     "distractors": [
+      "Hugo veut des bacs près du métro, mais le conseil en met dans chaque immeuble",
+      "Hugo veut quarante bacs, mais le conseil en veut un seul par quartier",
+      "Hugo refuse les bacs publics, mais le conseil les place dans les cours"
+     ],
+     "reason": "Hugo says every building should have its bin, while Inès reports that the council installs forty bins near metro stations.",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Quand la collecte a-t-elle lieu pendant l'essai, même un jour férié ?",
+     "hint": "",
+     "key": "Le mercredi, tous les jours fériés compris",
+     "distractors": [
+      "Le lundi, sauf les jours fériés",
+      "Le dimanche, après la séance d'information",
+      "Le mercredi, sauf les jours fériés"
+     ],
+     "reason": "Inès says \"Le mercredi reste le jour de collecte, même si c'est férié.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi Inès parle-t-elle de la séance de dimanche ?",
+     "hint": "",
+     "key": "Le guide remis à l'entrée répond aux questions pratiques",
+     "distractors": [
+      "La séance remplace la collecte du mercredi pendant l'essai",
+      "Les bacs seront distribués aux immeubles ce jour-là",
+      "Hugo doit y présenter les chiffres du compost"
+     ],
+     "reason": "Hugo asks what to do if the bin is full; Inès answers that the guide explains it and that the guide is handed out at the Sunday session.",
+     "qtype": "purpose"
+    }
+   ]
+  },
+  {
+   "num": 37,
+   "title": "A second step to log in",
+   "level": "B2",
+   "kind": "announcement",
+   "topic": "Technology",
+   "note": "One speaker from the central library computer service in Toronto. Clear public notice with a natural spoken rhythm. Pause before the date, the hours and the phone number.",
+   "body": "Bonjour à toutes et à tous. Ici le service informatique de la bibliothèque centrale de Toronto, avec un message important pour les usagers des ordinateurs publics.\n\nÀ partir du seize mars, à six heures du matin, il faudra une vérification en deux étapes pour ouvrir une session. Pourquoi ce changement ? Puisque l'ancien système de messages texte a eu un problème de sécurité, nous avons décidé d'ajouter une étape. Le code a six chiffres et il change à chaque connexion. Vous le trouvez dans une application sur votre téléphone.\n\nBon, je sais ce que certains pensent : mon téléphone est trop vieux pour ça. Or il y a une solution. Si l'application ne fonctionne pas sur votre appareil, vous pouvez demander le code par un appel téléphonique. Le comptoir d'aide sera ouvert de huit heures à vingt heures pendant la première semaine, et quelqu'un vous accompagnera.\n\nAttention à la date limite. Bon, avant la fin de semaine, euh, c'est-à-dire avant dimanche soir, mettez votre compte à jour. Sinon, lundi matin, votre carte n'ouvrira plus les ordinateurs. Les livres que vous avez déjà empruntés ne sont pas touchés, et leur date de retour ne change pas.\n\nDeux conseils de prudence. Premier conseil : ne laissez jamais votre code écrit sur l'ordinateur public, euh, ni sur un papier près de l'écran. Deuxième conseil : fermez votre session avant de partir. Une session oubliée se ferme toute seule après vingt minutes, mais vingt minutes, c'est long. Pour une carte familiale, chaque personne doit faire sa propre mise à jour, car un seul téléphone ne peut pas servir à deux cartes.\n\nPour de l'aide, appelez le quatre un six, cinq cinq cinq, zéro un trois trois. Gardez votre numéro de carte à portée de main. Et retenez ceci : un employé ne vous demandera jamais votre mot de passe complet au téléphone. Merci de votre attention.",
+   "questions": [
+    {
+     "stem": "Quel est l'objet principal de ce message ?",
+     "hint": "",
+     "key": "Une protection supplémentaire pour se connecter aux postes publics",
+     "distractors": [
+      "La fermeture temporaire des ordinateurs de la bibliothèque centrale",
+      "Un nouveau prix pour l'impression dans toutes les succursales",
+      "Une règle de retour pour les livres empruntés par les familles"
+     ],
+     "reason": "The whole notice explains the two-step check for public computers starting 16 March.",
+     "qtype": "main idea"
+    },
+    {
+     "stem": "Pourquoi la bibliothèque ajoute-t-elle cette étape ?",
+     "hint": "",
+     "key": "L'ancien envoi de codes par texto avait révélé une faiblesse",
+     "distractors": [
+      "Trop d'usagers oubliaient de fermer leur session en fin de soirée",
+      "Les ordinateurs publics ne reconnaissaient plus les cartes",
+      "Le comptoir d'aide manquait de personnel depuis des mois"
+     ],
+     "reason": "The speaker says the old text-message system had a security problem, so a step is added.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi le porte-parole parle-t-il des téléphones anciens ?",
+     "hint": "",
+     "key": "Pour offrir une solution à ceux dont l'appareil est trop ancien",
+     "distractors": [
+      "Pour demander aux usagers de changer de téléphone dès cette semaine",
+      "Pour annoncer que ces appareils seront bloqués dès lundi matin",
+      "Pour expliquer pourquoi le code change à chaque connexion"
+     ],
+     "reason": "He imagines the objection \"mon téléphone est trop vieux\" and answers with \"Or il y a une solution\": a code by phone call.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Que se passe-t-il pour les livres d'un usager dont le compte n'est pas à jour ?",
+     "hint": "",
+     "key": "Ils restent empruntés, car seul l'accès aux ordinateurs est touché",
+     "distractors": [
+      "Ils doivent être rapportés à la bibliothèque avant dimanche soir",
+      "Ils sont repris au comptoir d'aide dès lundi matin à huit heures",
+      "Leur date de retour est avancée à cause de la mise à jour du compte"
+     ],
+     "reason": "The speaker says the card will stop opening computers on Monday, then adds the borrowed books are not affected and the return date does not change.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Une usagère sans téléphone récent ne fait pas la mise à jour avant dimanche. Que se passe-t-il pour elle lundi matin ?",
+     "hint": "",
+     "key": "Elle ne peut plus ouvrir de session et doit demander son code par téléphone",
+     "distractors": [
+      "Elle perd les livres qu'elle a empruntés avec sa carte",
+      "Elle reçoit son code par texto comme avant, sans aucune démarche",
+      "Son téléphone est bloqué jusqu'à la fin de la semaine"
+     ],
+     "reason": "The card stops opening computers on Monday (\"lundi matin, votre carte n'ouvrira plus les ordinateurs\") and the speaker offers a code by phone call for devices that cannot run the app; the learner combines both.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pourquoi précise-t-on qu'un employé ne demande jamais le mot de passe complet ?",
+     "hint": "",
+     "key": "Pour aider les usagers à repérer un appel frauduleux",
+     "distractors": [
+      "Pour expliquer comment retrouver un mot de passe oublié",
+      "Pour annoncer que les mots de passe vont disparaître",
+      "Pour rappeler aux usagers de garder leur numéro de carte à portée de main"
+     ],
+     "reason": "After giving the help number he warns that staff never ask for the full password by phone, which lets listeners recognize a fraudulent caller.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Pourquoi l'orateur trouve-t-il long le délai de vingt minutes avant la fermeture automatique ?",
+     "hint": "",
+     "key": "Parce qu'un inconnu pourrait utiliser le compte pendant ce temps",
+     "distractors": [
+      "Parce que l'ordinateur devient inutilisable pendant vingt minutes",
+      "Parce que le code change toutes les vingt minutes",
+      "Parce que le comptoir d'aide ferme après vingt minutes"
+     ],
+     "reason": "He says \"vingt minutes, c'est long\" right after asking users to close their session; the risk is that someone else uses the open account.",
+     "qtype": "attitude"
+    }
+   ]
+  },
+  {
+   "num": 38,
+   "title": "Hold the park story",
+   "level": "B2",
+   "kind": "voicemail",
+   "topic": "Media",
+   "note": "One speaker, Karim, an editor in Ottawa, leaving a message for Hana. Friendly but professional phone voice, with tu. He corrects himself once about the date. He praises the draft and still holds the story.",
+   "body": "Salut Hana, c'est Karim, du journal de quartier, à Ottawa. Bon, j'ai lu ton premier texte sur le budget du parc, euh, j'ai tout lu hier soir.\n\nHonnêtement, j'ai bien aimé. C'est clair, c'est bien construit, ça se lit facilement. Mais on a un petit problème. La citation du bureau du maire, celle qui donne le chiffre du budget, ben, t'as juste une source pour ça. Une seule. Si tu avais trouvé une deuxième voix, on aurait publié le texte vendredi. Et on ne publie pas une affirmation pareille sur une seule voix, tu comprends. Donc oublie vendredi, ce sera pour mardi, euh, non, pardon, pour lundi. Lundi à dix heures, c'est la nouvelle date limite.\n\nVoici ce que je te demande. Garde le paragraphe sur les jeux pour enfants, il est concret, les gens vont s'y reconnaître. Retire juste la phrase avec le chiffre du budget, celle qui n'a pas de deuxième source. Ajoute un court entretien avec un parent qui va au parc. Monsieur Patel, aux communications de la ville, peut confirmer le chiffre et te donner le nom d'un parent. Dis-lui que tu appelles de la part du journal. Le texte doit faire sept cents mots à peu près, et envoie les photos dans un courriel à part, avec le nom du photographe.\n\nUn dernier point sur le style. Fais des phrases courtes, c'est mieux qu'un long bloc. Si un terme est technique, explique-le avec un exemple du parc. Nos lecteurs connaissent le terrain de jeux par cœur, mais le détail du budget, non.\n\nEt si Monsieur Patel ne te rappelle pas avant lundi dix heures, écris que le chiffre n'est pas confirmé. N'invente rien, jamais. Pour la nouvelle version, avec l'entretien, je te paie deux cent cinquante dollars. Écris-moi pour confirmer que lundi te convient. Merci, Hana, bonne fin de semaine.",
+   "questions": [
+    {
+     "stem": "Quelle est l'attitude générale de Karim envers le texte remis par Hana ?",
+     "hint": "",
+     "key": "Il apprécie le texte mais exige encore plusieurs changements",
+     "distractors": [
+      "Il se montre déçu et veut confier le sujet à quelqu'un d'autre",
+      "Il reste indifférent et ne lit que le début du texte",
+      "Il est enthousiaste et ne demande aucune modification"
+     ],
+     "reason": "He says \"j'ai bien aimé\" and \"c'est clair\", then lists a missing source, a cut and an added interview.",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Pourquoi le texte ne paraîtra-t-il pas vendredi ?",
+     "hint": "",
+     "key": "Une affirmation importante ne s'appuie que sur un seul témoignage",
+     "distractors": [
+      "Le texte dépasse largement la longueur demandée par le journal de quartier",
+      "Le photographe n'a pas encore envoyé son nom avec les images",
+      "Monsieur Patel a déjà refusé de commenter le budget"
+     ],
+     "reason": "Karim says the mayor's office quote has \"juste une source\" and the paper does not publish such a claim on one voice, so Friday is dropped.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi Karim demande-t-il un entretien avec un parent ?",
+     "hint": "",
+     "key": "Pour appuyer le texte sur une deuxième voix proche des lecteurs",
+     "distractors": [
+      "Pour remplacer le paragraphe sur les jeux pour enfants",
+      "Pour éviter de payer Hana pour le texte refait",
+      "Pour obtenir la permission du maire de publier"
+     ],
+     "reason": "Karim says one voice is not enough and that the playground is concrete for readers, so a parent adds a second source close to the readers (inference).",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pourquoi Karim demande-t-il d'expliquer les termes techniques avec un exemple du parc ?",
+     "hint": "",
+     "key": "Les habitants du quartier connaissent le parc, mais pas les chiffres",
+     "distractors": [
+      "Le budget du parc ne contient aucun terme technique à expliquer aux gens",
+      "Les lecteurs habitent loin et ne connaissent pas le quartier",
+      "Le maire exige un vocabulaire simple dans tous les articles"
+     ],
+     "reason": "He says readers know the playground by heart but not the budget detail, so the park example makes a technical word clear.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que doit écrire Hana si Monsieur Patel ne répond pas avant la date limite ?",
+     "hint": "",
+     "key": "Que l'information n'a pas pu être confirmée",
+     "distractors": [
+      "Qu'il a refusé de répondre aux questions du journal",
+      "Que le texte paraîtra vendredi prochain sans autre source",
+      "Que le maire a déjà donné une deuxième citation"
+     ],
+     "reason": "Karim says \"écris que le chiffre n'est pas confirmé\" if Patel has not called back by Monday at ten.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi Karim téléphone-t-il à Hana ?",
+     "hint": "",
+     "key": "Pour lui expliquer ce qu'il faut revoir avant de publier son article",
+     "distractors": [
+      "Pour lui annoncer que le journal abandonne le sujet du parc dès lundi",
+      "Pour lui demander de rédiger un nouvel article sur le bureau du maire",
+      "Pour lui demander d'interviewer le maire avant lundi"
+     ],
+     "reason": "He praises the draft, holds it, gives a new deadline and a list of changes, so the call prepares a revised version.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Pourquoi Karim précise-t-il qu'il paie le texte refait ?",
+     "hint": "",
+     "key": "Pour montrer que le travail supplémentaire sera payé",
+     "distractors": [
+      "Pour s'excuser auprès de la journaliste pour la nouvelle date limite",
+      "Pour la convaincre d'envoyer aussi les photographies",
+      "Pour lui rappeler le budget limité du journal de quartier"
+     ],
+     "reason": "Karim says \"je te paie deux cent cinquante dollars\" for the new version with the interview, so he signals that the extra work will be paid.",
+     "qtype": "purpose"
+    }
+   ]
+  },
+  {
+   "num": 39,
+   "title": "A card for language class",
+   "level": "B2",
+   "kind": "interview",
+   "topic": "Government services",
+   "note": "Two speakers. A is a journalist. B is Madame Bergeron, a city worker in Toronto. They use vous. She corrects herself twice and says each limit as its own sentence. The program is made up for practice.",
+   "body": "A: Madame Bergeron, vous travaillez au centre civique de Toronto. Dites-nous, à quoi sert la nouvelle carte-langue ?\n\nB: Euh, c'est simple. Elle donne droit à quatre cents dollars, oui, quatre cents, pour un cours du soir de douze semaines. Moi, je suis convaincue que ces cours aident les adultes à trouver du travail, parce qu'on y apprend des mots utiles au bureau ou à l'atelier.\n\nA: Et qui peut l'obtenir ?\n\nB: Toute personne de dix-huit ans ou plus, ben, enfin, il faut avoir dix-huit ans. Et une seule carte par personne chaque année. Attention, les gens pensent souvent que la carte paie aussi un tuteur privé. Non. Il faut choisir une école de la liste de la ville.\n\nA: Quels papiers faut-il envoyer ?\n\nB: Une preuve d'adresse datée de moins de quatre-vingt-dix jours. On répond dans les quinze jours ouvrables. Pour ceux qui préfèrent parler à quelqu'un, il y a une permanence le vendredi, de neuf heures à midi, au centre civique.\n\nA: Et si l'école choisie n'est pas sur la liste ?\n\nB: Dans ce cas, la ville ne paiera pas, même si le cours a déjà commencé. La liste est sur la page Cours du site de la ville, et on la met à jour le premier septembre. Je vous conseille de la regarder avant de vous inscrire.\n\nA: Une fois la demande envoyée, que se passe-t-il ?\n\nB: Vous recevez tout de suite un accusé de réception par courriel. Gardez-le, parce qu'il contient un numéro de dossier. Si la réponse tarde plus de quinze jours ouvrables, vous appelez le centre avec ce numéro.",
+   "questions": [
+    {
+     "stem": "Quel est le sujet principal de cette entrevue ?",
+     "hint": "",
+     "key": "Une aide de la ville pour payer un cours de langue du soir",
+     "distractors": [
+      "Un programme de la ville pour embaucher des tuteurs privés",
+      "Une bourse nationale pour étudier à l'université à temps plein",
+      "Un service de la ville pour traduire les documents officiels"
+     ],
+     "reason": "She describes the card-langue: 400 dollars toward a twelve-week evening course.",
+     "qtype": "main idea"
+    },
+    {
+     "stem": "Quelle est l'opinion de Madame Bergeron sur ces cours ?",
+     "hint": "",
+     "key": "Elle croit qu'ils donnent aux adultes un vocabulaire utile à l'emploi",
+     "distractors": [
+      "Elle pense qu'ils sont surtout utiles aux enfants de douze ans",
+      "Elle craint qu'ils soient trop chers pour la plupart des adultes",
+      "Elle trouve qu'ils durent trop longtemps pour chercher un emploi"
+     ],
+     "reason": "She says \"je suis convaincue\" that the classes help adults find work because they learn useful words.",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Pourquoi précise-t-elle que la carte ne paie pas un tuteur privé ?",
+     "hint": "",
+     "key": "Parce que beaucoup de gens pensent que la carte le couvre aussi",
+     "distractors": [
+      "Parce que les tuteurs privés sont interdits dans toute la ville",
+      "Parce que la liste des écoles sera mise à jour en septembre",
+      "Parce que le cours du soir coûte moins cher qu'un tuteur"
+     ],
+     "reason": "She says \"les gens pensent souvent\" that tutors are covered and answers \"Non\", so she corrects a common belief.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Que se passe-t-il si une personne suit un cours dans une école absente de la liste ?",
+     "hint": "",
+     "key": "Elle doit payer elle-même, même si la classe a déjà commencé",
+     "distractors": [
+      "La ville rembourse la moitié du cours après quinze jours ouvrables",
+      "La ville ajoute l'école à la liste le jour même",
+      "Elle obtient une deuxième carte pour couvrir la différence"
+     ],
+     "reason": "She says the city will not pay, even if the course has started; the learner infers the student pays alone.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que doit faire un demandeur qui n'a pas de réponse après quinze jours ouvrables ?",
+     "hint": "",
+     "key": "Appeler le centre pour relancer sa demande",
+     "distractors": [
+      "Se présenter au centre civique le vendredi avec sa carte",
+      "Envoyer une nouvelle preuve d'adresse datée de la veille",
+      "Refaire la demande en choisissant une autre école"
+     ],
+     "reason": "She says \"vous appelez le centre avec ce numéro\" if the answer takes more than fifteen working days.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que montre l'exemple du tuteur privé sur le fonctionnement de la carte ?",
+     "hint": "",
+     "key": "Qu'elle finance un cours dans une école approuvée, et non un enseignement choisi librement",
+     "distractors": [
+      "Qu'elle couvre n'importe quel cours choisi par un adulte de plus de dix-huit ans",
+      "Qu'elle permet de payer un tuteur si l'école se trouve sur la liste",
+      "Qu'elle paie seulement les cours donnés au centre civique de la ville"
+     ],
+     "reason": "She says the card pays for \"une école de la liste de la ville\" and corrects the idea of a private tutor (\"Non\"); the learner combines both to see the card funds a course in an approved school.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Quelle personne ne pourrait pas obtenir la carte cette année ?",
+     "hint": "",
+     "key": "Quelqu'un qui en a déjà obtenu une pendant l'année",
+     "distractors": [
+      "Une personne de vingt ans qui choisit une école de la liste",
+      "Un adulte qui joint une preuve d'adresse vieille de deux mois",
+      "Une personne qui vient demander de l'aide le vendredi matin"
+     ],
+     "reason": "She says one card per person each year; the other people meet the age, address and school rules.",
+     "qtype": "inference"
+    }
+   ]
+  },
+  {
+   "num": 40,
+   "title": "Cool rooms during the heat",
+   "level": "B2",
+   "kind": "short news",
+   "topic": "Daily life in Canada",
+   "note": "One news reader for a radio bulletin in Vancouver. Calm public voice with a small self-correction about the hours. Keep the day hours and the closing time clearly separate.",
+   "body": "Bonjour. Avec la vague de chaleur, plusieurs quartiers ouvrent des salles climatisées, et à Vancouver, deux salles accueillent le public dès mercredi.\n\nLa première se trouve à la bibliothèque du centre. La deuxième, au centre communautaire de l'avenue des Cèdres. Les deux sont ouvertes, euh, entre onze heures et vingt heures, oui, vingt heures, jusqu'à samedi, et peut-être plus longtemps si la chaleur continue. C'est gratuit, et inutile de réserver. Si une salle est pleine, l'attente sur place peut durer une heure, pas davantage.\n\nUne employée de la bibliothèque, Claire Dubé, nous disait tantôt que beaucoup de personnes âgées ont déjà téléphoné lundi pour savoir si la salle serait ouverte. Elle trouve que c'est bon signe.\n\nLe médecin en chef de la région explique que ces salles aident surtout les gens qui n'ont pas la climatisation chez eux, puisqu'on annonce trente-quatre degrés. Il précise aussi que les salles ferment à vingt heures. Ce ne sont pas des endroits pour dormir. Les personnes qui ont besoin d'un lit doivent appeler la ligne d'hébergement, dont le numéro est affiché à l'entrée de chaque salle.\n\nSi quelqu'un se sent mal, il doit le dire tout de suite au personnel. Une chaise est placée près de l'entrée pour s'asseoir quelques minutes. Les salles ne servent pas de garderie : un enfant reste toujours avec un adulte. Une équipe vérifie l'eau et la température chaque heure.\n\nVous pouvez rester au frais en apportant une bouteille d'eau, même si l'attente est longue. Les animaux sont refusés, sauf les chiens d'assistance. Enfin, le personnel demande d'éviter le sport dehors entre onze heures et seize heures.",
+   "questions": [
+    {
+     "stem": "Quel est le message principal de ce bulletin ?",
+     "hint": "",
+     "key": "Des salles fraîches ouvrent en journée, avec des règles pour le public",
+     "distractors": [
+      "Les écoles ferment toute la semaine à cause de la température",
+      "Un hôpital de campagne ouvre pour soigner les coups de chaleur",
+      "Des abris de nuit ouvrent dans chaque quartier pour dormir"
+     ],
+     "reason": "The bulletin presents two cooled rooms with hours, rules and limits.",
+     "qtype": "main idea"
+    },
+    {
+     "stem": "Pourquoi le médecin en chef cite-t-il les trente-quatre degrés ?",
+     "hint": "",
+     "key": "Pour justifier que les gens sans climatisation ont besoin de ces salles",
+     "distractors": [
+      "Pour expliquer pourquoi les salles ferment à vingt heures",
+      "Pour avertir que les salles seront aussi chaudes que dehors",
+      "Pour conseiller aux familles de quitter la ville pendant la vague de chaleur"
+     ],
+     "reason": "The doctor says the rooms help people without air conditioning \"puisqu'on annonce trente-quatre degrés\", so the figure justifies the need for the rooms.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Pourquoi ces salles ne règlent-elles pas le problème de la nuit ?",
+     "hint": "",
+     "key": "Elles cessent d'accueillir le soir et n'offrent aucun lit",
+     "distractors": [
+      "Elles ouvrent seulement la nuit, après la fin du travail",
+      "Elles sont réservées aux personnes qui ont déjà un lit à la maison",
+      "Elles manquent d'eau fraîche pendant toute la soirée"
+     ],
+     "reason": "The doctor says the rooms close at eight p.m. and are not places to sleep, so people needing a bed call the housing line.",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Pourquoi une chaise est-elle placée près de l'entrée ?",
+     "hint": "",
+     "key": "Pour qu'une personne qui se sent mal puisse s'asseoir un moment",
+     "distractors": [
+      "Pour l'équipe qui contrôle la température chaque heure",
+      "Pour les employés qui accueillent le public à l'entrée",
+      "Pour les personnes âgées venues voir la salle lundi"
+     ],
+     "reason": "The chair follows the instruction to tell staff right away when someone feels unwell; it is there to sit a few minutes.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Un parent voudrait laisser son enfant dans la salle pendant qu'il fait une course. Que lui répond le personnel ?",
+     "hint": "",
+     "key": "Que l'enfant doit rester avec un adulte, car il n'y a pas de garderie",
+     "distractors": [
+      "Que les parents doivent se relayer à l'entrée toutes les heures",
+      "Que l'attente est limitée à une heure pour les enfants",
+      "Que les enfants n'ont le droit d'entrer qu'avec un animal d'assistance"
+     ],
+     "reason": "The bulletin says the rooms are not a daycare (\"un enfant reste toujours avec un adulte\"), so the learner applies the rule to the parent's request.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Combien de temps peut durer l'attente au maximum quand une salle est pleine ?",
+     "hint": "",
+     "key": "Soixante minutes au plus",
+     "distractors": [
+      "Environ vingt minutes, le temps d'un contrôle de l'eau",
+      "Environ trois heures, jusqu'à la fermeture de la salle",
+      "Environ quatre-vingt-dix minutes, si le personnel le permet"
+     ],
+     "reason": "The reader says the wait on site can last \"une heure, pas davantage\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que laisse comprendre le conseil d'éviter le sport dehors entre onze heures et seize heures ?",
+     "hint": "",
+     "key": "Que le milieu de journée est la période la plus risquée",
+     "distractors": [
+      "Que les salles seront plus fraîches après seize heures",
+      "Que les sportifs seront admis dans les salles à midi",
+      "Que la vague de chaleur prend fin à seize heures"
+     ],
+     "reason": "The staff advise against outdoor sport in that window, which implies the hottest hours are mid-day.",
+     "qtype": "inference"
+    }
+   ]
+  }
+ ]
+}

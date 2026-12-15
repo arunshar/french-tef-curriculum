@@ -1,0 +1,420 @@
+{
+ "chunk": "S16-20",
+ "texts": [
+  {
+   "num": 16,
+   "title": "The computer screen stays black",
+   "level": "A2",
+   "kind": "dialogue",
+   "topic": "technology",
+   "note": "Two speakers. A works at the library computer desk. B is the visitor. They use vous. Use two different voices, and speak clearly and slowly.",
+   "body": "A: Bonjour. Bienvenue au comptoir informatique de la bibliothèque. Quel est votre problème ?\n\nB: Bonjour. Hier soir, j'ai installé un nouveau programme sur mon ordinateur. Ce matin, l'écran est resté noir. J'ai redémarré deux fois, mais ça ne change rien.\n\nA: Vous avez branché le chargeur ?\n\nB: Oui, j'ai laissé l'ordinateur branché pendant une heure. La batterie n'est pas vide. Je pensais acheter un écran neuf, mais c'est cher.\n\nA: Ne l'achetez pas tout de suite. Je crois que l'écran marche bien. Le problème vient sûrement du programme. Nous allons l'enlever et remettre une version simple.\n\nB: Quand est-ce que je peux récupérer l'ordinateur ?\n\nA: Il sera prêt vendredi après seize heures.\n\nB: Ah, je travaille vendredi. Je vais passer samedi matin.\n\nA: D'accord. Le comptoir ouvre à dix heures le samedi. Apportez le papier de la garantie. Le service est gratuit, car la garantie dure encore un mois.",
+   "questions": [
+    {
+     "stem": "Qu'est-ce que le visiteur a fait avant la panne ?",
+     "hint": "",
+     "key": "Il a mis un nouveau logiciel sur l'ordinateur",
+     "distractors": [
+      "Il a débranché le chargeur pendant la nuit",
+      "Il a acheté un nouvel écran en ligne",
+      "Il a changé la batterie de l'appareil"
+     ],
+     "reason": "The visitor says \"j'ai installé un nouveau programme sur mon ordinateur.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi l'employé ne change-t-il pas l'écran ?",
+     "hint": "",
+     "key": "Il pense que la panne a une autre cause",
+     "distractors": [
+      "L'écran est trop cher pour la bibliothèque",
+      "Le visiteur a déjà acheté un écran neuf",
+      "Le comptoir répare seulement les chargeurs"
+     ],
+     "reason": "The employee says \"Je crois que l'écran marche bien. Le problème vient sûrement du programme.\" The listener must infer that the screen is not the cause.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pourquoi le visiteur ne vient-il pas vendredi ?",
+     "hint": "",
+     "key": "Il a du travail ce jour-là",
+     "distractors": [
+      "Le comptoir est fermé le vendredi",
+      "L'ordinateur n'est pas prêt avant samedi",
+      "Il part en voyage pour la fin de semaine"
+     ],
+     "reason": "The visitor says \"Ah, je travaille vendredi. Je vais passer samedi matin.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "À quelle heure le comptoir ouvre-t-il samedi ?",
+     "hint": "",
+     "key": "À dix heures",
+     "distractors": [
+      "À seize heures",
+      "À neuf heures",
+      "À midi"
+     ],
+     "reason": "The employee says \"Le comptoir ouvre à dix heures le samedi.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi le service est-il gratuit ?",
+     "hint": "",
+     "key": "L'ordinateur est encore couvert par la garantie",
+     "distractors": [
+      "Le visiteur a acheté l'ordinateur à la bibliothèque",
+      "La réparation dure moins d'une heure",
+      "Le programme est un cadeau de la bibliothèque"
+     ],
+     "reason": "The employee says \"Le service est gratuit, car la garantie dure encore un mois.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que va faire l'employé avec le programme ?",
+     "hint": "",
+     "key": "Le retirer et en choisir un plus simple",
+     "distractors": [
+      "Le garder et changer le chargeur",
+      "L'envoyer au service de la garantie",
+      "Le copier sur un écran neuf"
+     ],
+     "reason": "The employee says \"Nous allons l'enlever et remettre une version simple.\"",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 17,
+   "title": "Next week's film program",
+   "level": "A2",
+   "kind": "announcement",
+   "topic": "media",
+   "note": "One speaker. A community cinema host reads the weekly program, clearly and without rushing the days.",
+   "body": "Bonjour à tous. Voici le programme du cinéma de quartier de Sudbury pour la semaine prochaine.\n\nLundi, il n'y a pas de film, parce que la salle est prise par la réunion des voisins. Mardi, nous montrons un documentaire sur les parcs du pays. La séance commence à dix-neuf heures. Mercredi après-midi, un dessin animé pour les enfants passe à seize heures. Les parents peuvent rester dans la salle avec eux.\n\nJeudi soir, une journaliste de la radio locale vient parler de son travail. Après son exposé de vingt minutes, le public pourra poser des questions.\n\nVendredi, le club de lecture se retrouve à dix-huit heures. Les membres vont discuter du documentaire de mardi, mais dans la petite salle, pas dans la grande.\n\nPour samedi, le programme n'est pas sur notre site. Il sera sur le tableau, à l'entrée du cinéma. L'entrée est gratuite pour toutes les séances. Vous donnez seulement votre nom à l'accueil. Bonne semaine.",
+   "questions": [
+    {
+     "stem": "Pourquoi le cinéma ne passe-t-il aucun film lundi ?",
+     "hint": "",
+     "key": "Un autre groupe utilise la salle ce jour-là",
+     "distractors": [
+      "Le projecteur est en panne toute la journée",
+      "Le documentaire est déjà passé la semaine dernière",
+      "La journaliste de la radio est en retard"
+     ],
+     "reason": "The host says \"la salle est prise par la réunion des voisins.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "De quoi le club de lecture va-t-il parler vendredi ?",
+     "hint": "",
+     "key": "Du film sur les parcs vu le mardi",
+     "distractors": [
+      "Du travail de la journaliste de jeudi",
+      "Du dessin animé de mercredi",
+      "De la réunion des voisins de lundi"
+     ],
+     "reason": "The host says \"Les membres vont discuter du documentaire de mardi.\" The listener must link this film to the Tuesday film about the parks.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Où le club de lecture se réunit-il ?",
+     "hint": "",
+     "key": "Dans la plus petite des deux salles",
+     "distractors": [
+      "Dans la grande salle du documentaire",
+      "Dans le hall près du tableau",
+      "Dans la salle de la réunion des voisins"
+     ],
+     "reason": "The host says \"dans la petite salle, pas dans la grande.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Qui peut accompagner les enfants mercredi ?",
+     "hint": "",
+     "key": "Leurs parents, s'ils le souhaitent",
+     "distractors": [
+      "Les enfants du club de lecture",
+      "Le conseiller de la radio locale",
+      "Seulement les grands-parents"
+     ],
+     "reason": "The host says \"Les parents peuvent rester dans la salle avec eux.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Où faut-il regarder pour voir le programme de samedi ?",
+     "hint": "",
+     "key": "Sur un tableau près de la porte",
+     "distractors": [
+      "Sur le site Internet du cinéma",
+      "Dans le journal de la radio locale",
+      "Au bureau, auprès d'un employé"
+     ],
+     "reason": "The host says \"le programme n'est pas sur notre site. Il sera sur le tableau, à l'entrée du cinéma.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que doit faire une personne pour entrer ?",
+     "hint": "",
+     "key": "Dire son nom à l'accueil, sans payer",
+     "distractors": [
+      "Payer un billet en ligne avant mardi",
+      "Réserver sa place par téléphone lundi",
+      "Montrer une carte de membre du club"
+     ],
+     "reason": "The host says \"L'entrée est gratuite pour toutes les séances. Vous donnez seulement votre nom à l'accueil.\"",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 18,
+   "title": "A new time for the card",
+   "level": "A2",
+   "kind": "voicemail",
+   "topic": "government services",
+   "note": "One speaker. Nadia, a municipal clerk, leaves a voicemail for Monsieur Lefebvre. Slow down for the day, the time, and the counter number.",
+   "body": "Bonjour, monsieur Lefebvre. Ici Nadia, du bureau des services municipaux de Toronto. Vous avez demandé un rendez-vous pour renouveler votre carte de loisirs.\n\nVous préférez mardi matin, mais nous n'avons plus de place ce jour-là. J'ai trouvé une autre date. Votre rendez-vous est mercredi à quinze heures quinze, au comptoir 3. Attention, n'allez pas au comptoir 5, c'est le comptoir pour les permis.\n\nApportez une pièce d'identité et une preuve de votre adresse. Une facture d'électricité est suffisante. Quand le nom sur la facture n'est pas le vôtre, ajoutez une lettre courte avec votre nom et votre adresse.\n\nVenez dix minutes plus tôt. Quand vous ne venez pas, il faut téléphoner pour choisir un autre rendez-vous, car nous gardons votre dossier sept jours seulement. Le bureau est fermé samedi et dimanche. Rappelez-nous si vous n'avez pas tout compris.",
+   "questions": [
+    {
+     "stem": "Pourquoi Nadia téléphone-t-elle à monsieur Lefebvre ?",
+     "hint": "",
+     "key": "Elle lui propose un autre rendez-vous",
+     "distractors": [
+      "Elle l'avertit que sa carte est perdue",
+      "Elle lui demande de payer sa carte de loisirs",
+      "Elle annule sa demande de renouvellement"
+     ],
+     "reason": "Nadia says \"Vous préférez mardi matin, mais nous n'avons plus de place ce jour-là. J'ai trouvé une autre date.\" The listener must combine the two sentences to find the purpose of the call.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Quand est le rendez-vous ?",
+     "hint": "",
+     "key": "Mercredi, à trois heures et quart de l'après-midi",
+     "distractors": [
+      "Mardi, à trois heures et quart de l'après-midi",
+      "Mercredi, à cinq heures et quart de l'après-midi",
+      "Jeudi, à trois heures et quart de l'après-midi"
+     ],
+     "reason": "Nadia says \"Votre rendez-vous est mercredi à quinze heures quinze.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi monsieur Lefebvre ne doit-il pas aller au comptoir 5 ?",
+     "hint": "",
+     "key": "Ce comptoir sert à demander des permis",
+     "distractors": [
+      "Ce comptoir est fermé le mercredi",
+      "Ce comptoir reçoit seulement les clients du mardi",
+      "Ce comptoir est réservé aux factures d'électricité"
+     ],
+     "reason": "Nadia says \"n'allez pas au comptoir 5, c'est le comptoir pour les permis.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Dans quel cas faut-il ajouter une lettre ?",
+     "hint": "",
+     "key": "Quand la facture est au nom d'une autre personne",
+     "distractors": [
+      "Quand le client arrive en retard à son rendez-vous",
+      "Quand il oublie sa pièce d'identité à la maison",
+      "Quand il ne vient pas à son rendez-vous de mercredi"
+     ],
+     "reason": "Nadia says \"Quand le nom sur la facture n'est pas le vôtre, ajoutez une lettre courte.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que doit faire monsieur Lefebvre quand il ne vient pas au rendez-vous ?",
+     "hint": "",
+     "key": "Appeler le bureau pour fixer une autre date",
+     "distractors": [
+      "Revenir au bureau sans rendez-vous samedi",
+      "Envoyer sa lettre avant sept jours",
+      "Attendre que le bureau le rappelle"
+     ],
+     "reason": "Nadia says \"il faut téléphoner pour choisir un autre rendez-vous.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pendant combien de temps le bureau garde-t-il le dossier ?",
+     "hint": "",
+     "key": "Pendant une semaine",
+     "distractors": [
+      "Pendant un mois",
+      "Pendant trois jours",
+      "Pendant deux semaines"
+     ],
+     "reason": "Nadia says \"nous gardons votre dossier sept jours seulement.\"",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 19,
+   "title": "A normal day in Montréal",
+   "level": "A2",
+   "kind": "interview",
+   "topic": "daily life in Canada",
+   "note": "Two speakers. A is an interviewer. B is Amina, a resident. They use vous. Use two different voices, and speak clearly and slowly.",
+   "body": "A: Bonjour, Amina. Vous habitez à Montréal depuis janvier. Comment se passe une journée normale pour vous ?\n\nB: Bonjour. Le matin, je travaille dans une boulangerie du quartier. Je commence à six heures. L'après-midi, je vais à un cours de français. C'est nouveau, j'ai commencé le cours le mois dernier.\n\nA: Et le week-end, qu'est-ce que vous faites ?\n\nB: Samedi dernier, je suis allée au marché. J'ai parlé avec mes voisins et ils m'ont expliqué le tri des déchets. Maintenant, je sais qu'on sort le bac bleu le mardi, et le bac vert le jeudi.\n\nA: Vous sortez le soir ?\n\nB: Oui, je vais souvent à la bibliothèque, parce que j'aime lire des romans faciles. La semaine dernière, j'ai emprunté trois livres. J'ai aussi acheté un manteau chaud en février, parce que le matin, il fait très froid dehors.\n\nA: Vous allez rester dans ce quartier ?\n\nB: Oui. En mars, j'ai visité un autre quartier, mais je veux rester ici. Samedi prochain, mes amis vont organiser un repas et je vais apporter un dessert.",
+   "questions": [
+    {
+     "stem": "Qu'est-ce qu'Amina fait pendant l'après-midi ?",
+     "hint": "",
+     "key": "Elle apprend le français en classe",
+     "distractors": [
+      "Elle fait du pain dans une boulangerie",
+      "Elle emprunte des livres à la bibliothèque",
+      "Elle visite un autre quartier avec ses amis"
+     ],
+     "reason": "Amina says \"L'après-midi, je vais à un cours de français.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quel jour sort-on le bac vert ?",
+     "hint": "",
+     "key": "Deux jours après le bac bleu",
+     "distractors": [
+      "Le même jour que le bac bleu",
+      "Le lendemain du bac bleu",
+      "La veille du marché du samedi"
+     ],
+     "reason": "Amina says \"on sort le bac bleu le mardi, et le bac vert le jeudi.\" The listener must compare the two days.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pourquoi Amina a-t-elle acheté un manteau chaud ?",
+     "hint": "",
+     "key": "Le matin, la température est très basse",
+     "distractors": [
+      "Elle a froid dans la pièce de la boulangerie",
+      "Une voisine lui a conseillé d'en acheter un au marché",
+      "Elle a visité un quartier plus froid en mars"
+     ],
+     "reason": "Amina says \"j'ai aussi acheté un manteau chaud en février, parce que le matin, il fait très froid dehors.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que pense Amina de son quartier ?",
+     "hint": "",
+     "key": "Elle est contente d'y vivre",
+     "distractors": [
+      "Elle cherche un logement près de la bibliothèque",
+      "Elle préfère l'autre quartier visité en mars",
+      "Elle n'est pas sûre de son choix pour le moment"
+     ],
+     "reason": "Amina says \"j'ai visité un autre quartier, mais je veux rester ici.\" The listener must infer that she is happy where she lives.",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Qu'est-ce qu'Amina va apporter au repas ?",
+     "hint": "",
+     "key": "Quelque chose de sucré à manger",
+     "distractors": [
+      "Du pain de la boulangerie",
+      "Un jus de fruits pour tout le groupe",
+      "Une salade de légumes frais"
+     ],
+     "reason": "Amina says \"je vais apporter un dessert.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Combien de livres a-t-elle empruntés la semaine dernière ?",
+     "hint": "",
+     "key": "Elle en a emprunté trois",
+     "distractors": [
+      "Elle en a emprunté deux",
+      "Elle en a emprunté quatre",
+      "Elle en a emprunté six"
+     ],
+     "reason": "Amina says \"La semaine dernière, j'ai emprunté trois livres.\"",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 20,
+   "title": "Two workshops at the community center",
+   "level": "A2",
+   "kind": "short news",
+   "topic": "work",
+   "note": "One speaker. A radio news reader, neutral and steady. Speak clearly and slowly.",
+   "body": "Voici une nouvelle sur l'emploi à Vancouver. Lundi, le centre communautaire du quartier a organisé un premier atelier. Trente personnes sont venues. Elles ont écrit un court CV, puis elles ont fait une entrevue simulée. Une conseillère leur a expliqué comment parler de leurs études et de leur travail.\n\nLe centre propose maintenant un deuxième atelier jeudi prochain, de neuf heures à midi. Cette fois, le sujet sera les métiers de la santé et de l'éducation. Les participants doivent apporter un crayon et une copie de leur CV. Il y a seulement vingt places. Il faut s'inscrire à l'accueil avant mercredi soir, car le centre n'accepte pas les appels.\n\nVendredi, deux employeurs de la région vont rencontrer le public, de treize heures à quatorze heures, dans la salle 6. Attention, cette rencontre ne garantit pas un emploi. Les enfants ne peuvent pas entrer dans la salle pendant ces activités.",
+   "questions": [
+    {
+     "stem": "Qu'est-ce que la conseillère a expliqué lundi ?",
+     "hint": "",
+     "key": "Comment décrire sa formation et ses emplois",
+     "distractors": [
+      "Comment trouver du travail dans un hôpital",
+      "Comment remplir une demande d'inscription",
+      "Comment rencontrer deux employeurs de la région"
+     ],
+     "reason": "The reader says \"Une conseillère leur a expliqué comment parler de leurs études et de leur travail.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Qu'est-ce qui limite le nombre de personnes jeudi ?",
+     "hint": "",
+     "key": "Le centre a vingt places en tout",
+     "distractors": [
+      "La salle 6 est trop petite pour trente personnes",
+      "Les employeurs choisissent les participants",
+      "Seules les personnes venues lundi peuvent s'inscrire"
+     ],
+     "reason": "The reader says \"Il y a seulement vingt places.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quel sera le sujet du deuxième atelier ?",
+     "hint": "",
+     "key": "Les professions médicales et scolaires",
+     "distractors": [
+      "La préparation d'un entretien avec un employeur",
+      "L'écriture d'un CV de deux pages",
+      "Les emplois dans la construction et la cuisine"
+     ],
+     "reason": "The reader says \"le sujet sera les métiers de la santé et de l'éducation.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que doit faire une personne qui veut venir jeudi ?",
+     "hint": "",
+     "key": "Se présenter à l'accueil avant le soir de mercredi",
+     "distractors": [
+      "Téléphoner au centre le jeudi matin très tôt",
+      "Apporter son CV à la salle 6 dès vendredi",
+      "Écrire un court message à la conseillère"
+     ],
+     "reason": "The reader says \"Il faut s'inscrire à l'accueil avant mercredi soir, car le centre n'accepte pas les appels.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quelle différence y a-t-il entre l'atelier de lundi et la rencontre de vendredi ?",
+     "hint": "",
+     "key": "Lundi, on s'exerce, et vendredi, on voit des employeurs",
+     "distractors": [
+      "Lundi, il y a vingt personnes inscrites, et vendredi, il y en a trente",
+      "Lundi, les enfants peuvent entrer, et vendredi, ils restent dehors",
+      "Lundi, on parle des hôpitaux, et vendredi, des écoles"
+     ],
+     "reason": "The reader says \"Elles ont écrit un court CV, puis elles ont fait une entrevue simulée\" for Monday and \"deux employeurs de la région vont rencontrer le public\" for Friday.",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Que dit la nouvelle sur la rencontre de vendredi ?",
+     "hint": "",
+     "key": "Elle ne donne pas la certitude d'être embauché",
+     "distractors": [
+      "Elle dure deux heures dans la salle 6",
+      "Elle accueille volontiers les enfants du quartier",
+      "Elle a lieu à neuf heures, avant l'atelier"
+     ],
+     "reason": "The reader says \"cette rencontre ne garantit pas un emploi.\" The listener must infer that no one is sure to be hired.",
+     "qtype": "fact"
+    }
+   ]
+  }
+ ]
+}

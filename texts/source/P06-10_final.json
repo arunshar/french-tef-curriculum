@@ -1,0 +1,420 @@
+{
+ "chunk": "P06-10",
+ "texts": [
+  {
+   "num": 6,
+   "title": "Saturday cleanup",
+   "level": "A1",
+   "kind": "Email",
+   "topic": "Environment",
+   "note": "",
+   "body": "Objet : Nettoyage du parc samedi\n\nBonjour à tous,\n\nNotre immeuble organise un nettoyage du parc samedi matin. Nous nous retrouvons à 10 h devant la grande porte du parc. Vous devez porter des gants, mais nous donnons les sacs. Nous ramassons le papier, les bouteilles et le plastique. Le verre cassé est dangereux, donc personne ne le touche. Vers midi, nous mangeons des biscuits et nous prenons un chocolat chaud dans la salle commune. Les enfants viennent avec un adulte. Vous voulez venir ? Vous devez me répondre jeudi au plus tard.\n\nMerci,\nNadia Rahim\nComité vert",
+   "questions": [
+    {
+     "stem": "Que font les voisins samedi ?",
+     "hint": "What do the neighbors do on Saturday?",
+     "key": "Ils nettoient un espace vert du quartier",
+     "distractors": [
+      "Ils réparent la grande porte de l'immeuble",
+      "Ils vendent du papier et du plastique",
+      "Ils visitent un parc dans une autre ville"
+     ],
+     "reason": "The email says \"Notre immeuble organise un nettoyage du parc samedi matin.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Où les gens se retrouvent-ils ?",
+     "hint": "Where do people meet?",
+     "key": "Devant l'entrée principale du parc",
+     "distractors": [
+      "Dans la salle commune de l'immeuble",
+      "Au bureau du comité vert",
+      "Chez Nadia, au premier étage"
+     ],
+     "reason": "The email says \"Nous nous retrouvons à 10 h devant la grande porte du parc.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Qu'est-ce que les participants doivent apporter ?",
+     "hint": "What must participants bring?",
+     "key": "Des gants pour les mains",
+     "distractors": [
+      "Des sacs pour les déchets",
+      "Des bouteilles vides à recycler",
+      "Des biscuits pour les enfants"
+     ],
+     "reason": "The email says \"Vous devez porter des gants, mais nous donnons les sacs.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi personne ne touche-t-il le verre cassé ?",
+     "hint": "Why does nobody touch the broken glass?",
+     "key": "Parce qu'il peut blesser les gens",
+     "distractors": [
+      "Parce que les enfants le ramassent",
+      "Parce que le comité le ramasse samedi",
+      "Parce que les sacs sont trop petits"
+     ],
+     "reason": "The email says \"Le verre cassé est dangereux, donc personne ne le touche.\" The reader links \"dangereux\" to being able to hurt people.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Qui doit venir avec un adulte ?",
+     "hint": "Who must come with an adult?",
+     "key": "Les plus jeunes participants",
+     "distractors": [
+      "Les nouveaux voisins",
+      "Les membres du comité",
+      "Les personnes qui ramassent le verre"
+     ],
+     "reason": "The email says \"Les enfants viennent avec un adulte.\" The youngest participants are the children.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quand faut-il répondre au message ?",
+     "hint": "When must people answer Nadia?",
+     "key": "Deux jours avant le nettoyage",
+     "distractors": [
+      "Le samedi matin, à dix heures",
+      "Le lendemain du grand nettoyage",
+      "Vendredi soir, après le travail"
+     ],
+     "reason": "Nadia writes \"Vous devez me répondre jeudi au plus tard.\" The cleanup is on Saturday, so Thursday is two days before.",
+     "qtype": "inference"
+    }
+   ]
+  },
+  {
+   "num": 7,
+   "title": "Library computers",
+   "level": "A1",
+   "kind": "Notice",
+   "topic": "Technology",
+   "note": "",
+   "body": "Avis : les ordinateurs de la bibliothèque\n\nÀ Halifax, la bibliothèque a huit ordinateurs gratuits. Chaque personne a une heure par jour. Vous devez réserver une place à l'accueil ou sur le site bibliohalifax.example. Vous devez aussi montrer votre carte de la bibliothèque.\n\nLes ordinateurs ne sont pas pour tout le monde l'après-midi. De 16 h à 18 h, ils sont pour les élèves qui font leurs devoirs. Le Wi-Fi est gratuit dans tout le bâtiment.\n\nL'impression en noir et blanc coûte un dollar pour cinq pages. L'impression en couleur coûte un dollar par page. Vous devez arriver cinq minutes avant votre heure.",
+   "questions": [
+    {
+     "stem": "Combien d'ordinateurs gratuits la bibliothèque a-t-elle ?",
+     "hint": "How many free computers does the library have?",
+     "key": "Huit ordinateurs pour le public",
+     "distractors": [
+      "Cinq ordinateurs pour le public",
+      "Seize ordinateurs pour le public",
+      "Dix-huit ordinateurs pour le public"
+     ],
+     "reason": "The notice says \"À Halifax, la bibliothèque a huit ordinateurs gratuits.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Combien de temps une personne peut-elle utiliser un ordinateur ?",
+     "hint": "How long can a person use a computer?",
+     "key": "Soixante minutes chaque jour",
+     "distractors": [
+      "Trente minutes chaque jour",
+      "Deux heures chaque jour",
+      "Cinq minutes chaque jour"
+     ],
+     "reason": "The notice says \"Chaque personne a une heure par jour.\" One hour is sixty minutes.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que doit montrer le visiteur ?",
+     "hint": "What must the visitor show?",
+     "key": "Sa carte de membre de la bibliothèque",
+     "distractors": [
+      "Sa carte d'élève de l'école du quartier",
+      "Son passeport canadien encore valide",
+      "Un reçu de paiement pour le Wi-Fi"
+     ],
+     "reason": "The notice says \"Vous devez aussi montrer votre carte de la bibliothèque.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Une personne imprime dix pages en noir et blanc. Quel est le prix ?",
+     "hint": "Someone prints ten black-and-white pages. How much does she pay?",
+     "key": "Deux dollars en tout",
+     "distractors": [
+      "Dix dollars en tout",
+      "Un dollar en tout",
+      "Cinq dollars en tout"
+     ],
+     "reason": "The notice says \"un dollar pour cinq pages\". Ten pages are two groups of five, so the price is two dollars.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pour qui sont les ordinateurs de 16 h à 18 h ?",
+     "hint": "Who are the computers for from 16 h to 18 h?",
+     "key": "Pour les jeunes qui étudient",
+     "distractors": [
+      "Pour les personnes qui impriment en couleur",
+      "Pour les employés de la bibliothèque",
+      "Pour les parents des élèves"
+     ],
+     "reason": "The notice says \"De 16 h à 18 h, ils sont pour les élèves qui font leurs devoirs.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quand faut-il arriver à la bibliothèque ?",
+     "hint": "When must you arrive at the library?",
+     "key": "Un peu avant le début de sa réservation",
+     "distractors": [
+      "Une heure avant la fermeture de la salle",
+      "Cinq minutes après le début de son heure",
+      "À 16 h, avec les élèves de l'école"
+     ],
+     "reason": "The notice says \"Vous devez arriver cinq minutes avant votre heure.\"",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 8,
+   "title": "Neighborhood paper",
+   "level": "A1",
+   "kind": "Short message",
+   "topic": "Media",
+   "note": "",
+   "body": "Bonjour Samir,\n\nLe journal de notre quartier cherche des bénévoles pour le numéro d'avril. Nous écrivons de petits articles sur les magasins de la rue Main, à Vancouver. La réunion est jeudi à 19 h, à la bibliothèque, dans la salle 2. Elle dure une heure. Vous n'avez pas besoin d'expérience, mais vous devez avoir une idée d'article. Le journal est gratuit. Il sort le premier lundi de chaque mois. Voulez-vous participer ? Vous devez me répondre avant mercredi.\n\nAmélie",
+   "questions": [
+    {
+     "stem": "Qui Amélie cherche-t-elle ?",
+     "hint": "Who is Amélie looking for?",
+     "key": "Des personnes qui travaillent gratuitement",
+     "distractors": [
+      "Des journalistes avec dix ans d'expérience",
+      "Des commerçants pour la rue Main",
+      "Des imprimeurs pour le numéro d'avril"
+     ],
+     "reason": "Amélie writes \"Le journal de notre quartier cherche des bénévoles\". Volunteers help without pay.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Sur quoi les articles portent-ils ?",
+     "hint": "What are the articles about?",
+     "key": "Sur les commerces d'une rue de Vancouver",
+     "distractors": [
+      "Sur les livres de la bibliothèque du quartier",
+      "Sur les musées du centre-ville de Vancouver",
+      "Sur les sports et les clubs du quartier"
+     ],
+     "reason": "Amélie writes \"de petits articles sur les magasins de la rue Main, à Vancouver.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Où a lieu la réunion ?",
+     "hint": "Where is the meeting?",
+     "key": "Dans une salle de la bibliothèque",
+     "distractors": [
+      "Dans un petit magasin de la rue Main",
+      "Au bureau du journal du quartier",
+      "Chez Samir, jeudi en fin de soirée"
+     ],
+     "reason": "Amélie writes \"La réunion est jeudi à 19 h, à la bibliothèque, dans la salle 2.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "À quelle heure la réunion finit-elle ?",
+     "hint": "What time does the meeting end?",
+     "key": "À vingt heures",
+     "distractors": [
+      "À dix-neuf heures",
+      "À vingt et une heures",
+      "À dix-huit heures"
+     ],
+     "reason": "The meeting starts \"jeudi à 19 h\" and \"Elle dure une heure\", so it ends at 20 h.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que doit préparer Samir ?",
+     "hint": "What must Samir prepare?",
+     "key": "Un sujet pour un article",
+     "distractors": [
+      "Un diplôme de journalisme récent",
+      "Un article déjà écrit et corrigé",
+      "Un texte de présentation de lui-même"
+     ],
+     "reason": "Amélie writes \"vous devez avoir une idée d'article\". An idea for an article is a topic.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quand le journal sort-il ?",
+     "hint": "When does the paper come out?",
+     "key": "Au début de chaque mois",
+     "distractors": [
+      "À la fin de chaque mois",
+      "Chaque semaine, le lundi",
+      "Seulement au mois d'avril"
+     ],
+     "reason": "Amélie writes \"Il sort le premier lundi de chaque mois.\" The first Monday is at the start of the month.",
+     "qtype": "inference"
+    }
+   ]
+  },
+  {
+   "num": 9,
+   "title": "Social insurance session",
+   "level": "A1",
+   "kind": "Ad",
+   "topic": "Government services",
+   "note": "",
+   "body": "Séance gratuite : le numéro d'assurance sociale\n\nLe centre communautaire de Winnipeg organise une séance d'information le jeudi 8 avril, de 14 h à 15 h 30. La séance a lieu au centre, au 80, rue Prince. Une employée explique comment demander un numéro d'assurance sociale à Service Canada. Vous devez apporter votre passeport et un papier avec votre adresse. Vous n'avez pas de passeport ? Vous pouvez montrer un autre document avec votre nom et votre photo. Il y a peu de places, donc vous devez vous inscrire sur le site winnipeg-info.example ou téléphoner au 204-555-0199. Les enfants ne peuvent pas demander de numéro ce jour-là.",
+   "questions": [
+    {
+     "stem": "Que fait l'employée pendant la séance ?",
+     "hint": "What does the employee do during the session?",
+     "key": "Elle explique comment faire une demande au gouvernement",
+     "distractors": [
+      "Elle remet un passeport canadien aux visiteurs",
+      "Elle remet un numéro à chaque enfant présent",
+      "Elle change l'adresse de tous les participants"
+     ],
+     "reason": "The ad says \"Une employée explique comment demander un numéro d'assurance sociale à Service Canada.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Combien de temps dure la séance ?",
+     "hint": "How long is the session?",
+     "key": "Une heure et demie",
+     "distractors": [
+      "Une heure seulement",
+      "Deux heures et demie",
+      "Trente minutes"
+     ],
+     "reason": "The ad says \"de 14 h à 15 h 30\". From 14 h to 15 h 30 is one and a half hours.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Où se passe la séance ?",
+     "hint": "Where is the session?",
+     "key": "Dans un centre de quartier de la rue Prince",
+     "distractors": [
+      "Au bureau de Service Canada de Winnipeg",
+      "Dans une école de la rue Prince",
+      "Au centre communautaire de la rue Main"
+     ],
+     "reason": "The ad says \"La séance a lieu au centre, au 80, rue Prince.\" and the centre is \"Le centre communautaire de Winnipeg\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Qu'est-ce qui peut remplacer le passeport ?",
+     "hint": "What can a person without a passport show?",
+     "key": "Une pièce d'identité avec sa photo",
+     "distractors": [
+      "Un deuxième papier avec son adresse",
+      "Une lettre de l'employée du centre",
+      "Le passeport d'un membre de sa famille"
+     ],
+     "reason": "The ad says \"Si vous n'avez pas de passeport, vous pouvez montrer un autre document avec votre nom et votre photo.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi faut-il s'inscrire ?",
+     "hint": "Why must people register?",
+     "key": "Parce que tout le monde ne peut pas entrer",
+     "distractors": [
+      "Parce que la séance est payante pour tous",
+      "Parce que le centre est fermé au grand public",
+      "Parce que Service Canada reçoit tous les noms"
+     ],
+     "reason": "The ad says \"Il y a peu de places, donc vous devez vous inscrire\". Few seats means not everyone can come in.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que se passe-t-il pour les enfants ?",
+     "hint": "What happens for the children?",
+     "key": "Ils ne peuvent pas faire cette demande",
+     "distractors": [
+      "Ils passent avant les adultes",
+      "Ils restent seuls dans une autre salle",
+      "Ils ont un numéro gratuit à la fin"
+     ],
+     "reason": "The ad says \"Les enfants ne peuvent pas demander de numéro ce jour-là.\"",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 10,
+   "title": "Skating class",
+   "level": "A1",
+   "kind": "Email",
+   "topic": "Daily life in Canada",
+   "note": "",
+   "body": "Objet : Votre cours de patin\n\nBonjour,\n\nVotre inscription au cours de patin du samedi est confirmée. Le premier cours est le 9 janvier à 11 h, à la patinoire du parc. Il dure 45 minutes. Vous pouvez louer des patins sur place pour 6 dollars, ou vous pouvez utiliser vos patins. Vous devez porter un casque, des gants et des vêtements chauds. Les parents attendent dans la cafétéria, car il fait froid près de la glace. Le stationnement est payant. En cas de tempête, nous écrivons à tous les participants avant 9 h. Pour annuler, vous devez écrire à patin@parc.example.\n\nBonne journée,\nL'équipe du parc",
+   "questions": [
+    {
+     "stem": "Que confirme ce courriel ?",
+     "hint": "What does this email confirm?",
+     "key": "Une inscription à une activité sportive",
+     "distractors": [
+      "Un emploi à la patinoire du parc",
+      "Une location de patins pour un mois",
+      "Un match de hockey le samedi"
+     ],
+     "reason": "The email says \"Votre inscription au cours de patin du samedi est confirmée.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quand a lieu le premier cours ?",
+     "hint": "When is the first class?",
+     "key": "Le 9 janvier, en fin de matinée",
+     "distractors": [
+      "Le 9 janvier, en début d'après-midi",
+      "Le 11 janvier, en fin de matinée",
+      "Le 9 décembre, en fin de matinée"
+     ],
+     "reason": "The email says \"Le premier cours est le 9 janvier à 11 h\". 11 h is late morning.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "À quelle heure le premier cours finit-il ?",
+     "hint": "What time does the first class end?",
+     "key": "À midi moins le quart",
+     "distractors": [
+      "À onze heures et quart",
+      "À onze heures trente",
+      "À douze heures quinze"
+     ],
+     "reason": "The class starts \"à 11 h\" and \"Il dure 45 minutes\", so it ends at 11 h 45, which is a quarter to noon.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Deux participants louent des patins. Combien coûte la location en tout ?",
+     "hint": "Two skaters rent skates. How much do they pay in total?",
+     "key": "Douze dollars en tout",
+     "distractors": [
+      "Six dollars en tout",
+      "Quarante-cinq dollars en tout",
+      "Quinze dollars en tout"
+     ],
+     "reason": "The email says \"louer des patins sur place pour 6 dollars\". Two rentals cost twice six dollars.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Où les parents attendent-ils ?",
+     "hint": "Where do the parents wait?",
+     "key": "Dans un endroit chaud, loin de la glace",
+     "distractors": [
+      "Près de la glace, sur un banc",
+      "Dans leur voiture, au stationnement",
+      "Dans la salle de location des patins"
+     ],
+     "reason": "The email says \"Les parents attendent dans la cafétéria, car il fait froid près de la glace.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que se passe-t-il en cas de tempête ?",
+     "hint": "What happens if there is a storm?",
+     "key": "Le parc écrit un message aux participants",
+     "distractors": [
+      "Le parc écrit aux participants après le cours",
+      "Le cours commence plus tôt, à 9 h",
+      "Le parc rembourse la location des patins"
+     ],
+     "reason": "The email says \"En cas de tempête, nous écrivons à tous les participants avant 9 h.\"",
+     "qtype": "fact"
+    }
+   ]
+  }
+ ]
+}

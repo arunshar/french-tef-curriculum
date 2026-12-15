@@ -1,0 +1,480 @@
+{
+ "chunk": "P26-30",
+ "texts": [
+  {
+   "num": 26,
+   "title": "La collecte des déchets de jardin",
+   "level": "B1",
+   "kind": "Notice",
+   "topic": "Environment",
+   "note": "",
+   "body": "Avis de la Ville d'Edmonton, quartier de Strathcona\n\nÀ partir du lundi 7 octobre, la collecte des déchets de jardin change. Les feuilles, l'herbe coupée et les petites branches vont maintenant dans le bac vert. Il ne faut plus les laisser dans des sacs au bord du trottoir, car les camions ne les ramassent plus. Le bac vert est vidé un lundi sur deux. Les deux prochains passages ont lieu le 7 et le 21 octobre.\n\nPour les branches, la règle est précise. Elles doivent mesurer moins d'un mètre et moins de deux centimètres d'épaisseur. Attachez-les avec de la ficelle et posez le paquet à côté du bac. Un paquet qui dépasse ces mesures reste sur place. Les sacs en plastique sont toujours refusés, même s'ils sont biodégradables. Les machines du centre de compost ne les séparent pas bien du reste.\n\nN'ajoutez jamais de terre ni de pierres dans le bac vert. Les restes de cuisine y reviendront le 4 novembre. Jusque-là, mettez-les dans le bac noir. Le bac bleu de recyclage ne change pas.\n\nVotre bac vert est cassé ? Commandez-en un nouveau sur le site de la Ville avant le 20 septembre, car la livraison prend dix jours. Le jour de la collecte, sortez le bac avant 7 h. Les équipes passent une seule fois, donc un bac sorti trop tard attendra deux semaines.",
+   "questions": [
+    {
+     "stem": "Qu'est-ce qui change pour les déchets de jardin à partir du 7 octobre ?",
+     "hint": "",
+     "key": "Les habitants les mettent dans un bac, et non plus dans des sacs",
+     "distractors": [
+      "Les camions passent maintenant chaque lundi, dès sept heures",
+      "Les restes de cuisine sont acceptés avec les feuilles dès octobre",
+      "Les branches doivent être coupées par les équipes de la Ville"
+     ],
+     "reason": "The notice says the leaves, grass and small branches now go in the green bin and no longer in bags at the curb. The learner must see the change as a whole.",
+     "qtype": "main idea"
+    },
+    {
+     "stem": "Combien de fois la Ville vide-t-elle le bac vert en octobre ?",
+     "hint": "",
+     "key": "Deux fois, avec quatorze jours entre les deux passages du mois",
+     "distractors": [
+      "Quatre fois, un passage chaque lundi du mois d'octobre",
+      "Une fois, le premier lundi du mois seulement, le 7",
+      "Deux fois, avec sept jours entre les deux passages"
+     ],
+     "reason": "The notice says the bin is emptied one Monday in two, on 7 and 21 October. The learner must work out that the two passes are fourteen days apart.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Un résident prépare un paquet de branches d'un mètre cinquante, attaché avec de la ficelle. Que va-t-il arriver ?",
+     "hint": "",
+     "key": "Le paquet restera sur place, car les branches sont trop longues",
+     "distractors": [
+      "Le paquet sera ramassé, car la ficelle suffit pour le tenir en un seul morceau",
+      "Le paquet partira avec le recyclage bleu, le lundi suivant",
+      "Les équipes couperont les branches et les emporteront ensuite"
+     ],
+     "reason": "Branches must be under one meter, and a bundle \"qui dépasse ces mesures reste sur place\". The learner must compare 1.5 meters with the limit.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pourquoi la Ville refuse-t-elle les sacs biodégradables ?",
+     "hint": "",
+     "key": "Le matériel du compost a du mal à les trier ensuite",
+     "distractors": [
+      "Ils coûtent plus cher à la Ville que les bacs",
+      "Ils s'envolent au bord de la rue quand il y a du vent",
+      "Ils se déchirent quand les camions les soulèvent"
+     ],
+     "reason": "The notice says \"Les machines du centre de compost ne les séparent pas bien du reste.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Où faut-il mettre les restes de cuisine pendant le mois d'octobre ?",
+     "hint": "",
+     "key": "Dans le contenant noir, jusqu'au 4 novembre",
+     "distractors": [
+      "Dans le contenant bleu, avec le recyclage",
+      "Dans le contenant vert, avec les feuilles, dès le 7 octobre",
+      "Au bord du trottoir, dans un sac biodégradable"
+     ],
+     "reason": "The notice says kitchen waste returns to the green bin on 4 November and goes in the black bin until then. The learner must combine the two sentences.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pourquoi faut-il commander un bac neuf avant le 20 septembre ?",
+     "hint": "",
+     "key": "Pour que le bac neuf soit livré avant le premier passage",
+     "distractors": [
+      "Parce que le bac coûte plus cher après cette date limite",
+      "Parce que les restes de cuisine reviennent ce jour-là, le 20",
+      "Parce que la livraison se fait seulement le lundi matin"
+     ],
+     "reason": "Delivery takes ten days and the new service starts on 7 October. The learner must see that an order before 20 September arrives in time.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Un résident sort son bac vert à 8 h le lundi 21 octobre. Que se passe-t-il ?",
+     "hint": "",
+     "key": "Le bac est sorti trop tard, donc il sera vidé seulement le 4 novembre",
+     "distractors": [
+      "Les équipes reviennent l'après-midi pour le prendre et le vider",
+      "Le bac sera vidé le lundi suivant, le 28 octobre, comme d'habitude",
+      "Les équipes le ramassent, mais laissent les feuilles sur le trottoir"
+     ],
+     "reason": "The bin must be out before 7 h, the crews pass only once, and the next pass is two weeks later. The learner must combine these three details.",
+     "qtype": "inference"
+    }
+   ]
+  },
+  {
+   "num": 27,
+   "title": "Des ordinateurs portables à la bibliothèque",
+   "level": "B1",
+   "kind": "Article",
+   "topic": "Technology",
+   "note": "",
+   "body": "La bibliothèque centrale de Vancouver, sur la rue Georgia, prête maintenant des ordinateurs portables. Le service existe depuis le 1er septembre et s'adresse aux adultes qui ont une carte de membre active. Chaque personne garde l'appareil sept jours. Le prêt ne se renouvelle pas, et un retard coûte 2 dollars par jour, jusqu'à 20 dollars.\n\nLes ordinateurs contiennent un traitement de texte, un tableur et un navigateur, mais aucun logiciel de montage vidéo. On peut enregistrer ses fichiers sur une clé USB ou dans un espace en ligne. Attention : à la fin du prêt, l'appareil efface tout ce qui reste sur le disque, et le personnel ne peut rien récupérer.\n\nPour emprunter, il faut présenter sa carte et une pièce d'identité avec photo au comptoir du deuxième étage. Les mineurs sont exclus du service, même si un parent donne son accord. Quand tous les appareils sont sortis, le personnel ouvre une liste d'attente le samedi et appelle chaque personne à son tour. Celle-ci a deux heures pour venir. Ensuite, l'ordinateur passe au suivant.\n\nLa bibliothèque possède quarante ordinateurs. Dix restent sur place pour les ateliers du jeudi soir, et les trente autres partent à la maison.",
+   "questions": [
+    {
+     "stem": "Quel est le sujet principal de l'article ?",
+     "hint": "",
+     "key": "Un service de prêt d'ordinateurs, réservé aux adultes membres",
+     "distractors": [
+      "Les frais de retard, qui ont doublé ce mois-ci",
+      "Les ateliers du jeudi soir, qui seront bientôt offerts à la maison",
+      "La vente des vieux ordinateurs de la bibliothèque à ses membres"
+     ],
+     "reason": "The article presents a new laptop loan service and then lists its conditions, such as the card, the seven days and the late fee.",
+     "qtype": "main idea"
+    },
+    {
+     "stem": "Un membre rend l'appareil avec trois jours de retard. Combien doit-il payer ?",
+     "hint": "",
+     "key": "Six dollars pour les trois jours de retard",
+     "distractors": [
+      "Deux dollars, car seul le premier jour compte",
+      "Vingt dollars, car le plafond s'applique d'un coup",
+      "Trois dollars, soit un dollar par jour de retard"
+     ],
+     "reason": "A delay costs \"2 dollars par jour\", so three days cost six dollars. The learner must multiply the daily fee.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que doit faire l'emprunteur avant de rendre l'ordinateur ?",
+     "hint": "",
+     "key": "Copier ses documents sur une clé ou en ligne, car le disque est vidé",
+     "distractors": [
+      "Effacer lui-même les logiciels installés par le personnel de la bibliothèque",
+      "Demander au personnel de sauvegarder ses fichiers sur le serveur central",
+      "Remplir un formulaire au comptoir pour renouveler le prêt"
+     ],
+     "reason": "The device erases the disk at the end of the loan and staff cannot recover anything, while files can be saved on a USB key or online. The learner must combine both sentences.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Une adulte a une carte active et veut monter un film de vacances avec un appareil prêté. Quel problème rencontrera-t-elle ?",
+     "hint": "",
+     "key": "Il manque le programme de montage nécessaire pour ce travail",
+     "distractors": [
+      "Elle devra payer un supplément pour le logiciel",
+      "Elle devra attendre la fin du prêt pour enregistrer son film",
+      "Les adultes ne peuvent pas emprunter ce modèle d'appareil"
+     ],
+     "reason": "The laptops have a word processor, a spreadsheet and a browser, but no video-editing software. The learner must infer that a film cannot be edited.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Dans le troisième paragraphe, que désigne le mot « Celle-ci » ?",
+     "hint": "",
+     "key": "La personne que le personnel vient d'appeler",
+     "distractors": [
+      "La carte de membre qu'on présente au comptoir",
+      "La pièce d'identité avec une photo récente",
+      "La liste d'attente que le personnel ouvre le samedi"
+     ],
+     "reason": "Staff call each person in turn, and \"Celle-ci a deux heures pour venir\". Only the person called can come and get the computer.",
+     "qtype": "reference"
+    },
+    {
+     "stem": "Quelle part des ordinateurs sert au prêt à la maison ?",
+     "hint": "",
+     "key": "Les trois quarts des appareils",
+     "distractors": [
+      "La moitié des quarante appareils",
+      "Un quart des quarante appareils",
+      "Les deux tiers des appareils"
+     ],
+     "reason": "Ten of the forty computers stay for workshops and thirty go home. The learner must work out that thirty of forty is three quarters.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que doit montrer un adulte au comptoir du deuxième étage ?",
+     "hint": "",
+     "key": "Sa carte de la bibliothèque et un document officiel avec sa photo",
+     "distractors": [
+      "Sa carte de la bibliothèque et une lettre signée par un parent",
+      "Un document officiel et une preuve de paiement pour les retards",
+      "Une pièce avec photo et la preuve d'une inscription à l'atelier"
+     ],
+     "reason": "The article says to present the card and an ID with a photo at the second-floor counter.",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 28,
+   "title": "Des titres qui racontent le fait",
+   "level": "B1",
+   "kind": "Opinion",
+   "topic": "Media",
+   "note": "",
+   "body": "Chaque matin, à Hamilton, je lis les nouvelles locales sur une application gratuite. Hier, un titre annonçait « Chaos total sur la rue King ». J'ai donc ouvert l'article, et j'y ai appris qu'un feu de circulation était en panne depuis quarante minutes. Les voitures avançaient lentement, et personne n'était blessé. Pourtant, le titre parlait d'une catastrophe.\n\nCe genre d'écart me dérange. Un titre devrait résumer le fait, et non le grossir pour attirer des clics. Or beaucoup de lecteurs s'arrêtent au titre. Ils n'ont pas le temps de lire dix lignes qui corrigent l'impression du départ, et ils gardent donc une idée fausse de la situation.\n\nJe ne rejette pas les nouvelles locales. J'en ai besoin pour savoir si mon autobus est détourné ou si l'école de ma fille ferme à cause de la neige. Je demande seulement un titre fidèle au fait, puis une première phrase qui dit quoi, où et depuis quand. Sous le titre, je voudrais aussi voir le nom du journaliste et l'heure de la dernière mise à jour.\n\nEnfin, l'application devrait séparer les alertes urgentes des articles ordinaires. Une panne de feu ne mérite pas le même signal qu'un avertissement de tornade. Si tout paraît grave, les lecteurs ne reconnaissent plus ce qui l'est vraiment. À mon avis, une alerte rare est plus utile qu'une alerte constante.\n\nSophie Nguyen",
+   "questions": [
+    {
+     "stem": "Que s'est-il passé sur la rue King, d'après l'auteure ?",
+     "hint": "",
+     "key": "Un feu ne marchait plus et les voitures roulaient doucement",
+     "distractors": [
+      "Une tornade a coupé la rue pendant plus d'une heure",
+      "Deux voitures sont entrées en collision, sans aucun blessé",
+      "Un autobus était détourné à cause d'une forte tempête de neige"
+     ],
+     "reason": "The article says a traffic light was out for forty minutes, cars moved slowly and nobody was hurt.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quelle est l'attitude de l'auteure envers les nouvelles locales ?",
+     "hint": "",
+     "key": "Elle les juge utiles, mais veut des titres plus justes",
+     "distractors": [
+      "Elle les trouve inutiles et elle a cessé de les lire",
+      "Elle les lit seulement quand une alerte signale un danger",
+      "Elle les croit plus fiables que les journaux imprimés"
+     ],
+     "reason": "She says \"Je ne rejette pas les nouvelles locales\" and then asks for a faithful title. The learner must combine her need with her demand.",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Pourquoi un titre exagéré est-il un problème pour les lecteurs pressés ?",
+     "hint": "",
+     "key": "Ils s'arrêtent au titre et gardent une image inexacte de la situation",
+     "distractors": [
+      "Ils lisent l'article, mais ils oublient ensuite le titre",
+      "Ils partagent la nouvelle avant la fin de la mise à jour du texte",
+      "Ils lisent une ancienne nouvelle, car l'heure de la mise à jour est cachée"
+     ],
+     "reason": "Many readers stop at the title, have no time for the ten lines that correct it, and keep a false idea. The learner must link the two sentences.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Dans le deuxième paragraphe, que désignent « dix lignes qui corrigent l'impression du départ » ?",
+     "hint": "",
+     "key": "Le texte de l'article, qui rétablit les faits exacts",
+     "distractors": [
+      "Les alertes urgentes, qui apparaissent avant les articles",
+      "Le nom du journaliste et l'heure de la mise à jour",
+      "Les messages des lecteurs, qui critiquent l'application"
+     ],
+     "reason": "The ten lines correct the impression left by the title, so they are the body of the article. The phrase refers back to the article she opened.",
+     "qtype": "reference"
+    },
+    {
+     "stem": "Pourquoi l'auteure parle-t-elle de son autobus et de l'école de sa fille ?",
+     "hint": "",
+     "key": "Pour montrer que ces nouvelles lui servent dans sa vie de tous les jours",
+     "distractors": [
+      "Pour demander que l'application parle davantage des transports",
+      "Pour prouver que les écoles ferment trop souvent en hiver",
+      "Pour se plaindre du service d'autobus dans toute la ville"
+     ],
+     "reason": "She gives these two examples right after saying she does not reject local news. They show why she needs it.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Quelle différence l'auteure fait-elle entre une panne de feu de circulation et un avertissement de tornade ?",
+     "hint": "",
+     "key": "La tornade exige une alerte spéciale, mais pas la panne de feu",
+     "distractors": [
+      "La panne est plus dangereuse, car elle touche plus de gens",
+      "Les deux demandent une alerte, mais à des heures différentes",
+      "La tornade touche moins de gens, donc elle demande un signal plus discret"
+     ],
+     "reason": "She writes that a traffic-light failure \"ne mérite pas le même signal qu'un avertissement de tornade\". The learner must see the difference in urgency.",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Quelle est l'idée centrale du texte ?",
+     "hint": "",
+     "key": "Un média en ligne doit rester fidèle aux faits et trier ses alertes",
+     "distractors": [
+      "Les applications gratuites devraient disparaître au profit des journaux",
+      "Les lecteurs pressés devraient lire chaque article jusqu'au bout",
+      "Les nouvelles locales devraient laisser la place aux nouvelles nationales"
+     ],
+     "reason": "She asks for faithful titles, a clear first sentence, a byline and separate urgent alerts. All the demands aim at accurate and well-ranked information.",
+     "qtype": "main idea"
+    }
+   ]
+  },
+  {
+   "num": 29,
+   "title": "Un document manque au dossier",
+   "level": "B1",
+   "kind": "Email",
+   "topic": "Government services",
+   "note": "",
+   "body": "Objet : Document manquant pour votre permis\n\nBonjour Madame Traoré,\n\nVotre demande de permis de conduire du Nouveau-Brunswick est arrivée au centre de services de Moncton le 3 novembre. Elle est incomplète, car la preuve de résidence manque. Ce document doit dater de moins de trois mois. Une facture d'électricité ou un relevé bancaire convient, mais une lettre d'un ami ne suffit pas.\n\nVoici les étapes à suivre. D'abord, trouvez un document qui porte votre nom et votre adresse actuelle. Ensuite, déposez-le au comptoir, du lundi au vendredi, de 9 h à 16 h, ou téléversez-le dans votre compte en ligne. Une copie lisible suffit, donc ne postez pas l'original. Enfin, faites-le avant le 24 novembre. Après cette date, votre demande sera fermée, vous devrez tout recommencer et les frais de 85 dollars ne seront pas remboursés.\n\nVotre examen de la vue est déjà réussi, et vous n'avez pas à le repasser. L'examen écrit est prévu le 2 décembre à 13 h 15, en salle B, mais seulement si votre dossier est complet à ce moment. Arrivez quinze minutes plus tôt avec votre passeport. Le téléphone et les notes sont interdits dans la salle.\n\nPour une question sur le dossier, écrivez à permis.moncton@exemple.ca et indiquez le numéro NB-44921. Le personnel au téléphone ne donne aucune information sur l'état d'un dossier.\n\nService des permis",
+   "questions": [
+    {
+     "stem": "Pourquoi le service écrit-il à Madame Traoré ?",
+     "hint": "",
+     "key": "Pour lui demander une pièce qui manque à sa demande",
+     "distractors": [
+      "Pour lui annoncer que son permis est prêt à Moncton",
+      "Pour lui rappeler la date de son examen de la vue",
+      "Pour lui expliquer comment payer les frais de 85 dollars"
+     ],
+     "reason": "The email says the application is incomplete because the proof of residence is missing, and then explains how to send it.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Lequel de ces documents Madame Traoré peut-elle fournir comme preuve de résidence ?",
+     "hint": "",
+     "key": "Un relevé de sa banque, daté du mois dernier",
+     "distractors": [
+      "Une lettre d'un ami, datée de la semaine passée",
+      "Une facture d'électricité datée de l'an dernier",
+      "Une copie de son passeport, sans adresse"
+     ],
+     "reason": "A bank statement is accepted if it is dated within three months. A friend's letter does not suffice and an old bill is too old.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que se passera-t-il si Madame Traoré apporte le document le 26 novembre ?",
+     "hint": "",
+     "key": "Sa demande sera fermée et elle perdra les 85 dollars",
+     "distractors": [
+      "Elle passera l'examen écrit, mais avec un retard de quinze minutes",
+      "Elle devra seulement repasser l'examen de la vue",
+      "Elle obtiendra un remboursement partiel des frais"
+     ],
+     "reason": "After 24 November the application is closed, she must start again and the fee is not refunded. The learner must apply the deadline to 26 November.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Quelle différence y a-t-il entre l'examen de la vue et l'examen écrit ?",
+     "hint": "",
+     "key": "Le premier est déjà réussi, le second dépend du dossier",
+     "distractors": [
+      "Le premier est à refaire, et le second est déjà accepté",
+      "Le premier a lieu en salle B, le second au comptoir",
+      "Le premier coûte 85 dollars, le second est gratuit"
+     ],
+     "reason": "The eye test is passed and need not be repeated, while the written exam takes place only if the file is complete.",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Dans quelle condition Madame Traoré passera-t-elle l'examen écrit le 2 décembre ?",
+     "hint": "",
+     "key": "Si la preuve d'adresse est remise avant la date limite",
+     "distractors": [
+      "Si elle repasse d'abord l'examen de la vue en salle B",
+      "Si elle téléphone au centre pour confirmer sa venue",
+      "Si elle paie une seconde fois les frais de dossier"
+     ],
+     "reason": "The written exam is planned only if the file is complete, and the file is complete only with the proof sent before 24 November.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que doit faire Madame Traoré pour poser une question sur son dossier ?",
+     "hint": "",
+     "key": "Écrire au service en indiquant le numéro de son dossier",
+     "distractors": [
+      "Téléphoner au centre en donnant le numéro de son passeport",
+      "Venir au comptoir avec son relevé de banque",
+      "Écrire au service en donnant la date de son examen écrit"
+     ],
+     "reason": "The email says to write to the service and give file number NB-44921, because phone staff give no file information.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que doit-elle apporter le jour de l'examen écrit, et que doit-elle laisser ?",
+     "hint": "",
+     "key": "Son passeport, sans téléphone ni notes",
+     "distractors": [
+      "Son relevé de banque, avec ses notes",
+      "Son permis de conduire, sans passeport",
+      "Une facture récente, avec son téléphone"
+     ],
+     "reason": "The email says to arrive with the passport and says the phone and notes are forbidden in the room.",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 30,
+   "title": "La patinoire d'hiver à Saskatoon",
+   "level": "B1",
+   "kind": "Notice",
+   "topic": "Daily life in Canada",
+   "note": "",
+   "body": "Avis du centre communautaire de Riversdale, Saskatoon\n\nLa patinoire extérieure ouvre pour l'hiver le samedi 6 décembre. Elle est ouverte de 8 h à 21 h tous les jours, sauf le lundi, parce que l'équipe prépare la glace ce jour-là. L'entrée est gratuite. Apportez votre casque, car le centre n'en prête pas.\n\nLe vestiaire chauffé ouvre à 8 h et ferme à 21 h 15. Le centre n'est pas responsable des sacs laissés sur place. Les adultes paient 6 dollars pour louer des patins, alors que les enfants de 12 ans et moins en paient 4. L'affûtage des lames se fait le mercredi, au prix de 5 dollars.\n\nLe mercredi soir, de 18 h à 19 h 30, la glace est réservée aux débutants et aux personnes qui les accompagnent. Les patineurs rapides doivent choisir un autre moment. Le samedi matin, de 9 h à 10 h, un cours gratuit est offert aux enfants de 6 à 10 ans. Il faut inscrire son enfant au comptoir avant 8 h 45, et le groupe compte douze enfants au maximum.\n\nSi le temps se réchauffe, la glace devient molle et la patinoire peut fermer sans préavis. Consultez la page du centre après 7 h le matin. De plus, un drapeau rouge sur la porte signifie que la glace est fermée.",
+   "questions": [
+    {
+     "stem": "Combien paie une mère pour louer des patins à elle et à son fils de dix ans ?",
+     "hint": "",
+     "key": "Dix dollars pour les deux paires",
+     "distractors": [
+      "Douze dollars, soit le tarif adulte pour chacun",
+      "Huit dollars, soit le tarif enfant pour chacun",
+      "Six dollars, parce que l'enfant ne paie rien"
+     ],
+     "reason": "Adults pay 6 dollars and children of 12 and under pay 4. The learner must add the two prices.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Qu'est-ce qui distingue le mercredi soir des autres soirs ?",
+     "hint": "",
+     "key": "Seuls les débutants et leurs accompagnateurs peuvent patiner à ce moment",
+     "distractors": [
+      "L'entrée devient payante pour les adultes qui accompagnent",
+      "Le vestiaire ferme plus tôt que les autres soirs",
+      "Les patineurs rapides ont la glace à eux seuls ce soir-là"
+     ],
+     "reason": "On Wednesday from 18 h to 19 h 30 the ice is reserved for beginners and the people with them. Fast skaters must choose another time.",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Pourquoi la patinoire peut-elle fermer sans préavis ?",
+     "hint": "",
+     "key": "Une météo plus douce abîme la surface de la glace et la rend molle",
+     "distractors": [
+      "Le vestiaire manque de chauffage pendant les grands froids",
+      "L'équipe doit affûter les lames et préparer la glace ce jour-là",
+      "Trop d'enfants s'inscrivent au cours gratuit du samedi matin"
+     ],
+     "reason": "The notice says that if the weather warms up the ice becomes soft and the rink may close without notice.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Un père arrive à 8 h 50 un samedi pour inscrire sa fille de sept ans au cours. Que se passe-t-il ?",
+     "hint": "",
+     "key": "Il arrive cinq minutes trop tard pour l'inscription au cours",
+     "distractors": [
+      "Sa fille peut s'inscrire, car le cours commence à 9 h",
+      "Sa fille est refusée, car elle est trop jeune pour ce cours",
+      "Il doit payer le cours, parce que l'inscription est tardive"
+     ],
+     "reason": "Registration closes at 8 h 45 and the girl is seven, so she is in the 6 to 10 age group. The only obstacle is the time.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Dans le premier paragraphe, que remplace le mot « en » dans « le centre n'en prête pas » ?",
+     "hint": "",
+     "key": "Il remplace les casques que les patineurs apportent",
+     "distractors": [
+      "Il remplace les patins que les adultes louent au comptoir",
+      "Il remplace les sacs que le vestiaire garde en sécurité",
+      "Il remplace les billets d'entrée, qui sont gratuits"
+     ],
+     "reason": "The sentence says to bring a helmet because the center does not lend any. \"En\" stands for helmets.",
+     "qtype": "reference"
+    },
+    {
+     "stem": "Comment un patineur peut-il savoir que la glace est fermée à cause de la météo ?",
+     "hint": "",
+     "key": "Par le site web du centre ou un signal rouge à l'entrée",
+     "distractors": [
+      "Par un appel du personnel, ou par une affiche sur le vestiaire",
+      "Par un courriel du centre, ou par un drapeau vert à l'entrée",
+      "Par le panneau du comptoir, ou par une affiche sur le vestiaire"
+     ],
+     "reason": "The notice says to check the center's page after 7 h and says a red flag on the door means the ice is closed. The learner must combine both signs.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Quand le vestiaire ferme-t-il, par rapport à la glace ?",
+     "hint": "",
+     "key": "Quinze minutes après la fermeture de la glace du soir",
+     "distractors": [
+      "À la même minute que la fin de la glace du soir",
+      "Quinze minutes avant l'ouverture de la glace du matin",
+      "Une heure après la fermeture de la glace du soir"
+     ],
+     "reason": "The rink is open until 21 h and the locker room closes at 21 h 15. The learner must compare the two times.",
+     "qtype": "inference"
+    }
+   ]
+  }
+ ]
+}

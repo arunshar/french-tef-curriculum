@@ -1170,7 +1170,7 @@ A: Quarante bacs près des stations de métro, pour ceux qui n'ont pas de place 
 
 B: Même ceux qu'on vend comme compostables ? Ceux du dépanneur, là ?
 
-A: Même ceux-là, oui. Ils bloquent les machines, apparemment. L'ingénieur du centre de tri l'expliquait tantôt à la radio : le plastique compostable met trop longtemps à se décomposer, euh, à se défaire, et la machine s'arrête.
+A: Même ceux-là, oui. Ils bloquent les machines, apparemment. L'ingénieur du centre de compostage l'expliquait tantôt à la radio : le plastique compostable met trop longtemps à se décomposer, euh, à se défaire, et la machine s'arrête.
 
 B: Ah, ça, je savais pas. Et ça marche aussi les jours fériés ?
 

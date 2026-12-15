@@ -1,0 +1,480 @@
+{
+ "chunk": "P21-25",
+ "texts": [
+  {
+   "num": 21,
+   "title": "Un nouvel horaire au bureau",
+   "level": "B1",
+   "kind": "Email",
+   "topic": "Work",
+   "note": "",
+   "body": "Objet : Nouvel horaire au bureau de Calgary\n\nBonjour à toute l'équipe,\n\nJe vous écris pour confirmer un changement d'horaire. À partir du lundi 6 avril, le bureau ouvrira à 8 h 30 et fermera à 16 h 30. La pause du midi ne change pas : elle dure de 12 h à 13 h. La direction a pris cette décision parce que plusieurs clients souhaitent des rendez-vous tôt le matin, avant leur propre journée de travail.\n\nLe vendredi, nous fermerons à 15 h. Vous pourrez partir plus tôt ce jour-là, à condition que vos dossiers urgents soient terminés. Si un client a rendez-vous après 15 h le vendredi, déplacez ce rendez-vous au jeudi ou proposez-lui un appel vidéo.\n\nLe télétravail reste possible le mardi et le jeudi. En revanche, votre présence au bureau est obligatoire le lundi, le mercredi et le vendredi. Nadia Leroux, notre nouvelle responsable d'équipe, arrive le 6 avril. Pendant sa première semaine, elle rencontrera chacun de vous pendant vingt minutes pour parler de vos tâches.\n\nSi ce nouvel horaire complique la garde de vos enfants, écrivez-moi avant le 30 mars, pour que nous trouvions une solution ensemble. Le formulaire se trouve sur l'intranet, dans le dossier « Ressources humaines ». Enfin, les réunions du matin commenceront à 8 h 45 dans la salle 204.\n\nClaire Beaumont\nResponsable des opérations",
+   "questions": [
+    {
+     "stem": "Pourquoi Claire Beaumont écrit-elle à l'équipe ?",
+     "hint": "",
+     "key": "Pour annoncer de nouvelles heures de présence et leurs règles",
+     "distractors": [
+      "Pour annoncer que le télétravail devient possible tous les jours",
+      "Pour expliquer que la pause du midi sera plus courte qu'avant",
+      "Pour demander à chaque employé de choisir ses propres heures"
+     ],
+     "reason": "She writes \"pour confirmer un changement d'horaire\" and then lists the new hours, the Friday closing and the remote-work days.",
+     "qtype": "main idea"
+    },
+    {
+     "stem": "Quelle raison explique la décision de la direction ?",
+     "hint": "",
+     "key": "Une partie de la clientèle veut venir avant le début de sa journée de travail",
+     "distractors": [
+      "Les employés veulent terminer leur journée plus tôt chaque semaine, surtout le vendredi",
+      "Les dossiers urgents s'accumulent après la fermeture du vendredi à 15 h",
+      "Nadia Leroux veut travailler plus tôt que l'ancien responsable"
+     ],
+     "reason": "The email says the direction decided this \"parce que plusieurs clients souhaitent des rendez-vous tôt le matin, avant leur propre journée de travail\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Un client demande un rendez-vous le vendredi à 16 h. Que peut proposer l'employé ?",
+     "hint": "",
+     "key": "Un rendez-vous le jeudi, ou un appel par vidéo",
+     "distractors": [
+      "Un rendez-vous le lundi, au bureau, à la même heure",
+      "Un rendez-vous le mercredi à 16 h 30, après la fermeture",
+      "Un rendez-vous au bureau le vendredi, si l'employé reste après 15 h"
+     ],
+     "reason": "The office closes at 15 h on Friday, and for later appointments the email says \"déplacez ce rendez-vous au jeudi ou proposez-lui un appel vidéo\". The learner combines the closing time with the instruction.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Qu'est-ce qui distingue le mardi du lundi pour un employé ?",
+     "hint": "",
+     "key": "Le mardi il peut travailler à la maison, mais le lundi il doit venir au bureau",
+     "distractors": [
+      "Le lundi il peut travailler à la maison, mais le mardi il doit venir au bureau",
+      "Le mardi le bureau ferme à 15 h, mais le lundi il ferme à 16 h 30",
+      "Le mardi la pause du midi dure plus longtemps que le lundi"
+     ],
+     "reason": "Remote work is allowed Tuesday and Thursday, while presence is required Monday, Wednesday and Friday (\"En revanche\" sets the two groups of days against each other).",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Que va faire Nadia Leroux pendant sa première semaine ?",
+     "hint": "",
+     "key": "Elle va parler du travail avec chaque employé séparément",
+     "distractors": [
+      "Elle va réunir toute l'équipe dans une longue réunion de groupe",
+      "Elle va remplir le formulaire des ressources humaines avec chacun",
+      "Elle va recevoir les clients importants avant 8 h 30"
+     ],
+     "reason": "The email says she \"rencontrera chacun de vous pendant vingt minutes pour parler de vos tâches\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Où peut-on trouver le formulaire pour signaler un problème de garde d'enfants ?",
+     "hint": "",
+     "key": "Sur le réseau interne, dans le dossier des ressources humaines",
+     "distractors": [
+      "À la réception du bureau, auprès de la nouvelle responsable",
+      "Dans la salle 204, avant la réunion du matin",
+      "Sur le site public de la direction, à la page des horaires"
+     ],
+     "reason": "The email says \"Le formulaire se trouve sur l'intranet, dans le dossier « Ressources humaines »\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quelle attitude Claire Beaumont montre-t-elle envers les employés gênés par le changement ?",
+     "hint": "",
+     "key": "Elle se dit prête à chercher des arrangements avec eux",
+     "distractors": [
+      "Elle leur demande de s'adapter vite et sans en discuter",
+      "Elle leur propose de travailler seulement le vendredi",
+      "Elle les invite à attendre l'arrivée de Nadia Leroux"
+     ],
+     "reason": "She invites them to write before 30 March \"pour que nous trouvions une solution ensemble\" and points to a form. The learner infers an open, helpful attitude.",
+     "qtype": "attitude"
+    }
+   ]
+  },
+  {
+   "num": 22,
+   "title": "Travaux dans l'immeuble de la rue Bank",
+   "level": "B1",
+   "kind": "Notice",
+   "topic": "Housing",
+   "note": "",
+   "body": "Avis aux locataires\nImmeuble du 480, rue Bank, Ottawa\n\nDes travaux de plomberie auront lieu du mardi 14 mai au jeudi 16 mai. Chaque jour, l'eau chaude sera coupée de 9 h à 15 h. L'eau froide restera disponible, sauf mercredi matin : elle sera coupée de 9 h à 11 h, car on doit remplacer un tuyau au sous-sol. Nous vous conseillons, par exemple, de prendre votre douche avant 9 h ou après 15 h et de faire la vaisselle à ces heures-là.\n\nJeudi, les techniciens devront entrer dans les appartements des étages 2 et 3. Si vous êtes absent ce jour-là, remettez votre clé à M. Patel, le concierge, avant mercredi à 18 h. Il la rangera dans un casier fermé et vous la rendra jeudi soir. Les étages 1 et 4 ne sont pas concernés par ces visites.\n\nPendant les trois jours, la buanderie sera fermée. Vous pourrez utiliser la laverie du 510, rue Bank, en présentant cet avis au comptoir. Le propriétaire offrira deux utilisations de machine pour chaque logement.\n\nEn cas d'urgence, appelez M. Patel au 613-555-0148, même après 18 h. Ne téléphonez pas à la ligne générale de l'agence : elle ne traite pas les urgences. Pour une question ordinaire, vous pouvez écrire à l'agence, qui répondra dans la semaine.\n\nLa direction de l'immeuble",
+   "questions": [
+    {
+     "stem": "Pourquoi la direction publie-t-elle cet avis ?",
+     "hint": "",
+     "key": "Pour aider les locataires à s'organiser pendant les travaux",
+     "distractors": [
+      "Pour annoncer une hausse du prix de l'eau chaude dans l'immeuble",
+      "Pour inviter les locataires à une réunion avec le plombier",
+      "Pour demander aux locataires de quitter leur logement jeudi"
+     ],
+     "reason": "The notice announces plumbing works, the hot and cold water cuts, the Thursday visits and the laundry closure, so tenants can plan around them.",
+     "qtype": "main idea"
+    },
+    {
+     "stem": "Un locataire veut se laver à l'eau courante mercredi à 10 h. Que se passe-t-il ?",
+     "hint": "",
+     "key": "Il n'aura aucune eau, car les deux arrivées sont coupées à cette heure",
+     "distractors": [
+      "Il aura de l'eau froide, mais l'eau chaude restera coupée à cette heure",
+      "Il aura de l'eau chaude, mais l'eau froide restera coupée à cette heure",
+      "Il aura les deux, car la coupure du sous-sol a lieu seulement jeudi"
+     ],
+     "reason": "Hot water is cut from 9 h to 15 h every day, and cold water is cut Wednesday from 9 h to 11 h. At 10 h on Wednesday both are off.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Qui doit confier sa clé au concierge ?",
+     "hint": "",
+     "key": "Un locataire du troisième étage qui sera absent jeudi",
+     "distractors": [
+      "Un locataire du premier étage qui sera absent jeudi",
+      "Un locataire du deuxième étage qui sera chez lui jeudi",
+      "Un locataire du quatrième étage qui sera absent mercredi"
+     ],
+     "reason": "Technicians enter floors 2 and 3 on Thursday, and only a tenant who is away must leave a key (\"Si vous êtes absent ce jour-là\"). Floors 1 and 4 are not concerned.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Dans « Si vous êtes absent ce jour-là », quel jour désigne « ce jour-là » ?",
+     "hint": "",
+     "key": "Jeudi, le jour des visites des techniciens",
+     "distractors": [
+      "Mercredi, le jour de la coupure d'eau froide",
+      "Mardi, le premier jour des travaux",
+      "Vendredi, le jour de la réouverture de la buanderie"
+     ],
+     "reason": "The paragraph opens with \"Jeudi, les techniciens devront entrer dans les appartements\", so \"ce jour-là\" is Thursday, the day of the visits.",
+     "qtype": "reference"
+    },
+    {
+     "stem": "Quelle aide le propriétaire offre-t-il aux locataires sans buanderie ?",
+     "hint": "",
+     "key": "Deux lavages pour chaque appartement, dans un autre local",
+     "distractors": [
+      "Un lavage pour chaque appartement, dans la buanderie de l'immeuble",
+      "Deux lavages pour chaque étage concerné par les travaux",
+      "Trois lavages pour chaque locataire, soit un par jour"
+     ],
+     "reason": "The owner offers \"deux utilisations de machine pour chaque logement\" at the laundromat at number 510.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi l'avis précise-t-il que la ligne générale de l'agence ne traite pas les urgences ?",
+     "hint": "",
+     "key": "Pour que les locataires appellent le bon numéro en cas de souci grave",
+     "distractors": [
+      "Pour dire que M. Patel ne répond plus aux appels après 18 h le soir",
+      "Pour expliquer que l'agence sera fermée pendant tous les travaux",
+      "Pour demander aux locataires de ne plus écrire à l'agence du tout"
+     ],
+     "reason": "The notice gives M. Patel's number for emergencies, even after 18 h, and warns against the general line. The learner infers the aim is to send people to the right number.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Quel conseil l'avis donne-t-il pour limiter la gêne ?",
+     "hint": "",
+     "key": "Utiliser l'eau chaude en dehors des heures de coupure annoncées",
+     "distractors": [
+      "Remplir des seaux d'eau froide le mercredi soir pour la nuit",
+      "Faire la lessive à la buanderie avant 9 h, le premier jour",
+      "Laisser la vaisselle au sous-sol avec M. Patel pendant les travaux"
+     ],
+     "reason": "The notice advises a shower \"avant 9 h ou après 15 h\", outside the hot water cut.",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 23,
+   "title": "Une clinique sans rendez-vous à Winnipeg",
+   "level": "B1",
+   "kind": "Short article",
+   "topic": "Health",
+   "note": "",
+   "body": "Le centre de santé de Wolseley, à Winnipeg, ouvrira une clinique sans rendez-vous le 2 juin. Elle occupera le rez-de-chaussée de l'ancien bureau de poste, au 120, avenue Westminster. Les patients y seront reçus du lundi au vendredi, de 10 h à 18 h, et le samedi jusqu'à 14 h. Le dimanche, la clinique sera fermée.\n\nBeaucoup de familles de la région attendent encore un médecin de famille. Pour elles, le centre veut éviter que chaque rhume se termine à l'urgence de l'hôpital. La nouvelle clinique soigne les problèmes légers : une fièvre, une toux, une petite blessure ou une ordonnance à renouveler. Elle ne peut pas traiter les urgences. Quand une personne arrive avec une forte douleur à la poitrine ou du mal à respirer, le personnel lui demande d'appeler le 911.\n\nOn pense souvent qu'il faut un médecin de famille pour consulter. Or, ce n'est pas le cas ici. Il suffit d'apporter sa carte d'assurance maladie du Manitoba et une pièce d'identité avec photo. Pour un enfant, il faut aussi apporter la carte de l'enfant.\n\nÀ l'arrivée, une infirmière pose quelques questions, puis classe les cas selon leur gravité. Les cas les plus graves passent en premier, même s'ils sont arrivés après les autres. L'attente annoncée est d'environ 45 minutes le matin, mais elle monte à 90 minutes environ après 15 h. La Dre Amara Singh et deux collègues se relaient dans la journée. Quand la carte provinciale est valide, la visite est gratuite.",
+   "questions": [
+    {
+     "stem": "Un homme ressent une forte douleur à la poitrine depuis une heure. Que doit-il faire ?",
+     "hint": "",
+     "key": "Appeler les secours, car la clinique ne soigne pas ce genre de cas",
+     "distractors": [
+      "Attendre à la maison l'ouverture de la clinique à 10 h, puis s'y présenter",
+      "Apporter sa carte et demander un rendez-vous à la clinique pour samedi",
+      "Aller chez un médecin de famille avant de consulter une autre personne"
+     ],
+     "reason": "The clinic \"ne peut pas traiter les urgences\" and tells people with strong chest pain to call 911. The learner applies the rule to a case.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Pourquoi une personne arrivée à 17 h peut-elle passer avant une autre arrivée à 16 h 30 ?",
+     "hint": "",
+     "key": "Son état est plus grave, d'après le classement que fait l'infirmière à l'accueil",
+     "distractors": [
+      "Sa carte d'assurance maladie est plus récente que celle de l'autre patient",
+      "Elle vient seulement pour faire renouveler une ordonnance à la clinique",
+      "Elle accompagne un enfant plutôt qu'un adulte, ce qui donne la priorité"
+     ],
+     "reason": "A nurse sorts the cases by gravity, and \"les cas les plus graves passent en premier, même s'ils sont arrivés après\".",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Quel moment convient à quelqu'un qui veut attendre le moins longtemps ?",
+     "hint": "",
+     "key": "Une visite le matin, quand l'attente est d'environ trois quarts d'heure",
+     "distractors": [
+      "Une visite en fin de journée, quand l'attente est d'environ trois quarts d'heure",
+      "Une visite le samedi, quand l'attente est plus courte qu'en semaine",
+      "Une visite le lundi à 18 h, quand l'attente tombe à quarante-cinq minutes"
+     ],
+     "reason": "The wait is about 45 minutes in the morning and about 90 minutes after 15 h, so the morning is better.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Dans « Or, ce n'est pas le cas ici », à quoi renvoie « le cas » ?",
+     "hint": "",
+     "key": "La règle voulant qu'on doive d'abord avoir un médecin attitré",
+     "distractors": [
+      "Le fait que la clinique soit fermée le dimanche et le samedi soir",
+      "La nécessité d'apporter une pièce d'identité avec photo à l'accueil",
+      "Le classement des patients par l'infirmière selon la gravité des cas"
+     ],
+     "reason": "The previous sentence says \"On pense souvent qu'il faut un médecin de famille pour consulter\", and \"ce\" points back to that belief.",
+     "qtype": "reference"
+    },
+    {
+     "stem": "Pourquoi le centre de santé ouvre-t-il cette clinique ?",
+     "hint": "",
+     "key": "Pour que les rhumes et les petits maux n'encombrent plus l'urgence de l'hôpital",
+     "distractors": [
+      "Pour remplacer le service d'urgence de l'hôpital pendant toute la nuit",
+      "Pour former de nouveaux médecins dans les locaux de l'ancien bureau de poste",
+      "Pour réserver les consultations aux enfants des familles du quartier voisin"
+     ],
+     "reason": "The text says many families still wait for a family doctor and the centre wants to avoid a visit to the emergency room for every cold. The learner combines these with the list of mild problems.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Que faut-il apporter quand on vient pour un enfant ?",
+     "hint": "",
+     "key": "La carte d'assurance de l'enfant, en plus des papiers de l'adulte",
+     "distractors": [
+      "Seulement la carte de l'enfant, sans les papiers de l'adulte",
+      "Une lettre signée par le médecin de famille de l'enfant",
+      "La carte d'assurance de l'enfant et un certificat de l'école primaire"
+     ],
+     "reason": "Adults bring the Manitoba health card and photo ID, and for a child \"il faut aussi apporter la carte de l'enfant\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quelle phrase résume le mieux l'article ?",
+     "hint": "",
+     "key": "Une nouvelle clinique offre des soins courants à tous, même sans médecin de famille",
+     "distractors": [
+      "Une clinique d'urgence ouvre jour et nuit dans un ancien bureau de poste",
+      "Un centre de santé recrute des infirmières pour le service du samedi",
+      "Un centre de santé ajoute des heures le dimanche pour réduire l'attente"
+     ],
+     "reason": "The article gives the opening date, the hours, the mild cases treated and the fact that no family doctor is needed. The learner picks the main idea.",
+     "qtype": "main idea"
+    }
+   ]
+  },
+  {
+   "num": 24,
+   "title": "Des devoirs du soir plus courts",
+   "level": "B1",
+   "kind": "Short opinion",
+   "topic": "School",
+   "note": "",
+   "body": "Je suis parent d'un élève de 5e année à Halifax, et je trouve que les devoirs du soir durent trop longtemps. La semaine dernière, mon fils a travaillé une heure et demie sur un seul exercice de mathématiques. Ce soir-là, il a aussi revu ses mots de vocabulaire pendant vingt minutes. Il s'est couché après 21 h, mais son réveil sonne à 7 h.\n\nL'école primaire de Quinpool donne trois devoirs par semaine : des mathématiques le lundi, de la lecture le mercredi et un petit projet le vendredi. Cette organisation me semble claire et je ne la critique pas. Le problème vient de la durée. L'infolettre de l'école cite une recherche : à cet âge, vingt minutes par soir suffisent. Pourtant, chez nous, la soirée de travail dépasse souvent une heure.\n\nJe ne demande pas la fin des devoirs. Je propose une limite de trente minutes, annoncée aux parents au début de chaque mois. Si l'enfant n'a pas fini à temps, il devrait pouvoir s'arrêter et noter ce qui l'a bloqué. L'enseignant pourrait alors en parler en classe le lendemain, pour que personne ne reste seul avec une difficulté.\n\nDe plus, les élèves qui terminent vite ne devraient pas recevoir un exercice supplémentaire. Ce temps gagné leur permet de jouer dehors ou de parler avec leur famille. En effet, un enfant reposé apprend mieux le lendemain qu'un enfant fatigué.\n\nMarc-Antoine Roy",
+   "questions": [
+    {
+     "stem": "Quel effet les devoirs ont-ils eu sur la soirée de l'enfant ?",
+     "hint": "",
+     "key": "Il s'est couché tard, et il doit pourtant se lever de bonne heure",
+     "distractors": [
+      "Il a manqué le cours de mathématiques du lendemain matin à l'école",
+      "Il s'est couché tôt, mais il s'est réveillé en retard le lendemain",
+      "Il a terminé tôt, mais il a veillé pour jouer dehors"
+     ],
+     "reason": "He worked ninety minutes, then reviewed vocabulary for twenty minutes, went to bed after 21 h, and his alarm rings at 7 h. The learner combines work time, bedtime and wake-up time.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que pense l'auteur de la répartition des devoirs dans la semaine ?",
+     "hint": "",
+     "key": "Il la trouve claire et n'a aucune critique à lui faire",
+     "distractors": [
+      "Il la trouve confuse et il voudrait que l'école la change",
+      "Il la trouve trop chargée en début de semaine, avec les mathématiques",
+      "Il la juge acceptable seulement pour le projet du vendredi"
+     ],
+     "reason": "He writes \"Cette organisation me semble claire et je ne la critique pas\". The learner infers a positive view of how the days are shared.",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Combien de devoirs l'école donne-t-elle par semaine ?",
+     "hint": "",
+     "key": "Trois, répartis entre le début, le milieu et la fin de semaine",
+     "distractors": [
+      "Cinq, un pour chaque soir de la semaine, du lundi au vendredi",
+      "Deux, un de mathématiques et un de lecture, remis le lundi",
+      "Trois, tous donnés le lundi pour la semaine entière, avec un projet"
+     ],
+     "reason": "The school gives \"trois devoirs par semaine\", on Monday, Wednesday and Friday.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quelle est l'attitude de l'auteur envers les devoirs en général ?",
+     "hint": "",
+     "key": "Il les accepte, mais il veut en réduire la durée",
+     "distractors": [
+      "Il pense que les devoirs devraient durer plus longtemps",
+      "Il veut les remplacer par des projets de fin de semaine",
+      "Il souhaite que les parents corrigent tous les exercices"
+     ],
+     "reason": "He says \"Je ne demande pas la fin des devoirs\" and proposes a thirty-minute limit. The learner infers acceptance with a request for shorter work.",
+     "qtype": "attitude"
+    },
+    {
+     "stem": "Pourquoi l'auteur mentionne-t-il la recherche citée dans l'infolettre de l'école ?",
+     "hint": "",
+     "key": "Pour appuyer sa plainte avec une donnée que l'école publie elle-même",
+     "distractors": [
+      "Pour prouver que son fils travaille plus vite que les autres élèves",
+      "Pour demander à l'école d'envoyer une infolettre chaque mois",
+      "Pour montrer qu'une heure par soir convient très bien à cet âge"
+     ],
+     "reason": "The newsletter research says twenty minutes is enough, while at home the work often exceeds an hour. The learner infers the research supports his complaint.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Selon la proposition de l'auteur, que se passe-t-il quand l'enfant n'a pas fini à temps ?",
+     "hint": "",
+     "key": "Il écrit sa difficulté, et l'enseignant la reprend en classe",
+     "distractors": [
+      "Il continue son travail jusqu'à la fin, avec l'aide d'un parent",
+      "Il reçoit un exercice de plus à faire pour le lendemain matin",
+      "Il rend son travail incomplet sans rien écrire sur la feuille"
+     ],
+     "reason": "The child can stop and note what blocked him, and the teacher \"pourrait alors en parler en classe le lendemain\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Dans « Ce temps gagné », que désigne cette expression ?",
+     "hint": "",
+     "key": "Les minutes épargnées aux élèves rapides sans exercice de plus",
+     "distractors": [
+      "Les trente minutes accordées chaque soir à tous les élèves de la classe",
+      "La pause du midi des élèves à l'école de Quinpool, chaque jour",
+      "Le temps que le parent passe à lire avec son fils le soir"
+     ],
+     "reason": "The sentence before says fast students should not get an extra exercise, so the time saved is the time they do not spend on it.",
+     "qtype": "reference"
+    }
+   ]
+  },
+  {
+   "num": 25,
+   "title": "Le train de 7 h 42 est annulé",
+   "level": "B1",
+   "kind": "Email",
+   "topic": "Transport",
+   "note": "",
+   "body": "Objet : Annulation du train de 7 h 42\n\nBonjour,\n\nDemain, mercredi 18 septembre, le train qui quitte Oakville à 7 h 42 ne circulera pas. D'habitude, il arrive à la gare Union de Toronto à 8 h 28. Des travaux sur la voie, entre Port Credit et Exhibition, nous obligent à l'annuler.\n\nNous vous proposons deux solutions. D'abord, le train suivant quitte Oakville à 8 h 12 et arrive à Union à 9 h 05. Il dessert les mêmes gares que le train annulé, et votre billet de 7 h 42 sera accepté sans supplément. Ensuite, un autobus de remplacement part d'Oakville à 7 h 30. Il ne passe pas par Port Credit : il s'arrête à Clarkson, puis il roule directement vers Union, où il arrive à 8 h 50. Si vous devez être à Toronto avant 9 h, c'est le seul choix possible.\n\nL'autobus n'a que quarante places. Réservez votre siège sur le site de la compagnie avant 22 h ce soir, pour être sûr d'avoir une place. Notre personnel sera présent à la gare d'Oakville dès 7 h pour vous guider.\n\nVoyagez-vous avec un vélo ? Dans ce cas, choisissez le train de 8 h 12, car l'autobus n'accepte pas les vélos. Ils sont admis dans la dernière voiture, comme d'habitude. Nous nous excusons pour ce changement.\n\nService à la clientèle\nLigne Lakeshore",
+   "questions": [
+    {
+     "stem": "Une personne doit être à Union avant 9 h. Quelle solution lui convient ?",
+     "hint": "",
+     "key": "L'autobus de remplacement, qui arrive avant cette heure",
+     "distractors": [
+      "Le train de 8 h 12, qui arrive à Union à 9 h 05 seulement",
+      "Le train de 8 h 12, qui arrive tôt si on réserve avant 22 h",
+      "Aucune, puisque rien ne circule demain entre Oakville et Toronto"
+     ],
+     "reason": "The bus arrives at 8 h 50 and the replacement train at 9 h 05. The email itself says the bus is the only choice before 9 h.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quel avantage le train de 8 h 12 offre-t-il à un voyageur qui a déjà son billet ?",
+     "hint": "",
+     "key": "Il l'utilise sans supplément, et il passe aux mêmes gares",
+     "distractors": [
+      "Il doit acheter un nouveau billet, mais il arrive plus tôt",
+      "Il doit acheter un supplément, mais il évite Port Credit",
+      "Il faut le réserver avant 22 h, et il évite Port Credit"
+     ],
+     "reason": "The email says the train serves the same stations and that the 7 h 42 ticket is accepted \"sans supplément\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "En quoi l'autobus diffère-t-il du train suivant ?",
+     "hint": "",
+     "key": "Il part plus tôt, passe par Clarkson et évite Port Credit",
+     "distractors": [
+      "Il arrive plus tard, mais il accepte les vélos dans la dernière voiture",
+      "Il dessert les mêmes gares, mais il part plus tard que le train",
+      "Il s'arrête à Exhibition, mais il est réservé aux abonnés"
+     ],
+     "reason": "The bus leaves at 7 h 30, not 8 h 12, stops at Clarkson and \"ne passe pas par Port Credit\", while the train serves the same stations as the cancelled one.",
+     "qtype": "contrast"
+    },
+    {
+     "stem": "Pourquoi le courriel demande-t-il de réserver avant 22 h ?",
+     "hint": "",
+     "key": "Parce que les sièges sont peu nombreux et risquent de manquer",
+     "distractors": [
+      "Parce que le site de la compagnie ferme pendant les travaux d'entretien",
+      "Parce que l'autobus partira plus tôt que prévu demain matin",
+      "Parce que le billet de 7 h 42 expire à cette heure précise"
+     ],
+     "reason": "The bus has \"que quarante places\", and the email asks to book before 22 h \"pour ne pas manquer de place\".",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Dans « Ils sont admis dans la dernière voiture », que désigne « ils » ?",
+     "hint": "",
+     "key": "Les bicyclettes des voyageurs, à bord du train suivant",
+     "distractors": [
+      "Les passagers de l'autobus qui part d'Oakville à 7 h 30",
+      "Les billets du train annulé, présentés au contrôleur",
+      "Les employés de la ligne Lakeshore, dans la dernière voiture"
+     ],
+     "reason": "The previous sentence says the bus does not accept bicycles and tells cyclists to take the 8 h 12 train, so \"ils\" means the bicycles.",
+     "qtype": "reference"
+    },
+    {
+     "stem": "Quelle est la cause de cette annulation ?",
+     "hint": "",
+     "key": "La voie est en réparation sur une partie du trajet",
+     "distractors": [
+      "Un manque de personnel à la gare Union, tôt le matin",
+      "Une grève prévue sur toute la ligne Lakeshore demain",
+      "La fermeture de la gare de Clarkson pour la journée"
+     ],
+     "reason": "The email says \"Des travaux sur la voie, entre Port Credit et Exhibition, nous obligent à l'annuler\".",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quel choix donne le trajet le plus court jusqu'à Union ?",
+     "hint": "",
+     "key": "Le train suivant, dont le trajet dure 53 minutes",
+     "distractors": [
+      "L'autobus de remplacement, dont le trajet dure 50 minutes",
+      "Le train suivant, dont le trajet dure 1 h 20",
+      "L'autobus de remplacement, dont le trajet dure 46 minutes"
+     ],
+     "reason": "The bus goes from 7 h 30 to 8 h 50, which is 80 minutes, and the train goes from 8 h 12 to 9 h 05, which is 53 minutes. The learner computes both durations and compares them.",
+     "qtype": "inference"
+    }
+   ]
+  }
+ ]
+}

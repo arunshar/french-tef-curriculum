@@ -1,0 +1,420 @@
+{
+ "chunk": "P01-05",
+ "texts": [
+  {
+   "num": 1,
+   "title": "Weekend server job",
+   "level": "A1",
+   "kind": "Ad",
+   "topic": "Work",
+   "note": "",
+   "body": "Le Café Lumière cherche un serveur ou une serveuse pour le week-end. Le café se trouve à Toronto, à côté de la station de métro Queen.\n\nVous travaillez le samedi et le dimanche, de 8 h à 16 h. Vous prenez les commandes, vous servez le café et vous apportez les gâteaux aux clients. Vous n'avez pas besoin d'expérience. Vous parlez un peu français et un peu anglais. Le salaire est de 17 dollars de l'heure.\n\nPour demander ce travail, envoyez un message à emploi@cafelumiere.example avant le 20 mars. Écrivez votre nom, votre numéro de téléphone et les jours où vous êtes libre.",
+   "questions": [
+    {
+     "stem": "Quel travail le café propose-t-il ?",
+     "hint": "What job does the café offer?",
+     "key": "Un emploi de serveur pour deux jours",
+     "distractors": [
+      "Un emploi de cuisinier pour deux jours",
+      "Un emploi de gérant pour deux jours",
+      "Un emploi de caissier pour deux jours"
+     ],
+     "reason": "The ad says \"Le Café Lumière cherche un serveur ou une serveuse pour le week-end.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Où le café se trouve-t-il ?",
+     "hint": "Where is the café?",
+     "key": "À côté d'une station de métro, à Toronto",
+     "distractors": [
+      "Dans une station de métro, à Toronto",
+      "À côté d'une gare de train, à Toronto",
+      "À côté d'une station de métro, à Ottawa"
+     ],
+     "reason": "The ad says \"à Toronto, à côté de la station de métro Queen.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Combien d'heures dure une journée de travail ?",
+     "hint": "How long is one workday?",
+     "key": "Huit heures par jour, le week-end",
+     "distractors": [
+      "Six heures par jour, le week-end",
+      "Huit heures par jour, en semaine",
+      "Huit heures par jour, le dimanche seulement"
+     ],
+     "reason": "The ad says \"de 8 h à 16 h\", and the learner must count the hours between 8 h and 16 h.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Combien gagne-t-on pour une heure de travail ?",
+     "hint": "How much do you earn for one hour?",
+     "key": "Dix-sept dollars pour chaque heure",
+     "distractors": [
+      "Seize dollars pour chaque heure",
+      "Dix-huit dollars pour chaque heure",
+      "Vingt dollars pour chaque heure"
+     ],
+     "reason": "The ad says \"Le salaire est de 17 dollars de l'heure.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que faut-il savoir pour ce travail ?",
+     "hint": "What do you need to know for this job?",
+     "key": "Il faut parler un peu les deux langues",
+     "distractors": [
+      "Il faut parler très bien les deux langues",
+      "Il faut avoir deux ans d'expérience",
+      "Il faut parler seulement français"
+     ],
+     "reason": "The ad says \"Vous parlez un peu français et un peu anglais\" and \"Vous n'avez pas besoin d'expérience.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que faut-il écrire dans le message ?",
+     "hint": "What must the message include?",
+     "key": "Son nom, son téléphone et ses jours libres",
+     "distractors": [
+      "Son nom, son téléphone et son salaire",
+      "Son âge, son téléphone et ses jours libres",
+      "Son nom, son âge et ses jours libres"
+     ],
+     "reason": "The ad says \"Écrivez votre nom, votre numéro de téléphone et les jours où vous êtes libre.\"",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 2,
+   "title": "Visit an apartment",
+   "level": "A1",
+   "kind": "Email",
+   "topic": "Housing",
+   "note": "",
+   "body": "Objet : Visite de l'appartement\n\nBonjour Madame Chen,\n\nMerci pour votre message. L'appartement du quatrième étage est encore libre. Il a une chambre, une petite cuisine, une salle de bain et un salon. Le loyer est de 1 500 dollars par mois. Le chauffage est inclus, mais l'électricité n'est pas incluse.\n\nVous pouvez visiter mardi à 18 h. La visite dure vingt minutes. Je vous attends devant l'immeuble, au 250, rue Bank, à Ottawa. Apportez une pièce d'identité. Si mardi ne vous convient pas, proposez un autre jour après 17 h.\n\nCordialement,\nMarc Bélanger",
+   "questions": [
+    {
+     "stem": "Pourquoi Marc écrit-il à madame Chen ?",
+     "hint": "Why does Marc write to Madame Chen?",
+     "key": "Pour proposer une heure de visite",
+     "distractors": [
+      "Pour dire que le logement est pris",
+      "Pour baisser le loyer du logement",
+      "Pour offrir un autre appartement"
+     ],
+     "reason": "Marc says \"Vous pouvez visiter mardi à 18 h\", so he offers a time to see the apartment.",
+     "qtype": "purpose"
+    },
+    {
+     "stem": "Combien de chambres l'appartement a-t-il ?",
+     "hint": "How many bedrooms does the apartment have?",
+     "key": "Il y a une seule chambre",
+     "distractors": [
+      "Il y a deux chambres",
+      "Il y a trois chambres",
+      "Il y a quatre chambres"
+     ],
+     "reason": "Marc says \"Il a une chambre, une petite cuisine, une salle de bain et un salon.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que doit payer madame Chen en plus du loyer ?",
+     "hint": "What must Madame Chen pay on top of the rent?",
+     "key": "L'électricité du logement",
+     "distractors": [
+      "Le chauffage du logement",
+      "Le chauffage et l'électricité",
+      "Ni le chauffage ni l'électricité"
+     ],
+     "reason": "Marc says \"Le chauffage est inclus, mais l'électricité n'est pas incluse.\" The learner must infer that electricity is an extra cost.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Quel est le prix du loyer ?",
+     "hint": "What is the monthly rent?",
+     "key": "Mille cinq cents dollars chaque mois",
+     "distractors": [
+      "Mille deux cents dollars chaque mois",
+      "Cinq cents dollars chaque mois",
+      "Deux mille cinq cents dollars chaque mois"
+     ],
+     "reason": "Marc says \"Le loyer est de 1 500 dollars par mois.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Où Marc attend-il madame Chen ?",
+     "hint": "Where does Marc wait for Madame Chen?",
+     "key": "Dehors, devant le bâtiment",
+     "distractors": [
+      "Dans le salon, au quatrième étage",
+      "Dans un café de la rue Bank",
+      "Au bureau de Marc, à Ottawa"
+     ],
+     "reason": "Marc says \"Je vous attends devant l'immeuble, au 250, rue Bank.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que peut faire madame Chen si mardi ne convient pas ?",
+     "hint": "What can Madame Chen do if Tuesday does not work?",
+     "key": "Elle peut suggérer un autre jour, en fin de journée",
+     "distractors": [
+      "Elle peut venir un autre jour, le matin",
+      "Elle doit attendre un nouveau message de Marc",
+      "Elle doit venir mardi, mais après vingt heures"
+     ],
+     "reason": "Marc says \"Si mardi ne vous convient pas, proposez un autre jour après 17 h.\" After 17 h means in the evening.",
+     "qtype": "inference"
+    }
+   ]
+  },
+  {
+   "num": 3,
+   "title": "New clinic hours",
+   "level": "A1",
+   "kind": "Notice",
+   "topic": "Health",
+   "note": "",
+   "body": "Avis de la clinique du quartier\n\nLa clinique Santé Plus change ses heures en mars. Du lundi au vendredi, elle est ouverte de 9 h à 17 h. Le samedi, elle ouvre de 10 h à 13 h. Le dimanche, elle est fermée.\n\nPour un rendez-vous, appelez le 613-555-0148. En cas d'urgence, n'allez pas à la clinique. Allez à l'hôpital. Apportez votre carte d'assurance maladie et la liste de vos médicaments. Les enfants viennent avec un parent.\n\nLe stationnement est gratuit derrière le bâtiment.",
+   "questions": [
+    {
+     "stem": "De quoi parle cet avis ?",
+     "hint": "What does the notice announce?",
+     "key": "Un nouvel horaire pour la clinique, en mars",
+     "distractors": [
+      "Un nouveau médecin pour la clinique, en mars",
+      "Un nouvel hôpital près de la clinique, en mars",
+      "Un nouveau prix pour le stationnement, en mars"
+     ],
+     "reason": "The notice says \"La clinique Santé Plus change ses heures en mars.\"",
+     "qtype": "main idea"
+    },
+    {
+     "stem": "Pendant combien de temps la clinique est-elle ouverte le samedi ?",
+     "hint": "How long is the clinic open on Saturday?",
+     "key": "Pendant trois heures",
+     "distractors": [
+      "Pendant quatre heures",
+      "Pendant sept heures",
+      "Pendant huit heures"
+     ],
+     "reason": "The notice says \"Le samedi, elle ouvre de 10 h à 13 h.\" The learner must count the hours from 10 h to 13 h.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Quel jour la clinique est-elle fermée ?",
+     "hint": "Which day is the clinic closed?",
+     "key": "Seulement le dimanche",
+     "distractors": [
+      "Seulement le samedi",
+      "Le samedi et le dimanche",
+      "Seulement le vendredi"
+     ],
+     "reason": "The notice says \"Le dimanche, elle est fermée.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que faut-il faire en cas d'urgence ?",
+     "hint": "What should you do in an emergency?",
+     "key": "Aller directement à l'hôpital",
+     "distractors": [
+      "Téléphoner pour prendre rendez-vous",
+      "Attendre l'ouverture de la clinique",
+      "Venir à la clinique le samedi"
+     ],
+     "reason": "The notice says \"En cas d'urgence, n'allez pas à la clinique. Allez à l'hôpital.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Qu'est-ce qu'il faut apporter à la clinique ?",
+     "hint": "What must you bring to the clinic?",
+     "key": "Sa carte de santé et sa liste de médicaments",
+     "distractors": [
+      "Sa carte de crédit et sa liste de médicaments",
+      "Sa carte de santé et sa liste de rendez-vous",
+      "Sa carte d'étudiant et sa liste de médicaments"
+     ],
+     "reason": "The notice says \"Apportez votre carte d'assurance maladie et la liste de vos médicaments.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Où le stationnement est-il gratuit ?",
+     "hint": "Where is parking free?",
+     "key": "À l'arrière de la clinique",
+     "distractors": [
+      "Devant l'entrée de l'hôpital",
+      "Dans la rue, devant la clinique",
+      "Au sous-sol du bâtiment voisin"
+     ],
+     "reason": "The notice says \"Le stationnement est gratuit derrière le bâtiment.\"",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 4,
+   "title": "A note from the French teacher",
+   "level": "A1",
+   "kind": "Short message",
+   "topic": "School",
+   "note": "",
+   "body": "Bonjour Léa,\n\nJe suis madame Dubois, votre professeure de français. Demain, le cours commence à 9 h 15 et non à 9 h. Nous sommes dans la salle B12, au deuxième étage. Apportez votre cahier et un crayon.\n\nLe dictionnaire n'est pas permis pendant le petit test. Le test dure vingt minutes. Après le test, nous lisons une page sur la ville de Winnipeg.\n\nSi vous êtes malade, écrivez-moi avant 8 h. Merci d'arriver à l'heure.\n\nÀ demain,\nMadame Dubois",
+   "questions": [
+    {
+     "stem": "À quelle heure le cours commence-t-il demain ?",
+     "hint": "What time does class start tomorrow?",
+     "key": "Un quart d'heure après neuf heures",
+     "distractors": [
+      "Un quart d'heure avant neuf heures",
+      "Une demi-heure après neuf heures",
+      "Une heure après neuf heures"
+     ],
+     "reason": "Madame Dubois says \"le cours commence à 9 h 15 et non à 9 h.\" The learner must read 9 h 15 as a quarter past nine.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Où le cours a-t-il lieu ?",
+     "hint": "Where is the class?",
+     "key": "Dans une salle du second étage",
+     "distractors": [
+      "Dans une salle du premier étage",
+      "Dans une salle du troisième étage",
+      "Dans une salle du sous-sol"
+     ],
+     "reason": "Madame Dubois says \"Nous sommes dans la salle B12, au deuxième étage.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Qu'est-ce qu'on ne peut pas faire pendant le test ?",
+     "hint": "What can you not do during the test?",
+     "key": "Chercher des mots dans un dictionnaire",
+     "distractors": [
+      "Écrire dans son cahier",
+      "Arriver après neuf heures",
+      "Lire une page sur Winnipeg"
+     ],
+     "reason": "Madame Dubois says \"Le dictionnaire n'est pas permis pendant le petit test.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Combien de temps le test dure-t-il ?",
+     "hint": "How long is the test?",
+     "key": "Moins d'une demi-heure",
+     "distractors": [
+      "Plus d'une demi-heure",
+      "Presque une heure entière",
+      "Une heure et demie"
+     ],
+     "reason": "Madame Dubois says \"Le test dure vingt minutes.\" Twenty minutes is less than half an hour.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que lit la classe après le test ?",
+     "hint": "What does the class read after the test?",
+     "key": "Un court texte au sujet de Winnipeg",
+     "distractors": [
+      "Un court texte au sujet de Toronto",
+      "Un court texte au sujet de Montréal",
+      "Un court texte au sujet d'un musée"
+     ],
+     "reason": "Madame Dubois says \"Après le test, nous lisons une page sur la ville de Winnipeg.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que doit faire Léa si elle est malade ?",
+     "hint": "What must Léa do if she is sick?",
+     "key": "Prévenir la professeure avant huit heures",
+     "distractors": [
+      "Prévenir la professeure après le test",
+      "Venir en classe à huit heures",
+      "Téléphoner à la professeure à neuf heures"
+     ],
+     "reason": "Madame Dubois says \"Si vous êtes malade, écrivez-moi avant 8 h.\"",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 5,
+   "title": "Student bus pass",
+   "level": "A1",
+   "kind": "Ad",
+   "topic": "Transport",
+   "note": "",
+   "body": "Abonnement de transport à Calgary\n\nLa ville de Calgary propose un abonnement mensuel pour les étudiants. Il coûte 55 dollars par mois. Avec cette carte, vous prenez le bus et le train tous les jours. La carte est valable du premier jour au dernier jour du mois. Vous renouvelez la carte chaque mois.\n\nVous achetez la carte au centre de transport, au 480, rue Centre. Apportez votre carte d'étudiant et une photo. Les enfants de moins de 6 ans voyagent gratuitement avec un adulte.\n\nPour en savoir plus, consultez le site buscalgary.example.",
+   "questions": [
+    {
+     "stem": "Pour qui cet abonnement est-il fait ?",
+     "hint": "Who is this pass for?",
+     "key": "Pour les gens inscrits dans une école",
+     "distractors": [
+      "Pour les gens de plus de 65 ans",
+      "Pour les employés de la ville",
+      "Pour les enfants de moins de 6 ans"
+     ],
+     "reason": "The ad says \"un abonnement mensuel pour les étudiants.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Combien paie-t-on pour deux mois ?",
+     "hint": "How much do you pay for two months?",
+     "key": "Cent dix dollars en tout",
+     "distractors": [
+      "Cinquante-cinq dollars en tout",
+      "Cent soixante-cinq dollars en tout",
+      "Deux cent vingt dollars en tout"
+     ],
+     "reason": "The ad says \"Il coûte 55 dollars par mois\" and \"Vous renouvelez la carte chaque mois.\" The learner must double 55 dollars.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Que permet cette carte ?",
+     "hint": "What does this card let you do?",
+     "key": "Voyager en autobus et en train",
+     "distractors": [
+      "Voyager en taxi et en train",
+      "Voyager en autobus et en avion",
+      "Voyager en autobus seulement"
+     ],
+     "reason": "The ad says \"vous prenez le bus et le train tous les jours.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Où achète-t-on la carte ?",
+     "hint": "Where do you buy the card?",
+     "key": "Dans un bureau de la rue Centre",
+     "distractors": [
+      "Dans le bus, auprès du chauffeur",
+      "Sur le site buscalgary.example",
+      "À l'école, au bureau des étudiants"
+     ],
+     "reason": "The ad says \"Vous achetez la carte au centre de transport, au 480, rue Centre.\" The website is only for more information.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Qu'est-ce qu'il faut apporter pour acheter la carte ?",
+     "hint": "What must you bring to buy the card?",
+     "key": "Une preuve qu'on étudie, et une photo",
+     "distractors": [
+      "Une preuve qu'on étudie, et un passeport",
+      "Une photo et une lettre d'un parent",
+      "Un passeport et une lettre de l'école"
+     ],
+     "reason": "The ad says \"Apportez votre carte d'étudiant et une photo.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Qui voyage sans payer ?",
+     "hint": "Who travels without paying?",
+     "key": "Un enfant de cinq ans, avec un adulte",
+     "distractors": [
+      "Un enfant de sept ans, avec un adulte",
+      "Un enfant de cinq ans, tout seul",
+      "Un étudiant de vingt ans, avec un adulte"
+     ],
+     "reason": "The ad says \"Les enfants de moins de 6 ans voyagent gratuitement avec un adulte.\" Five is under six and the child needs an adult.",
+     "qtype": "inference"
+    }
+   ]
+  }
+ ]
+}

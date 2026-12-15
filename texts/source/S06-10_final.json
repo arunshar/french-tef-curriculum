@@ -1,0 +1,420 @@
+{
+ "chunk": "S06-10",
+ "texts": [
+  {
+   "num": 6,
+   "title": "Which bin for the bottles",
+   "level": "A1",
+   "kind": "dialogue",
+   "topic": "environment",
+   "note": "Two speakers. A is Claire and B is Hugo. They are neighbors and they use tu. Use two different voices. Speak clearly and slowly.",
+   "body": "A: Salut, Hugo. J'ai des bouteilles en verre et des journaux. Je mets tout dans le bac vert ?\n\nB: Non, Claire. Le bac vert est pour les restes de cuisine. Le verre et le papier vont dans le bac bleu.\n\nA: Et les boîtes en carton ?\n\nB: Elles vont aussi dans le bac bleu. Mais tu dois les plier avant.\n\nA: D'accord. Le camion passe quel jour ?\n\nB: Il passe le jeudi matin, très tôt. Tu sors ton bac le mercredi soir, devant la maison.\n\nA: Et les piles ? Elles vont où ?\n\nB: Pas dans un bac. Tu les portes à la pharmacie, près de l'école.\n\nA: Merci, Hugo. Tu es très gentil.\n\nB: De rien. À jeudi !",
+   "questions": [
+    {
+     "stem": "Qu'est-ce qui va dans le bac vert ?",
+     "hint": "What goes in the green bin?",
+     "key": "Les déchets de cuisine",
+     "distractors": [
+      "Les bouteilles en verre",
+      "Les journaux de Claire",
+      "Les boîtes en carton"
+     ],
+     "reason": "Hugo says \"Le bac vert est pour les restes de cuisine.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Que doit faire Claire avec les boîtes en carton ?",
+     "hint": "What must Claire do with the cardboard boxes?",
+     "key": "Les rendre plus plates",
+     "distractors": [
+      "Les laver à l'eau",
+      "Les mettre dans le bac vert",
+      "Les porter à la pharmacie"
+     ],
+     "reason": "Hugo says \"Mais tu dois les plier avant.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quand le camion passe-t-il ?",
+     "hint": "When does the truck come?",
+     "key": "Le jeudi, très tôt",
+     "distractors": [
+      "Le mercredi soir",
+      "Le vendredi matin",
+      "Le lundi après-midi"
+     ],
+     "reason": "Hugo says \"Il passe le jeudi matin, très tôt.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quand Claire sort-elle son bac ?",
+     "hint": "When does Claire put out her bin?",
+     "key": "Le soir avant le jour du camion",
+     "distractors": [
+      "Le matin même du passage",
+      "Le jeudi soir après le camion",
+      "Le jeudi matin, très tôt"
+     ],
+     "reason": "Hugo says \"Tu sors ton bac le mercredi soir,\" and the truck comes on Thursday.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Où Claire porte-t-elle les piles ?",
+     "hint": "Where does Claire take the batteries?",
+     "key": "Dans une pharmacie de son quartier",
+     "distractors": [
+      "Dans le bac bleu devant chez elle",
+      "À l'école de son quartier",
+      "Dans le bac vert, près de l'école"
+     ],
+     "reason": "Hugo says \"Tu les portes à la pharmacie, près de l'école.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi Claire dit-elle merci à Hugo ?",
+     "hint": "Why does Claire thank Hugo?",
+     "key": "Il l'aide à trier ses déchets",
+     "distractors": [
+      "Il lui donne son bac vert",
+      "Il lui dit le prix des piles",
+      "Il porte ses piles à la pharmacie"
+     ],
+     "reason": "Hugo explains each bin (\"Non, Claire. Le bac vert est pour...\"), so Claire thanks him for the help with sorting.",
+     "qtype": "purpose"
+    }
+   ]
+  },
+  {
+   "num": 7,
+   "title": "Computers at the library",
+   "level": "A1",
+   "kind": "announcement",
+   "topic": "technology",
+   "note": "One speaker. A library employee reads a public announcement, slowly and clearly.",
+   "body": "Bonjour. Voici un message de la bibliothèque de Winnipeg. La salle des ordinateurs est au deuxième étage, à droite de l'escalier. Elle est ouverte de dix heures à dix-neuf heures.\n\nChaque personne a une heure. Pour réserver, vous parlez à l'employé au bureau. Vous avez besoin de votre carte de bibliothèque. Les visiteurs sans carte paient deux dollars.\n\nLe mercredi, Sophie aide les personnes qui commencent. Elle est dans la salle de quatorze heures à seize heures. Les imprimantes sont près de la fenêtre. Une page coûte dix cents.\n\nIl est interdit de manger dans la salle. Merci et bonne visite.",
+   "questions": [
+    {
+     "stem": "Où est la salle des ordinateurs ?",
+     "hint": "Where is the computer room?",
+     "key": "En haut, près de l'escalier",
+     "distractors": [
+      "Au sous-sol, près de l'escalier",
+      "En bas, à côté de l'entrée",
+      "Au rez-de-chaussée, près du bureau"
+     ],
+     "reason": "The employee says \"au deuxième étage, à droite de l'escalier.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Qu'est-ce que les membres doivent avoir pour réserver ?",
+     "hint": "What must the client have to reserve?",
+     "key": "Sa carte de membre",
+     "distractors": [
+      "Un passeport canadien",
+      "Une lettre de Sophie",
+      "Une photo d'identité"
+     ],
+     "reason": "The employee says \"Vous avez besoin de votre carte de bibliothèque.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quand Sophie aide-t-elle les débutants ?",
+     "hint": "When does Sophie help beginners?",
+     "key": "Le mercredi après-midi",
+     "distractors": [
+      "Le mercredi matin",
+      "Le jeudi dans l'après-midi",
+      "Le samedi après-midi"
+     ],
+     "reason": "The employee says \"Le mercredi, Sophie aide les personnes qui commencent\" and she is there from 2 p.m. to 4 p.m.",
+     "qtype": "inference"
+    },
+    {
+     "stem": "Combien coûte l'impression d'une page ?",
+     "hint": "How much does one printed page cost?",
+     "key": "Dix cents",
+     "distractors": [
+      "Deux dollars",
+      "Un dollar",
+      "Cinquante cents"
+     ],
+     "reason": "The employee says \"Une page coûte dix cents.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Qu'est-ce qu'on ne peut pas faire dans la salle ?",
+     "hint": "What can you not do in the room?",
+     "key": "Prendre un repas",
+     "distractors": [
+      "Parler à l'employé",
+      "Utiliser une imprimante",
+      "Lire un livre de la bibliothèque"
+     ],
+     "reason": "The employee says \"Il est interdit de manger dans la salle.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Combien de temps une personne peut-elle utiliser un ordinateur ?",
+     "hint": "How long can one person use a computer?",
+     "key": "Soixante minutes",
+     "distractors": [
+      "Quarante-cinq minutes",
+      "Deux heures",
+      "Quatre heures"
+     ],
+     "reason": "The employee says \"Chaque personne a une heure.\"",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 8,
+   "title": "Saturday show at the campus radio",
+   "level": "A1",
+   "kind": "voicemail",
+   "topic": "media",
+   "note": "One speaker. Julien leaves a voicemail for Léa. Friendly voice, slower on the address and the times.",
+   "body": "Bonjour, Léa. Ici Julien, de la radio du campus. Je vous appelle pour l'émission de samedi. Le sujet est votre club de lecture.\n\nL'émission commence à onze heures et dure quarante-cinq minutes. Vous arrivez à dix heures quinze. La station est au 45, rue Queen, à Toronto. L'entrée est la porte verte, à gauche du parking. Karim, un collègue, vous attend à la réception.\n\nVous pouvez apporter un livre que vous aimez. Si vous avez un problème, vous m'appelez avant neuf heures le samedi. À samedi !",
+   "questions": [
+    {
+     "stem": "Qui parle à Léa ?",
+     "hint": "Who is calling Léa?",
+     "key": "Un employé de la radio",
+     "distractors": [
+      "Un libraire du quartier",
+      "Une amie du club de lecture",
+      "Le responsable d'une bibliothèque"
+     ],
+     "reason": "Julien says \"Ici Julien, de la radio du campus.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "De quoi Léa parle-t-elle à la radio ?",
+     "hint": "What does Léa talk about on the radio?",
+     "key": "De son groupe de lecteurs",
+     "distractors": [
+      "De sa classe de français",
+      "De son travail à la station",
+      "De son voyage à Toronto"
+     ],
+     "reason": "Julien says \"Le sujet est votre club de lecture.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "À quelle heure l'émission commence-t-elle ?",
+     "hint": "What time does the show start?",
+     "key": "À onze heures",
+     "distractors": [
+      "À dix heures quinze",
+      "À onze heures quarante-cinq",
+      "À midi"
+     ],
+     "reason": "Julien says \"L'émission commence à onze heures.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Combien de temps dure l'émission ?",
+     "hint": "How long is the show?",
+     "key": "Quarante-cinq minutes",
+     "distractors": [
+      "Quinze minutes",
+      "Une heure",
+      "Une demi-heure"
+     ],
+     "reason": "Julien says \"dure quarante-cinq minutes,\" which is three quarters of an hour.",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quelle porte Léa utilise-t-elle ?",
+     "hint": "Which door does Léa use?",
+     "key": "La porte verte, du côté gauche du parking",
+     "distractors": [
+      "La porte verte, du côté droit du parking",
+      "La porte bleue, du côté gauche du parking",
+      "La porte rouge, en face de la réception"
+     ],
+     "reason": "Julien says \"L'entrée est la porte verte, à gauche du parking.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Qui attend Léa à la réception ?",
+     "hint": "Who waits for Léa at reception?",
+     "key": "Karim, un collègue de Julien",
+     "distractors": [
+      "Julien, qui l'attend au parking",
+      "Une amie de Julien, à l'entrée",
+      "Le directeur de la radio"
+     ],
+     "reason": "Julien says \"Karim, un collègue, vous attend à la réception.\"",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 9,
+   "title": "A library card at city hall",
+   "level": "A1",
+   "kind": "short interview",
+   "topic": "government services",
+   "note": "Two speakers. A is a clerk at city hall in Calgary. B is a resident. They use vous. Use two different voices. Speak clearly and slowly.",
+   "body": "A: Bonjour, madame. Vous désirez ?\n\nB: Bonjour. Je veux une carte de bibliothèque.\n\nA: Bien sûr. Vous avez une pièce d'identité ?\n\nB: J'ai mon permis de conduire. C'est bon ?\n\nA: Oui, c'est bon. Et une preuve d'adresse ? Une facture, par exemple.\n\nB: J'ai une facture d'électricité.\n\nA: Parfait. Vous remplissez ce papier. Nom, adresse, courriel.\n\nB: Je paie combien ?\n\nA: Rien. La carte est gratuite pour les adultes.\n\nB: Je reçois la carte quand ?\n\nA: Tout de suite. Le bureau ferme à dix-sept heures. La bibliothèque ferme à vingt heures.",
+   "questions": [
+    {
+     "stem": "Que veut la dame ?",
+     "hint": "What does the woman want?",
+     "key": "S'inscrire à la bibliothèque",
+     "distractors": [
+      "Payer une facture",
+      "Renouveler son permis de conduire",
+      "Louer une salle de lecture"
+     ],
+     "reason": "The woman says \"Je veux une carte de bibliothèque.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Quelle pièce d'identité la dame montre-t-elle ?",
+     "hint": "Which ID does the woman show?",
+     "key": "Son permis de conduire",
+     "distractors": [
+      "Son passeport canadien",
+      "Sa carte d'étudiante",
+      "Sa carte de santé"
+     ],
+     "reason": "The woman says \"J'ai mon permis de conduire.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Qu'est-ce que la dame donne comme preuve d'adresse ?",
+     "hint": "What does the woman give as proof of address?",
+     "key": "Une facture d'électricité",
+     "distractors": [
+      "Un contrat de travail signé",
+      "Une lettre de la banque",
+      "Un reçu du supermarché"
+     ],
+     "reason": "The woman says \"J'ai une facture d'électricité.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Qu'est-ce que la dame écrit sur le papier ?",
+     "hint": "What does the woman write on the paper?",
+     "key": "Son nom, son adresse et son courriel",
+     "distractors": [
+      "Son nom, son âge et son pays de naissance",
+      "Son adresse, son travail et son âge",
+      "Son courriel, son pays et sa photo"
+     ],
+     "reason": "The clerk says \"Vous remplissez ce papier. Nom, adresse, courriel.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Combien coûte la carte pour la dame ?",
+     "hint": "How much does the woman pay for the card?",
+     "key": "Elle est gratuite",
+     "distractors": [
+      "Elle coûte cinq dollars",
+      "Elle coûte dix dollars",
+      "Elle coûte deux dollars"
+     ],
+     "reason": "Le commis dit \"La carte est gratuite pour les adultes.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "À quelle heure le bureau ferme-t-il ?",
+     "hint": "What time does the office close?",
+     "key": "À cinq heures de l'après-midi",
+     "distractors": [
+      "À huit heures du soir",
+      "À midi",
+      "À quatre heures de l'après-midi"
+     ],
+     "reason": "The clerk says \"Le bureau ferme à dix-sept heures.\" The library closes at 8 p.m., which is a different place.",
+     "qtype": "fact"
+    }
+   ]
+  },
+  {
+   "num": 10,
+   "title": "Saturday skating in the park",
+   "level": "A1",
+   "kind": "short news",
+   "topic": "daily life in Canada",
+   "note": "One speaker. A radio news reader, neutral and steady.",
+   "body": "Voici une nouvelle pour les familles d'Ottawa. Ce samedi, la patinoire du parc Rideau ouvre pour la saison. Elle est ouverte de dix heures à dix-sept heures. L'entrée coûte deux dollars pour les adultes. Pour les enfants, c'est gratuit.\n\nVous n'avez pas de patins ? Pas de problème. On loue des patins près de l'entrée. Une paire coûte cinq dollars. Il y a aussi un petit café. Il vend du chocolat chaud.\n\nAttention, il fait très froid ce week-end : moins quinze degrés. Les enfants portent un chapeau et des gants. Le dimanche, la patinoire ferme à midi, parce qu'il neige.",
+   "questions": [
+    {
+     "stem": "Qu'est-ce qui ouvre samedi ?",
+     "hint": "What opens on Saturday?",
+     "key": "Une patinoire dans un parc",
+     "distractors": [
+      "Une piscine près d'un parc",
+      "Un café pour les enfants",
+      "Une école de patinage"
+     ],
+     "reason": "The reader says \"la patinoire du parc Rideau ouvre pour la saison.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Combien un adulte paie-t-il pour entrer ?",
+     "hint": "How much does an adult pay to enter?",
+     "key": "Deux dollars",
+     "distractors": [
+      "Cinq dollars",
+      "Dix dollars",
+      "Rien du tout"
+     ],
+     "reason": "The reader says \"L'entrée coûte deux dollars pour les adultes.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Combien coûte la location des patins ?",
+     "hint": "How much does renting skates cost?",
+     "key": "Cinq dollars pour une paire",
+     "distractors": [
+      "Deux dollars pour une paire",
+      "Dix dollars pour une paire",
+      "Un dollar pour chaque patin"
+     ],
+     "reason": "The reader says \"Une paire coûte cinq dollars.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Qu'est-ce que le petit café vend ?",
+     "hint": "What does the small café sell?",
+     "key": "Des boissons chaudes",
+     "distractors": [
+      "Des gants pour les enfants",
+      "Des billets d'entrée",
+      "Des patins neufs"
+     ],
+     "reason": "The reader says \"Il y a aussi un petit café. Il vend du chocolat chaud.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "À quelle heure la patinoire ferme-t-elle dimanche ?",
+     "hint": "What time does the rink close on Sunday?",
+     "key": "À midi",
+     "distractors": [
+      "À dix heures du matin",
+      "À cinq heures du soir",
+      "À deux heures de l'après-midi"
+     ],
+     "reason": "The reader says \"Le dimanche, la patinoire ferme à midi.\"",
+     "qtype": "fact"
+    },
+    {
+     "stem": "Pourquoi la patinoire ferme-t-elle tôt dimanche ?",
+     "hint": "Why does the rink close early on Sunday?",
+     "key": "Il neige ce jour-là",
+     "distractors": [
+      "Il y a une fête dans le parc",
+      "Les patins sont tous loués",
+      "Le café ferme avant la patinoire"
+     ],
+     "reason": "The reader says \"Le dimanche, la patinoire ferme à midi, parce qu'il neige.\"",
+     "qtype": "fact"
+    }
+   ]
+  }
+ ]
+}

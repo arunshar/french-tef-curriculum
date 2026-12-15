@@ -757,7 +757,7 @@ D. Il a visité cette chambre hier
 
 Bonjour. Voici un message de la clinique du Canal, à Montréal. Lundi dernier, la clinique n'a pas ouvert, parce qu'il a neigé toute la nuit. Cette semaine, tout est normal.
 
-Les rendez-vous du matin commencent à huit heures trente. L'après-midi, nous fermons à dix-sept heures. Vendredi prochain, le docteur Caron est absent. Le docteur Malik va voir ses patients. Votre heure de rendez-vous reste la même.
+Les rendez-vous du matin commencent à huit heures trente. L'après-midi, nous fermons à dix-sept heures. Vendredi prochain, le docteur Caron est absent. Le docteur Malik va voir les patients du docteur Caron. Votre heure de rendez-vous reste la même.
 
 Nous avons aussi ajouté des rendez-vous le mercredi soir, de dix-huit heures à vingt heures. Ils sont pratiques pour les personnes qui ne sont pas libres pendant la journée.
 
@@ -821,9 +821,9 @@ Bonjour, c'est madame Bernard, votre professeure de français à Ottawa. Hier, n
 
 Attention, le test n'est pas demain. Il aura lieu vendredi à dix heures, en salle trois.
 
-J'ai préparé une feuille de révision. Elle n'est pas sur Internet. Vous la trouverez sur la table près de la porte de la classe. Si vous n'étiez pas là hier, copiez les phrases du cours dans le cahier d'un camarade avant vendredi.
+J'ai préparé une feuille de révision. Elle n'est pas sur Internet. Vous la trouverez sur la table près de la porte de la classe. Si vous n'étiez pas là hier, recopiez les phrases du cours à partir du cahier d'un camarade avant vendredi.
 
-Jeudi, nous visiterons la bibliothèque du campus. Nous partirons à treize heures, devant l'entrée principale. Si vous ne pouvez pas venir, écrivez un message à madame Bernard avant mercredi soir. Bon courage à toutes et à tous.
+Jeudi, nous visiterons la bibliothèque du campus. Nous partirons à treize heures, devant l'entrée principale. Si vous ne pouvez pas venir, écrivez-moi un message avant mercredi soir. Bon courage à toutes et à tous.
 
 **Questions:**
 
