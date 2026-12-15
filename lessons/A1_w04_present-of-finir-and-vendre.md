@@ -30,26 +30,26 @@
 
 **Practice:**
 
-1. Fill in finir for je. ____ le devoir.
-2. Fill in finir for nous. ____ le film.
-3. Fill in finir for elle. ____ le livre.
+1. Fill in finir for je. ____ le devoir à la maison.
+2. Fill in finir for nous. ____ le film ici.
+3. Fill in finir for elle. ____ le livre à la bibliothèque.
 4. Fill in vendre for je. ____ le vélo.
 5. Fill in vendre for ils. ____ la maison.
 6. Translate. We finish today.
-7. Translate. You (vous) finish the coffee.
+7. Translate. You (vous) finish the soup and the bread.
 8. Translate. She sells the car.
 9. Translate. They (masculine) sell the books.
 10. Translate. I finish the letter.
 
 **Answers:**
 
-1. Je finis le devoir.
-2. Nous finissons le film.
-3. Elle finit le livre.
+1. Je finis le devoir à la maison.
+2. Nous finissons le film ici.
+3. Elle finit le livre à la bibliothèque.
 4. Je vends le vélo.
 5. Ils vendent la maison.
 6. Nous finissons aujourd'hui.
-7. Vous finissez le café.
+7. Vous finissez la soupe et le pain.
 8. Elle vend la voiture.
 9. Ils vendent les livres.
 10. Je finis la lettre.

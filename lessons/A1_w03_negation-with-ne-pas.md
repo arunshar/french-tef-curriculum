@@ -30,10 +30,10 @@
 
 **Practice:**
 
-1. Fill in the negation. Je ____ parle ____ français.
-2. Fill in the negation. Elle ____ aime ____ le thé.
+1. Fill in the negation. Je ____ mange ____ à la maison.
+2. Fill in the negation. Elle ____ aime ____ la soupe.
 3. Fill in the negation. Nous ____ sommes ____ à Montréal.
-4. Translate. I do not have a dog.
+4. Translate to a friend. You do not have a car.
 5. Translate for a masculine group. They do not listen to the radio.
 6. Translate for a mixed group. We are not students.
 7. Fill in the negation. Tu ____ habites ____ à Lyon.
@@ -43,10 +43,10 @@
 
 **Answers:**
 
-1. Je ne parle pas français.
-2. Elle n'aime pas le thé.
+1. Je ne mange pas à la maison.
+2. Elle n'aime pas la soupe.
 3. Nous ne sommes pas à Montréal.
-4. Je n'ai pas de chien.
+4. Tu n'as pas de voiture.
 5. Ils n'écoutent pas la radio.
 6. Nous ne sommes pas étudiants.
 7. Tu n'habites pas à Lyon.

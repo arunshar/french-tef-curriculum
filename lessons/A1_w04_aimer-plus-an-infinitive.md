@@ -37,7 +37,7 @@
 
 **Practice:**
 
-1. Fill in je and aimer. ____ lire le matin.
+1. Fill in je and aimer. ____ lire le soir.
 2. Fill in aimer. Nous ____ marcher le matin.
 3. Fill in the right form of dormir. Elle aime ____ à la maison.
 4. Fill in détester. Ils ____ attendre.
@@ -46,11 +46,11 @@
 7. Translate. She loves cooking. Use adorer and faire la cuisine.
 8. Translate. We do not like to take the bus.
 9. Translate to a friend with est-ce que. Do you like to dance?
-10. Translate for a feminine group. They like to speak French.
+10. Translate for a feminine group. They like to speak English.
 
 **Answers:**
 
-1. J'aime lire le matin.
+1. J'aime lire le soir.
 2. Nous aimons marcher le matin.
 3. Elle aime dormir à la maison.
 4. Ils détestent attendre.
@@ -59,4 +59,4 @@
 7. Elle adore faire la cuisine.
 8. Nous n'aimons pas prendre le bus.
 9. Est-ce que tu aimes danser ?
-10. Elles aiment parler français.
+10. Elles aiment parler anglais.
