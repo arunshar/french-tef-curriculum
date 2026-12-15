@@ -41,7 +41,7 @@
 1. Fill in the verb. Il ____ cinq degrés à Toronto.
 2. Fill in il fait or il y a. ____ du soleil à Lyon.
 3. Fill in il fait or il y a. ____ chaud en été.
-4. Fill in the partitive. Il y a ____ vent.
+4. Fill in the partitive. Il y a ____ brouillard.
 5. Fill in the partitive after pas. Il n'y a pas ____ nuages.
 6. Translate. It is raining in Ottawa.
 7. Translate. It is not snowing.
@@ -54,7 +54,7 @@
 1. Il fait cinq degrés à Toronto.
 2. Il y a du soleil à Lyon.
 3. Il fait chaud en été.
-4. Il y a du vent.
+4. Il y a du brouillard.
 5. Il n'y a pas de nuages.
 6. Il pleut à Ottawa.
 7. Il ne neige pas.

@@ -49,7 +49,7 @@
 3. Write the time in words. 9:30. Il est ____.
 4. Write the time in words. 4:45. Il est ____.
 5. Fill in the preposition. Le film commence ____ vingt heures.
-6. Translate. I work on Mondays, every week.
+6. Translate. I swim on Wednesdays, every week.
 7. Translate. We go to Montréal on Friday. One Friday only.
 8. Write the date in French. January 4. Nous sommes ____.
 9. Translate. My sister arrives on March 1.
@@ -62,7 +62,7 @@
 3. Il est neuf heures et demie.
 4. Il est cinq heures moins le quart.
 5. Le film commence à vingt heures.
-6. Je travaille le lundi.
+6. Je nage le mercredi.
 7. Nous allons à Montréal vendredi.
 8. Nous sommes le 4 janvier.
 9. Ma sœur arrive le 1er mars.

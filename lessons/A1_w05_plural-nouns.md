@@ -38,10 +38,10 @@
 **Practice:**
 
 1. Write the plural. Un cousin, des ____.
-2. Write the plural. Un fils, des ____.
-3. Write the plural. Un gâteau, des ____.
-4. Write the plural. Un journal, des ____.
-5. Put the noun in the plural with its article. ____ ____ (l'enfant) sont ici.
+2. Write the plural. Un bras, des ____.
+3. Write the plural. Un bureau, des ____.
+4. Write the plural. Un hôpital, des ____.
+5. Put the noun in the plural with its article. ____ ____ (l'ami) sont à Ottawa.
 6. Fill in my and the plural noun. ____ ____ (sœur) habitent à Montréal.
 7. Translate. His nephews are here.
 8. Translate. There are animals here.
@@ -51,10 +51,10 @@
 **Answers:**
 
 1. Un cousin, des cousins.
-2. Un fils, des fils.
-3. Un gâteau, des gâteaux.
-4. Un journal, des journaux.
-5. Les enfants sont ici.
+2. Un bras, des bras.
+3. Un bureau, des bureaux.
+4. Un hôpital, des hôpitaux.
+5. Les amis sont à Ottawa.
 6. Mes sœurs habitent à Montréal.
 7. Ses neveux sont ici.
 8. Il y a des animaux ici.
